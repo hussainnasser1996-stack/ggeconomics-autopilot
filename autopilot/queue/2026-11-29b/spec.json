@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #25",
-  "headline": "IT TAKES TWO COSTS YOU |61¢/HR|",
-  "topic": "It Takes Two on Steam US (appid 1426210): $39.99 list, $7.99 now (80% off, appdetails cc=us, checked 29 Nov 2026) ÷ main story about 13 h (HowLongToBeat 13 h as listed by Dekudeals; SVG cites HLTB 13 h 42 min; Hazelight's own store blog says 12-16 h) = 61¢/h; full price $3.08/h (not shown, E6 arm B); vs ~$12 movie for 2 h = $6/h. 'For two' = co-op hook; per-person ticket math unchanged. E6 arm B (odd day: b = B, 4 lines).",
+  "headline": "IT TAKES TWO COSTS YOU |61\u00a2/HR|",
+  "topic": "It Takes Two on Steam US (appid 1426210): $39.99 list, $7.99 now (80% off, appdetails cc=us, checked 29 Nov 2026) \u00f7 main story about 13 h (HowLongToBeat 13 h as listed by Dekudeals; SVG cites HLTB 13 h 42 min; Hazelight's own store blog says 12-16 h) = 61\u00a2/h; full price $3.08/h (not shown, E6 arm B); vs ~$12 movie for 2 h = $6/h. 'For two' = co-op hook; per-person ticket math unchanged. E6 arm B (odd day: b = B, 4 lines).",
   "vo": "vo/d_2026_11_29b/vo.wav",
   "timelinePath": "vo/d_2026_11_29b/timeline.json",
   "timeline": {
@@ -11,21 +11,70 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_11_29b",
+    "from": 14.57,
+    "dur": 1.28,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_11_29b",
+    "from": 126.57,
+    "dur": 2.2,
+    "shot": 53
+   },
+   {
+    "src": "d_2026_11_29b",
+    "from": 39.17,
+    "dur": 2.02,
+    "shot": 18
+   },
+   {
+    "src": "d_2026_11_29b",
+    "from": 53.3,
+    "dur": 1.69,
+    "shot": 25
+   },
+   {
+    "src": "d_2026_11_29b",
+    "from": 88.17,
+    "dur": 2.2,
+    "shot": 39
+   },
+   {
+    "src": "d_2026_11_29b",
+    "from": 123.83,
+    "dur": 2.2,
+    "shot": 52
+   },
+   {
+    "src": "d_2026_11_29b",
+    "from": 74.43,
+    "dur": 2.2,
+    "shot": 34
+   },
+   {
+    "src": "d_2026_11_29b",
+    "from": 66.1,
+    "dur": 1.74,
+    "shot": 32
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "61¢/HR",
+    "value": "61\u00a2/HR",
     "label": "It Takes Two, main story",
-    "note": "$7.99 Steam sale ÷ ~13 h to beat · our math",
+    "note": "$7.99 Steam sale \u00f7 ~13 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "61¢/HR",
+     "value": "61\u00a2/HR",
      "label": "IT TAKES TWO"
     },
     "b": {
@@ -35,7 +84,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: HAZELIGHT / ELECTRONIC ARTS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: HAZELIGHT / ELECTRONIC ARTS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }

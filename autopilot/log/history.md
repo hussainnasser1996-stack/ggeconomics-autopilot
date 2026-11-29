@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-11-29b · It Takes Two Costs You 61¢ an Hour. Worth It? · footage: It Takes Two — Official Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-29 · Black Friday: 4 Steam Games Under 25¢ an Hour · footage: Hogwarts Legacy — Hogwarts Legacy Launch Trailer ESRB · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-28c · Celeste Costs You 59¢ an Hour. Worth It? · footage: Celeste — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-28b · Persona 5 Royal Costs You 17¢ an Hour. Worth It? · footage: Persona 5 Royal — Launch Trailer (Unrated) · VO similarity 1.00 ·  · due 23:00 UTC
