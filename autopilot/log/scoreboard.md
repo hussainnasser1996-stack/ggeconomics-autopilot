@@ -9,7 +9,7 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
 | 2026-11-29c | 26 | 123 | — | — | 149 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
-| 2026-11-29b | 6 | 0 | — | — | 6 | It Takes Two Costs You 61¢ an Hour. Worth It? |
+| 2026-11-29b | 27 | 0 | — | — | 27 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28c | 613 | 122 | — | — | 735 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-28b | 330 | 156 | — | — | 486 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
@@ -54,7 +54,7 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | 6 | — | — | — | — | — | 0 | — | — | It Takes Two Costs You 61¢ an Hour. Worth It? |
+| 2026-11-29 | 27 | — | — | — | — | — | 0 | — | — | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 26 | — | — | — | — | — | 0 | — | — | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28 | 156 | — | — | — | — | — | 1 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
@@ -115,7 +115,7 @@ Traffic sources (all time): SHORTS 24518, YT_SEARCH 2414, YT_OTHER_PAGE 834, YT_
 | 2026-11-29 | reel | 156 | 128 | 1 | 0 | 0 | 0 | 7.0 | Send this to the friend with 300 hours in Persona 5 Royal: i |
 | 2026-11-29 | reel | 115 | 104 | 1 | 0 | 0 | 0 | 4.0 | Send this to your friend who still hasn't played Mass Effect |
 | 2026-11-29 | reel | 125 | 110 | 0 | 0 | 0 | 0 | 4.3 | Send this to the friend with 300 deaths in Celeste: it's $4. |
-| 2026-11-29 | reel | 212 | 189 | 2 | 0 | 0 | 0 | 6.1 | Send this to the friend with 300 hours in Persona 5 Royal: i |
+| 2026-11-29 | reel | 214 | 190 | 2 | 0 | 0 | 0 | 6.1 | Send this to the friend with 300 hours in Persona 5 Royal: i |
 | 2026-11-29 | reel | 123 | 112 | 0 | 0 | 0 | 0 | 3.8 | Send this to your friend who still hasn't played Mass Effect |
 | 2026-11-23 | reel | 347 | 298 | 1 | 0 | 0 | 0 | 6.8 | Send this to your Dark Souls friend: same $59.99, but Elden  |
 | 2026-11-23 | reel | 173 | 142 | 0 | 0 | 0 | 0 | 5.6 | Send this to the friend with 300 hours in Hades. Its main st |

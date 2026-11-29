@@ -1,4 +1,4 @@
-# Delivery check · 2026-11-29 20:53 UTC · took 92 s
+# Delivery check · 2026-11-29 21:09 UTC · took 46 s
 
 ## Problems
 - Buffer channel check failed: HTTP Error 429: Too Many Requests
@@ -37,12 +37,11 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~3360 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~3354 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-11-29 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-29 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-29b instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18642927781060372
 - 2026-11-29b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-29c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
@@ -68,5 +67,6 @@ GitHub Actions minutes used this month: ~3360 (public repo: free, no cap)
 | 2026-11-28c | instagram_reel | direct (own API) | 2026-11-28T12:00:00.000Z | 18081618965435217 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-29 | youtube_short | direct (own API) | 2026-11-29T23:00:00.000Z | https://www.youtube.com/shorts/VfbRNX5ENI8 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-29b | youtube_short | direct (own API) | 2026-11-29T17:30:00.000Z | https://www.youtube.com/shorts/a7utVzS9vaM | It Takes Two Costs You 61¢ an Hour. Worth It? |
+| 2026-11-29b | instagram_reel | direct (own API) | 2026-11-29T17:30:00.000Z | 18642927781060372 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29c | youtube_short | direct (own API) | 2026-11-29T12:00:00.000Z | https://www.youtube.com/shorts/O75bg0xdtCo | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29c | instagram_reel | direct (own API) | 2026-11-29T12:00:00.000Z | 18151987405601840 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
