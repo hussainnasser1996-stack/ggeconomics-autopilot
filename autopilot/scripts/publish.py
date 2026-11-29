@@ -185,3 +185,11 @@ if not ids and not direct:
 json.dump({"due": due, "ids": ids, "urls": urls, **({"direct": direct} if direct else {}), **({"failed": failed} if failed else {})},
           open(Q / "buffer_ids.json", "w"), indent=1)
 print("scheduled", ids, "direct", direct, "failed", failed)
+# 29 Nov (CEO request 1): Buffer 429'd every Instagram Reel 24-29 Nov. The Graph API can't schedule, so a Reel whose slot is
+# less than 2 h away goes straight to Instagram now; one booked earlier stays "failed" and monitor.py posts it direct
+# once its slot has passed (within 24 h).
+if "instagram_reel" in failed and datetime.fromisoformat(due.replace("Z", "+00:00")) - datetime.now(timezone.utc) < timedelta(hours=2):
+    try:
+        r = subprocess.run([sys.executable, __file__, D, "--rebook", "instagram_reel", "--direct"], capture_output=True, text=True, timeout=480)
+        print("instagram_reel direct fallback:", (r.stdout + r.stderr).strip()[-300:])
+    except subprocess.TimeoutExpired: print("instagram_reel direct fallback timed out; monitor.py retries it")
