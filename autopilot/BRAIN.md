@@ -24,7 +24,7 @@ different format (see the format menu). Do steps 2–6 once per post.
 1. **Daily series with a number:** "GTA VI: Day N after launch" / "N days to <big launch>": one money fact a day; the last
    line teases tomorrow ("Day N+1 tomorrow"). Series give people a reason to subscribe. Tag `<GAME> · DAY N`.
 2. **Cost per hour verdict:** price ÷ hours to beat (HowLongToBeat main story) = $/hour, vs a movie ticket (~$12 for 2 h = $6/h).
-   Our own calculation = original content. Tag `COST PER HOUR #N`; last line "Comment a game. We price it next." (GROWTH.md E2).
+   Our own calculation = original content. Tag `COST PER HOUR #N`; last line "Comment a game. We price it next." (E2 killed 29 Nov; the CTA line stays until E6 closes 4 Dec, then E7 decides the last line).
 3. **Ranked 5 → 1:** "Top 5 most expensive games ever made" etc. Hook line names the list and promises #1; one card per
    rank, short lines; #1 last.
 4. **Real or rumour?** A claim → "Real or rumour? Comment before the answer." → the answer with its source. Only verified

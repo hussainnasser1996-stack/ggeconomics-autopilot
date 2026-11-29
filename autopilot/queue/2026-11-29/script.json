@@ -1,0 +1,33 @@
+{
+ "id": "d_2026_11_29",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "4 Black Friday games under 25¢ an hour"
+  },
+  {
+   "id": "me",
+   "text": "Mass Effect trilogy: 13¢ an hour"
+  },
+  {
+   "id": "p5",
+   "text": "Persona 5 Royal: 17¢ an hour"
+  },
+  {
+   "id": "f3",
+   "text": "Fallout 3: 19¢ an hour"
+  },
+  {
+   "id": "hog",
+   "text": "Hogwarts Legacy: 22¢ an hour"
+  },
+  {
+   "id": "out",
+   "text": "Send this to your $6-an-hour movie friend"
+  }
+ ]
+}

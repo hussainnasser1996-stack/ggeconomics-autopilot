@@ -40,26 +40,18 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 - (Picked over "opening frame motion", the top Next-up item, because that one needs a code change to autopick.py's hook rule;
   it stays first in Next up for engineering.)
 
-### E2 · Request loop + numbered series. Started 22 Nov. Decide 29 Nov.
-- Every cost-per-hour Short: tag "COST PER HOUR #N" (N = count of cost-per-hour posts ever, from history.md + queue).
-  Last line (shown on screen): "Comment a game. We price it next."
-  Caption question: "Which game should we price next?"
-- When a comment names a game (log/comments_inbox.json): pick it for a cost-per-hour slot within 3 days if Steam/HLTB have it.
-  Caption line 1: "You asked, @<name>: <Game> costs $X an hour." Reply to the comment once the Short is live (COMMENTS.md rules,
-  humanizer pass, posted automatically).
-- Metric: comments per 1,000 YouTube views and subscribers per 1,000 views vs the 21 Nov baseline (~4 comments / 1k on
-  cost-per-hour; 0.4 subs / 1k). ADOPT if either doubles.
-
-### E3 · Instagram send trigger. Started 22 Nov. Decide 29 Nov.
-- Instagram first line (ig_first_line) on cost-per-hour posts names who to send it to: "Send this to the friend with
-  300 hours in <Game>." (keep the number in the line). The video itself is unchanged (YouTube unaffected).
-- Metric: IG shares + saves per Reel (baseline 0) and reach. ADOPT if 3+ Reels get any shares; else try a send trigger on screen.
-
 ### E4 · Carousel = the cost-per-hour leaderboard. Started 23 Nov (next carousel day). Decide 30 Nov (3 carousels).
 - Carousel days (Mon/Wed/Fri) stop reusing the Reel. carousel.json = "We priced <N> games by the hour": slide 1 hook,
   slides 2-4 = the ranking cheapest per hour first (5-6 games per slide, `bars` or a list on each), slide 5 = "Comment a game,
   we price it next." Its OWN caption (not the Reel's), set as post.json `carousel_caption` if the build supports it, else note it.
 - Metric: reach > 0, saves. KILL carousels entirely (set carousel_days: [] in CONTROL.md) if reach is still ~0 after 3.
+
+### E7 · On-screen send trigger (replaces E3's caption line). Started 29 Nov. Decide 6 Dec.
+- B: the last on-screen line of the MAIN slot (23:00, not in E6) is a send trigger with the number: "Send this to your $6-an-hour movie friend".
+  It loops back into line 1. A = the mains of 22-28 Nov (no send line). Cost-per-hour b/c keep the E6 CTA line until E6 closes 4 Dec.
+- Metric: shares per 1,000 views, YouTube (Studio shares column) + IG when Reels deliver again. Baseline mains 22-28 Nov: 0 shares.
+- Sample: 4 mains with B (29 Nov-2 Dec) with 48 h data. ADOPT if 2+ of 4 get any share and 48 h views are not below the A median;
+  then from 5 Dec the cost-per-hour last line tests the send trigger vs the CTA. KILL if 0 shares on all 4.
 
 ### E5 · Weekly long video (8-min "Top 10 games on Steam", voice intro). Started 22 Nov (owner approved). Decide 13 Dec (4 episodes).
 - Automatic: `longform-build.yml` builds every Friday 05:00 UTC from Steam's most-played chart (paid games, ranked by weekly
@@ -74,6 +66,8 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 - (21 Nov) 3 posts a day stays after the launch window: each Short is a ~1,000-view test; more tests, faster learning.
 
 ## Killed
+- (29 Nov) E2, the request loop as a growth lever. In 8 days (22-28 Nov) no comment named a game (comments_inbox empty, last new comment 23 Nov), so comments per 1,000 fell from ~4 to ~0.3, and subs per 1,000 on the E2 Shorts were ~0.47 (4 subs+ on ~8,600 views) against the 0.4 baseline. Neither doubled. The "COST PER HOUR #N" tag stays (format menu, costs nothing), and so does the on-screen CTA until E6 closes 4 Dec, so E6's arms stay clean. The "You asked, @name" caption and reply flow are retired.
+- (29 Nov) E3, the IG caption send trigger. 6 Reels with data had 0 shares and 0 saves (rule: ADOPT only if 3+ got shares). No Reel reached IG after 23 Nov (Buffer 429), so the sample can't grow. Per its own rule the next try is on screen: E7.
 - (28 Nov) E1 arm B, the question-first hook ("Is <Game> worth $X?", no card on line 1). With 3 posts per arm with retention, median "3s vs similar" was A 0.53 (22b 0.43, 23c 0.56, 24b 0.53) vs B 0.39 (22c 0.49, 23b 0.39, 24c 0.35); B needed +0.05. Views were close (A 1,059 / 1,118 / 205 vs B 1,358 / 513 / 1,086). Answer-first stays the default for every cost-per-hour opener.
 - (20 Nov) Rumour and company-earnings angles (5-53 views).
 

@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #25",
+  "headline": "IT TAKES TWO COSTS YOU |61¢/HR|",
+  "topic": "It Takes Two on Steam US (appid 1426210): $39.99 list, $7.99 now (80% off, appdetails cc=us, checked 29 Nov 2026) ÷ main story about 13 h (HowLongToBeat 13 h as listed by Dekudeals; SVG cites HLTB 13 h 42 min; Hazelight's own store blog says 12-16 h) = 61¢/h; full price $3.08/h (not shown, E6 arm B); vs ~$12 movie for 2 h = $6/h. 'For two' = co-op hook; per-person ticket math unchanged. E6 arm B (odd day: b = B, 4 lines).",
+  "vo": "vo/d_2026_11_29b/vo.wav",
+  "timelinePath": "vo/d_2026_11_29b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "61¢/HR",
+    "label": "It Takes Two, main story",
+    "note": "$7.99 Steam sale ÷ ~13 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "61¢/HR",
+     "label": "IT TAKES TWO"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: HAZELIGHT / ELECTRONIC ARTS · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

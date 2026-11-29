@@ -1,0 +1,99 @@
+{
+ "spec": {
+  "tag": "WEEKLY SCOREBOARD · BLACK FRIDAY",
+  "headline": "4 GAMES UNDER |25¢ AN HOUR|",
+  "topic": "Weekly money scoreboard, Black Friday week (23-29 Nov). Steam US prices re-checked 29 Nov (appdetails cc=us): Mass Effect Legendary Edition $8.99 (85% off) ÷ ~68 h main stories (SVG; HLTB per game ~66 h) = 13¢/h; Persona 5 Royal $17.99 (70% off) ÷ ~105 h (HLTB via SVG; mirror 103 h) = 17¢/h; Fallout 3 GOTY $4.99 (75% off, offer ends 30 Nov) ÷ 26 h (HLTB id 3342) = 19¢/h; Hogwarts Legacy $5.99 (90% off) ÷ ~27 h (HLTB 26.5 h via press; HowFarAmI 27 h) = 22¢/h. Movie ~$12 for 2 h = $6/h. All our own math, from this week's cost-per-hour posts. E7 arm B (on-screen send trigger as last line).",
+  "vo": "vo/d_2026_11_29/vo.wav",
+  "timelinePath": "vo/d_2026_11_29/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "bars",
+    "line": "hook",
+    "title": "COST PER HOUR, STEAM SALE",
+    "bars": [
+     {
+      "label": "Mass Effect LE",
+      "lo": 0.13,
+      "color": "#D4FF3A",
+      "text": "13¢"
+     },
+     {
+      "label": "Persona 5 Royal",
+      "lo": 0.17,
+      "color": "#3AE0FF",
+      "text": "17¢"
+     },
+     {
+      "label": "Fallout 3",
+      "lo": 0.19,
+      "color": "#3AE0FF",
+      "text": "19¢"
+     },
+     {
+      "label": "Hogwarts Legacy",
+      "lo": 0.22,
+      "color": "#3AE0FF",
+      "text": "22¢"
+     }
+    ],
+    "unit": "$/hr",
+    "note": "Steam US price ÷ HowLongToBeat main story · our math"
+   },
+   {
+    "kind": "big",
+    "line": "me",
+    "value": "13¢/HR",
+    "label": "↓ Mass Effect Legendary Edition",
+    "note": "$8.99 (85% off) ÷ ~68 h, 3 games",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "big",
+    "line": "p5",
+    "value": "17¢/HR",
+    "label": "↓ Persona 5 Royal",
+    "note": "$17.99 (70% off) ÷ ~105 h",
+    "color": "#3AE0FF"
+   },
+   {
+    "kind": "big",
+    "line": "f3",
+    "value": "19¢/HR",
+    "label": "↓ Fallout 3 GOTY",
+    "note": "$4.99 (75% off) ÷ 26 h",
+    "color": "#3AE0FF"
+   },
+   {
+    "kind": "big",
+    "line": "hog",
+    "value": "22¢/HR",
+    "label": "↓ Hogwarts Legacy",
+    "note": "$5.99 (90% off) ÷ ~27 h",
+    "color": "#3AE0FF"
+   },
+   {
+    "kind": "pair",
+    "line": "out",
+    "a": {
+     "value": "13¢/HR",
+     "label": "MASS EFFECT"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: WARNER BROS. GAMES · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "FOLLOW FOR NEXT WEEK'S SCOREBOARD",
+  "noCaptions": true
+ }
+}

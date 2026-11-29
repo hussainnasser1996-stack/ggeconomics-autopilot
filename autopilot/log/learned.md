@@ -5,3 +5,5 @@
 - (22 Nov CEO, 10 posts) hook_style `number` (title + line 1 lead with the $ or count) held on 7 of 7 posts at 855-1,534 YouTube views (17c, 18c, 19c, 20, 20b, 20c, 21c); `you`/`question` styles were 23, 55, 523 (17b, 18b, 19b). Partly confounded with topic (those 3 were finance/rumour angles), so E1 tests question-first on cost per hour before this becomes a hard rule for openers. Titles: keep the number in the title.
 
 - (28 Nov CEO, E1 closed, 6 posts) Cost-per-hour openers lead with the answer: line 1 "<Game> costs you $X an hour" with the $X/HR card at frame 0. The question-first opener ("Is <Game> worth $X?") held fewer viewers at 3 s (median 0.39 vs 0.53 "3s vs similar", 3 posts per arm) with no clear view gain.
+
+- (29 Nov CEO, 13 test-slot mains vs 30+ cost-per-hour Shorts) The 23:00 main loses whenever it is not a single-game cost-per-hour verdict: head-to-head 379 / 210 (24, 26 main), ranked 255 (25), wallet 340 (27), against 857-1,368 for mature single-game verdicts in the same week. Keep the single-game verdict as the floor; test formats get at most 1 slot a day.

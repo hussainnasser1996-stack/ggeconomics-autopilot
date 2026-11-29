@@ -1,0 +1,55 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #26",
+  "headline": "ARKHAM KNIGHT COSTS YOU |23¢/HR|",
+  "topic": "Batman: Arkham Knight on Steam US (appid 208650): $19.99 list, $3.99 now (80% off, appdetails cc=us, checked 29 Nov 2026) ÷ main story about 17 h (HowLongToBeat 17 h as listed by Dekudeals; GamePressure: main missions within ~16 h) = 23¢/h (3.99/17 = 23.5¢); full price 19.99/17 = $1.18/h; completionist ~51.5 h = 8¢/h; vs ~$12 movie for 2 h = $6/h. E6 arm A (odd day: c = A, 5 lines).",
+  "vo": "vo/d_2026_11_29c/vo.wav",
+  "timelinePath": "vo/d_2026_11_29c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "23¢/HR",
+    "label": "Batman: Arkham Knight, main story",
+    "note": "$3.99 Steam sale ÷ ~17 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "full",
+    "a": {
+     "value": "23¢/HR",
+     "label": "ON SALE"
+    },
+    "b": {
+     "value": "$1.18/HR",
+     "label": "FULL $19.99"
+    },
+    "note": "Steam US · 80% off right now"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "23¢/HR",
+     "label": "ARKHAM KNIGHT"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: WARNER BROS. GAMES · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}
