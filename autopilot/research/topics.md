@@ -47,3 +47,16 @@
 - [cost per hour] Still on sale 28 Nov (Steam US): Outer Wilds $12.49 (50% off, mirror main 15 h = 83¢), Lies of P $29.99, Ghost of Tsushima DC $29.99 (main hours too wide: 20-30 h), Spider-Man Remastered $23.99, Horizon Zero Dawn Remastered $24.99, Oblivion Remastered $29.99. Re-check prices on the day. Use: 2026-11-29..2026-12-06. Status: open
 
 - [cost per hour] Cyber Monday leftovers (Steam US 29 Nov): Disco Elysium Final Cut $9.99, DOOM Eternal $9.89, Outer Wilds $12.49, Spider-Man Remastered $23.99. Re-check price + HLTB (Dekudeals) on the day. Use: 2026-11-30..2026-12-07. Status: open
+
+## Added by CEO review 2026-11-29 (verify every number again on the day; Steam cc=us price + HLTB main on 2 sources)
+- [cost per hour] Last day of a sale: Fallout 3 GOTY $4.99 ends 30 Nov (review.md 29 Nov). Hook: "Fallout 3 costs you 19¢ an hour. Tonight it goes back to full price." Our best post of the week (25b, 1,364 views, 2 subs), so re-price as a deadline, new footage. Use: 2026-11-30. Status: open
+- [cost per hour] Ghost of Tsushima Director's Cut $29.99 (50% off, sale ends 1 Dec per review.md 29 Nov) only if HLTB main is settled on 2 sources (20-30 h range too wide on 28 Nov). Use: 2026-11-30..2026-12-01. Status: open
+- [cost per hour] Disco Elysium Final Cut $9.99 / DOOM Eternal $9.89 / Outer Wilds $12.49 / Spider-Man Remastered $23.99: one single-game verdict each on weekday b/c slots while the price holds. Use: 2026-11-30..2026-12-07. Status: open
+- [cost per hour] Hogwarts Legacy sale ($5.99, 90% off) ends 7 Dec: "last week at 22¢ an hour" re-run only if 26c's 1,084 views hold as top third. Use: 2026-12-05..2026-12-07. Status: open
+- [cost per hour] TGA 2026 GOTY nominees, one per day as single-game verdicts in the run-up (Resident Evil Requiem, Control Resonant, Zelda: Ocarina of Time remake, Phantom Blade Zero, 007 First Light; GTA VI only once HLTB main has 20+ submissions). Nominee list: Gematsu 17 Nov. Use: 2026-12-01..2026-12-09. Status: open
+- [ranked] The Game Awards is Thursday 10 Dec, Peacock Theater LA (thegameawards.com, 2 Feb 2026): Sunday-style ranked "6 GOTY nominees by cost per hour" as the 10 Dec main (test format allowed: event day). Use: 2026-12-10. Status: open
+- [cost per hour] TGA Game of the Year winner: its cost per hour the morning after (12:00 c slot, fastest answer wins search). Use: 2026-12-11. Status: open
+- [cost per hour] Dragon Quest Monsters: The Withered World (listed 3 Dec on Out of Games' calendar, unverified) and Dawn of War IV (3 Dec, open line above): launch price per hour once HLTB or the publisher gives a length. Use: 2026-12-03..2026-12-06. Status: open
+- [scoreboard] Weekly money scoreboard, Sunday main: cheapest hours we priced this week (our own leaderboard, E7 send trigger). Use: 2026-12-06. Status: open
+- [scoreboard] Weekly money scoreboard: TGA week (GOTY nominees' price per hour + any GTA VI Take-Two update). Use: 2026-12-13. Status: open
+- [wallet] Steam Winter Sale runs 17 Dec 10am PT to 4 Jan (Steamworks docs, 2026_winter_sale). 16 Dec: "the Steam Winter Sale starts tomorrow: 3 games we'll price first"; 17-18 Dec: the first sub-10¢-an-hour deal. Use: 2026-12-16..2026-12-18. Status: open

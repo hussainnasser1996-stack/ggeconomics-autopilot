@@ -10,16 +10,51 @@
      open any video → is there an "Ineligible for For You feed" / "Not eligible for recommendation" note? Also Settings → Account → Account status.
      If it says unoriginal content: TikTok is treating trailer footage as a re-upload, and the fix is more of OUR graphics per frame there.
      If it says nothing: 10 min/day of normal use on the phone for 2-3 days (watch, like, follow gaming creators).
-  4. Keymailer, Terminals.io, Steam Curator page, Ubisoft Creators Program → free game keys. See PARTNERSHIPS.md. No milestone reached yet (22 Nov: 7 YouTube subscribers, log/metrics/2026-11-21.json; Instagram follower count is not recorded anywhere), so nothing new.
+  4. Keymailer, Terminals.io, Steam Curator page, Ubisoft Creators Program → free game keys. See PARTNERSHIPS.md. No milestone reached yet (29 Nov: 13 YouTube subscribers, Instagram 0 followers per Graph API, log/metrics/2026-11-29.json), so nothing new. These need no follower count: signing up early costs nothing.
 
 ## Engineering backlog (from the 16 Nov tools scout; the engineering routine works top-down, measures each change)
--1. (26 Nov brain, URGENT; 29 Nov: still failing on 27, 28, 28b) Instagram + TikTok got nothing since 24 Nov: every post's buffer_ids.json shows `failed: Buffer call failed: HTTP Error 429` for instagram_reel/tiktok_video (24, 24b, 24c, 25, 25b, 25c, plus the 25 carousel). YouTube only went out through the direct API. Fix: on a Buffer 429, retry with backoff and fall back to the IG Graph token (publish.py --direct); make fixer.md/triage count a `failed` entry in buffer_ids.json as an open failure (it reported "no open failures" all of 25 Nov). (27 Nov brain: still happening. All 3 of the 26 Nov posts failed the same way, and fixer still logs "no open failures" through 26 Nov 22:25. That is 9 Reels + 1 carousel lost.)
+-1. (26 Nov brain, URGENT; 29 Nov CEO: still failing on EVERY post 24-29 Nov, 18 of 18 Reels + 18 TikToks lost; see the 29 Nov review for the exact fix) Instagram + TikTok got nothing since 24 Nov: every post's buffer_ids.json shows `failed: Buffer call failed: HTTP Error 429` for instagram_reel/tiktok_video (24, 24b, 24c, 25, 25b, 25c, plus the 25 carousel). YouTube only went out through the direct API. Fix: on a Buffer 429, retry with backoff and fall back to the IG Graph token (publish.py --direct); make fixer.md/triage count a `failed` entry in buffer_ids.json as an open failure (it reported "no open failures" all of 25 Nov). (27 Nov brain: still happening. All 3 of the 26 Nov posts failed the same way, and fixer still logs "no open failures" through 26 Nov 22:25. That is 9 Reels + 1 carousel lost.)
 0. (21 Nov review) Top tag chip: a long game name ("BALDUR'S GATE 3 · COST PER HOUR", 18c) wraps to 2 lines and crowds the GG ECONOMICS pill. Shrink or shorten the tag to one line (e.g. "BG3 · COST/HR") and add a gate check for a wrapped chip.
 1. Hook frame: score 20–30 candidate frames (aesthetic predictor v2.5 or LAION, + sharpness, no text) and open on the best; time it on the 2-core runner first (budget < 60 s).
 2. TransNetV2 (transnetv2-pytorch, MIT) in front of OpenCV shot scoring: cleaner shot boundaries, catches dissolves; pin device=cpu.
 3. Beat grid per library track (Beat This!, MIT; compute once offline → assets/music/lib/*.beats.json); snap clip cuts to beats in autopick.
 4. Saliency 9:16 reframe (OpenCV spectral-residual + MediaPipe faces) instead of centre crop; smooth the crop path.
 5. Chatterbox Turbo voice trial vs Kokoro: adopt only if a 30 s VO renders < 3 min on the runner AND gates VO similarity ≥ 0.9.
+
+## 2026-11-29 · weekly CEO review (week 23-29 Nov)
+
+**What happened (evidence: scoreboard.md 29 Nov, metrics/2026-11-29.json, queue/2026-11-23..29/buffer_ids.json, review.md 24-29 Nov, delivery.md)**
+- Delivery, YouTube: all 18 Shorts for 24-29 Nov went out through the direct API (`direct.youtube_short` in every buffer_ids.json), scheduled for their slots. 23 main (Elden Ring vs Dark Souls 3) still has no YouTube row on any scoreboard: unverified whether it ever reached YouTube.
+- Delivery, Instagram + TikTok: **nothing since 23 Nov.** 18 of 18 posts 24-29 Nov carry `failed: Buffer call failed: HTTP Error 429` for instagram_reel and tiktok_video (plus the 25 and 27 carousels). fixer.md logged "no open failures" every 2 h through 29 Nov 02:25. delivery.md was last written 23 Nov 16:55, so the monitor's delivery table is 6 days stale. Instagram reads 0 followers, 27 media (Graph API).
+- Channel: 28,087 views, 13 subscribers (29 Nov) vs 8,332 / 7 (21 Nov metrics): +19,755 views, +6 subs = **0.30 subs per 1k views** against the 1.5-2 benchmark in STRATEGY.md. Traffic: SHORTS 23,486, YT_SEARCH 2,101.
+- Slots (same single-game cost-per-hour format, YouTube views at 48 h+): 12:00 c 23c Terraria 1,122 · 24c Portal 2 1,100 · 25c God of War 862 · 26c Hogwarts 1,084 (median 1,092). 17:30 b 23b Hades 515 · 24b Sekiro 213 · 25b Fallout 3 1,364 · 26b Detroit 219 (median 367). 23:00 mains (test formats) 24 382 · 25 290 · 26 246; 27 wallet 615 at ~26 h.
+- Pillars: single-game cost per hour carries the channel (top 6 mature posts by views are all that format: Skyrim 1,379, Fallout 3 1,364, Terraria 1,122, Portal 2 1,100, Hogwarts 1,084, Witcher 1,064). Head-to-head (382, 246), ranked (290) and wallet lose. The brain already moved weekday mains back to single-game verdicts (learned.md 29 Nov). Agreed, not re-decided.
+- Retention: best "3s vs similar" this week = 25 ranked 0.64 (but 290 views), 23c Terraria 0.55, Sekiro 0.53 (213 views). The b-slot losers held viewers fine (Sekiro 0.53, Fallout 0.49), so the 17:30 weakness looks like reach, not the video.
+- 1a music: can't run. yt_done.json has no entry after 23c (direct uploads don't write `music`/`blocked_in`). Edit vs narrated: every post is an edit, so no comparison.
+- 1b packaging: top third (above) = 6/6 single-game "<Game> Costs You $X an Hour. Worth It?" (or the "Worth It in 2026?" variant); subs+ 2 (Fallout 3), 2 (Witcher 22b), 1 (Hogwarts); bottom third (Sekiro, Detroit, GTA 5 vs 6, ranked, Witcher vs Cyberpunk, Hades) 0 subs on every one. No new pattern that holds on 3+ posts beyond the rules already in learned.md, so no rubric change.
+- Long video: ep 1 8 views (31.5% avg), ep 2 (28 Nov) 0 views. E5 decides 13 Dec.
+- Last week's changes: title template kept (c-slot median 1,092 >= 1,000: held); topics used on 7 of 7 days (brain logs). Nothing got worse, nothing reverted.
+
+**Market (5 searches, 29 Nov)**
+- Calendar: Cyber Monday 30 Nov. The Game Awards Thu 10 Dec, Peacock Theater (thegameawards.com, 2 Feb). Steam Winter Sale 17 Dec 10am PT to 4 Jan (Steamworks docs). Few big December launches: Out of Games lists Dragon Quest Monsters: The Withered World 3 Dec; allthings.how says no major publisher committed to December (GTA VI window).
+- Outliers (outliers.md 29 Nov): GTA 6 music edits and the "Gangnam style Vice City" trend (19x, 16.9x, 10.7x) plus GTA humour, none in our lane. Two cost-per-unit money Shorts outside gaming broke out: "Ben Stokes cost CSK ₹1.16 crore per ball" 6.1x and a gas-price breakdown 29.2x. Same lens as ours (price ÷ unit). Supports keeping cost per hour as the spine.
+- Platform rules: no confirmed Shorts or Reels ranking change in November. YouTube now lets creators group Shorts into seasons/episodes (socialbee, 16 Nov update, not verified on YouTube's own page). It fits the numbered COST PER HOUR series as a reason to subscribe: engineering request below. Instagram's originality rule (judged per month, April 2026) still applies.
+
+**Decisions (2)**
+1. CONTROL.md extra_slots_utc: b slot 17:30 → **14:00 UTC** from 30 Nov (BRAIN.md and STRATEGY.md updated to read the slot from CONTROL.md). Reason: same format, 17:30 median 367 vs 12:00 median 1,092 on 4 days each; 3 of 4 17:30 posts under 520; CEO.md slot rotation (12:00-02:00). Metric (6 Dec): b-slot 48 h YouTube views median >= 800 on 30 Nov-4 Dec; if under 500 again, the slot isn't the cause: rotate to 20:00 and look at game choice.
+2. topics.md restocked: 11 new dated topics 30 Nov-18 Dec (Fallout 3 sale-end, Ghost of Tsushima, Cyber Monday leftovers, Hogwarts sale-end, TGA nominees one per day, TGA ranked 10 Dec, GOTY winner 11 Dec, DQ Monsters/Dawn of War IV, scoreboards 6 and 13 Dec, Steam Winter Sale 16-18 Dec). CONTROL.md focus_this_week rewritten to match. Metric: brain uses a dated open topic on 6+ of 7 days.
+- Not changed: posts_per_day 3 (public repo, Actions minutes not a constraint, delivery.md 23 Nov); 12:00 and 23:00 slots; E6/E7 stay live (decide 4 and 6 Dec). Only 2 changes: the distribution outage dwarfs any content tweak.
+
+**Engineering requests (in priority order, evidence above)**
+1. **Instagram fallback, still not built after 6 days (backlog -1).** In publish.py's main booking loop, when Buffer fails for `instagram_reel` (429 or any error), call the existing `--direct` Instagram Graph path (lines 124-149) right away instead of recording `failed`. Then re-book the 24-29 Nov Reels that are still worth it (newest first, 1 a slot, Graph API limit 50/24 h).
+2. **Stop spending Buffer's free quota on reads.** publish.py comments say the free plan allows ~250 calls / 24 h. analytics.py, monitor.py, the publish duplicate check and unbook all call api.buffer.com, and the 429 now hits every write. Make reads skip Buffer when IG Graph/YouTube APIs can answer, and cache the channel check.
+3. **fixer/triage blind spot.** A `failed` entry in buffer_ids.json must count as an open failure; it reported "no open failures" for 6 days of total IG/TikTok loss.
+4. **monitor.py delivery.md stale since 23 Nov 16:55.** Heartbeat commits continue, so it's running but not writing; probably dies on the Buffer 429 before writing. Write the table from buffer_ids.json + YouTube API even when Buffer fails.
+5. **yt_done.json not written for direct uploads since 23 Nov** (no `music`, `blocked_in`, `series`). Without it the music review (CEO.md 1a) can't run.
+6. 23 main (Elden Ring vs Dark Souls 3): confirm whether it is on YouTube at all; if not, upload it direct as a late post.
+7. Low: check whether the YouTube Data API exposes Shorts seasons/episodes; if yes, file COST PER HOUR #N as episodes.
+
+**For the owner**: nothing new that needs you. The Instagram/TikTok outage is an engineering fix (request 1), not a login problem. No milestone reached (13 YouTube subscribers, 0 Instagram followers).
 
 ## 2026-11-22 · weekly CEO review (week 16-22 Nov)
 

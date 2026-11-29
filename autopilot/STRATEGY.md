@@ -13,7 +13,7 @@ consistently: it uploads with our own token (Buffer is only the fallback) and a 
 is retried 24 h (direct Graph API if Buffer fails); TikTok 12 h. Judge decisions on YouTube numbers first.
 
 ## Cadence
-- YouTube Shorts + Instagram Reels: **2 a day** (17:30 + 23:00 UTC = 12:30 PM + 6 PM New York; b slot moved from 16:00 on 19 Nov), **3 a day** in launch windows
+- YouTube Shorts + Instagram Reels: **2 a day** (b slot + 23:00 UTC; b slot 16:00 → 17:30 on 19 Nov → 14:00 on 30 Nov, CEO slot rotation; CONTROL.md extra_slots_utc is the source of truth), **3 a day** in launch windows
   (adds 12:00 UTC). Above ~5/day risks spam throttling.
 - Instagram carousels Mon/Wed/Fri (Sunday = the weekly money scoreboard). Carousels get a second showing (slide 2) to
   people who didn't swipe, and sends are Instagram's strongest signal for reaching non-followers.
