@@ -11,9 +11,9 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 | 2026-11-29c | 0 | — | — | — | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | 0 | — | — | — | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-28c | 459 | 0 | — | — | 459 | Celeste Costs You 59¢ an Hour. Worth It? |
-| 2026-11-28b | 213 | 0 | — | — | 213 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 76 | 0 | — | — | 76 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28c | 460 | 116 | — | — | 576 | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-28b | 214 | 68 | — | — | 282 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28 | 77 | 35 | — | — | 112 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-27c | 168 | — | — | — | 168 | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-27b | 332 | — | — | — | 332 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 621 | — | — | — | 621 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
@@ -57,10 +57,10 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-28 | 76 | — | — | — | — | — | 0 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
-| 2026-11-28 | 213 | — | — | — | — | — | 2 | — | — | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28 | 77 | — | — | — | — | — | 0 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28 | 214 | — | — | — | — | — | 2 | — | — | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-28 | 459 | — | — | — | — | — | 1 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-28 | 460 | — | — | — | — | — | 1 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-27 | 621 | — | — | — | — | — | 1 | — | — | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
 | 2026-11-27 | 332 | — | — | — | — | — | 2 | — | — | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 168 | — | — | — | — | — | 0 | — | — | Death Stranding Costs You 25¢ an Hour. Worth It? |
@@ -109,9 +109,9 @@ Traffic sources (all time): SHORTS 23477, YT_SEARCH 2104, YT_OTHER_PAGE 789, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | reel | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | Send this to the friend with 300 deaths in Celeste: it's $4. |
-| 2026-11-29 | reel | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | Send this to the friend with 300 hours in Persona 5 Royal: i |
-| 2026-11-29 | reel | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | Send this to your friend who still hasn't played Mass Effect |
+| 2026-11-29 | reel | 116 | 90 | 0 | 0 | 0 | 0 | 4.4 | Send this to the friend with 300 deaths in Celeste: it's $4. |
+| 2026-11-29 | reel | 68 | 37 | 0 | 0 | 0 | 0 | 7.7 | Send this to the friend with 300 hours in Persona 5 Royal: i |
+| 2026-11-29 | reel | 35 | 21 | 1 | 0 | 0 | 0 | 5.0 | Send this to your friend who still hasn't played Mass Effect |
 | 2026-11-29 | reel | 122 | 107 | 0 | 0 | 0 | 0 | 4.4 | Send this to the friend with 300 deaths in Celeste: it's $4. |
 | 2026-11-29 | reel | 196 | 175 | 2 | 0 | 0 | 0 | 6.2 | Send this to the friend with 300 hours in Persona 5 Royal: i |
 | 2026-11-29 | reel | 123 | 112 | 0 | 0 | 0 | 0 | 3.8 | Send this to your friend who still hasn't played Mass Effect |

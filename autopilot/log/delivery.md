@@ -1,4 +1,4 @@
-# Delivery check · 2026-11-29 07:56 UTC · took 194 s
+# Delivery check · 2026-11-29 09:09 UTC · took 46 s
 
 ## Problems
 - Buffer channel check failed: HTTP Error 429: Too Many Requests
@@ -36,37 +36,16 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~3419 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~3400 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-11-28 instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18102593768419301
 - 2026-11-28 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-28b instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18140387503657031
-- 2026-11-28c instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18081618965435217
 - 2026-11-29 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-29 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-29b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-29b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-29c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-29c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-24: {'video': 'B4aNku7qn-w', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-24b: {'video': 'NV68PquX-c4', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-24c: {'video': 'ovLHC3cAGr8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-25: {'video': 'pqPrl4AgZwo', 'series': 'top5', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-25b: {'video': 'xEybg5ZKlT4', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-25c: {'video': 'OYoousVCfr4', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-26: {'video': 'xtKrJxjitWg', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-26b: {'video': 'lJlqZTl47Pw', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-26c: {'video': 'gPYM6InNBmw', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-27: {'video': 'uOum4uu-jCw', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-27b: {'video': 'oDHd6xEtz-w', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-27c: {'video': 'igQdmMJFXUI', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-28: {'video': 'n32ANhxsLFo', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-28b: {'video': 'wJb9fh6iPBA', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-28c: {'video': 'OzXgC13eM6c', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-29: {'video': 'VfbRNX5ENI8', 'series': 'scoreboard', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-29b: {'video': 'a7utVzS9vaM', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-29c: {'video': 'O75bg0xdtCo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -83,8 +62,11 @@ GitHub Actions minutes used this month: ~3419 (public repo: free, no cap)
 | 2026-11-27b | youtube_short | direct (own API) | 2026-11-27T17:30:00.000Z | https://www.youtube.com/shorts/oDHd6xEtz-w | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27c | youtube_short | direct (own API) | 2026-11-27T12:00:00.000Z | https://www.youtube.com/shorts/igQdmMJFXUI | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-28 | youtube_short | direct (own API) | 2026-11-28T23:00:00.000Z | https://www.youtube.com/shorts/n32ANhxsLFo | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28 | instagram_reel | direct (own API) | 2026-11-28T23:00:00.000Z | 18102593768419301 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28b | youtube_short | direct (own API) | 2026-11-28T17:30:00.000Z | https://www.youtube.com/shorts/wJb9fh6iPBA | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28b | instagram_reel | direct (own API) | 2026-11-28T17:30:00.000Z | 18140387503657031 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28c | youtube_short | direct (own API) | 2026-11-28T12:00:00.000Z | https://www.youtube.com/shorts/OzXgC13eM6c | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-28c | instagram_reel | direct (own API) | 2026-11-28T12:00:00.000Z | 18081618965435217 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-29 | youtube_short | direct (own API) | 2026-11-29T23:00:00.000Z | https://www.youtube.com/shorts/VfbRNX5ENI8 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-29b | youtube_short | direct (own API) | 2026-11-29T17:30:00.000Z | https://www.youtube.com/shorts/a7utVzS9vaM | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29c | youtube_short | direct (own API) | 2026-11-29T12:00:00.000Z | https://www.youtube.com/shorts/O75bg0xdtCo | Arkham Knight Costs You 23¢ an Hour. Worth It? |

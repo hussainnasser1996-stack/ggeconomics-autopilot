@@ -2,23 +2,23 @@
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 113.0x | 12,500,050 | 595,000 | LilyChirp | Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed |
-| 16.0x | 4,431,813 | 14,600 | Mr Irfan Magic | Gangnam style Trend l VICE CITY I GTA 6 GAMEPLAY#shorts #viral |
-| 11.9x | 6,629,656 | 1,470,000 | Ben Esherick | New Zealand GTA 6 Glitch BACKFIRES… |
-| 11.3x | 9,025,270 | 94,700 | Mr Imran Magic | Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
-| 9.8x | 5,447,837 | 123,000 | Game Forensics | Suspension Test: GTA 6 VS GTA 5 |
-| 7.1x | 7,811,718 | 136,000 | Tashu Tutorial  | Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
-| 6.8x | 159,432 | 19,900 | Ghost Admiral | Fable IS A Fable Game... #fable #fantasy #rpg #gaming |
-| 5.8x | 149,268 | 126,000 | official ANSH | SHERU BHAI KA AURA 🥷 INDIAN DESI LIFE SIMULATOR 3D #shorts #viral #gaming |
-| 3.0x | 73,918 | 65 | Drei Uhr Gedanke | Wie ein 17 Jähriger mit einem Fire TV Stick GTA 6 hackte #gta6 #shorts |
-| 2.6x | 5,817,693 | 148,000 | Mr Ansari Magic  | Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
-| 2.6x | 5,791,338 | 9,670,000 | Alex Crashers | CUANDO JUEGAS DEMASIADO GTA 6 💀🤣 |
-| 2.2x | 86,301 | 58,400 | Mo'din | 🎮✨ LA CONDUITE AUTOMATIQUE voici l'astuce pour l'utiliser c'est vraiment génial #GTAVI |
-| 1.9x | 743,682 | 135,000 | MagmuhBlox | ¿UN JUEGO REAL LE ESTÁ COPIANDO A ROBLOX? 🔄🙃 |
-| 1.9x | 136,981 | 27,500 | LoreZone | توصية البرلمان في حجب لعبة GTA 6 ؟!  #gaming #gamingnews #gta6 |
-| 1.8x | 16,870,794 | 41,700,000 | Neetu Bisht | Bete Ko GTA 6 Wala Tiffin Dene Ka Nateeja 😂 #neetubisht #lakhneet #comedy #tiffin #gta6  #trending |
-| 1.5x | 1,334,803 | 16,300,000 | Typical Gamer | 🔴 LIVE! - DEV HOURS and PIRATE TOKEN 10-DAY MARATHON in FORTNITE! |
-| 1.5x | 4,918,176 | 45,300 | SpinFactz | When You Love GTA 6 More Than Your Own Mom 😂🎮 |
-| 1.5x | 17,015,542 | 19,400,000 | Koushal Monga | GTA 6 Gameplay gone wrong😭😂#funny #comedy #gta6 #shorts #koushalmonga |
-| 1.4x | 102,705 | 27,500 | LoreZone | روكستار نسيت تحط نظام كامل في GTA 6 ؟!  #gaming #gamingnews #gta6 |
-| 1.3x | 103,390 | 29,200 | RadiumRat | 3 Signs You Larp Geometry Dash #geometrydash #gd #gaming |
+| 114.0x | 12,615,254 | 595,000 | LilyChirp | Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed |
+| 97.0x | 784,078 | 4,780 | SDPGamerzZ | Good ending of gta 6 ❤️ #gta #gta5 #gta6X #gta6leaks #gta6shorts #gta6clips #viral #trending #games |
+| 12.3x | 6,825,021 | 1,470,000 | Ben Esherick | New Zealand GTA 6 Glitch BACKFIRES… |
+| 10.0x | 5,539,609 | 123,000 | Game Forensics | Suspension Test: GTA 6 VS GTA 5 |
+| 7.2x | 7,854,647 | 136,000 | Tashu Tutorial  | Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
+| 6.9x | 162,833 | 19,900 | Ghost Admiral | Fable IS A Fable Game... #fable #fantasy #rpg #gaming |
+| 5.8x | 150,758 | 126,000 | official ANSH | SHERU BHAI KA AURA 🥷 INDIAN DESI LIFE SIMULATOR 3D #shorts #viral #gaming |
+| 3.8x | 3,668,231 | 825 | E2k_Gaming | I tried to steal a supercar in GTA 6 and it trapped me #gta6 #gta6shorts #gta6clips |
+| 2.7x | 5,856,720 | 149,000 | Mr Ansari Magic  | Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
+| 2.6x | 5,810,635 | 9,670,000 | Alex Crashers | CUANDO JUEGAS DEMASIADO GTA 6 💀🤣 |
+| 2.0x | 749,449 | 135,000 | MagmuhBlox | ¿UN JUEGO REAL LE ESTÁ COPIANDO A ROBLOX? 🔄🙃 |
+| 1.9x | 137,516 | 27,500 | LoreZone | توصية البرلمان في حجب لعبة GTA 6 ؟!  #gaming #gamingnews #gta6 |
+| 1.9x | 17,480,087 | 41,700,000 | Neetu Bisht | Bete Ko GTA 6 Wala Tiffin Dene Ka Nateeja 😂 #neetubisht #lakhneet #comedy #tiffin #gta6  #trending |
+| 1.7x | 1,476,703 | 16,300,000 | Typical Gamer | 🔴 LIVE! - DEV HOURS and PIRATE TOKEN 10-DAY MARATHON in FORTNITE! |
+| 1.6x | 17,356,726 | 19,500,000 | Koushal Monga | GTA 6 Gameplay gone wrong😭😂#funny #comedy #gta6 #shorts #koushalmonga |
+| 1.5x | 4,936,251 | 45,300 | SpinFactz | When You Love GTA 6 More Than Your Own Mom 😂🎮 |
+| 1.4x | 102,850 | 27,500 | LoreZone | روكستار نسيت تحط نظام كامل في GTA 6 ؟!  #gaming #gamingnews #gta6 |
+| 1.4x | 104,240 | 29,200 | RadiumRat | 3 Signs You Larp Geometry Dash #geometrydash #gd #gaming |
+| 1.3x | 708,486 | 49,300 | El Vikingo News | El GTA ya CORRE en PC💀 #gta   #gaming    #ps5 |
+| 1.1x | 14,158,089 | 24,200,000 | Cheri's World | Ps5 tod diya😭| Gta 6 gameplay | kanjoos dad | #chetanmonga #comedy #shorts |
