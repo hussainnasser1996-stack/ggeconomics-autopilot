@@ -53,6 +53,12 @@
 5. **yt_done.json not written for direct uploads since 23 Nov** (no `music`, `blocked_in`, `series`). Without it the music review (CEO.md 1a) can't run.
 6. 23 main (Elden Ring vs Dark Souls 3): confirm whether it is on YouTube at all; if not, upload it direct as a late post.
 7. Low: check whether the YouTube Data API exposes Shorts seasons/episodes; if yes, file COST PER HOUR #N as episodes.
+- [eng 2026-11-29] Root cause of requests 1, 4 and 5: **every monitor run 24-29 Nov was CANCELLED at the 10-min job timeout** (Actions runs #96-#101, all `cancelled` at the monitor.py step). Buffer 429'd every call, each call slept through 5 retries, so the run never wrote delivery.md, never reached the Instagram direct re-post it already has, and never ran yt_after.py (yt_done.json) or analytics. Fixed on branch eng/2026-11-29 (merges via eng-test.yml only if the dry build passes; see engineering.md):
+  - monitor.py: Buffer circuit breaker (after one 429 that survives 3 short retries, Buffer is not asked again that run; Buffer re-books are deferred and listed under Actions), an 11-min time budget, subprocess timeouts, at most 3 direct IG Reels per run. Failed Reels whose slot passed (within 24 h) now actually go out via the Graph API. delivery.md header shows how long the run took. Tested locally with Buffer stubbed to 429: 3 Buffer calls total, 28/28b/28c Reels sent direct, file written.
+  - monitor.yml: job timeout 25 min, monitor step 15, the other steps 4 each; key cleanup + Save run `if: always()`, so a timeout no longer throws the logs away.
+  - publish.py (request 1): when Buffer fails the Reel and its slot is < 2 h away, post it direct right away. The Graph API can't schedule, so a Reel booked hours ahead stays `failed` and the monitor posts it after its slot. That means up to ~6 h late, but it gets posted.
+  - Not done: the 24-27 Nov Reel backlog (outside the 24 h window; a bulk post would bunch). Request 3 (fixer/triage counting `failed` entries, plus a `cancelled` monitor run, as open failures) and request 2 (fewer Buffer reads) are next. TikTok keeps failing while Buffer is limited: it has no direct path.
+  - Metric (6 Dec): monitor runs end `success` and delivery.md updates every ~6 h; IG Reels for 30 Nov-5 Dec show `direct.instagram_reel` in buffer_ids.json; yt_done.json gets entries after 23c again.
 
 **For the owner**: nothing new that needs you. The Instagram/TikTok outage is an engineering fix (request 1), not a login problem. No milestone reached (13 YouTube subscribers, 0 Instagram followers).
 
