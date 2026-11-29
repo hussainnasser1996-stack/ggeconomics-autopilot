@@ -8,6 +8,7 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-11-29c | — | — | — | — | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | — | — | — | — | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | — | — | — | — | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28c | — | — | — | — | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
@@ -53,20 +54,21 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28 | 4 | — | — | — | — | — | 0 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28 | 112 | — | — | — | — | — | 0 | — | — | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-28 | 349 | — | — | — | — | — | 1 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
-| 2026-11-27 | 614 | — | — | — | — | — | 1 | — | — | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
+| 2026-11-28 | 372 | — | — | — | — | — | 1 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-27 | 615 | — | — | — | — | — | 1 | — | — | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
 | 2026-11-27 | 329 | — | — | — | — | — | 2 | — | — | Silent Hill f Costs You $1.78 an Hour. Worth It? |
-| 2026-11-27 | 162 | — | — | — | — | — | 0 | — | — | Death Stranding Costs You 25¢ an Hour. Worth It? |
+| 2026-11-27 | 163 | — | — | — | — | — | 0 | — | — | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-26 | 246 | 61.8 | 9 | 112 | 110 | 0.28 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-26 | 219 | 66.8 | 10 | 109 | 104 | 0.27 | 1 | 0 | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
 | 2026-11-26 | 1084 | 81.4 | 10 | 125 | 118 | 0.43 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
 | 2026-11-25 | 290 | 100.5 | 15 | 149 | 131 | 0.64 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
-| 2026-11-25 | 1363 | 84.3 | 10 | 126 | 120 | 0.49 | 19 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
+| 2026-11-25 | 1364 | 84.3 | 10 | 126 | 120 | 0.49 | 19 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25 | 862 | 65.2 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-24 | 382 | 77.4 | 10 | 120 | 112 | 0.39 | 1 | 0 | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
 | 2026-11-24 | 213 | 101.9 | 14 | 148 | 140 | 0.53 | 1 | 0 | 0 | Sekiro Costs You $2 an Hour. Worth It? |

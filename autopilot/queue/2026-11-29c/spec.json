@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #26",
-  "headline": "ARKHAM KNIGHT COSTS YOU |23¢/HR|",
-  "topic": "Batman: Arkham Knight on Steam US (appid 208650): $19.99 list, $3.99 now (80% off, appdetails cc=us, checked 29 Nov 2026) ÷ main story about 17 h (HowLongToBeat 17 h as listed by Dekudeals; GamePressure: main missions within ~16 h) = 23¢/h (3.99/17 = 23.5¢); full price 19.99/17 = $1.18/h; completionist ~51.5 h = 8¢/h; vs ~$12 movie for 2 h = $6/h. E6 arm A (odd day: c = A, 5 lines).",
+  "headline": "ARKHAM KNIGHT COSTS YOU |23\u00a2/HR|",
+  "topic": "Batman: Arkham Knight on Steam US (appid 208650): $19.99 list, $3.99 now (80% off, appdetails cc=us, checked 29 Nov 2026) \u00f7 main story about 17 h (HowLongToBeat 17 h as listed by Dekudeals; GamePressure: main missions within ~16 h) = 23\u00a2/h (3.99/17 = 23.5\u00a2); full price 19.99/17 = $1.18/h; completionist ~51.5 h = 8\u00a2/h; vs ~$12 movie for 2 h = $6/h. E6 arm A (odd day: c = A, 5 lines).",
   "vo": "vo/d_2026_11_29c/vo.wav",
   "timelinePath": "vo/d_2026_11_29c/timeline.json",
   "timeline": {
@@ -11,34 +11,98 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_11_29c",
+    "from": 167.97,
+    "dur": 1.35,
+    "shot": 42,
+    "zoom": 1.347
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 16.57,
+    "dur": 2.2,
+    "shot": 6.0,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 88.37,
+    "dur": 2.2,
+    "shot": 22,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 30.9,
+    "dur": 2.2,
+    "shot": 11,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 112.63,
+    "dur": 2.2,
+    "shot": 28,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 156.12,
+    "dur": 2.2,
+    "shot": 36.01,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 47.03,
+    "dur": 2.2,
+    "shot": 14,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 160.43,
+    "dur": 1.69,
+    "shot": 37,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_11_29c",
+    "from": 33.89,
+    "dur": 2.0,
+    "shot": 11,
+    "zoom": 1.35
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "23¢/HR",
+    "value": "23\u00a2/HR",
     "label": "Batman: Arkham Knight, main story",
-    "note": "$3.99 Steam sale ÷ ~17 h to beat · our math",
+    "note": "$3.99 Steam sale \u00f7 ~17 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "full",
     "a": {
-     "value": "23¢/HR",
+     "value": "23\u00a2/HR",
      "label": "ON SALE"
     },
     "b": {
      "value": "$1.18/HR",
      "label": "FULL $19.99"
     },
-    "note": "Steam US · 80% off right now"
+    "note": "Steam US \u00b7 80% off right now"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "23¢/HR",
+     "value": "23\u00a2/HR",
      "label": "ARKHAM KNIGHT"
     },
     "b": {
@@ -48,7 +112,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: WARNER BROS. GAMES · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: WARNER BROS. GAMES \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }
