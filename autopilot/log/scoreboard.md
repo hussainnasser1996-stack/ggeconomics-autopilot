@@ -1,6 +1,6 @@
 # Scoreboard (rewritten daily by analytics.py)
 
-Updated 2026-11-28. YouTube Analytics lags 1-3 days.
+Updated 2026-11-29. YouTube Analytics lags 1-3 days.
 
 Followers: YouTube 13 subscribers · Instagram 0 followers
 
@@ -8,6 +8,7 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | — | — | — | — | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28c | — | — | — | — | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-28b | — | — | — | — | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | — | — | — | — | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
@@ -23,25 +24,25 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 | 2026-11-24c | — | — | — | — | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-24b | — | — | — | — | 0 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | — | — | — | — | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
-| 2026-11-23c | 1119 | 125 | — | — | 1244 | Terraria Costs You 19¢ an Hour. Worth It? |
+| 2026-11-23c | 1122 | 125 | — | — | 1247 | Terraria Costs You 19¢ an Hour. Worth It? |
 | 2026-11-23b | — | 171 | — | — | 171 | Hades Costs You $1.06 an Hour. Worth It? |
 | 2026-11-23 | — | 345 | — | — | 345 | Elden Ring vs Dark Souls 3: $1 vs $1.92 an Hour |
 | 2026-11-22c | — | 126 | — | — | 126 | Is Skyrim Worth It in 2026? $1.14 an Hour |
-| 2026-11-22b | 1060 | 120 | — | — | 1180 | Witcher 3 Worth It in 2026? 96¢ an Hour |
+| 2026-11-22b | 1064 | 120 | — | — | 1184 | Witcher 3 Worth It in 2026? 96¢ an Hour |
 | 2026-11-22 | 1013 | 127 | — | — | 1140 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
 | 2026-11-21c | 1289 | 173 | — | — | 1462 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
-| 2026-11-21b | 1397 | 129 | — | — | 1526 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
+| 2026-11-21b | 1400 | 129 | — | — | 1529 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-21 | 1019 | 121 | — | — | 1140 | GTA 6 Sales: 32.5M Copies. Are You One? |
-| 2026-11-20c | 1647 | 151 | — | — | 1798 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
+| 2026-11-20c | 1649 | 151 | — | — | 1800 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
 | 2026-11-20b | 1138 | 128 | — | — | 1266 | GTA 6 Got 8 Game Awards Nominations Before Launch |
 | 2026-11-20 | 1236 | 118 | — | — | 1354 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
-| 2026-11-19c | 1703 | 149 | — | — | 1852 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
+| 2026-11-19c | 1705 | 149 | — | — | 1854 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
 | 2026-11-19b | 522 | 113 | — | — | 635 | GTA 6 vs GTA 5: You Waited 4,811 Days |
 | 2026-11-19 | 985 | 249 | — | — | 1234 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
 | 2026-11-18c | 861 | 100 | — | — | 961 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 | 2026-11-18b | 56 | — | — | — | 56 | GTA 6 Beat Cyberpunk's 8M Pre-Order Record? |
 | 2026-11-18 | 1041 | 178 | — | — | 1219 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
-| 2026-11-17c | 1240 | 127 | — | — | 1367 | Elden Ring Costs You $1 an Hour. Worth It? |
+| 2026-11-17c | 1243 | 127 | — | — | 1370 | Elden Ring Costs You $1 an Hour. Worth It? |
 | 2026-11-17b | 23 | 126 | — | — | 149 | GTA 6: Take-Two Bets $8 Billion on Your $80 |
 | 2026-11-17 | 672 | 144 | — | — | 816 | Your 2013 Xbox One Can Play GTA 6 on Day One |
 | 2026-11-16c | 296 | 138 | — | — | 434 | Rockstar Made 2 of the 5 Best-Selling Games Ever |
@@ -51,43 +52,44 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-28 | 0 | — | — | — | — | — | 0 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
-| 2026-11-28 | 0 | — | — | — | — | — | 0 | — | — | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 0 | — | — | — | — | — | 0 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
-| 2026-11-27 | 340 | — | — | — | — | — | 1 | — | — | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
-| 2026-11-27 | 206 | — | — | — | — | — | 2 | — | — | Silent Hill f Costs You $1.78 an Hour. Worth It? |
-| 2026-11-27 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-27 | 128 | — | — | — | — | — | 0 | — | — | Death Stranding Costs You 25¢ an Hour. Worth It? |
-| 2026-11-26 | 210 | — | — | — | — | — | 1 | — | — | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
-| 2026-11-26 | 201 | — | — | — | — | — | 1 | — | — | Detroit Costs You 33¢ an Hour. Worth It? |
-| 2026-11-26 | 1063 | — | — | — | — | — | 3 | — | — | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
-| 2026-11-25 | 255 | 117.3 | 17 | 167 | 156 | 0.65 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
-| 2026-11-25 | 1320 | 84.0 | 10 | 125 | 121 | 0.49 | 19 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
-| 2026-11-25 | 857 | 64.6 | 9 | 114 | 108 | 0.3 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
-| 2026-11-24 | 379 | 78.1 | 10 | 121 | 113 | 0.4 | 1 | 0 | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
-| 2026-11-24 | 211 | 105.2 | 14 | 152 | 145 | 0.55 | 1 | 0 | 0 | Sekiro Costs You $2 an Hour. Worth It? |
-| 2026-11-24 | 1096 | 76.6 | 9 | 114 | 110 | 0.34 | 7 | 0 | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
-| 2026-11-23 | 513 | 74.9 | 9 | 120 | 116 | 0.38 | 2 | 0 | 0 | Hades Costs You $1.06 an Hour. Worth It? |
-| 2026-11-23 | 1368 | 86 | 11 | 127 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
-| 2026-11-23 | 1119 | 103.6 | 14 | 150 | 145 | 0.56 | 3 | 0 | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
-| 2026-11-23 | 1060 | 79.4 | 11 | 121 | 115 | 0.43 | 6 | 1 | 2 | Witcher 3 Worth It in 2026? 96¢ an Hour |
-| 2026-11-23 | 1013 | 80.3 | 10 | 121 | 117 | 0.5 | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
-| 2026-11-22 | 7 | 31.5 | 153 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
+| 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Black Friday: 4 Steam Games Under 25¢ an Hour |
+| 2026-11-28 | 4 | — | — | — | — | — | 0 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28 | 112 | — | — | — | — | — | 0 | — | — | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
+| 2026-11-28 | 372 | — | — | — | — | — | 1 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-27 | 615 | — | — | — | — | — | 1 | — | — | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
+| 2026-11-27 | 329 | — | — | — | — | — | 2 | — | — | Silent Hill f Costs You $1.78 an Hour. Worth It? |
+| 2026-11-27 | 163 | — | — | — | — | — | 0 | — | — | Death Stranding Costs You 25¢ an Hour. Worth It? |
+| 2026-11-26 | 246 | 61.8 | 9 | 112 | 110 | 0.28 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
+| 2026-11-26 | 218 | 66.8 | 10 | 109 | 104 | 0.27 | 1 | 0 | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
+| 2026-11-26 | 1084 | 81.4 | 10 | 125 | 118 | 0.43 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
+| 2026-11-25 | 290 | 100.5 | 15 | 149 | 131 | 0.64 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
+| 2026-11-25 | 1363 | 84.3 | 10 | 126 | 120 | 0.49 | 19 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
+| 2026-11-25 | 862 | 65.2 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
+| 2026-11-24 | 382 | 77.4 | 10 | 120 | 112 | 0.39 | 1 | 0 | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
+| 2026-11-24 | 213 | 101.9 | 14 | 148 | 140 | 0.53 | 1 | 0 | 0 | Sekiro Costs You $2 an Hour. Worth It? |
+| 2026-11-24 | 1100 | 77.1 | 10 | 115 | 111 | 0.35 | 7 | 0 | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
+| 2026-11-23 | 515 | 74.6 | 9 | 120 | 116 | 0.38 | 2 | 0 | 0 | Hades Costs You $1.06 an Hour. Worth It? |
+| 2026-11-23 | 1379 | 85.6 | 11 | 127 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
+| 2026-11-23 | 1122 | 103.4 | 14 | 150 | 145 | 0.55 | 3 | 0 | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
+| 2026-11-23 | 1064 | 79.4 | 11 | 121 | 114 | 0.43 | 6 | 1 | 2 | Witcher 3 Worth It in 2026? 96¢ an Hour |
+| 2026-11-23 | 1013 | 80.2 | 10 | 121 | 117 | 0.49 | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
+| 2026-11-22 | 8 | 31.5 | 153 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-21 | 1019 | 91.8 | 12 | 139 | 128 | 0.47 | 4 | 0 | 0 | GTA 6 Sales: 32.5M Copies. Are You One? |
-| 2026-11-21 | 1397 | 73.9 | 10 | 120 | 112 | 0.42 | 7 | 0 | 1 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
+| 2026-11-21 | 1400 | 73.8 | 10 | 120 | 112 | 0.41 | 7 | 0 | 1 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-21 | 1289 | 83.8 | 11 | 134 | 122 | 0.57 | 4 | 1 | 1 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
 | 2026-11-21 | 1236 | 61.3 | 10 | 114 | 112 | 0.31 | 6 | 0 | 1 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
 | 2026-11-20 | 1138 | 62.8 | 11 | 116 | 114 | 0.35 | 7 | 1 | 0 | GTA 6 Got 8 Game Awards Nominations Before Launch |
-| 2026-11-20 | 1647 | 92.9 | 13 | 128 | 121 | 0.66 | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
+| 2026-11-20 | 1649 | 92.8 | 12 | 128 | 121 | 0.66 | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
 | 2026-11-19 | 985 | 70.9 | 16 | 114 | 110 | 0.32 | 14 | 0 | 0 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
 | 2026-11-19 | 522 | 51.7 | 9 | 112 | 109 | 0.27 | 2 | 0 | 0 | GTA 6 vs GTA 5: You Waited 4,811 Days |
-| 2026-11-19 | 1703 | 92.9 | 13 | 129 | 123 | 0.59 | 15 | 2 | 0 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
+| 2026-11-19 | 1705 | 92.7 | 12 | 129 | 123 | 0.59 | 15 | 2 | 0 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
 | 2026-11-18 | 1041 | 65.3 | 15 | 113 | 110 | 0.31 | 18 | 1 | 1 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
 | 2026-11-18 | 56 | 71.4 | 11 | 126 | 116 | 0.45 | 0 | 0 | 0 | GTA 6 Beat Cyberpunk's 8M Pre-Order Record? |
 | 2026-11-18 | 861 | 77.9 | 11 | 120 | 115 | 0.45 | 3 | 0 | 1 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 | 2026-11-17 | 672 | 71.1 | 17 | 119 | 113 | 0.39 | 12 | 4 | 0 | Your 2013 Xbox One Can Play GTA 6 on Day One |
 | 2026-11-17 | 23 | 51.9 | 12 | — | — | — | 0 | 0 | 0 | GTA 6: Take-Two Bets $8 Billion on Your $80 |
-| 2026-11-17 | 1240 | 82.5 | 12 | 124 | 118 | 0.48 | 9 | 1 | 1 | Elden Ring Costs You $1 an Hour. Worth It? |
+| 2026-11-17 | 1243 | 82.5 | 12 | 124 | 118 | 0.48 | 9 | 1 | 1 | Elden Ring Costs You $1 an Hour. Worth It? |
 | 2026-11-16 | 812 | 61.7 | 14 | 110 | 106 | 0.24 | 12 | 1 | 0 | GTA 6 Might Make $1 Billion Before You Can Even Play It |
 | 2026-11-16 | 334 | 53.3 | 12 | 106 | 101 | 0.18 | 0 | 0 | 0 | GTA 6 Costs You $79.99. GTA 5 Cost More |
 | 2026-11-16 | 296 | 68.6 | 17 | 109 | 109 | 0.3 | 2 | 1 | 0 | Rockstar Made 2 of the 5 Best-Selling Games Ever |
@@ -95,10 +97,10 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-27 | 7:23 | 0 | — | — | — | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-22 | 8:06 | 7 | 31.5 | 153 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
+| 2026-11-28 | 7:23 | 0 | — | — | — | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
+| 2026-11-22 | 8:06 | 8 | 31.5 | 153 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
-Traffic sources (all time): SHORTS 22014, YT_SEARCH 1694, YT_OTHER_PAGE 748, YT_CHANNEL 252, EXT_URL 30, SUBSCRIBER 10, PLAYLIST 2, NO_LINK_OTHER 0
+Traffic sources (all time): SHORTS 23486, YT_SEARCH 2101, YT_OTHER_PAGE 793, YT_CHANNEL 260, EXT_URL 30, SUBSCRIBER 13, PLAYLIST 2, NO_LINK_OTHER 0
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
@@ -135,4 +137,4 @@ Traffic sources (all time): SHORTS 22014, YT_SEARCH 1694, YT_OTHER_PAGE 748, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: HTTP Error 429: Too Many Requests · REACH ALARM: youtube 0 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 7 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 
+Notes: Buffer metrics failed: HTTP Error 429: Too Many Requests · REACH ALARM: youtube 4 views after 24h: Mass Effect Trilogy: $8.99 vs Your $12 M | youtube 0 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 
