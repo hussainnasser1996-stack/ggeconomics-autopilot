@@ -8,22 +8,22 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-11-29c | 0 | — | — | — | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
+| 2026-11-29c | 2 | 0 | — | — | 2 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | 0 | — | — | — | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-28c | 460 | 116 | — | — | 576 | Celeste Costs You 59¢ an Hour. Worth It? |
-| 2026-11-28b | 214 | 68 | — | — | 282 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 77 | 35 | — | — | 112 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
-| 2026-11-27c | 168 | — | — | — | 168 | Death Stranding Costs You 25¢ an Hour. Worth It? |
-| 2026-11-27b | 332 | — | — | — | 332 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
-| 2026-11-27 | 621 | — | — | — | 621 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
-| 2026-11-26c | 1084 | — | — | — | 1084 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
+| 2026-11-28c | 565 | 122 | — | — | 687 | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-28b | 258 | 155 | — | — | 413 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28 | 132 | 114 | — | — | 246 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-27c | 173 | — | — | — | 173 | Death Stranding Costs You 25¢ an Hour. Worth It? |
+| 2026-11-27b | 335 | — | — | — | 335 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
+| 2026-11-27 | 627 | — | — | — | 627 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
+| 2026-11-26c | 1087 | — | — | — | 1087 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
 | 2026-11-26b | 219 | — | — | — | 219 | Detroit Costs You 33¢ an Hour. Worth It? |
-| 2026-11-26 | 246 | — | — | — | 246 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
-| 2026-11-25c | 862 | — | — | — | 862 | God of War Costs You 97¢ an Hour. Worth It? |
-| 2026-11-25b | 1366 | — | — | — | 1366 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
-| 2026-11-25 | 298 | — | — | — | 298 | 5 Steam Black Friday Deals Under $1 an Hour |
-| 2026-11-24c | 1100 | — | — | — | 1100 | Portal 2 Costs You $1.18 an Hour. Worth It? |
+| 2026-11-26 | 247 | — | — | — | 247 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
+| 2026-11-25c | 864 | — | — | — | 864 | God of War Costs You 97¢ an Hour. Worth It? |
+| 2026-11-25b | 1367 | — | — | — | 1367 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
+| 2026-11-25 | 301 | — | — | — | 301 | 5 Steam Black Friday Deals Under $1 an Hour |
+| 2026-11-24c | 1101 | — | — | — | 1101 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-24b | 213 | — | — | — | 213 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | 382 | — | — | — | 382 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
 | 2026-11-23c | 1122 | 126 | — | — | 1248 | Terraria Costs You 19¢ an Hour. Worth It? |
@@ -54,27 +54,27 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Arkham Knight Costs You 23¢ an Hour. Worth It? |
+| 2026-11-29 | 2 | — | — | — | — | — | 0 | — | — | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 0 | — | — | — | — | — | 0 | — | — | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-28 | 77 | — | — | — | — | — | 0 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
-| 2026-11-28 | 214 | — | — | — | — | — | 2 | — | — | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-28 | 460 | — | — | — | — | — | 1 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
-| 2026-11-27 | 621 | — | — | — | — | — | 1 | — | — | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
-| 2026-11-27 | 332 | — | — | — | — | — | 2 | — | — | Silent Hill f Costs You $1.78 an Hour. Worth It? |
-| 2026-11-27 | 168 | — | — | — | — | — | 0 | — | — | Death Stranding Costs You 25¢ an Hour. Worth It? |
-| 2026-11-26 | 246 | 61.8 | 9 | 112 | 110 | 0.28 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
+| 2026-11-28 | 132 | — | — | — | — | — | 0 | — | — | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28 | 258 | — | — | — | — | — | 4 | — | — | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28 | 2 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
+| 2026-11-28 | 565 | — | — | — | — | — | 1 | — | — | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-27 | 627 | — | — | — | — | — | 1 | — | — | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
+| 2026-11-27 | 335 | — | — | — | — | — | 2 | — | — | Silent Hill f Costs You $1.78 an Hour. Worth It? |
+| 2026-11-27 | 173 | — | — | — | — | — | 0 | — | — | Death Stranding Costs You 25¢ an Hour. Worth It? |
+| 2026-11-26 | 247 | 61.8 | 9 | 112 | 110 | 0.28 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-26 | 219 | 66.8 | 10 | 109 | 104 | 0.27 | 1 | 0 | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
-| 2026-11-26 | 1084 | 81.4 | 10 | 125 | 118 | 0.43 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
-| 2026-11-25 | 298 | 100.5 | 15 | 149 | 131 | 0.64 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
-| 2026-11-25 | 1366 | 84.3 | 10 | 126 | 120 | 0.49 | 20 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
-| 2026-11-25 | 862 | 65.2 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
+| 2026-11-26 | 1087 | 81.4 | 10 | 125 | 118 | 0.43 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
+| 2026-11-25 | 301 | 100.5 | 15 | 149 | 131 | 0.64 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
+| 2026-11-25 | 1367 | 84.3 | 10 | 126 | 120 | 0.49 | 20 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
+| 2026-11-25 | 864 | 65.2 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-24 | 382 | 77.4 | 10 | 120 | 112 | 0.39 | 1 | 0 | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
 | 2026-11-24 | 213 | 101.9 | 14 | 148 | 140 | 0.53 | 1 | 0 | 0 | Sekiro Costs You $2 an Hour. Worth It? |
-| 2026-11-24 | 1100 | 77.2 | 10 | 115 | 111 | 0.35 | 7 | 0 | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
+| 2026-11-24 | 1101 | 77.2 | 10 | 115 | 111 | 0.35 | 7 | 0 | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-23 | 515 | 74.6 | 9 | 120 | 116 | 0.38 | 2 | 0 | 0 | Hades Costs You $1.06 an Hour. Worth It? |
-| 2026-11-23 | 1381 | 85.6 | 11 | 127 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
+| 2026-11-23 | 1382 | 85.6 | 11 | 127 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
 | 2026-11-23 | 1122 | 103.4 | 14 | 150 | 145 | 0.55 | 3 | 0 | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
 | 2026-11-23 | 1064 | 79.4 | 11 | 121 | 114 | 0.43 | 6 | 1 | 2 | Witcher 3 Worth It in 2026? 96¢ an Hour |
 | 2026-11-23 | 1013 | 80.2 | 10 | 121 | 117 | 0.49 | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
@@ -101,7 +101,7 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-28 | 7:23 | 0 | — | — | — | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
+| 2026-11-28 | 7:23 | 2 | — | — | — | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-22 | 8:06 | 8 | 31.5 | 153 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
 Traffic sources (all time): SHORTS 23477, YT_SEARCH 2104, YT_OTHER_PAGE 789, YT_CHANNEL 260, EXT_URL 30, SUBSCRIBER 13, PLAYLIST 2, NO_LINK_OTHER 0
@@ -109,11 +109,12 @@ Traffic sources (all time): SHORTS 23477, YT_SEARCH 2104, YT_OTHER_PAGE 789, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | reel | 116 | 90 | 0 | 0 | 0 | 0 | 4.4 | Send this to the friend with 300 deaths in Celeste: it's $4. |
-| 2026-11-29 | reel | 68 | 37 | 0 | 0 | 0 | 0 | 7.7 | Send this to the friend with 300 hours in Persona 5 Royal: i |
-| 2026-11-29 | reel | 35 | 21 | 1 | 0 | 0 | 0 | 5.0 | Send this to your friend who still hasn't played Mass Effect |
-| 2026-11-29 | reel | 122 | 107 | 0 | 0 | 0 | 0 | 4.4 | Send this to the friend with 300 deaths in Celeste: it's $4. |
-| 2026-11-29 | reel | 196 | 175 | 2 | 0 | 0 | 0 | 6.2 | Send this to the friend with 300 hours in Persona 5 Royal: i |
+| 2026-11-29 | reel | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | $3.99 for 17 hours of Batman: Arkham Knight costs you 23¢ an |
+| 2026-11-29 | reel | 122 | 111 | 0 | 0 | 0 | 0 | 4.4 | Send this to the friend with 300 deaths in Celeste: it's $4. |
+| 2026-11-29 | reel | 155 | 127 | 1 | 0 | 0 | 0 | 6.9 | Send this to the friend with 300 hours in Persona 5 Royal: i |
+| 2026-11-29 | reel | 114 | 103 | 1 | 0 | 0 | 0 | 4.0 | Send this to your friend who still hasn't played Mass Effect |
+| 2026-11-29 | reel | 124 | 109 | 0 | 0 | 0 | 0 | 4.4 | Send this to the friend with 300 deaths in Celeste: it's $4. |
+| 2026-11-29 | reel | 204 | 179 | 2 | 0 | 0 | 0 | 6.1 | Send this to the friend with 300 hours in Persona 5 Royal: i |
 | 2026-11-29 | reel | 123 | 112 | 0 | 0 | 0 | 0 | 3.8 | Send this to your friend who still hasn't played Mass Effect |
 | 2026-11-23 | reel | 347 | 298 | 1 | 0 | 0 | 0 | 6.8 | Send this to your Dark Souls friend: same $59.99, but Elden  |
 | 2026-11-23 | reel | 173 | 142 | 0 | 0 | 0 | 0 | 5.6 | Send this to the friend with 300 hours in Hades. Its main st |
@@ -147,4 +148,4 @@ Traffic sources (all time): SHORTS 23477, YT_SEARCH 2104, YT_OTHER_PAGE 789, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: HTTP Error 429: Too Many Requests · REACH ALARM: youtube 0 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 
+Notes: Buffer metrics failed: HTTP Error 429: Too Many Requests · REACH ALARM: youtube 2 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 

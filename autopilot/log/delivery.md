@@ -1,7 +1,8 @@
-# Delivery check · 2026-11-29 09:09 UTC · took 46 s
+# Delivery check · 2026-11-29 15:09 UTC · took 94 s
 
 ## Problems
 - Buffer channel check failed: HTTP Error 429: Too Many Requests
+- 2026-11-28 tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-28b tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-28c tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - Buffer API rate-limited (HTTP 429) this run: Buffer statuses unknown, Buffer re-books deferred; Instagram Reels past their slot go direct via the Graph API
@@ -36,15 +37,14 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~3400 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~3368 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-11-28 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-29 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-29 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-29b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-29b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-29c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-11-29c instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18151987405601840
 - 2026-11-29c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |

@@ -6,10 +6,15 @@
   "images": []
  },
  "direct": {
-  "youtube_short": "O75bg0xdtCo"
+  "youtube_short": "O75bg0xdtCo",
+  "instagram_reel": "18151987405601840"
  },
  "failed": {
-  "instagram_reel": "Buffer call failed: HTTP Error 429: Too Many Requests",
   "tiktok_video": "Buffer call failed: HTTP Error 429: Too Many Requests"
- }
+ },
+ "replaced": [
+  {
+   "instagram_reel": null
+  }
+ ]
 }
