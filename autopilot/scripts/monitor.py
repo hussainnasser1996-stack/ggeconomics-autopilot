@@ -9,14 +9,27 @@ import json, os, subprocess, urllib.request, urllib.error, datetime, time
 from pathlib import Path
 AP = Path(__file__).resolve().parents[1]; Qd = AP / "queue"
 now = datetime.datetime.now(datetime.timezone.utc); today = now.date()
+# 29 Nov: every monitor run 24-29 Nov was CANCELLED at the job timeout: Buffer answered 429 to every call, each call slept
+# through 5 retries, and the run never reached the delivery.md write, the Instagram direct re-post or yt_after.py.
+# Now: once Buffer is rate-limited it is not asked again this run (circuit breaker), slow steps stop at a time budget,
+# and delivery.md is always written.
+T0 = time.monotonic(); BUDGET_S = 11 * 60          # monitor.yml step timeout is 15 min
+over = lambda: time.monotonic() - T0 > BUDGET_S
+BUF = {"limited": False}
 def gql(q, v):
+    if BUF["limited"]: raise RuntimeError("Buffer rate-limited (429) earlier in this run: skipped")
     req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": q, "variables": v}).encode(),
           headers={"Content-Type": "application/json", "Authorization": "Bearer " + os.environ["BUFFER_API_KEY"]})
-    for i in range(5):   # 23 Nov: Buffer answered 429 for most posts and the monitor went blind; back off and retry
-        try: return json.loads(urllib.request.urlopen(req, timeout=60).read())
+    for i in range(3):   # 23 Nov: Buffer answered 429 for most posts; back off a little, then give up for this run
+        try: return json.loads(urllib.request.urlopen(req, timeout=30).read())
         except urllib.error.HTTPError as e:
-            if e.code != 429 or i == 4: raise
-            time.sleep(min(60, int(e.headers.get("Retry-After") or 0) or 3 * 2 ** i))
+            if e.code != 429: raise
+            if i == 2: BUF["limited"] = True; raise
+            time.sleep(min(20, int(e.headers.get("Retry-After") or 0) or 3 * 2 ** i))
+IG_DIRECT_MAX = 3; ig_direct = [0]                  # Graph API: each Reel can take minutes to process; cap per run
+def run_pub(args, timeout=420):
+    try: return subprocess.run(["python3", str(AP / "scripts/publish.py"), *args], capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired as e: return subprocess.CompletedProcess(args, 1, "", f"timed out after {timeout} s")
 # Posts already SENT never change: cache them so the monitor only asks Buffer about posts still in play.
 FIN = AP / "log/buffer_final.json"; final = json.loads(FIN.read_text()) if FIN.exists() else {}
 Q = 'query($i:PostId!){ post(input:{id:$i}){ status dueAt sentAt externalLink error { message } } }'
@@ -54,20 +67,28 @@ for q in sorted(Qd.iterdir()):
             except Exception: due_f = None
             if (name == "youtube_short" and due_f and not (bj.get("direct") or {}).get(name)
                     and now - due_f <= datetime.timedelta(hours=RETRY_H[name]) and (AP / "keys/youtube-token.json").exists()):
-                r = subprocess.run(["python3", str(AP / "scripts/publish.py"), q.name, "--rebook", name, "--direct"], capture_output=True, text=True)
+                r = run_pub([q.name, "--rebook", name, "--direct"])
                 (actions if r.returncode == 0 else problems).append(f"{q.name} {name}: retried direct YouTube upload: {(r.stdout + r.stderr).strip()[-200:]}")
                 if r.returncode == 0: continue
             if name != "youtube_short" and due_f and now - due_f <= datetime.timedelta(hours=RETRY_H.get(name, 12)):
                 # 23 Nov: Instagram/TikTok refused at publish time (Buffer quota/outage): book again; Instagram past its slot → direct.
                 late = now > due_f - datetime.timedelta(minutes=10)   # Buffer only takes future times; a late Reel goes direct
-                if not late or name == "instagram_reel":
-                    cmd = ["python3", str(AP / "scripts/publish.py"), q.name, "--rebook", name] + (["--direct"] if late and name == "instagram_reel" else [])
-                    r = subprocess.run(cmd, capture_output=True, text=True)
+                go_direct = late and name == "instagram_reel"
+                if over(): problems.append(f"{q.name} {name}: re-book skipped, monitor time budget used up (next run retries)"); continue
+                if go_direct and ig_direct[0] >= IG_DIRECT_MAX:
+                    actions.append(f"{q.name} {name}: direct Instagram post waits for the next run ({IG_DIRECT_MAX} per run)"); continue
+                if not go_direct and BUF["limited"]:
+                    actions.append(f"{q.name} {name}: Buffer rate-limited this run, re-book waits for the next run"
+                                   + (" (Reel goes direct once its slot passes)" if name == "instagram_reel" else "")); continue
+                if not late or go_direct:
+                    if go_direct: ig_direct[0] += 1
+                    r = run_pub([q.name, "--rebook", name] + (["--direct"] if go_direct else []))
                     (actions if r.returncode == 0 else problems).append(f"{q.name} {name}: re-booked after publish-time failure: {(r.stdout + r.stderr).strip()[-200:]}")
                     if r.returncode == 0: continue
             problems.append(f"{q.name} {name}: not booked at publish time: {msg}")
         for name, pid in bj["ids"].items():
             if pid in final: p = final[pid]
+            elif BUF["limited"] or over(): p = {"status": "unknown (Buffer rate-limited, not queried this run)"}
             else:
                 try: p = gql(Q, {"i": pid})["data"]["post"] or {}; time.sleep(0.4)
                 except Exception as e: p = {"status": f"query failed: {e}"}
@@ -80,20 +101,22 @@ for q in sorted(Qd.iterdir()):
                 if (name == "youtube_short" and (AP / "keys/youtube-token.json").exists()
                         and now - due_t <= datetime.timedelta(hours=RETRY_H[name])):   # ANY Buffer YouTube failure → our own upload
                     # Buffer caps YouTube posts (19 Nov incident): upload the Short ourselves instead of losing the slot.
-                    r = subprocess.run(["python3", str(AP / "scripts/publish.py"), q.name, "--rebook", name, "--direct"], capture_output=True, text=True)
+                    r = run_pub([q.name, "--rebook", name, "--direct"])
                     (actions if r.returncode == 0 else problems).append(f"{q.name} {name}: Buffer posting limit → direct YouTube upload: {(r.stdout + r.stderr).strip()[-200:]}")
                 elif (name == "instagram_reel" and os.environ.get("IG_ACCESS_TOKEN") and (SERVICE.get(name) in down or (err and "limit" in err.lower()))
                       and now - due_t <= datetime.timedelta(hours=RETRY_H[name])):
                     # Buffer lost Instagram (18 Nov): don't wait for the owner, post the Reel straight through the Graph API.
-                    r = subprocess.run(["python3", str(AP / "scripts/publish.py"), q.name, "--rebook", name, "--direct"], capture_output=True, text=True)
+                    r = run_pub([q.name, "--rebook", name, "--direct"])
                     (actions if r.returncode == 0 else problems).append(f"{q.name} {name}: Buffer IG down → direct post: {(r.stdout + r.stderr).strip()[-200:]}")
                 elif err and "limit" in err.lower():
                     # Platform/Buffer posting cap: a re-book would spend the reduced daily allowance and starve later slots.
                     problems.append(f"{q.name} {name}: Buffer posting limit hit, not re-booked: {err}")
                 elif SERVICE.get(name) in down or now - due_t > datetime.timedelta(hours=RETRY_H.get(name, 12)):
                     problems.append(f"{q.name} {name}: Buffer error: {err}" + ("" if SERVICE.get(name) in down else f" (older than {RETRY_H.get(name, 12)} h: not re-booked, stale)"))
+                elif BUF["limited"] or over():
+                    problems.append(f"{q.name} {name}: Buffer error ({err}), re-book waits for the next run (Buffer rate-limited / time budget)")
                 else:
-                    r = subprocess.run(["python3", str(AP / "scripts/publish.py"), q.name, "--rebook", name], capture_output=True, text=True)
+                    r = run_pub([q.name, "--rebook", name])
                     (actions if r.returncode == 0 else problems).append(f"{q.name} {name}: errored ({err}) → re-book: {(r.stdout + r.stderr).strip()[-200:]}")
             due = p.get("dueAt")
             if st == "scheduled" and due and datetime.datetime.fromisoformat(due.replace("Z", "+00:00")) < now - datetime.timedelta(hours=1):
@@ -119,8 +142,10 @@ for r in rows:
     if c[1] == "youtube_short" and c[2] in ("sent", "direct (own API)") and c[4]: sent_yt.append({"queue": c[0], "link": c[4]})
 if sent_yt and (AP / "keys/youtube-token.json").exists():
     py = str(AP.parent / ".venv/bin/python") if (AP.parent / ".venv/bin/python").exists() else "python3"
-    r = subprocess.run([py, str(AP / "scripts/yt_after.py")], input=json.dumps(sent_yt), capture_output=True, text=True)
-    actions += [l for l in (r.stdout + r.stderr[-300:]).splitlines() if l.strip() and "nothing new" not in l]
+    try:
+        r = subprocess.run([py, str(AP / "scripts/yt_after.py")], input=json.dumps(sent_yt), capture_output=True, text=True, timeout=180)
+        actions += [l for l in (r.stdout + r.stderr[-300:]).splitlines() if l.strip() and "nothing new" not in l]
+    except subprocess.TimeoutExpired: problems.append("yt_after.py timed out after 180 s (yt_done.json may be incomplete)")
 # Buffer free plan caps scheduled posts per channel (~10): count what's queued per channel and warn early
 from collections import Counter
 queued = Counter(r.split("|")[2].strip() for r in rows if r.split("|")[3].strip() == "scheduled")
@@ -147,7 +172,9 @@ import re as _re
 _cut = (now - __import__("datetime").timedelta(days=1)).strftime("%Y-%m-%d")
 _old = [p for p in problems if (m := _re.match(r"(\d{4}-\d{2}-\d{2})", p)) and m.group(1) < _cut]
 problems = [p for p in problems if p not in _old]
-out = [f"# Delivery check · {now:%Y-%m-%d %H:%M} UTC", "", "## Problems", *(["- " + p for p in problems] or ["- none"]),
+if BUF["limited"]: problems.append("Buffer API rate-limited (HTTP 429) this run: Buffer statuses unknown, Buffer re-books deferred; "
+                                   "Instagram Reels past their slot go direct via the Graph API")
+out = [f"# Delivery check · {now:%Y-%m-%d %H:%M} UTC · took {int(time.monotonic() - T0)} s", "", "## Problems", *(["- " + p for p in problems] or ["- none"]),
        "", "## Old (before yesterday, past the re-book window, no alert)", *(["- " + p for p in _old] or ["- none"]),
        "", "Buffer scheduled per channel: " + (", ".join(f"{k} {v}" for k, v in queued.items()) or "0"),
        "", f"GitHub Actions minutes used this month: ~{mins} (public repo: free, no cap)",

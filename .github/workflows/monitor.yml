@@ -9,7 +9,7 @@ permissions: { contents: write, actions: write }
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25    # 29 Nov: 10 min cancelled every run 24-29 Nov (Buffer 429 retries); public repo, minutes free
     env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}", GH_TOKEN: "${{ github.token }}",
            IG_ACCESS_TOKEN: "${{ secrets.IG_ACCESS_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}" }
     steps:
@@ -20,17 +20,23 @@ jobs:
         env: { YT: "${{ secrets.YT_TOKEN_JSON }}" }
         run: mkdir -p autopilot/keys && printf '%s' "$YT" > autopilot/keys/youtube-token.json && pip install -q google-api-python-client google-auth google-auth-oauthlib
       - run: python3 autopilot/scripts/monitor.py
+        timeout-minutes: 15
       - name: Analytics (scoreboard for the brain)
         continue-on-error: true
+        timeout-minutes: 4
         run: python3 autopilot/scripts/analytics.py
       - name: YouTube question comment + captions (narrated only)
         continue-on-error: true
+        timeout-minutes: 4
         run: python3 autopilot/scripts/yt_engage.py
       - name: Comments (post the routine's replies, collect new ones)
         continue-on-error: true
+        timeout-minutes: 4
         run: python3 autopilot/scripts/engage.py
-      - run: rm -f autopilot/keys/youtube-token.json
+      - if: always()
+        run: rm -f autopilot/keys/youtube-token.json
       - name: Save
+        if: always()   # 29 Nov: a timed-out step must not throw away delivery.md and the other logs
         run: |
           git config user.name "GG Economics bot" && git config user.email "bot@users.noreply.github.com"
           git add -A autopilot && git commit -qm "monitor $(date -u +%F_%H%M)" || exit 0
