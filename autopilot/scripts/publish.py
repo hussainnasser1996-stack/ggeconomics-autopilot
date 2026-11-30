@@ -135,6 +135,15 @@ if rebook and "--direct" in sys.argv:                  # Buffer's Instagram link
         body = urllib.parse.urlencode({**data, "access_token": tok}).encode() if data else None
         try: return json.loads(urllib.request.urlopen(urllib.request.Request(url, data=body), timeout=60).read())
         except urllib.error.HTTPError as e: sys.exit(f"Instagram Graph error: {e.read().decode()[:300]}")
+    # 30 Nov: a monitor run killed after posting but before saving buffer_ids.json made the next run post the same 3 Reels
+    # again (29 Nov 03:14 + 07:58). Ask Instagram first: a Reel with this caption in the last 3 days means it's already out.
+    from datetime import datetime as _dt, timezone as _tz
+    for m in g(f"{uid}/media?fields=id,caption,timestamp&limit=25").get("data", []):
+        age = _dt.now(_tz.utc) - _dt.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if (m.get("caption") or "")[:120].strip() == text[:120].strip() and age.days < 3:
+            b = json.load(open(Q / "buffer_ids.json"))
+            b.setdefault("direct", {})[rebook] = m["id"]; b["ids"].pop(rebook, None); (b.get("failed") or {}).pop(rebook, None)
+            json.dump(b, open(Q / "buffer_ids.json", "w"), indent=1); print("already on Instagram, not posted again", m["id"]); sys.exit(0)
     c = g(f"{uid}/media", {"media_type": "REELS", "video_url": urls["video"], "caption": text[:2200], "share_to_feed": "true"})["id"]
     for _ in range(40):
         st = g(f"{c}?fields=status_code,status")
