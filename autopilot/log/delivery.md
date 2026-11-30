@@ -1,7 +1,8 @@
-# Delivery check · 2026-11-30 03:09 UTC · took 98 s
+# Delivery check · 2026-11-30 08:58 UTC · took 49 s
 
 ## Problems
 - Buffer channel check failed: HTTP Error 429: Too Many Requests
+- 2026-11-29b tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-29c tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - Buffer API rate-limited (HTTP 429) this run: Buffer statuses unknown, Buffer re-books deferred; Instagram Reels past their slot go direct via the Graph API
 
@@ -32,21 +33,16 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~3395 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~3386 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-11-29 instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18114725642350894
 - 2026-11-29 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-29b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-30 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-30 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-30b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-30b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-30c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-30c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-30: {'video': 'Ozq70daEPRU', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-30b: {'video': 'xvbcEXGoXuI', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-11-30c: {'video': 'WgdGedbq3G8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -66,6 +62,7 @@ GitHub Actions minutes used this month: ~3395 (public repo: free, no cap)
 | 2026-11-28c | youtube_short | direct (own API) | 2026-11-28T12:00:00.000Z | https://www.youtube.com/shorts/OzXgC13eM6c | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-28c | instagram_reel | direct (own API) | 2026-11-28T12:00:00.000Z | 18081618965435217 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-29 | youtube_short | direct (own API) | 2026-11-29T23:00:00.000Z | https://www.youtube.com/shorts/VfbRNX5ENI8 | Black Friday: 4 Steam Games Under 25¢ an Hour |
+| 2026-11-29 | instagram_reel | direct (own API) | 2026-11-29T23:00:00.000Z | 18114725642350894 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-29b | youtube_short | direct (own API) | 2026-11-29T17:30:00.000Z | https://www.youtube.com/shorts/a7utVzS9vaM | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29b | instagram_reel | direct (own API) | 2026-11-29T17:30:00.000Z | 18642927781060372 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29c | youtube_short | direct (own API) | 2026-11-29T12:00:00.000Z | https://www.youtube.com/shorts/O75bg0xdtCo | Arkham Knight Costs You 23¢ an Hour. Worth It? |
