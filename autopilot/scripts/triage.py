@@ -25,6 +25,13 @@ if run["conclusion"] == "success":
 if run["conclusion"] not in ("failure", "cancelled"): sys.exit(0)
 # 30 Nov: a CANCELLED run (job timeout) is a failure too. 24-29 Nov every monitor run timed out and nothing was logged.
 cancelled = run["conclusion"] == "cancelled"
+def _timed_out():   # GitHub puts the timeout in the job's annotations, not the step log (checked on run 46190104170)
+    repo = os.environ.get("GITHUB_REPOSITORY", "hussainnasser1996-stack/ggeconomics-autopilot")
+    jobs = json.loads(gh("run", "view", rid, "--json", "jobs") or "{}").get("jobs", [])
+    return any("exceeded the maximum execution time" in gh("api", f"repos/{repo}/check-runs/{j['databaseId']}/annotations", "-q", ".[].message")
+               for j in jobs)
+if cancelled and not _timed_out():
+    sys.exit(0)   # 30 Nov: only a TIMEOUT counts; a run cancelled on purpose or superseded must not be re-run
 log = gh("run", "view", rid, "--log-failed") or (gh("run", "view", rid, "--log")[-6000:] if cancelled else "")
 if cancelled: log += "\n##[error] run CANCELLED (job/step timeout or superseded): treat as a failure"
 lines = [re.sub(r"^\ufeff?\d{4}-\d\d-\d\dT[\d:.]+Z ?", "", l.split("\t")[-1]) for l in log.splitlines()]

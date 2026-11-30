@@ -13,6 +13,7 @@ def pub(q, job):
     print(q, job, "->", r.returncode, (r.stdout + r.stderr).strip()[-300:]); return r.returncode == 0
 if len(sys.argv) == 3: sys.exit(0 if pub(sys.argv[1], sys.argv[2]) else 1)
 WINDOW = {"instagram_reel": 24, "youtube_short": 48}; done = 0
+COUNT = "--count" in sys.argv   # 30 Nov: print how many posts are due and stop (slot.yml skips setup when 0)
 for q in sorted((AP / "queue").iterdir()):
     b = q / "buffer_ids.json"
     if not b.exists() or (q / "dry").exists(): continue
@@ -24,6 +25,7 @@ for q in sorted((AP / "queue").iterdir()):
     except Exception: continue
     for job, hours in WINDOW.items():
         if job in (bj.get("failed") or {}) and job not in (bj.get("direct") or {}) and due - datetime.timedelta(minutes=10) <= now <= due + datetime.timedelta(hours=hours):
-            if done >= 3: print("cap of 3 per run reached; next hour continues"); break
+            if COUNT: done += 1; continue
+            if done >= 3: print("cap of 3 per run reached; the monitor or next slot run continues"); break
             pub(q.name, job); done += 1
-print("slot.py:", done, "posted/attempted")
+print(done if COUNT else f"slot.py: {done} posted/attempted")

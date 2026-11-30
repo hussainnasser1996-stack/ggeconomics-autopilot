@@ -1,8 +1,11 @@
 name: GG Economics slot poster
 # 30 Nov: Buffer's API allowance ran out (3,000 calls / 30 days), so Instagram Reels go straight to Instagram at their slot
-# and a Short that failed at publish goes straight to YouTube. Hourly; does nothing when nothing is due.
+# and a Short that failed at publish goes straight to YouTube.
+# 30 Nov: runs ONLY a few minutes after each slot in CONTROL.md (12:00, 14:00, 23:00 UTC), not hourly (24 runners a day
+# for 3 posts was waste). If CONTROL.md's slot times change, change these hours too: monitor.py flags a mismatch.
+# The monitor (every 6 h) is the backstop if GitHub skips one of these.
 on:
-  schedule: [{ cron: "3 * * * *" }]
+  schedule: [{ cron: "4 12,14,23 * * *" }]
   workflow_dispatch:
     inputs:
       queue: { description: "manual repost: queue name, e.g. 2026-11-23", required: false, default: "" }
@@ -16,12 +19,18 @@ jobs:
     env: { IG_ACCESS_TOKEN: "${{ secrets.IG_ACCESS_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}", BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}" }
     steps:
       - uses: actions/checkout@v4
+      - name: Anything due? (stdlib only, so an idle run ends in seconds)
+        id: due
+        run: echo "n=$( [ -n "${{ inputs.queue }}" ] && echo 1 || python3 autopilot/scripts/slot.py --count )" >> $GITHUB_OUTPUT
       - uses: actions/setup-python@v5
+        if: steps.due.outputs.n != '0'
         with: { python-version: "3.11" }
       - name: YouTube token
+        if: steps.due.outputs.n != '0'
         env: { YT: "${{ secrets.YT_TOKEN_JSON }}" }
         run: mkdir -p autopilot/keys && printf '%s' "$YT" > autopilot/keys/youtube-token.json && pip install -q google-api-python-client google-auth google-auth-oauthlib
       - name: Post what is due
+        if: steps.due.outputs.n != '0'
         run: |
           if [ -n "${{ inputs.queue }}" ]; then python3 autopilot/scripts/slot.py "${{ inputs.queue }}" "${{ inputs.job }}"
           else python3 autopilot/scripts/slot.py; fi
