@@ -5,10 +5,9 @@ the auto-picked clips (so autopick runs again). Refuses posts that already went 
 import sys, json, os, urllib.request
 from pathlib import Path
 AP = Path(__file__).resolve().parents[1]
-def gql(q, v):
-    req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": q, "variables": v}).encode(),
-          headers={"Content-Type": "application/json", "Authorization": "Bearer " + os.environ["BUFFER_API_KEY"]}, method="POST")
-    return json.loads(urllib.request.urlopen(req, timeout=60).read())
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import bufferapi
+def gql(q, v):   # 30 Nov: via bufferapi.py (block file + call budget)
+    return bufferapi.gql(q, v, write=q.lstrip().startswith("mutation"))
 for name in sys.argv[1:]:
     q = AP / "queue" / name; b = q / "buffer_ids.json"
     if b.exists():

@@ -117,10 +117,16 @@ key = buffer_key()
 if key and cfg["buffer_channels"].get("instagram"):
     q = """query($o: OrganizationId!, $c: [ChannelId!]){ posts(first: 50, input:{organizationId:$o, filter:{status:[sent], channelIds:$c}},
            ){ edges{ node{ id text sentAt externalLink channelService metrics{ type value } } } } }"""
-    req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": q, "variables": {"o": cfg["buffer_organization_id"],
-          "c": [c for c in (cfg["buffer_channels"]["instagram"], cfg["buffer_channels"].get("tiktok")) if c]}}).encode(), headers={"Content-Type": "application/json", "Authorization": "Bearer " + key})
+    # 30 Nov: via bufferapi.py, and at most once a UTC day (it ran on every monitor + build, ~11 calls a day).
+    import sys as _sys; _sys.path.insert(0, str(Path(__file__).resolve().parent)); import bufferapi
+    _BC = AP / "log/buffer_metrics_cache.json"
     try:
-        body = json.loads(urllib.request.urlopen(req, timeout=60).read())
+        _c = json.loads(_BC.read_text()) if _BC.exists() else {}
+        if _c.get("date") == dt.date.today().isoformat(): body = _c["body"]
+        else:
+            body = bufferapi.gql(q, {"o": cfg["buffer_organization_id"],
+                   "c": [c for c in (cfg["buffer_channels"]["instagram"], cfg["buffer_channels"].get("tiktok")) if c]}, key=key)
+            _BC.write_text(json.dumps({"date": dt.date.today().isoformat(), "body": body}))
         for e in ((body.get("data") or {}).get("posts") or {}).get("edges", []):
             n = e["node"]; m = {x["type"]: x["value"] for x in (n.get("metrics") or [])}
             out["instagram"][n["id"]] = {"sent": (n.get("sentAt") or "")[:10], "text": n["text"][:60], "link": n.get("externalLink"), "service": n.get("channelService"), **m}
