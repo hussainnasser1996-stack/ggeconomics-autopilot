@@ -24,3 +24,4 @@
 - 2026-11-23: merged eng/2026-11-23-yt-direct after a passing dry build
 - 2026-11-29: merged eng/2026-11-29 after a passing dry build
 - 2026-11-30: eng/2026-11-30-ig-dedupe NOT merged: dry build failed (run 46407865890)
+- 2026-11-30: merged eng/2026-11-30-buffer-quota after a passing dry build
