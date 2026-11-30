@@ -26,3 +26,4 @@
 - 2026-11-30: eng/2026-11-30-ig-dedupe NOT merged: dry build failed (run 46407865890)
 - 2026-11-30: merged eng/2026-11-30-buffer-quota after a passing dry build
 - 2026-11-30: merged eng/2026-11-30-ig-dedupe after a passing dry build
+- 2026-11-30: merged eng/2026-11-30-less-waste after a passing dry build
