@@ -9,7 +9,7 @@ on:
                 "GG Economics slot poster"]
     types: [completed]
 concurrency: { group: triage, cancel-in-progress: false }
-permissions: { contents: write, actions: write }
+permissions: { contents: write, actions: write, checks: read }   # checks: read = job annotations (timeout check)
 jobs:
   triage:
     # 30 Nov: 'cancelled' added. 24-29 Nov every monitor run was CANCELLED at the timeout and triage skipped them all.

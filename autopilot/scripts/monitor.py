@@ -5,7 +5,7 @@
 3. Channel health: a Buffer channel that lost its login (isDisconnected) is a problem with the exact fix for Husain;
    once it is reconnected, posts that errored on it in the last 12 h are re-booked by themselves (publish.py --rebook).
 4. Writes autopilot/log/delivery.md (the CEO review and the brain read it). Exit 0 always; problems go in the file."""
-import json, os, subprocess, urllib.request, urllib.error, datetime, time
+import re, json, os, subprocess, urllib.request, urllib.error, datetime, time
 from pathlib import Path
 AP = Path(__file__).resolve().parents[1]; Qd = AP / "queue"
 now = datetime.datetime.now(datetime.timezone.utc); today = now.date()
@@ -181,6 +181,12 @@ import re as _re
 _cut = (now - __import__("datetime").timedelta(days=1)).strftime("%Y-%m-%d")
 _old = [p for p in problems if (m := _re.match(r"(\d{4}-\d{2}-\d{2})", p)) and m.group(1) < _cut]
 problems = [p for p in problems if p not in _old]
+try:   # 30 Nov: slot.yml runs only at the slot hours; if the brain moves a slot in CONTROL.md, the poster must move too
+    _ctl = (AP / "CONTROL.md").read_text(); _yml = (AP.parent / ".github/workflows/slot.yml").read_text()
+    _hrs = {int(h) for h in re.findall(r'"(\d\d):\d\d"', "\n".join(l.split("#")[0] for l in _ctl.splitlines() if l.startswith(("publish_time_utc", "extra_slots_utc"))))}
+    _cron = {int(h) for h in re.search(r'cron: "\d+ ([\d,]+) ', _yml).group(1).split(",")}
+    if _hrs - _cron: problems.append(f"slot.yml runs at {sorted(_cron)} UTC but CONTROL.md has slots at hours {sorted(_hrs)}: add {sorted(_hrs - _cron)} to slot.yml's cron (eng branch)")
+except Exception as ex: print("slot hours check failed:", ex)
 known = []   # 30 Nov: a known, dated pause is reported once (alarms_sent) but not as a 6-hourly high alert
 if BUF["limited"]: (known if bufferapi.blocked_until() else problems).append(f"Buffer not used this run: {BUF.get('why', 'rate-limited')}. TikTok is paused until then (it has no "
                                    "other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. "
