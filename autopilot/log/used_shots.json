@@ -1638,5 +1638,39 @@
    "src_id": "steam:256762286",
    "start": 29.8
   }
+ ],
+ "2026-11-30c": [
+  {
+   "src_id": "steam:256778598",
+   "start": 67.3
+  },
+  {
+   "src_id": "steam:256778598",
+   "start": 70.0
+  },
+  {
+   "src_id": "steam:256778598",
+   "start": 18.3
+  },
+  {
+   "src_id": "steam:256778598",
+   "start": 29.1
+  },
+  {
+   "src_id": "steam:256778598",
+   "start": 60.5
+  },
+  {
+   "src_id": "steam:256778598",
+   "start": 22.7
+  },
+  {
+   "src_id": "steam:256778598",
+   "start": 58.8
+  },
+  {
+   "src_id": "steam:256778598",
+   "start": 70.0
+  }
  ]
 }

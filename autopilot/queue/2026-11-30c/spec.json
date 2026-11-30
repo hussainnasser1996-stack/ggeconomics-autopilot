@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #27",
-  "headline": "DOOM ETERNAL COSTS YOU |68¢/HR|",
-  "topic": "DOOM Eternal on Steam US (appid 782330): $29.99 list, $9.89 now (67% off, appdetails cc=us, checked 30 Nov 2026 00:20 UTC; store countdown ends 30 Nov 18:00 UTC, 6 h after this post) ÷ main story 14.5 h (HowLongToBeat id 57506: comp_main 52,052 s, 1,457 submissions; Dekudeals lists 14½ h) = 68¢/h (9.89/14.5 = 68.2¢); full price $2.07/h (not shown, E6 arm B); completionist 30 h = 33¢/h; vs ~$12 movie for 2 h = $6/h. E6 arm B (even day: c = B, 4 lines).",
+  "headline": "DOOM ETERNAL COSTS YOU |68\u00a2/HR|",
+  "topic": "DOOM Eternal on Steam US (appid 782330): $29.99 list, $9.89 now (67% off, appdetails cc=us, checked 30 Nov 2026 00:20 UTC; store countdown ends 30 Nov 18:00 UTC, 6 h after this post) \u00f7 main story 14.5 h (HowLongToBeat id 57506: comp_main 52,052 s, 1,457 submissions; Dekudeals lists 14\u00bd h) = 68\u00a2/h (9.89/14.5 = 68.2\u00a2); full price $2.07/h (not shown, E6 arm B); completionist 30 h = 33\u00a2/h; vs ~$12 movie for 2 h = $6/h. E6 arm B (even day: c = B, 4 lines).",
   "vo": "vo/d_2026_11_30c/vo.wav",
   "timelinePath": "vo/d_2026_11_30c/timeline.json",
   "timeline": {
@@ -11,21 +11,70 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_11_30c",
+    "from": 67.38,
+    "dur": 1.21,
+    "shot": 23.01
+   },
+   {
+    "src": "d_2026_11_30c",
+    "from": 70.17,
+    "dur": 2.82,
+    "shot": 25
+   },
+   {
+    "src": "d_2026_11_30c",
+    "from": 18.42,
+    "dur": 1.77,
+    "shot": 7.01
+   },
+   {
+    "src": "d_2026_11_30c",
+    "from": 29.18,
+    "dur": 2.47,
+    "shot": 10.04
+   },
+   {
+    "src": "d_2026_11_30c",
+    "from": 60.65,
+    "dur": 2.14,
+    "shot": 21.04
+   },
+   {
+    "src": "d_2026_11_30c",
+    "from": 22.82,
+    "dur": 1.67,
+    "shot": 9.05
+   },
+   {
+    "src": "d_2026_11_30c",
+    "from": 58.95,
+    "dur": 1.34,
+    "shot": 21.03
+   },
+   {
+    "src": "d_2026_11_30c",
+    "from": 70.47,
+    "dur": 2.52,
+    "shot": 25
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "68¢/HR",
+    "value": "68\u00a2/HR",
     "label": "DOOM Eternal, main story",
-    "note": "$9.89 Steam sale ÷ 14.5 h to beat · our math",
+    "note": "$9.89 Steam sale \u00f7 14.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "68¢/HR",
+     "value": "68\u00a2/HR",
      "label": "DOOM ETERNAL"
     },
     "b": {
@@ -35,7 +84,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: ID SOFTWARE / BETHESDA · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ID SOFTWARE / BETHESDA \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }
