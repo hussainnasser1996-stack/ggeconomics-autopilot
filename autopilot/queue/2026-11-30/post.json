@@ -1,0 +1,65 @@
+{
+ "title": "Spider-Man Costs You $1.41 an Hour. Worth It?",
+ "caption": "Marvel's Spider-Man Remastered is $23.99 on Steam right now (60% off $59.99) and the main story takes about 17 hours (HowLongToBeat): $1.41 an hour. Full price it's $3.53 an hour. A $12 movie ticket for 2 hours is $6 an hour. Our own math. Steam's countdown ends the deal tomorrow, 1 Dec, 10 AM PT.\nWould you pay $23.99 for it, or wait for the Winter Sale?\n\nSources: Steam store (US price, 30 Nov), HowLongToBeat, GamePressure",
+ "ig_first_line": "Spider-Man for $1.41 an hour, a movie for $6. The Steam deal ends tomorrow: send this to your movie friend.",
+ "hashtags": [
+  "#SpiderMan",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamdeals"
+ ],
+ "title_candidates": [
+  {
+   "t": "Spider-Man Costs You $1.41 an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Spider-Man Remastered Worth It? $1.41 an Hour",
+   "score": 9
+  },
+  {
+   "t": "Spider-Man Is $23.99 Until Tomorrow",
+   "score": 7
+  },
+  {
+   "t": "Spider-Man vs Your $6 Movie Hour",
+   "score": 7
+  },
+  {
+   "t": "Spider-Man Remastered PC Deal",
+   "score": 4
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Spider-Man te cuesta $1.41 por hora. ¿Vale la pena?"
+  },
+  "pt-BR": {
+   "title": "Spider-Man custa $1.41 por hora. Vale a pena?"
+  },
+  "ar": {
+   "title": "Spider-Man تكلفك $1.41 في الساعة. هل تستحق؟"
+  },
+  "hi": {
+   "title": "Spider-Man की कीमत $1.41 प्रति घंटा. क्या लायक है?"
+  },
+  "id": {
+   "title": "Spider-Man Cuma $1.41 per Jam. Worth It?"
+  }
+ },
+ "keywords": [
+  "spider man remastered is it worth it",
+  "spider-man remastered pc",
+  "steam deals today"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "23:00",
+ "experiment": {
+  "E7": "B",
+  "E8": "B"
+ }
+}

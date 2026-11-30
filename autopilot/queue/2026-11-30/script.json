@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_11_30",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Spider-Man costs you $1.41 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$23.99 on sale ÷ 17 hours to beat"
+  },
+  {
+   "id": "full",
+   "text": "Full price: $3.53 an hour"
+  },
+  {
+   "id": "deadline",
+   "text": "The sale ends tomorrow"
+  },
+  {
+   "id": "out",
+   "text": "Send this to your $6-an-hour movie friend"
+  }
+ ]
+}

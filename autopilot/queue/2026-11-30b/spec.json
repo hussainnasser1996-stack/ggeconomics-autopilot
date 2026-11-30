@@ -1,0 +1,55 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #28",
+  "headline": "DISCO ELYSIUM COSTS YOU |43¢/HR|",
+  "topic": "Disco Elysium - The Final Cut on Steam US (appid 632470): $39.99 list, $9.99 now (75% off, appdetails cc=us, checked 30 Nov 2026; store page: offer ends 11 Dec) ÷ main story 23.5 h (HowLongToBeat 23½ h as listed by Dekudeals; GOG store page ~23.5 h main) = 43¢/h (9.99/23.5 = 42.5¢); full price 39.99/23.5 = $1.70/h; completionist 48.5 h = 21¢/h; vs ~$12 movie for 2 h = $6/h. E6 arm A (even day: b = A, 5 lines).",
+  "vo": "vo/d_2026_11_30b/vo.wav",
+  "timelinePath": "vo/d_2026_11_30b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "43¢/HR",
+    "label": "Disco Elysium, main story",
+    "note": "$9.99 Steam sale ÷ 23.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "full",
+    "a": {
+     "value": "43¢/HR",
+     "label": "ON SALE"
+    },
+    "b": {
+     "value": "$1.70/HR",
+     "label": "FULL $39.99"
+    },
+    "note": "Steam US · 75% off right now"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "43¢/HR",
+     "label": "DISCO ELYSIUM"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ZA/UM · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

@@ -40,18 +40,17 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 - (Picked over "opening frame motion", the top Next-up item, because that one needs a code change to autopick.py's hook rule;
   it stays first in Next up for engineering.)
 
-### E4 · Carousel = the cost-per-hour leaderboard. Started 23 Nov (next carousel day). Decide 30 Nov (3 carousels).
-- Carousel days (Mon/Wed/Fri) stop reusing the Reel. carousel.json = "We priced <N> games by the hour": slide 1 hook,
-  slides 2-4 = the ranking cheapest per hour first (5-6 games per slide, `bars` or a list on each), slide 5 = "Comment a game,
-  we price it next." Its OWN caption (not the Reel's), set as post.json `carousel_caption` if the build supports it, else note it.
-- Metric: reach > 0, saves. KILL carousels entirely (set carousel_days: [] in CONTROL.md) if reach is still ~0 after 3.
-
 ### E7 · On-screen send trigger (replaces E3's caption line). Started 29 Nov. Decide 6 Dec.
 - B: the last on-screen line of the MAIN slot (23:00, not in E6) is a send trigger with the number: "Send this to your $6-an-hour movie friend".
   It loops back into line 1. A = the mains of 22-28 Nov (no send line). Cost-per-hour b/c keep the E6 CTA line until E6 closes 4 Dec.
 - Metric: shares per 1,000 views, YouTube (Studio shares column) + IG when Reels deliver again. Baseline mains 22-28 Nov: 0 shares.
 - Sample: 4 mains with B (29 Nov-2 Dec) with 48 h data. ADOPT if 2+ of 4 get any share and 48 h views are not below the A median;
   then from 5 Dec the cost-per-hour last line tests the send trigger vs the CTA. KILL if 0 shares on all 4.
+
+### E8 · Sale-deadline line on the main. Started 30 Nov. Decide 6 Dec.
+- B: the 23:00 main (a single-game cost-per-hour verdict) adds a line "The sale ends tomorrow" (or "tonight") with a `date` card, used ONLY when the Steam store countdown (cc=us store page, `InitDailyDealTimer` epoch) ends within 48 h after publish and is still running at publish time. A: a main whose sale has no near deadline (no such line). The E7 send line stays last in both arms.
+- Metric: YouTube views at 48 h (primary), "3s vs similar", avg view %. Sample: 2 B + 2 A mains with 48 h data.
+- Rule: ADOPT if the B median beats A by >= 20% on 48 h views: then any deal ending within 48 h gets the deadline line on every slot. KILL if B is at or below A.
 
 ### E5 · Weekly long video (8-min "Top 10 games on Steam", voice intro). Started 22 Nov (owner approved). Decide 13 Dec (4 episodes).
 - Automatic: `longform-build.yml` builds every Friday 05:00 UTC from Steam's most-played chart (paid games, ranked by weekly
@@ -66,6 +65,7 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 - (21 Nov) 3 posts a day stays after the launch window: each Short is a ~1,000-view test; more tests, faster learning.
 
 ## Killed
+- (30 Nov) E4, carousels (the cost-per-hour leaderboard). Every carousel that reached Instagram had reach 0, 0, 0 or 1 (16, 18, 20, 23 Nov). E4 #2 and #3 never left Buffer (429), and the Graph fallback only posts Reels. carousel_days is set to [] in CONTROL.md. Revisit only when a direct Graph carousel publish exists AND the account has followers.
 - (29 Nov) E2, the request loop as a growth lever. In 8 days (22-28 Nov) no comment named a game (comments_inbox empty, last new comment 23 Nov), so comments per 1,000 fell from ~4 to ~0.3, and subs per 1,000 on the E2 Shorts were ~0.47 (4 subs+ on ~8,600 views) against the 0.4 baseline. Neither doubled. The "COST PER HOUR #N" tag stays (format menu, costs nothing), and so does the on-screen CTA until E6 closes 4 Dec, so E6's arms stay clean. The "You asked, @name" caption and reply flow are retired.
 - (29 Nov) E3, the IG caption send trigger. 6 Reels with data had 0 shares and 0 saves (rule: ADOPT only if 3+ got shares). No Reel reached IG after 23 Nov (Buffer 429), so the sample can't grow. Per its own rule the next try is on screen: E7.
 - (28 Nov) E1 arm B, the question-first hook ("Is <Game> worth $X?", no card on line 1). With 3 posts per arm with retention, median "3s vs similar" was A 0.53 (22b 0.43, 23c 0.56, 24b 0.53) vs B 0.39 (22c 0.49, 23b 0.39, 24c 0.35); B needed +0.05. Views were close (A 1,059 / 1,118 / 205 vs B 1,358 / 513 / 1,086). Answer-first stays the default for every cost-per-hour opener.
@@ -73,5 +73,5 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 
 ## Next up (start one when a live experiment closes)
 - Opening frame motion: the first clip must be the highest-motion shot, not just the highest score (autopick hook rule). NEEDS ENGINEERING (autopick.py line ~228).
-- Head-to-head cost per hour ("Elden Ring vs Dark Souls 3: which is cheaper per hour?") as the test-slot format.
-- Pinned comment on YouTube with the request prompt (yt_engage.py) once E2 has data.
+- Comment-bait verdict on the Sunday test slot: "Is <Game> worth $X? We say no" (a game ABOVE $6/h, like Silent Hill f full price), to test whether a negative verdict pulls comments (27b drew no comments; needs a mature above-movie example first).
+- (Retired 30 Nov: head-to-head lost 0 for 3 per learned.md; pinned-comment request prompt depended on E2, killed.)

@@ -1,0 +1,14 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "Disco Elysium",
+   "prefer": "Launch"
+  },
+  {
+   "source": "steam",
+   "game": "Disco Elysium"
+  }
+ ],
+ "credit": "GAMEPLAY: ZA/UM"
+}

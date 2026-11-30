@@ -1,0 +1,62 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #29",
+  "headline": "SPIDER-MAN COSTS YOU |$1.41/HR|",
+  "topic": "Marvel's Spider-Man Remastered on Steam US (appid 1817070): $59.99 list, $23.99 now (60% off, appdetails cc=us, checked 30 Nov 2026; store countdown ends 1 Dec 18:00 UTC = 10 AM PT, 19 h after this post) ÷ main story ~17 h (HowLongToBeat 17 h main for the 2018 original, ~1,400 submissions, same content as Remastered per Game8; GamePressure: main storyline 17-20 h) = $1.41/h (23.99/17 = 1.411); full price 59.99/17 = $3.53/h; vs ~$12 movie for 2 h = $6/h. E7 arm B (send-trigger last line), E8 arm B (sale-deadline line).",
+  "vo": "vo/d_2026_11_30/vo.wav",
+  "timelinePath": "vo/d_2026_11_30/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.41/HR",
+    "label": "Spider-Man Remastered, main story",
+    "note": "$23.99 Steam sale ÷ ~17 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "full",
+    "a": {
+     "value": "$1.41/HR",
+     "label": "ON SALE"
+    },
+    "b": {
+     "value": "$3.53/HR",
+     "label": "FULL $59.99"
+    },
+    "note": "Steam US · 60% off right now"
+   },
+   {
+    "kind": "date",
+    "line": "deadline",
+    "big": "DEC 1",
+    "small": "SALE ENDS 10 AM PT",
+    "note": "Steam store countdown"
+   },
+   {
+    "kind": "pair",
+    "line": "out",
+    "a": {
+     "value": "$1.41/HR",
+     "label": "SPIDER-MAN"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: INSOMNIAC / PLAYSTATION · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
+  "noCaptions": true
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "DOOM Eternal",
+   "prefer": "Launch"
+  },
+  {
+   "source": "steam",
+   "game": "DOOM Eternal"
+  }
+ ],
+ "credit": "GAMEPLAY: ID SOFTWARE / BETHESDA"
+}
