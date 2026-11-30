@@ -42,6 +42,9 @@
 - 24-27 Nov Reels that never reached Instagram are NOT backfilled: several carry sale prices that have since ended.
 - Comments: the "no new comments since 23 Nov" lines in the 24-29 Nov reviews were wrong. The monitor never ran to the comment step
   those days. Since 29 Nov 15 replies have gone out (13 backlog).
+- Waste cut (same day): slot.yml runs only at 12:04, 14:04, 23:04 UTC (was hourly = 24 runners + 24 triage runs a day), and an
+  idle run stops before any setup. **If you move a slot in CONTROL.md, change slot.yml's cron hours on an eng branch**; the
+  monitor flags a mismatch. Triage re-runs a cancelled run only when GitHub timed it out, not one cancelled on purpose.
 - **TikTok is paused until 15 Dec** (Buffer is its only route). Owner option: Buffer's paid API limit
   (publish.buffer.com/settings/api), Husain's money call. Otherwise it resumes by itself after the reset.
 
