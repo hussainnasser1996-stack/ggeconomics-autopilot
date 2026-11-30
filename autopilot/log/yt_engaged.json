@@ -181,7 +181,8 @@
  },
  "VfbRNX5ENI8": {
   "queue": "2026-11-29",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "Which of the 4 are you buying before Cyber Monday?"
  },
  "n32ANhxsLFo": {
   "queue": "2026-11-28",
@@ -261,6 +262,18 @@
  "ADfZBoXguwQ": {
   "queue": "2026-11-23b",
   "comment": "Which game should we price next?",
+  "captions": "skipped: music-only"
+ },
+ "WgdGedbq3G8": {
+  "queue": "2026-11-30c",
+  "captions": "skipped: music-only"
+ },
+ "xvbcEXGoXuI": {
+  "queue": "2026-11-30b",
+  "captions": "skipped: music-only"
+ },
+ "Ozq70daEPRU": {
+  "queue": "2026-11-30",
   "captions": "skipped: music-only"
  }
 }

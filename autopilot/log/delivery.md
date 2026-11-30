@@ -1,19 +1,11 @@
-# Delivery check · 2026-11-29 21:09 UTC · took 46 s
+# Delivery check · 2026-11-30 03:09 UTC · took 98 s
 
 ## Problems
 - Buffer channel check failed: HTTP Error 429: Too Many Requests
-- 2026-11-28 tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-28b tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-28c tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
+- 2026-11-29c tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - Buffer API rate-limited (HTTP 429) this run: Buffer statuses unknown, Buffer re-books deferred; Instagram Reels past their slot go direct via the Graph API
 
 ## Old (before yesterday, past the re-book window, no alert)
-- 2026-11-24 instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-24 tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-24b instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-24b tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-24c instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-24c tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-25 instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-25 instagram_carousel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-25 tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
@@ -34,22 +26,30 @@
 - 2026-11-27b tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-27c instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-27c tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
+- 2026-11-28 tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
+- 2026-11-28b tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
+- 2026-11-28c tiktok_video: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~3354 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~3395 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-11-29 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-11-29 instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18114725642350894
 - 2026-11-29 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-11-29b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-29c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-11-30 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-11-30 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-11-30b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-11-30b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-11-30c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-11-30c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-11-30: {'video': 'Ozq70daEPRU', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-11-30b: {'video': 'xvbcEXGoXuI', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-11-30c: {'video': 'WgdGedbq3G8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-11-24 | youtube_short | direct (own API) | 2026-11-24T23:00:00.000Z | https://www.youtube.com/shorts/B4aNku7qn-w | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
-| 2026-11-24b | youtube_short | direct (own API) | 2026-11-24T17:30:00.000Z | https://www.youtube.com/shorts/NV68PquX-c4 | Sekiro Costs You $2 an Hour. Worth It? |
-| 2026-11-24c | youtube_short | direct (own API) | 2026-11-24T12:00:00.000Z | https://www.youtube.com/shorts/ovLHC3cAGr8 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-25 | youtube_short | direct (own API) | 2026-11-25T23:00:00.000Z | https://www.youtube.com/shorts/pqPrl4AgZwo | 5 Steam Black Friday Deals Under $1 an Hour |
 | 2026-11-25b | youtube_short | direct (own API) | 2026-11-25T17:30:00.000Z | https://www.youtube.com/shorts/xEybg5ZKlT4 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25c | youtube_short | direct (own API) | 2026-11-25T12:00:00.000Z | https://www.youtube.com/shorts/OYoousVCfr4 | God of War Costs You 97¢ an Hour. Worth It? |
@@ -70,3 +70,6 @@ GitHub Actions minutes used this month: ~3354 (public repo: free, no cap)
 | 2026-11-29b | instagram_reel | direct (own API) | 2026-11-29T17:30:00.000Z | 18642927781060372 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29c | youtube_short | direct (own API) | 2026-11-29T12:00:00.000Z | https://www.youtube.com/shorts/O75bg0xdtCo | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29c | instagram_reel | direct (own API) | 2026-11-29T12:00:00.000Z | 18151987405601840 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
+| 2026-11-30 | youtube_short | direct (own API) | 2026-11-30T23:00:00.000Z | https://www.youtube.com/shorts/Ozq70daEPRU | Spider-Man Costs You $1.41 an Hour. Worth It? |
+| 2026-11-30b | youtube_short | direct (own API) | 2026-11-30T14:00:00.000Z | https://www.youtube.com/shorts/xvbcEXGoXuI | Disco Elysium Costs You 43¢ an Hour. Worth It? |
+| 2026-11-30c | youtube_short | direct (own API) | 2026-11-30T12:00:00.000Z | https://www.youtube.com/shorts/WgdGedbq3G8 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
