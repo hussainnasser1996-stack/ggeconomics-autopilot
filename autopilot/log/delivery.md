@@ -1,4 +1,4 @@
-# Delivery check · 2026-11-30 08:58 UTC · took 49 s
+# Delivery check · 2026-11-30 09:09 UTC · took 47 s
 
 ## Problems
 - Buffer channel check failed: HTTP Error 429: Too Many Requests
@@ -33,7 +33,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~3386 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~3351 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-11-29 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
