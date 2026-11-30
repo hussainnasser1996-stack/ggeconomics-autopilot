@@ -7,7 +7,7 @@
  },
  "direct": {
   "youtube_short": "n32ANhxsLFo",
-  "instagram_reel": "18102593768419301"
+  "instagram_reel": "18113429015237671"
  },
  "failed": {
   "tiktok_video": "Buffer call failed: HTTP Error 429: Too Many Requests"
@@ -16,5 +16,8 @@
   {
    "instagram_reel": null
   }
+ ],
+ "deleted_duplicates": [
+  "18102593768419301"
  ]
 }
