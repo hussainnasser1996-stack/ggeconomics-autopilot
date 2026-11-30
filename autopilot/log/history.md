@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-11-30b · Disco Elysium Costs You 43¢ an Hour. Worth It? · footage: Disco Elysium - The Final Cut — Disco Elysium - Date Announce and Features Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-30 · Spider-Man Costs You $1.41 an Hour. Worth It? · footage: Marvel’s Spider-Man Remastered — Launch Trailer (US-EN) · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-29c · Arkham Knight Costs You 23¢ an Hour. Worth It? · footage: Batman™: Arkham Knight — Full Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-29b · It Takes Two Costs You 61¢ an Hour. Worth It? · footage: It Takes Two — Official Trailer · VO similarity 1.00 ·  · due 23:00 UTC
