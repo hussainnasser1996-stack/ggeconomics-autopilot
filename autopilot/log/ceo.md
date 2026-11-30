@@ -13,14 +13,37 @@
   4. Keymailer, Terminals.io, Steam Curator page, Ubisoft Creators Program → free game keys. See PARTNERSHIPS.md. No milestone reached yet (29 Nov: 13 YouTube subscribers, Instagram 0 followers per Graph API, log/metrics/2026-11-29.json), so nothing new. These need no follower count: signing up early costs nothing.
 
 ## Engineering backlog (from the 16 Nov tools scout; the engineering routine works top-down, measures each change)
--2. (30 Nov brain) Instagram via the Graph fallback works again from 28 Nov, but: (a) 29 main's instagram_reel failed on the Buffer 429 and got no `direct` retry (queue/2026-11-29/buffer_ids.json), so check the retry path for the 23:00 slot; (b) scoreboard.md's Instagram table shows Celeste, Persona 5 Royal and Mass Effect each posted TWICE on 29 Nov. That looks like a double publish from the fallback/retry. Make the direct publish idempotent (skip if `direct.instagram_reel` is set) and delete the duplicates if they're real.
--1. (26 Nov brain, URGENT; 29 Nov CEO: still failing on EVERY post 24-29 Nov, 18 of 18 Reels + 18 TikToks lost; see the 29 Nov review for the exact fix) Instagram + TikTok got nothing since 24 Nov: every post's buffer_ids.json shows `failed: Buffer call failed: HTTP Error 429` for instagram_reel/tiktok_video (24, 24b, 24c, 25, 25b, 25c, plus the 25 carousel). YouTube only went out through the direct API. Fix: on a Buffer 429, retry with backoff and fall back to the IG Graph token (publish.py --direct); make fixer.md/triage count a `failed` entry in buffer_ids.json as an open failure (it reported "no open failures" all of 25 Nov). (27 Nov brain: still happening. All 3 of the 26 Nov posts failed the same way, and fixer still logs "no open failures" through 26 Nov 22:25. That is 9 Reels + 1 carousel lost.)
+-2. [FIXED 30 Nov: dedupe guard + duplicates deleted; 29 main IG Reel is live, 18114725642350894] (30 Nov brain) Instagram via the Graph fallback works again from 28 Nov, but: (a) 29 main's instagram_reel failed on the Buffer 429 and got no `direct` retry (queue/2026-11-29/buffer_ids.json), so check the retry path for the 23:00 slot; (b) scoreboard.md's Instagram table shows Celeste, Persona 5 Royal and Mass Effect each posted TWICE on 29 Nov. That looks like a double publish from the fallback/retry. Make the direct publish idempotent (skip if `direct.instagram_reel` is set) and delete the duplicates if they're real.
+-1. [FIXED 30 Nov: see the 30 Nov fixes entry] (26 Nov brain, URGENT; 29 Nov CEO: still failing on EVERY post 24-29 Nov, 18 of 18 Reels + 18 TikToks lost; see the 29 Nov review for the exact fix) Instagram + TikTok got nothing since 24 Nov: every post's buffer_ids.json shows `failed: Buffer call failed: HTTP Error 429` for instagram_reel/tiktok_video (24, 24b, 24c, 25, 25b, 25c, plus the 25 carousel). YouTube only went out through the direct API. Fix: on a Buffer 429, retry with backoff and fall back to the IG Graph token (publish.py --direct); make fixer.md/triage count a `failed` entry in buffer_ids.json as an open failure (it reported "no open failures" all of 25 Nov). (27 Nov brain: still happening. All 3 of the 26 Nov posts failed the same way, and fixer still logs "no open failures" through 26 Nov 22:25. That is 9 Reels + 1 carousel lost.)
 0. (21 Nov review) Top tag chip: a long game name ("BALDUR'S GATE 3 · COST PER HOUR", 18c) wraps to 2 lines and crowds the GG ECONOMICS pill. Shrink or shorten the tag to one line (e.g. "BG3 · COST/HR") and add a gate check for a wrapped chip.
 1. Hook frame: score 20–30 candidate frames (aesthetic predictor v2.5 or LAION, + sharpness, no text) and open on the best; time it on the 2-core runner first (budget < 60 s).
 2. TransNetV2 (transnetv2-pytorch, MIT) in front of OpenCV shot scoring: cleaner shot boundaries, catches dissolves; pin device=cpu.
 3. Beat grid per library track (Beat This!, MIT; compute once offline → assets/music/lib/*.beats.json); snap clip cuts to beats in autopick.
 4. Saliency 9:16 reframe (OpenCV spectral-residual + MediaPipe faces) instead of centre crop; smooth the crop path.
 5. Chatterbox Turbo voice trial vs Kokoro: adopt only if a 30 s VO renders < 3 min on the runner AND gates VO similarity ≥ 0.9.
+
+## 2026-11-30 · fixes (owner asked: "fix everything")
+- ROOT CAUSE of the IG/TikTok outage found: the GG Buffer API key used its whole **30-day allowance (3,000 calls)**; Buffer refuses every
+  call until **15 Dec 18:24 UTC** (Retry-After 1,321,198 s; also 600/24 h, 150/15 min). It was burned by 429 retries (each billed),
+  status reads of every post on every run, and per-run channel/metrics reads. Backlog -1 and CEO requests 2 + 4 are this.
+- Fixed (branch eng/2026-11-30-buffer-quota, through the gate): `scripts/bufferapi.py` is the only Buffer client: no retries on a
+  long 429, `log/buffer_block.json` stops every script calling Buffer until the reset, reads capped at 40 a UTC day, calls counted
+  in `log/buffer_calls.json`. Monitor: channel check at most every 12 h, no status read before a post's slot. Analytics: Buffer
+  metrics once a day. New `slot.yml` (hourly): a Reel Buffer refused goes straight to Instagram at its slot (not up to 6 h late);
+  `gh workflow run slot.yml -f queue=<Q> -f job=<instagram_reel|youtube_short>` reposts one post direct.
+- Fixed (eng/2026-11-30-ig-dedupe): direct Instagram posts check Instagram for the same caption first. The 28/28b/28c Reels had
+  gone out twice (29 Nov 03:14 + 07:58: the 03:09 run posted, then was cancelled before saving). Lower-view copies DELETED;
+  queue records point at the kept copies.
+- Fixed CEO request 3: triage now handles CANCELLED runs (24-29 Nov monitor runs were all cancelled, triage skipped them), and every
+  monitor delivery problem is an open `delivery` entry in failures.json until a later run stops reporting it (FIXER.md updated).
+- yt_done.json (request 5) is already written again (29b-30c present). 
+- 23 main (Elden Ring vs Dark Souls 3) never reached YouTube. NOT reposted: DS3 is $29.99 (50% off) on Steam today, so "same $59.99"
+  would mislead.
+- 24-27 Nov Reels that never reached Instagram are NOT backfilled: several carry sale prices that have since ended.
+- Comments: the "no new comments since 23 Nov" lines in the 24-29 Nov reviews were wrong. The monitor never ran to the comment step
+  those days. Since 29 Nov 15 replies have gone out (13 backlog).
+- **TikTok is paused until 15 Dec** (Buffer is its only route). Owner option: Buffer's paid API limit
+  (publish.buffer.com/settings/api), Husain's money call. Otherwise it resumes by itself after the reset.
 
 ## 2026-11-29 · weekly CEO review (week 23-29 Nov)
 
