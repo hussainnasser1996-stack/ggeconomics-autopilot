@@ -4,7 +4,12 @@ name: GG Economics slot poster
 # 30 Nov: runs ONLY a few minutes after each slot in CONTROL.md (12:00, 14:00, 23:00 UTC), not hourly (24 runners a day
 # for 3 posts was waste). If CONTROL.md's slot times change, change these hours too: monitor.py flags a mismatch.
 # The monitor (every 6 h) is the backstop if GitHub skips one of these.
+# 30 Nov: GitHub's own cron is late/skipped on this repo (monitor: ~2 of 4 runs a day, 2 h late), so the real trigger is the
+# Anthropic routine "GG Economics slot tick" pushing log/slot_tick.txt at 12:02, 14:02, 23:02 UTC. The cron is only a spare.
 on:
+  push:
+    branches: [main]
+    paths: ["autopilot/log/slot_tick.txt"]
   schedule: [{ cron: "4 12,14,23 * * *" }]
   workflow_dispatch:
     inputs:
