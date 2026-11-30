@@ -1,0 +1,11 @@
+{
+ "until": "2026-12-15T18:24:58+00:00",
+ "set": "2026-11-30T11:25:00+00:00",
+ "retry_after_s": 1321198,
+ "limits": [
+  "30d q=3000 r=0",
+  "24h q=600",
+  "15m q=150"
+ ],
+ "note": "seeded by hand from a probe on 30 Nov"
+}

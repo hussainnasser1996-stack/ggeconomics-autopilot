@@ -16,16 +16,14 @@ now = datetime.datetime.now(datetime.timezone.utc); today = now.date()
 T0 = time.monotonic(); BUDGET_S = 11 * 60          # monitor.yml step timeout is 15 min
 over = lambda: time.monotonic() - T0 > BUDGET_S
 BUF = {"limited": False}
+import sys; sys.path.insert(0, str(Path(__file__).resolve().parent)); import bufferapi
+# 30 Nov: all Buffer calls go through bufferapi.py (no retries on 429, a block file honoured by every script, a daily read cap).
 def gql(q, v):
-    if BUF["limited"]: raise RuntimeError("Buffer rate-limited (429) earlier in this run: skipped")
-    req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": q, "variables": v}).encode(),
-          headers={"Content-Type": "application/json", "Authorization": "Bearer " + os.environ["BUFFER_API_KEY"]})
-    for i in range(3):   # 23 Nov: Buffer answered 429 for most posts; back off a little, then give up for this run
-        try: return json.loads(urllib.request.urlopen(req, timeout=30).read())
-        except urllib.error.HTTPError as e:
-            if e.code != 429: raise
-            if i == 2: BUF["limited"] = True; raise
-            time.sleep(min(20, int(e.headers.get("Retry-After") or 0) or 3 * 2 ** i))
+    if BUF["limited"]: raise RuntimeError("Buffer not called this run (allowance used up / read cap)")
+    try: return bufferapi.gql(q, v)
+    except bufferapi.BufferBlocked as e: BUF["limited"] = True; BUF["why"] = str(e); raise
+if bufferapi.blocked_until():
+    BUF.update(limited=True, why=f"Buffer API allowance used up until {bufferapi.blocked_until():%d %b %H:%M} UTC (log/buffer_block.json)")
 IG_DIRECT_MAX = 3; ig_direct = [0]                  # Graph API: each Reel can take minutes to process; cap per run
 def run_pub(args, timeout=420):
     try: return subprocess.run(["python3", str(AP / "scripts/publish.py"), *args], capture_output=True, text=True, timeout=timeout)
@@ -38,11 +36,18 @@ rows, problems, actions = [], [], []
 RETRY_H = {"youtube_short": 48, "instagram_reel": 24, "instagram_carousel": 24, "tiktok_video": 12}
 SERVICE = {"youtube_short": "youtube", "instagram_reel": "instagram", "instagram_carousel": "instagram", "tiktok_video": "tiktok"}
 cfg = json.load(open(AP / "config.json"))
+CH = AP / "log/buffer_channels.json"   # 30 Nov: channel health is read at most every 12 h (it was every run, ~8 a day)
 try:
-    chans = gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ service isDisconnected isLocked isQueuePaused } }',
-                {"o": cfg["buffer_organization_id"]})["data"]["channels"]
+    cached = json.loads(CH.read_text()) if CH.exists() else {}
+    if cached and now - datetime.datetime.fromisoformat(cached["at"]) < datetime.timedelta(hours=12): chans = cached["channels"]
+    else:
+        chans = gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ service isDisconnected isLocked isQueuePaused } }',
+                    {"o": cfg["buffer_organization_id"]})["data"]["channels"]
+        CH.write_text(json.dumps({"at": now.isoformat(), "channels": chans}, indent=1))
     down = {c["service"] for c in chans if c["isDisconnected"] or c["isLocked"] or c["isQueuePaused"]}
-except Exception as e: chans, down = [], set(); problems.append(f"Buffer channel check failed: {e}")
+except Exception as e:
+    chans, down = [], set()
+    if not bufferapi.blocked_until(): problems.append(f"Buffer channel check failed: {e}")
 for c in chans:
     if c["service"] in down:
         problems.append(f"Buffer {c['service']} channel is DISCONNECTED/locked/paused: every {c['service']} post will fail. FIX (Husain, 1 min): "
@@ -85,9 +90,13 @@ for q in sorted(Qd.iterdir()):
                     r = run_pub([q.name, "--rebook", name] + (["--direct"] if go_direct else []))
                     (actions if r.returncode == 0 else problems).append(f"{q.name} {name}: re-booked after publish-time failure: {(r.stdout + r.stderr).strip()[-200:]}")
                     if r.returncode == 0: continue
+            if BUF["limited"] and name == "tiktok_video": continue   # one summary line below covers TikTok while Buffer is blocked
             problems.append(f"{q.name} {name}: not booked at publish time: {msg}")
         for name, pid in bj["ids"].items():
+            try: due_b = datetime.datetime.fromisoformat(bj.get("due", "").replace("Z", "+00:00"))
+            except Exception: due_b = None
             if pid in final: p = final[pid]
+            elif due_b and due_b > now: p = {"status": "scheduled (not checked before its slot, saves Buffer calls)"}
             elif BUF["limited"] or over(): p = {"status": "unknown (Buffer rate-limited, not queried this run)"}
             else:
                 try: p = gql(Q, {"i": pid})["data"]["post"] or {}; time.sleep(0.4)
@@ -172,9 +181,12 @@ import re as _re
 _cut = (now - __import__("datetime").timedelta(days=1)).strftime("%Y-%m-%d")
 _old = [p for p in problems if (m := _re.match(r"(\d{4}-\d{2}-\d{2})", p)) and m.group(1) < _cut]
 problems = [p for p in problems if p not in _old]
-if BUF["limited"]: problems.append("Buffer API rate-limited (HTTP 429) this run: Buffer statuses unknown, Buffer re-books deferred; "
-                                   "Instagram Reels past their slot go direct via the Graph API")
+known = []   # 30 Nov: a known, dated pause is reported once (alarms_sent) but not as a 6-hourly high alert
+if BUF["limited"]: (known if bufferapi.blocked_until() else problems).append(f"Buffer not used this run: {BUF.get('why', 'rate-limited')}. TikTok is paused until then (it has no "
+                                   "other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. "
+                                   f"Buffer calls today: {bufferapi.reads_today()} reads (cap {bufferapi.READ_CAP}).")
 out = [f"# Delivery check · {now:%Y-%m-%d %H:%M} UTC · took {int(time.monotonic() - T0)} s", "", "## Problems", *(["- " + p for p in problems] or ["- none"]),
+       *(["", "## Known pause (no alert)", *["- " + k for k in known]] if known else []),
        "", "## Old (before yesterday, past the re-book window, no alert)", *(["- " + p for p in _old] or ["- none"]),
        "", "Buffer scheduled per channel: " + (", ".join(f"{k} {v}" for k, v in queued.items()) or "0"),
        "", f"GitHub Actions minutes used this month: ~{mins} (public repo: free, no cap)",
@@ -183,3 +195,25 @@ out = [f"# Delivery check · {now:%Y-%m-%d %H:%M} UTC · took {int(time.monotoni
 FIN.write_text(json.dumps(final, indent=1))
 (AP / "log/delivery.md").write_text("\n".join(out)); print("\n".join(out[:12]))
 if problems: subprocess.run(["python3", str(AP / "scripts/notify.py"), f"GG Economics: {len(problems)} delivery problem(s), see log/delivery.md", "high"])
+# 30 Nov: the fixer only read failures.json, which only held CRASHED runs, so 6 days of posts that never reached
+# Instagram/TikTok showed as "no open failures". Each current delivery problem is now an open entry there too (one per post +
+# channel), and it closes by itself once a later monitor run no longer reports it.
+try:
+    import re as _re
+    FF = AP / "log/failures.json"; db = json.loads(FF.read_text()) if FF.exists() else []
+    stamp = now.strftime("%Y-%m-%dT%H:%MZ"); WF = "GG Economics delivery (monitor findings)"
+    current = {}
+    for p_ in problems:
+        m_ = _re.match(r"(\d{4}-\d{2}-\d{2}\w?) (\w+)", p_)
+        current[(m_.group(1), m_.group(2)) if m_ else ("", p_[:60])] = p_
+    for e in db:
+        if e.get("workflow") == WF and e["status"] not in ("resolved", "owner", "stale") and (e.get("target", ""), e.get("job", "")) not in current:
+            e.update(status="resolved", resolved=stamp, resolved_by="monitor: no longer reported")
+    for (tgt, job), msg in current.items():
+        e = next((x for x in db if x.get("workflow") == WF and x["status"] != "resolved" and x.get("target") == tgt and x.get("job") == job), None)
+        if not e:
+            e = {"id": f"delivery-{tgt}-{job}", "workflow": WF, "target": tgt, "job": job, "opened": stamp, "status": "open", "kind": "delivery", "runs": []}
+            db.append(e)
+        e["runs"] = (e["runs"] + [{"run": "monitor", "at": stamp, "error": msg[:500]}])[-5:]
+    FF.write_text(json.dumps(db, indent=1))
+except Exception as ex: print("failures.json update failed:", ex)

@@ -17,6 +17,11 @@ each open entry green WITHOUT Husain having to report it. Hard rule: verify, nev
    - `transient` that failed twice: re-run once more; if it fails again treat it as `code`.
    - `owner` (billing, lost login, token): you can't fix it. Make sure Husain got ONE alert (`notified` set), state the exact
      click he needs in `fixer.md`, set `status: "owner"`.
+   - `delivery` (30 Nov): monitor.py reported a post that did not reach a channel (target = queue, job = channel). Read
+     `autopilot/log/delivery.md` and the post's `buffer_ids.json`. Repost it the supported way: `gh workflow run slot.yml -f
+     queue=<target> -f job=<instagram_reel|youtube_short>` (it checks Instagram for the same caption first, so no double post).
+     If the cause is in code (it keeps coming back), fix it on an eng branch as for `code`. Buffer allowance used up
+     (`log/buffer_block.json`) is a known pause, not yours to fix: TikTok waits for the date in that file.
    - `gate`: an eng branch was rejected. Read why; fix the branch or abandon it and note it.
 4. Set the entry `status: "fixing"` + `fix: "<what you changed, branch/commit>"` and push. triage.yml closes it
    (`resolved`) when the next run of that workflow for that target goes green; check it did on your next run.

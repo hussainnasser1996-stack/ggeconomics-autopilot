@@ -66,7 +66,8 @@ for it in items:
                 yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid,
                     "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
                 st["comment"] = text; print(f"{q.name} {vid}: commented '{text}'")
-            except Exception as e: print(f"{q.name} {vid}: comment failed: {e}")
+            except Exception as e:   # 30 Nov: a Short scheduled for later is private until its slot; YouTube says 403 forbidden
+                print(f"{q.name} {vid}: " + ("not public yet, the question comment waits for the next run" if "forbidden" in str(e) else f"comment failed: {e}"))
         else: st["comment"] = "none (no question line)"
     if not st.get("captions"):
         if edit: st["captions"] = "skipped: music-only"

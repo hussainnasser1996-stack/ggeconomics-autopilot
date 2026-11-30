@@ -22,9 +22,11 @@ if run["conclusion"] == "success":
         if not e.get("target") or (done and done.group(1) == e["target"]) or f"queue/{e['target']}/" in full and "scheduled" in full:
             e.update(status="resolved", resolved=now, resolved_by=run["url"])
     F.write_text(json.dumps(db, indent=1)); sys.exit(0)
-if run["conclusion"] != "failure": sys.exit(0)
-
-log = gh("run", "view", rid, "--log-failed")
+if run["conclusion"] not in ("failure", "cancelled"): sys.exit(0)
+# 30 Nov: a CANCELLED run (job timeout) is a failure too. 24-29 Nov every monitor run timed out and nothing was logged.
+cancelled = run["conclusion"] == "cancelled"
+log = gh("run", "view", rid, "--log-failed") or (gh("run", "view", rid, "--log")[-6000:] if cancelled else "")
+if cancelled: log += "\n##[error] run CANCELLED (job/step timeout or superseded): treat as a failure"
 lines = [re.sub(r"^\ufeff?\d{4}-\d\d-\d\dT[\d:.]+Z ?", "", l.split("\t")[-1]) for l in log.splitlines()]
 lines = [l for l in lines if l.strip() and "\x1b[36;1m" not in l and not l.startswith(("##[group]", "##[endgroup]", "  "))]
 cut = next((i for i, l in enumerate(lines) if "##[error]" in l), len(lines) - 1); lines = lines[:cut + 1]   # the failing step, not the post-job cleanup
@@ -36,6 +38,7 @@ target = m.group(1) if m else ""
 TRANSIENT = r"Could not resolve host|Connection (reset|refused|timed out)|timed? ?out|HTTP Error 5\d\d|\b50[234]\b|Internal Server Error|rate.?limit|429|ECONNRESET|Temporary failure|TLS|fetch first|\[rejected\]|non-fast-forward|Unable to connect|apt-get.*(Failed|Hash Sum)|RemoteDisconnected|IncompleteRead"
 OWNER = r"payments have failed|spending limit|billing|isDisconnected|re-?authori[sz]e|invalid_grant|token (has )?expired"
 kind = "owner" if re.search(OWNER, log, re.I) else "transient" if re.search(TRANSIENT, tail, re.I) else "code"
+if cancelled and kind != "owner": kind = "transient" if run["attempt"] < 2 else "code"   # one re-run, then the fixer looks
 if wf == "GG Economics engineering gate": kind = "gate"   # the gate rejecting a branch is the gate working; the fixer reads it
 
 e = next((x for x in db if x["status"] != "resolved" and x["workflow"] == wf and x.get("target") == target), None)

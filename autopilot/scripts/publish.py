@@ -62,14 +62,10 @@ def key():
     k = cfg["buffer_key_keychain"]
     return _kc(["security", "find-generic-password", "-s", k["service"], "-a", k["account"], "-w"],
                           capture_output=True, text=True).stdout.strip()
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import bufferapi
 def gql(q, v):
-    req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": q, "variables": v}).encode(),
-          headers={"Content-Type": "application/json", "Authorization": "Bearer " + key()}, method="POST")
-    for i in range(4):   # 23 Nov: Buffer's free plan allows ~250 calls / 24 h; back off on 429 instead of crashing the build
-        try: body = json.loads(urllib.request.urlopen(req, timeout=60).read()); break
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or i == 3: raise
-            time.sleep(min(60, int(e.headers.get("Retry-After") or 0) or 5 * 2 ** i))
+    # 30 Nov: via bufferapi.py: no retries on 429 (each retry is billed), block file honoured, createPost counted as a write
+    body = bufferapi.gql(q, v, key=key(), write=q.lstrip().startswith("mutation"))
     if body.get("errors"): sys.exit("GraphQL error: " + json.dumps(body["errors"]))
     return body["data"]
 MUT = """mutation($i: CreatePostInput!){ createPost(input:$i){ __typename
