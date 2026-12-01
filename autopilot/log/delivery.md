@@ -1,4 +1,4 @@
-# Delivery check · 2026-11-30 21:10 UTC · took 13 s
+# Delivery check · 2026-12-01 03:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -7,10 +7,6 @@
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
 
 ## Old (before yesterday, past the re-book window, no alert)
-- 2026-11-25 instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-25 instagram_carousel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-25b instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-25c instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-26 instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-26b instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
 - 2026-11-26c instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
@@ -21,19 +17,20 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~2815 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~33 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-11-30 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-11-30 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-30b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-11-30c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-01 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-01 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-01b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-01b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-01c: not booked → build re-dispatched (retry 1)
+- 2026-12-01: {'video': 'rAP9ZTqW7bo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-01b: {'video': 'oKOIpiBGXS8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-11-25 | youtube_short | direct (own API) | 2026-11-25T23:00:00.000Z | https://www.youtube.com/shorts/pqPrl4AgZwo | 5 Steam Black Friday Deals Under $1 an Hour |
-| 2026-11-25b | youtube_short | direct (own API) | 2026-11-25T17:30:00.000Z | https://www.youtube.com/shorts/xEybg5ZKlT4 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
-| 2026-11-25c | youtube_short | direct (own API) | 2026-11-25T12:00:00.000Z | https://www.youtube.com/shorts/OYoousVCfr4 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-26 | youtube_short | direct (own API) | 2026-11-26T23:00:00.000Z | https://www.youtube.com/shorts/xtKrJxjitWg | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-26b | youtube_short | direct (own API) | 2026-11-26T17:30:00.000Z | https://www.youtube.com/shorts/lJlqZTl47Pw | Detroit Costs You 33¢ an Hour. Worth It? |
 | 2026-11-26c | youtube_short | direct (own API) | 2026-11-26T12:00:00.000Z | https://www.youtube.com/shorts/gPYM6InNBmw | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
@@ -53,7 +50,10 @@ GitHub Actions minutes used this month: ~2815 (public repo: free, no cap)
 | 2026-11-29c | youtube_short | direct (own API) | 2026-11-29T12:00:00.000Z | https://www.youtube.com/shorts/O75bg0xdtCo | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29c | instagram_reel | direct (own API) | 2026-11-29T12:00:00.000Z | 18151987405601840 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-30 | youtube_short | direct (own API) | 2026-11-30T23:00:00.000Z | https://www.youtube.com/shorts/Ozq70daEPRU | Spider-Man Costs You $1.41 an Hour. Worth It? |
+| 2026-11-30 | instagram_reel | direct (own API) | 2026-11-30T23:00:00.000Z | 18150971482573483 | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-30b | youtube_short | direct (own API) | 2026-11-30T14:00:00.000Z | https://www.youtube.com/shorts/xvbcEXGoXuI | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30b | instagram_reel | direct (own API) | 2026-11-30T14:00:00.000Z | 18172454848516771 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30c | youtube_short | direct (own API) | 2026-11-30T12:00:00.000Z | https://www.youtube.com/shorts/WgdGedbq3G8 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-30c | instagram_reel | direct (own API) | 2026-11-30T12:00:00.000Z | 18117232619030830 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
+| 2026-12-01 | youtube_short | direct (own API) | 2026-12-01T23:00:00.000Z | https://www.youtube.com/shorts/rAP9ZTqW7bo | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-12-01b | youtube_short | direct (own API) | 2026-12-01T14:00:00.000Z | https://www.youtube.com/shorts/oKOIpiBGXS8 | 007 First Light Costs You $2.19 an Hour. Worth It? |
