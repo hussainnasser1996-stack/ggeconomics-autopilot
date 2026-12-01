@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-01 03:10 UTC · took 8 s
+# Delivery check · 2026-12-01 09:09 UTC · took 12 s
 
 ## Problems
-- none
+- 2026-12-01c: NOT BOOKED after a retry (build failed)
 
 ## Known pause (no alert)
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
@@ -17,7 +17,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~35 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~60 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-11-30 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
@@ -25,9 +25,6 @@ GitHub Actions minutes used this month: ~35 (public repo: free, no cap)
 - 2026-12-01 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-01b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-01b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-01c: not booked yet, a build is running/queued → checked again next run
-- 2026-12-01: {'video': 'rAP9ZTqW7bo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-01b: {'video': 'oKOIpiBGXS8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
