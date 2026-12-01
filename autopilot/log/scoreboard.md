@@ -12,7 +12,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-12-01 | 0 | — | — | — | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-11-30c | 127 | 123 | — | — | 250 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-30b | 112 | 122 | — | — | 234 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
-| 2026-11-30 | 115 | 118 | — | — | 233 | Spider-Man Costs You $1.41 an Hour. Worth It? |
+| 2026-11-30 | 122 | 118 | — | — | 240 | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-29c | 68 | 124 | — | — | 192 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | 108 | 141 | — | — | 249 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 102 | 131 | — | — | 233 | Black Friday: 4 Steam Games Under 25¢ an Hour |
@@ -61,7 +61,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-01 | 0 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 0 | — | — | — | — | — | 0 | — | — | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
-| 2026-11-30 | 115 | — | — | — | — | — | 0 | — | — | Spider-Man Costs You $1.41 an Hour. Worth It? |
+| 2026-11-30 | 122 | — | — | — | — | — | 0 | — | — | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-30 | 112 | — | — | — | — | — | 1 | — | — | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30 | 127 | — | — | — | — | — | 0 | — | — | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-29 | 102 | — | — | — | — | — | 0 | — | — | Black Friday: 4 Steam Games Under 25¢ an Hour |
@@ -70,7 +70,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-11-28 | 204 | 56.4 | 9 | 112 | 103 | 0.21 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28 | 438 | 77.8 | 11 | 120 | 116 | 0.46 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 7 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-28 | 649 | 85.9 | 9 | 127 | 119 | 0.51 | 1 | 0 | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-28 | 646 | 85.9 | 9 | 127 | 119 | 0.51 | 1 | 0 | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-27 | 634 | 77.5 | 10 | 122 | 117 | 0.45 | 1 | 0 | 0 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
 | 2026-11-27 | 340 | 69.0 | 9 | 117 | 112 | 0.32 | 2 | 0 | 0 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 179 | 75.7 | 11 | 128 | 126 | 0.48 | 0 | 0 | 0 | Death Stranding Costs You 25¢ an Hour. Worth It? |
