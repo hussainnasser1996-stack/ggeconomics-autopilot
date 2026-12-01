@@ -23,7 +23,7 @@
   "target": "",
   "job": "2026-12-01c: NOT BOOKED after a retry (build failed)",
   "opened": "2026-12-01T09:09Z",
-  "status": "open",
+  "status": "fixing",
   "kind": "delivery",
   "runs": [
    {
@@ -31,6 +31,7 @@
     "at": "2026-12-01T09:09Z",
     "error": "2026-12-01c: NOT BOOKED after a retry (build failed)"
    }
-  ]
+  ],
+  "fix": "root cause: Outer Wilds has 2 trailers (0/2 clean shots) + only 5 Steam screenshots, reel max 5 < 6 gate. resolve_footage.reel() now pads with the base game's DLC stills (10 total). branch eng/2026-12-01-fix-reel @3ee59a7; gates_failed cleared; rebuild of 2026-12-01c after the gate merges"
  }
 ]
