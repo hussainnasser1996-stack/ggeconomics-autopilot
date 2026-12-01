@@ -281,10 +281,16 @@
  },
  "oKOIpiBGXS8": {
   "queue": "2026-12-01b",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "Which game should we price next?"
  },
  "rAP9ZTqW7bo": {
   "queue": "2026-12-01",
+  "captions": "skipped: music-only"
+ },
+ "djdQIR8n9iI": {
+  "queue": "2026-12-01c",
+  "comment": "Which game should we price next?",
   "captions": "skipped: music-only"
  }
 }

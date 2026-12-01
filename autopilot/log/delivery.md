@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-01 09:09 UTC · took 12 s
+# Delivery check · 2026-12-01 15:10 UTC · took 13 s
 
 ## Problems
-- 2026-12-01c: NOT BOOKED after a retry (build failed)
+- none
 
 ## Known pause (no alert)
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
@@ -17,14 +17,14 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~60 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~133 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-11-30 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-01 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-01 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-01b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-01b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-01c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-01c: {'video': 'djdQIR8n9iI', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -54,3 +54,6 @@ GitHub Actions minutes used this month: ~60 (public repo: free, no cap)
 | 2026-11-30c | instagram_reel | direct (own API) | 2026-11-30T12:00:00.000Z | 18117232619030830 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-12-01 | youtube_short | direct (own API) | 2026-12-01T23:00:00.000Z | https://www.youtube.com/shorts/rAP9ZTqW7bo | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01b | youtube_short | direct (own API) | 2026-12-01T14:00:00.000Z | https://www.youtube.com/shorts/oKOIpiBGXS8 | 007 First Light Costs You $2.19 an Hour. Worth It? |
+| 2026-12-01b | instagram_reel | direct (own API) | 2026-12-01T14:00:00.000Z | 18126384710058731 | 007 First Light Costs You $2.19 an Hour. Worth It? |
+| 2026-12-01c | youtube_short | direct (own API) | 2026-12-01T12:00:00.000Z | https://www.youtube.com/shorts/djdQIR8n9iI | Outer Wilds Costs You 73¢ an Hour. Worth It? |
+| 2026-12-01c | instagram_reel | direct (own API) | 2026-12-01T12:00:00.000Z | 17883784386553951 | Outer Wilds Costs You 73¢ an Hour. Worth It? |

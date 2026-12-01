@@ -653,5 +653,21 @@
    "id",
    "pt-BR"
   ]
+ },
+ "2026-12-01c": {
+  "video": "djdQIR8n9iI",
+  "series": "cost_per_hour",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "library",
+  "localized": [
+   "ar",
+   "en",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
  }
 }
