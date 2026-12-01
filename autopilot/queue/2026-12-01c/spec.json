@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #30",
-  "headline": "OUTER WILDS COSTS YOU |73¢/HR|",
-  "topic": "Outer Wilds on Steam US (appid 753640): $24.99 list, $12.49 now (50% off, appdetails cc=us, checked 1 Dec 2026 ~00:30 UTC; store page: offer ends December 5) ÷ main story 17 h (HowLongToBeat id 57527 read directly: comp_main 61,536 s = 17.1 h, 901 submissions; Dekudeals lists 17 h) = 73¢/h (12.49/17 = 73.5¢); full price 24.99/17 = $1.47/h; completionist 29 h = 43¢/h; vs ~$12 movie for 2 h = $6/h. E6 arm A (odd day: c = A, 5 lines).",
+  "headline": "OUTER WILDS COSTS YOU |73\u00a2/HR|",
+  "topic": "Outer Wilds on Steam US (appid 753640): $24.99 list, $12.49 now (50% off, appdetails cc=us, checked 1 Dec 2026 ~00:30 UTC; store page: offer ends December 5) \u00f7 main story 17 h (HowLongToBeat id 57527 read directly: comp_main 61,536 s = 17.1 h, 901 submissions; Dekudeals lists 17 h) = 73\u00a2/h (12.49/17 = 73.5\u00a2); full price 24.99/17 = $1.47/h; completionist 29 h = 43\u00a2/h; vs ~$12 movie for 2 h = $6/h. E6 arm A (odd day: c = A, 5 lines).",
   "vo": "vo/d_2026_12_01c/vo.wav",
   "timelinePath": "vo/d_2026_12_01c/timeline.json",
   "timeline": {
@@ -11,34 +11,85 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_01c",
+    "from": 25.3,
+    "dur": 2.2,
+    "shot": 6
+   },
+   {
+    "src": "d_2026_12_01c",
+    "from": 16.9,
+    "dur": 2.2,
+    "shot": 4
+   },
+   {
+    "src": "d_2026_12_01c",
+    "from": 8.5,
+    "dur": 2.2,
+    "shot": 2
+   },
+   {
+    "src": "d_2026_12_01c",
+    "from": 33.7,
+    "dur": 2.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_01c",
+    "from": 12.7,
+    "dur": 2.2,
+    "shot": 3,
+    "zoom": 1.177
+   },
+   {
+    "src": "d_2026_12_01c",
+    "from": 37.9,
+    "dur": 2.2,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_01c",
+    "from": 0.1,
+    "dur": 2.2,
+    "shot": 0,
+    "zoom": 1.076
+   },
+   {
+    "src": "d_2026_12_01c",
+    "from": 21.1,
+    "dur": 1.2,
+    "shot": 5
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "73¢/HR",
+    "value": "73\u00a2/HR",
     "label": "Outer Wilds, main story",
-    "note": "$12.49 Steam sale ÷ 17 h to beat · our math",
+    "note": "$12.49 Steam sale \u00f7 17 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "full",
     "a": {
-     "value": "73¢/HR",
+     "value": "73\u00a2/HR",
      "label": "ON SALE"
     },
     "b": {
      "value": "$1.47/HR",
      "label": "FULL $24.99"
     },
-    "note": "Steam US · 50% off right now"
+    "note": "Steam US \u00b7 50% off right now"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "73¢/HR",
+     "value": "73\u00a2/HR",
      "label": "OUTER WILDS"
     },
     "b": {
@@ -48,7 +99,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: MOBIUS DIGITAL / ANNAPURNA INTERACTIVE · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: MOBIUS DIGITAL / ANNAPURNA INTERACTIVE \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }

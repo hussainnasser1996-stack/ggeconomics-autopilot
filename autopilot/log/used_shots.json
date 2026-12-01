@@ -1748,5 +1748,39 @@
    "src_id": "steam:257345966",
    "start": 36.2
   }
+ ],
+ "2026-12-01c": [
+  {
+   "src_id": "steamshots:753640",
+   "start": 25.2
+  },
+  {
+   "src_id": "steamshots:753640",
+   "start": 16.8
+  },
+  {
+   "src_id": "steamshots:753640",
+   "start": 8.4
+  },
+  {
+   "src_id": "steamshots:753640",
+   "start": 33.6
+  },
+  {
+   "src_id": "steamshots:753640",
+   "start": 12.6
+  },
+  {
+   "src_id": "steamshots:753640",
+   "start": 37.8
+  },
+  {
+   "src_id": "steamshots:753640",
+   "start": -0.0
+  },
+  {
+   "src_id": "steamshots:753640",
+   "start": 21.0
+  }
  ]
 }
