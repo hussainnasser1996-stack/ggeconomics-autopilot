@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-01 · FF7 Rebirth Costs You 15¢ an Hour. Worth It? · footage: FINAL FANTASY VII REBIRTH — EN ESRB - launch · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-30c · DOOM Eternal Costs You 68¢ an Hour. Worth It? · footage: DOOM Eternal — Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-30b · Disco Elysium Costs You 43¢ an Hour. Worth It? · footage: Disco Elysium - The Final Cut — Disco Elysium - Date Announce and Features Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-11-30 · Spider-Man Costs You $1.41 an Hour. Worth It? · footage: Marvel’s Spider-Man Remastered — Launch Trailer (US-EN) · VO similarity 1.00 ·  · due 23:00 UTC
