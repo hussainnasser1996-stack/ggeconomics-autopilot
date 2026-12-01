@@ -28,3 +28,4 @@
 - 2026-11-30: merged eng/2026-11-30-ig-dedupe after a passing dry build
 - 2026-11-30: merged eng/2026-11-30-less-waste after a passing dry build
 - 2026-11-30: merged eng/2026-11-30-slot-tick after a passing dry build
+- 2026-12-01: merged eng/2026-12-01-fix-reel after a passing dry build
