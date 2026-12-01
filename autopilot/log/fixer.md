@@ -94,3 +94,4 @@
 - 2026-12-01 06:26 UTC no open failures
 - 2026-12-01 08:26 UTC no open failures
 - 2026-12-01 10:40 UTC delivery 2026-12-01c NOT BOOKED: resolve_footage gate 'no trailer has 6+ clean shots' (Outer Wilds: Reveal 0, Accolades 2, Steam screenshots 5 — the store has only 5 stills). Fix: reel pads with the game's own DLC screenshots (Echoes of the Eye, +5) on eng/2026-12-01-fix-reel (3ee59a7); cleared gates_failed; build.yml -f date=2026-12-01c once eng-test merges. Slot 12:00 UTC.
+- 2026-12-01 11:07 UTC result: eng/2026-12-01-fix-reel merged by gate (8c54ccd); rebuild run 46630572821 green: screenshot reel 9 clean shots, 2026-12-01c booked (buffer_ids.json) for 12:00 UTC. Entry left 'fixing' for triage/monitor to close.
