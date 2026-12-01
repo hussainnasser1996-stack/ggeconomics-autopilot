@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-01 03:09 UTC · took 13 s
+# Delivery check · 2026-12-01 03:10 UTC · took 8 s
 
 ## Problems
 - none
@@ -17,7 +17,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~33 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~35 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-11-30 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
@@ -25,9 +25,9 @@ GitHub Actions minutes used this month: ~33 (public repo: free, no cap)
 - 2026-12-01 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-01b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-01b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-01c: not booked → build re-dispatched (retry 1)
-- 2026-12-01: {'video': 'rAP9ZTqW7bo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-01b: {'video': 'oKOIpiBGXS8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-01c: not booked yet, a build is running/queued → checked again next run
+- 2026-12-01: {'video': 'rAP9ZTqW7bo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-01b: {'video': 'oKOIpiBGXS8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
