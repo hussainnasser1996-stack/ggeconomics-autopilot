@@ -12,12 +12,12 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 | 2026-12-01 | — | — | — | — | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-11-30c | 109 | 123 | — | — | 232 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-30b | 81 | 122 | — | — | 203 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
-| 2026-11-30 | 4 | 112 | — | — | 116 | Spider-Man Costs You $1.41 an Hour. Worth It? |
+| 2026-11-30 | 4 | 114 | — | — | 118 | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-29c | 63 | 124 | — | — | 187 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | 100 | 141 | — | — | 241 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 93 | 131 | — | — | 224 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28c | 646 | 125 | — | — | 771 | Celeste Costs You 59¢ an Hour. Worth It? |
-| 2026-11-28b | 437 | 215 | — | — | 652 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28b | 438 | 215 | — | — | 653 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 202 | 123 | — | — | 325 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-27c | 179 | — | — | — | 179 | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-27b | 341 | — | — | — | 341 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
@@ -59,6 +59,7 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 | 0 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 0 | — | — | — | — | — | 0 | — | — | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-11-30 | 4 | — | — | — | — | — | 0 | — | — | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-30 | 81 | — | — | — | — | — | 1 | — | — | Disco Elysium Costs You 43¢ an Hour. Worth It? |
@@ -67,7 +68,7 @@ Followers: YouTube 13 subscribers · Instagram 0 followers
 | 2026-11-29 | 100 | — | — | — | — | — | 0 | — | — | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 63 | — | — | — | — | — | 0 | — | — | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-28 | 202 | 56.4 | 9 | 112 | 103 | 0.21 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
-| 2026-11-28 | 437 | 77.8 | 11 | 120 | 116 | 0.46 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28 | 438 | 77.8 | 11 | 120 | 116 | 0.46 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 7 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-28 | 646 | 85.9 | 9 | 127 | 119 | 0.51 | 1 | 0 | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-27 | 634 | 77.5 | 10 | 122 | 117 | 0.45 | 1 | 0 | 0 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
@@ -118,7 +119,7 @@ Traffic sources (all time): SHORTS 25301, YT_SEARCH 2605, YT_OTHER_PAGE 873, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | reel | 112 | 91 | 0 | 0 | 0 | 0 | 4.6 | Spider-Man for $1.41 an hour, a movie for $6. The Steam deal |
+| 2026-11-30 | reel | 114 | 96 | 0 | 0 | 0 | 0 | 4.5 | Spider-Man for $1.41 an hour, a movie for $6. The Steam deal |
 | 2026-11-30 | reel | 122 | 109 | 0 | 0 | 0 | 2 | 3.9 | A 23-hour detective RPG for $9.99: Disco Elysium costs you 4 |
 | 2026-11-30 | reel | 123 | 105 | 0 | 0 | 0 | 0 | 5.1 | $9.89 for 14.5 hours of DOOM Eternal is 68¢ an hour. The dea |
 | 2026-11-30 | reel | 131 | 119 | 0 | 0 | 0 | 0 | 4.4 | 13¢ an hour: the cheapest hour of Black Friday week is a who |
