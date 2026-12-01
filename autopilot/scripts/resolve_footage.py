@@ -39,7 +39,18 @@ def steam(c):
 def reel(appid):
     """official Steam screenshots -> one 1080p30 'trailer': 4.2 s per still with a slow push/pan, hard cuts between"""
     d = get(f"https://store.steampowered.com/api/appdetails?appids={appid}&cc=us&l=english").get(str(appid), {})
-    urls = [x["path_full"] for x in ((d.get("data") or {}).get("screenshots") or []) if x.get("path_full")][:14]
+    data = d.get("data") or {}
+    urls = [x["path_full"] for x in (data.get("screenshots") or []) if x.get("path_full")]
+    # 1 Dec: Outer Wilds has only 5 store screenshots (reel max 5 clean shots < the 6 gate), so 12-01c failed twice.
+    # Pad with the same game's own DLC stills (official art of the same world; soundtrack/other types skipped).
+    for dlc in (data.get("dlc") or [])[:4]:
+        if len(urls) >= 10: break
+        try:
+            x = get(f"https://store.steampowered.com/api/appdetails?appids={dlc}&cc=us&l=english").get(str(dlc), {}).get("data") or {}
+            if x.get("type") == "dlc" and "soundtrack" not in x.get("name", "").lower():
+                urls += [s["path_full"] for s in (x.get("screenshots") or []) if s.get("path_full")]
+        except Exception: pass
+    urls = urls[:14]
     if len(urls) < 4: raise RuntimeError(f"only {len(urls)} screenshots")
     W = GN / "work/reel" / str(appid); W.mkdir(parents=True, exist_ok=True); parts = []
     for i, u in enumerate(urls):
