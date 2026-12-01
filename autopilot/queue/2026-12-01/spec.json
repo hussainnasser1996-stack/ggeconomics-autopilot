@@ -1,0 +1,62 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #32",
+  "headline": "FF7 REBIRTH COSTS YOU |15¢/HR|",
+  "topic": "FINAL FANTASY VII REBIRTH on Steam US (appid 2909400): $49.99 list, $7.49 now (85% off, appdetails cc=us, checked 1 Dec 2026 ~00:30 UTC; store countdown InitDailyDealTimer 1796234400 = 2 Dec 18:00 UTC = 10 AM PT, 19 h after this post) ÷ main story 48.5 h (HowLongToBeat 48½ h as listed by Dekudeals; Digital Trends: 45-50 h for all 14 chapters; launch-week HLTB reads of ~35 h (Destructoid) were an early sample) = 15¢/h (7.49/48.5 = 15.4¢); full price 49.99/48.5 = $1.03/h; completionist 160.5 h = 5¢/h; vs ~$12 movie for 2 h = $6/h. E7 arm B (send-trigger last line), E8 arm B (sale-deadline line).",
+  "vo": "vo/d_2026_12_01/vo.wav",
+  "timelinePath": "vo/d_2026_12_01/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "15¢/HR",
+    "label": "FF7 Rebirth, main story",
+    "note": "$7.49 Steam sale ÷ 48.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "full",
+    "a": {
+     "value": "15¢/HR",
+     "label": "ON SALE"
+    },
+    "b": {
+     "value": "$1.03/HR",
+     "label": "FULL $49.99"
+    },
+    "note": "Steam US · 85% off right now"
+   },
+   {
+    "kind": "date",
+    "line": "deadline",
+    "big": "DEC 2",
+    "small": "SALE ENDS 10 AM PT",
+    "note": "Steam store countdown"
+   },
+   {
+    "kind": "pair",
+    "line": "out",
+    "a": {
+     "value": "15¢/HR",
+     "label": "FF7 REBIRTH"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: SQUARE ENIX · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
+  "noCaptions": true
+ }
+}

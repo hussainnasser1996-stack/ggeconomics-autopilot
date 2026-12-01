@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_01b",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "007 First Light costs you $2.19 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$34.99 on sale ÷ 16 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Comment a game. We price it next."
+  }
+ ]
+}

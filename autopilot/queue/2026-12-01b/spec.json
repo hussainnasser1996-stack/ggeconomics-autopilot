@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #31",
+  "headline": "007 FIRST LIGHT COSTS YOU |$2.19/HR|",
+  "topic": "007 First Light on Steam US (appid 3768760): $69.99 list, $34.99 now (50% off, appdetails + featuredcategories cc=us, checked 1 Dec 2026 ~00:30 UTC; store page: offer ends December 7) ÷ main story ~16 h (HowLongToBeat 16 h as listed by Dekudeals; Blast.tv 15-20 h, Beebom 18.5 h, IOI's ~20 h average-player figure; estimate) = $2.19/h (34.99/16 = 2.187); full price 69.99/16 = $4.37/h (not shown, E6 arm B); TGA 2026 GOTY nominee (Dekudeals awards list; Gematsu 17 Nov). vs ~$12 movie for 2 h = $6/h. E6 arm B (odd day: b = B, 4 lines).",
+  "vo": "vo/d_2026_12_01b/vo.wav",
+  "timelinePath": "vo/d_2026_12_01b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$2.19/HR",
+    "label": "007 First Light, main story",
+    "note": "$34.99 Steam sale ÷ ~16 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$2.19/HR",
+     "label": "007 FIRST LIGHT"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: IO INTERACTIVE · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

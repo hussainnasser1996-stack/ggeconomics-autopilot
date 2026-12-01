@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_01",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Final Fantasy 7 Rebirth costs you 15¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$7.49 on sale ÷ 48.5 hours to beat"
+  },
+  {
+   "id": "full",
+   "text": "Full price: $1.03 an hour"
+  },
+  {
+   "id": "deadline",
+   "text": "The sale ends tomorrow"
+  },
+  {
+   "id": "out",
+   "text": "Send this to your $6-an-hour movie friend"
+  }
+ ]
+}
