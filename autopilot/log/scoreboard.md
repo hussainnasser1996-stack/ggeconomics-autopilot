@@ -11,23 +11,23 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-12-02c | 0 | — | — | — | 0 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 0 | — | — | — | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 0 | — | — | — | 0 | RE Requiem Costs You $6.36 an Hour. Worth It? |
-| 2026-12-01c | 76 | 111 | — | — | 187 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
-| 2026-12-01b | 105 | 116 | — | — | 221 | 007 First Light Costs You $2.19 an Hour. Worth It? |
-| 2026-12-01 | 41 | 0 | — | — | 41 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
-| 2026-11-30c | 354 | 126 | — | — | 480 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
-| 2026-11-30b | 268 | 123 | — | — | 391 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
-| 2026-11-30 | 206 | 120 | — | — | 326 | Spider-Man Costs You $1.41 an Hour. Worth It? |
-| 2026-11-29c | 89 | 124 | — | — | 213 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
-| 2026-11-29b | 162 | 141 | — | — | 303 | It Takes Two Costs You 61¢ an Hour. Worth It? |
-| 2026-11-29 | 156 | 131 | — | — | 287 | Black Friday: 4 Steam Games Under 25¢ an Hour |
+| 2026-12-01c | 80 | 111 | — | — | 191 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
+| 2026-12-01b | 108 | 117 | — | — | 225 | 007 First Light Costs You $2.19 an Hour. Worth It? |
+| 2026-12-01 | 73 | 154 | — | — | 227 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-11-30c | 375 | 126 | — | — | 501 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
+| 2026-11-30b | 276 | 123 | — | — | 399 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
+| 2026-11-30 | 208 | 120 | — | — | 328 | Spider-Man Costs You $1.41 an Hour. Worth It? |
+| 2026-11-29c | 90 | 124 | — | — | 214 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
+| 2026-11-29b | 167 | 141 | — | — | 308 | It Takes Two Costs You 61¢ an Hour. Worth It? |
+| 2026-11-29 | 160 | 131 | — | — | 291 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28c | 651 | 125 | — | — | 776 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-28b | 440 | 215 | — | — | 655 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 207 | 123 | — | — | 330 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
-| 2026-11-27c | 179 | — | — | — | 179 | Death Stranding Costs You 25¢ an Hour. Worth It? |
-| 2026-11-27b | 340 | — | — | — | 340 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
+| 2026-11-28 | 209 | 123 | — | — | 332 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-27c | 180 | — | — | — | 180 | Death Stranding Costs You 25¢ an Hour. Worth It? |
+| 2026-11-27b | 343 | — | — | — | 343 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 634 | — | — | — | 634 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
-| 2026-11-26c | 1111 | — | — | — | 1111 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
-| 2026-11-26b | 218 | — | — | — | 218 | Detroit Costs You 33¢ an Hour. Worth It? |
+| 2026-11-26c | 1112 | — | — | — | 1112 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
+| 2026-11-26b | 219 | — | — | — | 219 | Detroit Costs You 33¢ an Hour. Worth It? |
 | 2026-11-26 | 247 | — | — | — | 247 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-25c | 866 | — | — | — | 866 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-25b | 1374 | — | — | — | 1374 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
@@ -41,7 +41,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-11-22c | — | 127 | — | — | 127 | Is Skyrim Worth It in 2026? $1.14 an Hour |
 | 2026-11-22b | 1066 | 121 | — | — | 1187 | Witcher 3 Worth It in 2026? 96¢ an Hour |
 | 2026-11-22 | 1014 | 128 | — | — | 1142 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
-| 2026-11-21c | 1293 | 173 | — | — | 1466 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
+| 2026-11-21c | 1294 | 173 | — | — | 1467 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
 | 2026-11-21b | 1404 | 130 | — | — | 1534 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-21 | 1019 | 122 | — | — | 1141 | GTA 6 Sales: 32.5M Copies. Are You One? |
 | 2026-11-20c | 1652 | 151 | — | — | 1803 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
@@ -66,25 +66,25 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-12-02 | 0 | — | — | — | — | — | 0 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02 | 0 | — | — | — | — | — | 0 | — | — | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 0 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
-| 2026-12-01 | 41 | — | — | — | — | — | 0 | — | — | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
-| 2026-12-01 | 105 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
-| 2026-12-01 | 76 | — | — | — | — | — | 0 | — | — | Outer Wilds Costs You 73¢ an Hour. Worth It? |
-| 2026-11-30 | 206 | — | — | — | — | — | 1 | — | — | Spider-Man Costs You $1.41 an Hour. Worth It? |
-| 2026-11-30 | 268 | — | — | — | — | — | 1 | — | — | Disco Elysium Costs You 43¢ an Hour. Worth It? |
-| 2026-11-30 | 354 | — | — | — | — | — | 0 | — | — | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
-| 2026-11-29 | 156 | 46.2 | 7 | 107 | 100 | 0.12 | 0 | 0 | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-29 | 162 | 78 | 10 | 125 | 119 | 0.45 | 0 | 0 | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
-| 2026-11-29 | 89 | 41.7 | 6 | — | — | — | 0 | 0 | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
-| 2026-11-28 | 207 | 58.9 | 10 | 112 | 102 | 0.22 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-12-01 | 73 | — | — | — | — | — | 0 | — | — | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-12-01 | 108 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
+| 2026-12-01 | 80 | — | — | — | — | — | 0 | — | — | Outer Wilds Costs You 73¢ an Hour. Worth It? |
+| 2026-11-30 | 208 | — | — | — | — | — | 1 | — | — | Spider-Man Costs You $1.41 an Hour. Worth It? |
+| 2026-11-30 | 276 | — | — | — | — | — | 1 | — | — | Disco Elysium Costs You 43¢ an Hour. Worth It? |
+| 2026-11-30 | 375 | — | — | — | — | — | 0 | — | — | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
+| 2026-11-29 | 160 | 46.2 | 7 | 107 | 100 | 0.12 | 0 | 0 | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
+| 2026-11-29 | 167 | 78 | 10 | 125 | 119 | 0.45 | 0 | 0 | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
+| 2026-11-29 | 90 | 41.7 | 6 | — | — | — | 0 | 0 | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
+| 2026-11-28 | 209 | 58.9 | 10 | 112 | 102 | 0.22 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28 | 440 | 71.4 | 10 | 114 | 110 | 0.37 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 8 | 13.6 | 60 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-28 | 651 | 86.1 | 9 | 128 | 118 | 0.51 | 1 | 0 | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-27 | 634 | 77.2 | 10 | 122 | 116 | 0.45 | 1 | 0 | 0 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
-| 2026-11-27 | 340 | 70.2 | 9 | 118 | 113 | 0.34 | 2 | 0 | 0 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
-| 2026-11-27 | 179 | 75.7 | 11 | 128 | 126 | 0.49 | 0 | 0 | 0 | Death Stranding Costs You 25¢ an Hour. Worth It? |
-| 2026-11-26 | 247 | 59.2 | 9 | 110 | 108 | 0.24 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
-| 2026-11-26 | 218 | 63.8 | 9 | 108 | 103 | 0.21 | 1 | 0 | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
-| 2026-11-26 | 1111 | 82.2 | 10 | 125 | 119 | 0.44 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
+| 2026-11-27 | 343 | 70.2 | 9 | 118 | 113 | 0.34 | 2 | 0 | 0 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
+| 2026-11-27 | 180 | 76.5 | 11 | 128 | 126 | 0.49 | 0 | 0 | 0 | Death Stranding Costs You 25¢ an Hour. Worth It? |
+| 2026-11-26 | 247 | 59.4 | 9 | 110 | 108 | 0.24 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
+| 2026-11-26 | 219 | 63.8 | 9 | 108 | 103 | 0.21 | 1 | 0 | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
+| 2026-11-26 | 1112 | 82.2 | 10 | 125 | 119 | 0.44 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
 | 2026-11-25 | 311 | 92.4 | 13 | 140 | 125 | 0.63 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
 | 2026-11-25 | 1374 | 85.1 | 11 | 127 | 121 | 0.5 | 20 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25 | 866 | 65.1 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
@@ -92,14 +92,14 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-11-24 | 215 | 100.0 | 13 | 146 | 138 | 0.52 | 1 | 0 | 0 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | 1102 | 77.2 | 10 | 115 | 111 | 0.35 | 7 | 0 | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-23 | 516 | 74.7 | 9 | 119 | 115 | 0.38 | 2 | 0 | 0 | Hades Costs You $1.06 an Hour. Worth It? |
-| 2026-11-23 | 1391 | 86.3 | 11 | 128 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
+| 2026-11-23 | 1392 | 86.3 | 11 | 128 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
 | 2026-11-23 | 1123 | 103.3 | 14 | 150 | 144 | 0.56 | 3 | 0 | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
 | 2026-11-23 | 1066 | 79.9 | 11 | 121 | 115 | 0.43 | 6 | 1 | 2 | Witcher 3 Worth It in 2026? 96¢ an Hour |
 | 2026-11-23 | 1014 | 80.2 | 10 | 121 | 117 | 0.49 | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
 | 2026-11-22 | 10 | 25.4 | 123 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-21 | 1019 | 91.8 | 12 | 139 | 128 | 0.48 | 4 | 0 | 0 | GTA 6 Sales: 32.5M Copies. Are You One? |
 | 2026-11-21 | 1404 | 73.7 | 10 | 120 | 112 | 0.42 | 7 | 0 | 1 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
-| 2026-11-21 | 1293 | 83.8 | 11 | 134 | 122 | 0.57 | 4 | 1 | 1 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
+| 2026-11-21 | 1294 | 83.8 | 11 | 134 | 122 | 0.57 | 4 | 1 | 1 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
 | 2026-11-21 | 1236 | 61.3 | 10 | 114 | 112 | 0.31 | 6 | 0 | 1 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
 | 2026-11-20 | 1138 | 62.8 | 11 | 116 | 114 | 0.35 | 7 | 1 | 0 | GTA 6 Got 8 Game Awards Nominations Before Launch |
 | 2026-11-20 | 1652 | 92.8 | 12 | 128 | 121 | 0.66 | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
@@ -120,15 +120,15 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-11-28 | 7:23 | 8 | 13.6 | 60 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-22 | 8:06 | 10 | 25.4 | 123 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
-Traffic sources (all time): SHORTS 25743, YT_SEARCH 2802, YT_OTHER_PAGE 894, YT_CHANNEL 278, EXT_URL 30, SUBSCRIBER 15, RELATED_VIDEO 4, PLAYLIST 3, NO_LINK_OTHER 0
+Traffic sources (all time): SHORTS 25742, YT_SEARCH 2802, YT_OTHER_PAGE 892, YT_CHANNEL 278, EXT_URL 30, SUBSCRIBER 15, RELATED_VIDEO 4, PLAYLIST 3, NO_LINK_OTHER 0
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | reel | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | FF7 Rebirth for 15¢ an hour, a movie for $6. The $7.49 Steam |
-| 2026-12-01 | reel | 116 | 104 | 0 | 0 | 0 | 0 | 3.6 | A Game of the Year nominee at half price: 007 First Light co |
+| 2026-12-02 | reel | 154 | 133 | 0 | 0 | 0 | 1 | 5.7 | FF7 Rebirth for 15¢ an hour, a movie for $6. The $7.49 Steam |
+| 2026-12-01 | reel | 117 | 105 | 0 | 0 | 0 | 0 | 3.6 | A Game of the Year nominee at half price: 007 First Light co |
 | 2026-12-01 | reel | 111 | 104 | 0 | 0 | 0 | 0 | 3.6 | A 17-hour space mystery for $12.49: Outer Wilds costs you 73 |
-| 2026-11-30 | reel | 120 | 103 | 0 | 0 | 0 | 0 | 4.4 | Spider-Man for $1.41 an hour, a movie for $6. The Steam deal |
+| 2026-11-30 | reel | 120 | 104 | 0 | 0 | 0 | 0 | 4.4 | Spider-Man for $1.41 an hour, a movie for $6. The Steam deal |
 | 2026-11-30 | reel | 123 | 110 | 0 | 0 | 0 | 2 | 4.0 | A 23-hour detective RPG for $9.99: Disco Elysium costs you 4 |
 | 2026-11-30 | reel | 126 | 107 | 0 | 0 | 0 | 0 | 5.1 | $9.89 for 14.5 hours of DOOM Eternal is 68¢ an hour. The dea |
 | 2026-11-30 | reel | 131 | 119 | 0 | 0 | 0 | 0 | 4.4 | 13¢ an hour: the cheapest hour of Black Friday week is a who |
@@ -169,4 +169,4 @@ Traffic sources (all time): SHORTS 25743, YT_SEARCH 2802, YT_OTHER_PAGE 894, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 41 views after 24h: FF7 Rebirth Costs You 15¢ an Hour. Worth | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 
