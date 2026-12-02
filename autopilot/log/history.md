@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-02 · RE Requiem Costs You $6.36 an Hour. Worth It? · footage: Resident Evil Requiem — RE9_PV1_Multi_US_FullHD_ESRB.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-01c · Outer Wilds Costs You 73¢ an Hour. Worth It? · footage: Outer Wilds — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-01b · 007 First Light Costs You $2.19 an Hour. Worth It? · footage: 007 First Light — 007 First Light - Gameplay Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-01 · FF7 Rebirth Costs You 15¢ an Hour. Worth It? · footage: FINAL FANTASY VII REBIRTH — EN ESRB - launch · VO similarity 1.00 ·  · due 23:00 UTC

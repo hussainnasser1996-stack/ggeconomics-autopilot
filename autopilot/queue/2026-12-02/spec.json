@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #35",
   "headline": "RE REQUIEM COSTS YOU |$6.36/HR|",
-  "topic": "Resident Evil Requiem on Steam US (appid 3764200): $69.99, no discount (appdetails price_overview cc=us, checked 2 Dec 2026 ~00:30 UTC) ÷ main story 11 h (HowLongToBeat 11 h as listed by Dekudeals; PCGamesN 8-12 h, Nintendo Life just under 10 h first run, PC Gamer ~10 h) = $6.36/h (69.99/11 = 6.363), above the ~$12 / 2 h = $6/h movie hour: the first verdict on the channel above the movie line at its live price. Completionist 32 h (HLTB via Dekudeals; Insider Gaming 30-40 h) = $2.19/h (69.99/32 = 2.187). TGA 2026 GOTY nominee. E7 arm B (send line last), E8 arm A (no sale, no deadline line).",
+  "topic": "Resident Evil Requiem on Steam US (appid 3764200): $69.99, no discount (appdetails price_overview cc=us, checked 2 Dec 2026 ~00:30 UTC) \u00f7 main story 11 h (HowLongToBeat 11 h as listed by Dekudeals; PCGamesN 8-12 h, Nintendo Life just under 10 h first run, PC Gamer ~10 h) = $6.36/h (69.99/11 = 6.363), above the ~$12 / 2 h = $6/h movie hour: the first verdict on the channel above the movie line at its live price. Completionist 32 h (HLTB via Dekudeals; Insider Gaming 30-40 h) = $2.19/h (69.99/32 = 2.187). TGA 2026 GOTY nominee. E7 arm B (send line last), E8 arm A (no sale, no deadline line).",
   "vo": "vo/d_2026_12_02/vo.wav",
   "timelinePath": "vo/d_2026_12_02/timeline.json",
   "timeline": {
@@ -11,14 +11,69 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_02",
+    "from": 151.17,
+    "dur": 2.02,
+    "shot": 43
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 40.3,
+    "dur": 2.2,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 114.17,
+    "dur": 2.19,
+    "shot": 29.0
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 182.42,
+    "dur": 1.5,
+    "shot": 51.01
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 77.3,
+    "dur": 2.2,
+    "shot": 19
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 89.9,
+    "dur": 2.2,
+    "shot": 22
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 117.5,
+    "dur": 1.55,
+    "shot": 30
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 84.5,
+    "dur": 2.2,
+    "shot": 21
+   },
+   {
+    "src": "d_2026_12_02",
+    "from": 79.97,
+    "dur": 1.2,
+    "shot": 20
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$6.36/HR",
     "label": "RE Requiem, main story",
-    "note": "$69.99 on Steam ÷ 11 h to beat · our math",
+    "note": "$69.99 on Steam \u00f7 11 h to beat \u00b7 our math",
     "color": "#FF5A4E"
    },
    {
@@ -39,11 +94,11 @@
     "line": "full",
     "value": "$2.19/HR",
     "label": "Completionist, 32 h",
-    "note": "HowLongToBeat · our math",
+    "note": "HowLongToBeat \u00b7 our math",
     "color": "#D4FF3A"
    }
   ],
-  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: CAPCOM \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
   "noCaptions": true
  }
