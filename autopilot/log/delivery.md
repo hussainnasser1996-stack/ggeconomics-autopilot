@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-02 09:09 UTC · took 11 s
+# Delivery check · 2026-12-02 15:10 UTC · took 11 s
 
 ## Problems
 - none
@@ -14,15 +14,12 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~196 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~208 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-01 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-02 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-02 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-02b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-02b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-02c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-02c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |
@@ -56,4 +53,6 @@ GitHub Actions minutes used this month: ~196 (public repo: free, no cap)
 | 2026-12-01c | instagram_reel | direct (own API) | 2026-12-01T12:00:00.000Z | 17883784386553951 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-02 | youtube_short | direct (own API) | 2026-12-02T23:00:00.000Z | https://www.youtube.com/shorts/mmis1ibZliU | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02b | youtube_short | direct (own API) | 2026-12-02T14:00:00.000Z | https://www.youtube.com/shorts/g4nPtbJdiT8 | Control Resonant Costs You $2.29 an Hour. Worth It |
+| 2026-12-02b | instagram_reel | direct (own API) | 2026-12-02T14:00:00.000Z | 17946803709388087 | Control Resonant Costs You $2.29 an Hour. Worth It |
 | 2026-12-02c | youtube_short | direct (own API) | 2026-12-02T12:00:00.000Z | https://www.youtube.com/shorts/z-XRfKPrSNY | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02c | instagram_reel | direct (own API) | 2026-12-02T12:00:00.000Z | 17900362644417805 | Silksong Costs You 71¢ an Hour. Worth It? |

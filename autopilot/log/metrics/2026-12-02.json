@@ -5,7 +5,7 @@
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
    "viewCount": 31075,
    "subscriberCount": 14,
-   "videoCount": 49
+   "videoCount": 51
   },
   "traffic_sources": {
    "SHORTS": 25742,
@@ -19,21 +19,21 @@
    "NO_LINK_OTHER": 0
   },
   "videos": {
-   "z-XRfKPrSNY": {
-    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-    "published": "2026-12-02",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "dur": 13
-   },
    "g4nPtbJdiT8": {
     "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "dur": 16
+   },
+   "z-XRfKPrSNY": {
+    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
+    "published": "2026-12-02",
+    "views": 120,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
    },
    "mmis1ibZliU": {
     "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
@@ -46,15 +46,15 @@
    "rAP9ZTqW7bo": {
     "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 73,
-    "likes": 0,
+    "views": 121,
+    "likes": 1,
     "comments": 1,
     "dur": 15
    },
    "oKOIpiBGXS8": {
     "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 108,
+    "views": 113,
     "likes": 0,
     "comments": 1,
     "dur": 14
@@ -62,7 +62,7 @@
    "djdQIR8n9iI": {
     "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 80,
+    "views": 85,
     "likes": 0,
     "comments": 1,
     "dur": 15
@@ -70,7 +70,7 @@
    "Ozq70daEPRU": {
     "title": "Spider-Man Costs You $1.41 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 208,
+    "views": 209,
     "likes": 1,
     "comments": 2,
     "dur": 14
@@ -78,7 +78,7 @@
    "xvbcEXGoXuI": {
     "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 276,
+    "views": 286,
     "likes": 1,
     "comments": 1,
     "dur": 15
@@ -86,9 +86,9 @@
    "WgdGedbq3G8": {
     "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 375,
+    "views": 388,
     "likes": 0,
-    "comments": 4,
+    "comments": 5,
     "dur": 13
    },
    "VfbRNX5ENI8": {
@@ -112,7 +112,7 @@
    "a7utVzS9vaM": {
     "title": "It Takes Two Costs You 61\u00a2 an Hour. Worth It?",
     "published": "2026-11-29",
-    "views": 167,
+    "views": 169,
     "likes": 0,
     "comments": 1,
     "dur": 14,
@@ -130,7 +130,7 @@
    "O75bg0xdtCo": {
     "title": "Arkham Knight Costs You 23\u00a2 an Hour. Worth It?",
     "published": "2026-11-29",
-    "views": 90,
+    "views": 91,
     "likes": 0,
     "comments": 1,
     "dur": 15,
@@ -143,7 +143,7 @@
    "n32ANhxsLFo": {
     "title": "Mass Effect Trilogy: $8.99 vs Your $12 Movie",
     "published": "2026-11-28",
-    "views": 209,
+    "views": 210,
     "likes": 1,
     "comments": 1,
     "dur": 17,
@@ -161,7 +161,7 @@
    "wJb9fh6iPBA": {
     "title": "Persona 5 Royal Costs You 17\u00a2 an Hour. Worth It?",
     "published": "2026-11-28",
-    "views": 440,
+    "views": 442,
     "likes": 5,
     "comments": 1,
     "dur": 15,
@@ -201,7 +201,7 @@
     "avg_view_pct": 86.1,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 128,
+    "hold_1s": 127,
     "hold_3s": 118,
     "hold_end": 36,
     "vs_similar_3s": 0.51,
@@ -228,7 +228,7 @@
    "oDHd6xEtz-w": {
     "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
     "published": "2026-11-27",
-    "views": 343,
+    "views": 345,
     "likes": 2,
     "comments": 3,
     "dur": 14,
@@ -583,7 +583,7 @@
    "xJKDG8gJ8X8": {
     "title": "GTA 6 Sales: Est. 19M Copies. Did You Buy It?",
     "published": "2026-11-21",
-    "views": 1236,
+    "views": 1237,
     "likes": 6,
     "comments": 1,
     "dur": 17,
@@ -816,140 +816,140 @@
   {
    "title": "Someone\u2019s Trying To Get In My Apartment\u2026",
    "channel": "CaseOh",
-   "views": 486804,
+   "views": 629069,
    "published": "2026-12-01"
   },
   {
    "title": "GTA 6 Review",
    "channel": "penguinz0",
-   "views": 1008866,
+   "views": 1394949,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | ROB RUN | WIPE HYPE | NO MORE CHEATERS! | THE DYNASTY BEGINS | JOHN X KONA | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1114971,
    "published": "2026-12-02"
   },
   {
    "title": "I Attempted A Gaming Gauntlet...",
    "channel": "Joe Bart Games",
-   "views": 546371,
+   "views": 665945,
    "published": "2026-12-01"
   },
   {
    "title": "Roblox Stories LIVE \ud83d\udd34New Story Every Few Minutes! #shorts #shortslive #roblox",
    "channel": "Twilight",
-   "views": 2996764,
+   "views": 2997483,
    "published": "2026-12-02"
   },
   {
    "title": "12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
    "channel": "Jynxzi",
-   "views": 1007061,
+   "views": 1033756,
    "published": "2026-12-02"
   },
   {
    "title": "Gilla VR FUNNIEST Moments",
    "channel": "RICHLEV",
-   "views": 301192,
+   "views": 408820,
    "published": "2026-12-01"
   },
   {
    "title": "Kirby and the World Beyond \u2013 Pre-Order Trailer \u2013 Nintendo Switch 2",
    "channel": "Nintendo of America",
-   "views": 1964670,
+   "views": 2034702,
    "published": "2026-12-01"
   },
   {
    "title": "ABSOLUTELY UNBELIEVABLE Guess The Elo",
    "channel": "GothamChess",
-   "views": 630788,
+   "views": 792270,
    "published": "2026-12-01"
   },
   {
    "title": "I Opened a School in Gilla",
    "channel": "Slat",
-   "views": 511492,
-   "published": "2026-12-01"
-  },
-  {
-   "title": "Fortnite 2 - EVERYTHING WE KNOW!",
-   "channel": "Top5Gaming",
-   "views": 653867,
-   "published": "2026-12-01"
-  },
-  {
-   "title": "DARK vs HACKER ISLAND in Minecraft!",
-   "channel": "Cash",
-   "views": 618704,
-   "published": "2026-12-01"
-  },
-  {
-   "title": "THINKING SPACE II 68% (46-100x2) \ud83d\udd34 STREAM 1 \ud83d\udd34 DOGGIE DECEMBER 2026",
-   "channel": "Doggie",
-   "views": 456403,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "DUO MODE IS HERE (Rainbow Six Siege)",
-   "channel": "Jynxzi Live",
-   "views": 505626,
+   "views": 744668,
    "published": "2026-12-01"
   },
   {
    "title": "SUZY SAYS.",
    "channel": "Flamingo",
-   "views": 158590,
+   "views": 264066,
    "published": "2026-12-02"
+  },
+  {
+   "title": "Fortnite 2 - EVERYTHING WE KNOW!",
+   "channel": "Top5Gaming",
+   "views": 761122,
+   "published": "2026-12-01"
+  },
+  {
+   "title": "DUO MODE IS HERE (Rainbow Six Siege)",
+   "channel": "Jynxzi Live",
+   "views": 624470,
+   "published": "2026-12-01"
+  },
+  {
+   "title": "DARK vs HACKER ISLAND in Minecraft!",
+   "channel": "Cash",
+   "views": 751777,
+   "published": "2026-12-01"
   },
   {
    "title": "When you go camping with your scared friend which makes you scared even harder",
    "channel": "Kubz Scouts",
-   "views": 186917,
+   "views": 248469,
+   "published": "2026-12-01"
+  },
+  {
+   "title": "THINKING SPACE II 68% (46-100x2) \ud83d\udd34 STREAM 1 \ud83d\udd34 DOGGIE DECEMBER 2026",
+   "channel": "Doggie",
+   "views": 510313,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "Meet the GTA 6 Player who ESCAPED 6 STARS!",
+   "channel": "Swagg",
+   "views": 467299,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "fnaf but they break into your house...",
+   "channel": "3FS",
+   "views": 395671,
+   "published": "2026-12-01"
+  },
+  {
+   "title": "I Tried 100% Speedrunning Mycelarium",
+   "channel": "EazySpeezy",
+   "views": 612836,
    "published": "2026-12-01"
   },
   {
    "title": "I PUNCHED MY WAY TO FREEDOM..",
    "channel": "Tyler & Snowi",
-   "views": 434649,
-   "published": "2026-12-01"
-  },
-  {
-   "title": "GTA 6 #3",
-   "channel": "CoryxKenshin",
-   "views": 4347205,
-   "published": "2026-11-30"
-  },
-  {
-   "title": "fnaf but they break into your house...",
-   "channel": "3FS",
-   "views": 315680,
+   "views": 636763,
    "published": "2026-12-01"
   },
   {
    "title": "PANCAKE ART CHALLENGE IN ROBLOX!",
    "channel": "ItsFunneh",
-   "views": 241753,
+   "views": 315227,
    "published": "2026-12-01"
   },
   {
-   "title": "Why Does Key Lento Feel So Real?",
-   "channel": "Any Austin",
-   "views": 2505545,
+   "title": "GTA 6 #3",
+   "channel": "CoryxKenshin",
+   "views": 4435899,
    "published": "2026-11-30"
   },
   {
-   "title": "Meet the GTA 6 Player who ESCAPED 6 STARS!",
-   "channel": "Swagg",
-   "views": 303133,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "I Tried 100% Speedrunning Mycelarium",
-   "channel": "EazySpeezy",
-   "views": 431348,
+   "title": "GTA 6 RACES are rigged against you",
+   "channel": "JEV",
+   "views": 256072,
    "published": "2026-12-01"
-  },
-  {
-   "title": "YAY RAT GAME",
-   "channel": "SMii7Yplus",
-   "views": 2017840,
-   "published": "2026-11-30"
   }
  ],
  "notes": [
@@ -958,147 +958,175 @@
  ],
  "outliers": [
   [
-   121.92118388726107,
-   8167601,
-   27700,
+   149.24959812866746,
+   9987785,
+   28600,
    "Anker_eufyMake",
    "The weirdest GTA 6 copy I've ever seen \ud83e\udd40\ud83d\ude02 #gta #funny #shorts"
   ],
   [
-   100.54502840417426,
-   8339649,
-   14100,
-   "DanielVI",
-   "Lucia's Laugh in GTA 6 vs the Real Actress \ud83d\ude2d\u2764\ufe0f #gta6"
+   33.569246365081376,
+   5289722,
+   305000,
+   "GTA Verse",
+   "What Happens If You Crouch in a Pool in GTA 6?"
   ],
   [
-   58.21507835203171,
-   97558,
-   3060,
-   "Coffee Gamer BR",
-   "A RX 580 GUERREIRA #meme #gta6 #gtavi #humor #games"
-  ],
-  [
-   29.66813588084348,
-   4140169,
-   35400,
+   31.84983006807746,
+   4444623,
+   35500,
    "Junko Clipzz",
    "Jynxzi Reacts to Nick Eh 30's GTA 6 Progress \ud83d\udc80\ud83d\ude2d#jynxzi #nickeh30 #gta6 #shorts"
   ],
   [
-   11.010980642456886,
-   3763527,
-   10600,
-   "JamerJame",
-   "Michael Finally Found His Boat In GTA 6 #gta6 #nedluke"
-  ],
-  [
-   7.573125208760236,
-   7217332,
-   50100,
-   "ZynexAura",
-   "Ranking five funniest GTA 6 gift ever moments \ud83c\udfaf#shorts"
-  ],
-  [
-   4.964871323396883,
-   150489,
-   433000,
-   "Jeux Vid\u00e9o Magazine",
-   "NOUVEAU PATCH GTA 6 \u26a0\ufe0f Rockstar partage CE QUI CHANGE DANS LE JEU"
-  ],
-  [
-   4.964190921731502,
-   5807027,
-   58700,
-   "Kaishorts",
-   "Flower In A Hurricane \u2013 GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed"
-  ],
-  [
-   4.958647203497911,
-   9221152,
-   6970000,
-   "\u730e\u9b54\u7684\u5951\u7ea6",
-   "\u8fd9\u4e2a\u4e0d\u8981\u90a3\u4e2a\u4e5f\u4e0d\u8981#gta  #gta6  #shorts"
-  ],
-  [
-   4.6573579142576635,
-   85388,
-   237,
-   "CyberLocke",
-   "This Demon Girl Became Famous Before Her Game Come Outs"
-  ],
-  [
-   4.53089547338794,
-   4793586,
-   1910000,
-   "Unknown Smug",
-   "POV: GTA 6 Cops React To Your Wanted Level..."
-  ],
-  [
-   4.030801803641831,
-   367355,
-   40200,
-   "Moe.",
-   "Fortnite Players Are Hating On Sayori #gaming #news"
-  ],
-  [
-   3.9125541496013625,
-   3067360,
-   2620000,
-   "Mu Mu Life Diary",
-   "It was boring until this shot #gta  #gta6  #shorts #kpop"
-  ],
-  [
-   3.7656985535976637,
-   5835740,
-   625000,
-   "Void Darc",
-   "I need to stay a professional\u2026 \ud83d\ude02\ud83d\udd25 #gta6 #skit #videogames #comedy"
-  ],
-  [
-   2.7057893986295247,
-   4906718,
-   25500,
-   "ALEX VICE RUSH",
-   "\ud83d\udcb5 WHO IS THE RICHEST GTA 6 CHARACTER? | $16,000 CHALLENGE! #shorts #gta6"
-  ],
-  [
-   2.1943919108555368,
-   41423,
+   15.201411630648694,
+   286928,
    671000,
    "News In Nepal",
    "\ud83d\udd34LIVE:\u092a\u094d\u0930\u0927\u093e\u0928\u092e\u0928\u094d\u0924\u094d\u0930\u0940 Balen Shah\u0915\u094b \u0938\u0941\u0930\u094d\u0916\u0947\u0924\u092c\u093e\u091f \u0924\u093e\u091c\u093e \u0938\u092e\u094d\u092c\u094b\u0927\u0928, 10th National Games Opening Ceremony"
   ],
   [
-   1.6143623293909468,
-   1590657,
-   655000,
+   11.56700265004631,
+   3953574,
+   10600,
+   "JamerJame",
+   "Michael Finally Found His Boat In GTA 6 #gta6 #nedluke"
+  ],
+  [
+   9.647212808685873,
+   240579,
+   52700,
+   "Zalker Gaming",
+   "GTA 6 Is The Gaming Industry's WORST Nightmare!"
+  ],
+  [
+   8.580006528401139,
+   8176909,
+   50700,
+   "ZynexAura",
+   "Ranking five funniest GTA 6 gift ever moments \ud83c\udfaf#shorts"
+  ],
+  [
+   5.851808409621993,
+   6845347,
+   59700,
+   "Kaishorts",
+   "Flower In A Hurricane \u2013 GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed"
+  ],
+  [
+   5.023149036219689,
+   152224,
+   433000,
+   "Jeux Vid\u00e9o Magazine",
+   "NOUVEAU PATCH GTA 6 \u26a0\ufe0f Rockstar partage CE QUI CHANGE DANS LE JEU"
+  ],
+  [
+   4.841973887925323,
+   5122700,
+   1920000,
+   "Unknown Smug",
+   "POV: GTA 6 Cops React To Your Wanted Level..."
+  ],
+  [
+   4.101387879788414,
+   373788,
+   40200,
+   "Moe.",
+   "Fortnite Players Are Hating On Sayori #gaming #news"
+  ],
+  [
+   4.002235479055144,
+   592069,
+   8500,
+   "ARJUN CHALLENGER",
+   "NEVER RANK AGAIN \ud83d\ude21 JOKERS\ud83e\udd21 #pmgc"
+  ],
+  [
+   3.97350250667655,
+   3101917,
+   2620000,
+   "Mu Mu Life Diary",
+   "It was boring until this shot #gta  #gta6  #shorts #kpop"
+  ],
+  [
+   2.855146307965095,
+   5177564,
+   25700,
+   "ALEX VICE RUSH",
+   "\ud83d\udcb5 WHO IS THE RICHEST GTA 6 CHARACTER? | $16,000 CHALLENGE! #shorts #gta6"
+  ],
+  [
+   1.7960631310926947,
+   4409714,
+   4930000,
+   "TheAnimeMen",
+   "Cops in GTA 5 vs GTA 6\ud83d\ude2d"
+  ],
+  [
+   1.6801635559445418,
+   1655492,
+   656000,
    "JtheSlopFrog",
    "this is genuinly embarassing to witness #gaming #news"
   ],
   [
-   1.431669523310092,
-   130478,
+   1.6529186339368398,
+   3985622,
+   63300,
+   "Verzen",
+   "GTA 6 revealed his true nature"
+  ],
+  [
+   1.4347089051059265,
+   130755,
    40200,
    "Moe.",
    "Fortnite Players Are Complaining About Free Gold Skins #gaming #news"
   ],
   [
-   1.299805596212031,
-   4826183,
+   1.3402353969222331,
+   4976299,
    1840000,
    "EverythingDolls",
    "Turning Barbie into Lucia (GTA 6)"
   ],
   [
-   1.2289307249826662,
-   171007,
-   331000,
-   "SPACE GAMING",
-   "Grok Ai von Elon Musk ist einfach anders gebaut\ud83d\udc80 #detroitbecomehuman #grok #elonmusk #gaming"
+   1.300833779799845,
+   12055462,
+   41700000,
+   "Neetu Bisht",
+   "GTA 6 Ki Ladai Mein hua Popat \ud83d\ude02 #neetubisht#lakhneet #comedy #trending #gta6 #viral"
   ]
  ],
  "ig_graph": {
+  "17946803709388087": {
+   "sent": "2026-12-02",
+   "type": "reel",
+   "caption": "Right now Control Resonant's Deluxe Edition is $4 cheaper than the Standard. $2.29 an hour vs a $6 movie hour.\nControl Resonant, a Game of the Year nominee at The Game Awards 2026: the Digital Deluxe Edition is $55.99 on Steam right now (20% off $69.99), $4 LESS than the $59.99 Standard. Main story ",
+   "link": "https://www.instagram.com/reel/DgcucesTkTS/",
+   "likes": 0,
+   "comments": 0,
+   "views": 19,
+   "reach": 13,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4555
+  },
+  "17900362644417805": {
+   "sent": "2026-12-02",
+   "type": "reel",
+   "caption": "28 hours of Silksong for $19.99. That's 71\u00a2 an hour, and a movie costs you $6.\nHollow Knight: Silksong is $19.99 on Steam and the main story takes about 28 hours (HowLongToBeat): 71\u00a2 an hour. A $12 movie ticket for 2 hours is $6 an hour. Our own math. The first Hollow Knight came out at 56\u00a2 an hour.",
+   "link": "https://www.instagram.com/reel/Dgcguo3gTou/",
+   "likes": 2,
+   "comments": 0,
+   "views": 148,
+   "reach": 113,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 7320
+  },
   "18231754333336708": {
    "sent": "2026-12-02",
    "type": "reel",
@@ -1106,12 +1134,12 @@
    "link": "https://www.instagram.com/reel/Dgbjm8PTn44/",
    "likes": 0,
    "comments": 0,
-   "views": 154,
-   "reach": 133,
+   "views": 156,
+   "reach": 135,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5663
+   "ig_reels_avg_watch_time": 5596
   },
   "18126384710058731": {
    "sent": "2026-12-01",
@@ -1121,7 +1149,7 @@
    "likes": 0,
    "comments": 0,
    "views": 117,
-   "reach": 105,
+   "reach": 106,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -1646,20 +1674,20 @@
   "username": "ggeconomics",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 39
+  "media_count": 41
  },
  "per_post": {
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 120,
+   "instagram_reel": 148,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02b": {
    "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 2,
+   "instagram_reel": 19,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -1672,56 +1700,56 @@
   },
   "2026-12-01c": {
    "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
-   "youtube_short": 80,
+   "youtube_short": 85,
    "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01b": {
    "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
-   "youtube_short": 108,
+   "youtube_short": 113,
    "instagram_reel": 117,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01": {
    "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
-   "youtube_short": 73,
-   "instagram_reel": 154,
+   "youtube_short": 121,
+   "instagram_reel": 156,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-30c": {
    "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
-   "youtube_short": 375,
+   "youtube_short": 388,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-30b": {
    "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
-   "youtube_short": 276,
+   "youtube_short": 286,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-30": {
    "title": "Spider-Man Costs You $1.41 an Hour. Worth It?",
-   "youtube_short": 208,
+   "youtube_short": 209,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-29c": {
    "title": "Arkham Knight Costs You 23\u00a2 an Hour. Worth It?",
-   "youtube_short": 90,
+   "youtube_short": 91,
    "instagram_reel": 124,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-29b": {
    "title": "It Takes Two Costs You 61\u00a2 an Hour. Worth It?",
-   "youtube_short": 167,
+   "youtube_short": 169,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1742,14 +1770,14 @@
   },
   "2026-11-28b": {
    "title": "Persona 5 Royal Costs You 17\u00a2 an Hour. Worth It?",
-   "youtube_short": 440,
+   "youtube_short": 442,
    "instagram_reel": 215,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-28": {
    "title": "Mass Effect Trilogy: $8.99 vs Your $12 Movie",
-   "youtube_short": 209,
+   "youtube_short": 210,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1763,7 +1791,7 @@
   },
   "2026-11-27b": {
    "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
-   "youtube_short": 343,
+   "youtube_short": 345,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1917,7 +1945,7 @@
   },
   "2026-11-20": {
    "title": "GTA 6 Sales: Est. 19M Copies. Did You Buy It?",
-   "youtube_short": 1236,
+   "youtube_short": 1237,
    "instagram_reel": 118,
    "instagram_carousel": null,
    "tiktok_video": null
