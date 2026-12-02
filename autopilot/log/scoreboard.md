@@ -8,6 +8,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-02b | — | — | — | — | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | — | — | — | — | 0 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | 72 | 111 | — | — | 183 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-01b | 98 | 116 | — | — | 214 | 007 First Light Costs You $2.19 an Hour. Worth It? |
@@ -24,7 +25,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-11-27c | 179 | — | — | — | 179 | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-27b | 340 | — | — | — | 340 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 634 | — | — | — | 634 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
-| 2026-11-26c | 1110 | — | — | — | 1110 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
+| 2026-11-26c | 1111 | — | — | — | 1111 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
 | 2026-11-26b | 218 | — | — | — | 218 | Detroit Costs You 33¢ an Hour. Worth It? |
 | 2026-11-26 | 247 | — | — | — | 247 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-25c | 866 | — | — | — | 866 | God of War Costs You 97¢ an Hour. Worth It? |
@@ -61,6 +62,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 | 0 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01 | 9 | — | — | — | — | — | 0 | — | — | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | 98 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 72 | — | — | — | — | — | 0 | — | — | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -79,7 +81,7 @@ Followers: YouTube 14 subscribers · Instagram 0 followers
 | 2026-11-27 | 179 | 75.7 | 11 | 128 | 126 | 0.49 | 0 | 0 | 0 | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-26 | 247 | 59.2 | 9 | 110 | 108 | 0.24 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-26 | 218 | 63.8 | 9 | 108 | 103 | 0.21 | 1 | 0 | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
-| 2026-11-26 | 1110 | 82.2 | 10 | 125 | 119 | 0.44 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
+| 2026-11-26 | 1111 | 82.2 | 10 | 125 | 119 | 0.44 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
 | 2026-11-25 | 312 | 92.4 | 13 | 140 | 125 | 0.63 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
 | 2026-11-25 | 1371 | 85.1 | 11 | 127 | 121 | 0.5 | 20 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25 | 866 | 65.1 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |

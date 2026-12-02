@@ -1820,5 +1820,59 @@
    "src_id": "steam:257152668",
    "start": 79.8
   }
+ ],
+ "2026-12-02b": [
+  {
+   "src_id": "steam:257405771",
+   "start": 33.9
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 75.0
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 18.6
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 51.5
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 40.5
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 71.9
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 15.2
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 28.4
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 44.1
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 75.0
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 44.1
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 18.6
+  },
+  {
+   "src_id": "steam:257405771",
+   "start": 15.2
+  }
  ]
 }

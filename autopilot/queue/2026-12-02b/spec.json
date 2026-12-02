@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #34",
   "headline": "CONTROL RESONANT COSTS YOU |$2.29/HR|",
-  "topic": "CONTROL Resonant on Steam US (appid 3669870): Digital Deluxe Edition $69.99 list, $55.99 now (20% off, appdetails package_groups cc=us, checked 2 Dec 2026 ~00:30 UTC; store page: offer ends December 5); Standard Edition $59.99, not discounted, so the Deluxe is $4 cheaper right now. Main story 24.5 h (HowLongToBeat 24½ h as listed by Dekudeals; TechWiser 20-25 h; Remedy's Sergey Mohov says ~30 h, so sources differ, the caption says so) = $2.29/h (55.99/24.5 = 2.285); Standard 59.99/24.5 = $2.45/h; vs ~$12 movie for 2 h = $6/h. TGA 2026 GOTY nominee. E6 arm A (even day: b = A, 5 lines).",
+  "topic": "CONTROL Resonant on Steam US (appid 3669870): Digital Deluxe Edition $69.99 list, $55.99 now (20% off, appdetails package_groups cc=us, checked 2 Dec 2026 ~00:30 UTC; store page: offer ends December 5); Standard Edition $59.99, not discounted, so the Deluxe is $4 cheaper right now. Main story 24.5 h (HowLongToBeat 24\u00bd h as listed by Dekudeals; TechWiser 20-25 h; Remedy's Sergey Mohov says ~30 h, so sources differ, the caption says so) = $2.29/h (55.99/24.5 = 2.285); Standard 59.99/24.5 = $2.45/h; vs ~$12 movie for 2 h = $6/h. TGA 2026 GOTY nominee. E6 arm A (even day: b = A, 5 lines).",
   "vo": "vo/d_2026_12_02b/vo.wav",
   "timelinePath": "vo/d_2026_12_02b/timeline.json",
   "timeline": {
@@ -11,14 +11,93 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_02b",
+    "from": 33.97,
+    "dur": 1.22,
+    "shot": 27
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 75.1,
+    "dur": 1.89,
+    "shot": 61
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 18.7,
+    "dur": 1.55,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 51.63,
+    "dur": 1.42,
+    "shot": 42
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 40.57,
+    "dur": 1.28,
+    "shot": 33
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 72.03,
+    "dur": 1.29,
+    "shot": 59
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 15.3,
+    "dur": 1.49,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 28.57,
+    "dur": 1.28,
+    "shot": 23
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 44.23,
+    "dur": 1.69,
+    "shot": 37
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 75.4,
+    "dur": 1.59,
+    "shot": 61
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 44.53,
+    "dur": 1.39,
+    "shot": 37
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 19.0,
+    "dur": 1.25,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_02b",
+    "from": 15.59,
+    "dur": 1.2,
+    "shot": 13
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$2.29/HR",
     "label": "Control Resonant, main story",
-    "note": "$55.99 Deluxe on sale ÷ 24.5 h to beat · our math",
+    "note": "$55.99 Deluxe on sale \u00f7 24.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -32,7 +111,7 @@
      "value": "$2.45/HR",
      "label": "STANDARD $59.99"
     },
-    "note": "Steam US · Deluxe 20% off, Standard full price"
+    "note": "Steam US \u00b7 Deluxe 20% off, Standard full price"
    },
    {
     "kind": "pair",
@@ -48,7 +127,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: REMEDY ENTERTAINMENT · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: REMEDY ENTERTAINMENT \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }
