@@ -2,23 +2,23 @@
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 106.4x | 6,691,475 | 27,000 | Anker_eufyMake | The weirdest GTA 6 copy I've ever seen 🥀😂 #gta #funny #shorts |
-| 105.3x | 7,758,313 | 14,000 | DanielVI | Lucia's Laugh in GTA 6 vs the Real Actress 😭❤️ #gta6 |
-| 50.6x | 55,671,863 | 112,000 | Mr Imran Magic | Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
-| 35.7x | 170,003 | 2,250 | JF | Gaming  | Das ist mit Abstand das BESTE AUTO in GTA 6! 🚙🔥#GTA6 #GTAVI #GTA6Secrets #GTA6Tipps #Gaming |
-| 26.9x | 3,752,946 | 35,300 | Junko Clipzz | Jynxzi Reacts to Nick Eh 30's GTA 6 Progress 💀😭#jynxzi #nickeh30 #gta6 #shorts |
-| 12.0x | 1,253,955 | 443,000 | Mr Balle Tiwari | Sheru Bhai Ne Kharid Liya Poori Free Fire Company! 🔥🦁 | #sheru #animatedcartoon #freefire #shorts |
-| 8.5x | 212,060 | 52,700 | Zalker Gaming | GTA 6 Is The Gaming Industry's WORST Nightmare! |
-| 6.7x | 6,172,906 | 49,700 | ZynexAura | Ranking five funniest GTA 6 gift ever moments 🎯#shorts |
-| 4.9x | 148,597 | 433,000 | Jeux Vidéo Magazine | NOUVEAU PATCH GTA 6 ⚠️ Rockstar partage CE QUI CHANGE DANS LE JEU |
-| 4.7x | 5,329,148 | 58,200 | Kaishorts | Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed |
-| 4.6x | 3,717,460 | 1,900,000 | Asmongold Clips | GTA 6 just started a witch hunt.. |
-| 4.1x | 4,281,799 | 1,910,000 | Unknown Smug | POV: GTA 6 Cops React To Your Wanted Level... |
-| 3.9x | 351,499 | 40,200 | Moe. | Fortnite Players Are Hating On Sayori #gaming #news |
-| 3.7x | 5,756,698 | 625,000 | Void Darc | I need to stay a professional… 😂🔥 #gta6 #skit #videogames #comedy |
-| 2.6x | 4,517,467 | 25,400 | ALEX VICE RUSH | 💵 WHO IS THE RICHEST GTA 6 CHARACTER? | $16,000 CHALLENGE! #shorts #gta6 |
-| 1.8x | 267,857 | 4,220 | Flagrant Gaming | Ajjubhai Made GTA 6 Speak Hindi 🎮 |
-| 1.8x | 4,155,367 | 4,220,000 | CarterPCs | He got GTA 6 running on PC in under a week with Claude code |
-| 1.5x | 1,509,859 | 655,000 | JtheSlopFrog | this is genuinly embarassing to witness #gaming #news |
-| 1.4x | 129,483 | 40,200 | Moe. | Fortnite Players Are Complaining About Free Gold Skins #gaming #news |
-| 1.2x | 4,562,349 | 1,840,000 | EverythingDolls | Turning Barbie into Lucia (GTA 6) |
+| 107.5x | 6,760,482 | 27,100 | Anker_eufyMake | The weirdest GTA 6 copy I've ever seen 🥀😂 #gta #funny #shorts |
+| 105.8x | 7,798,017 | 14,100 | DanielVI | Lucia's Laugh in GTA 6 vs the Real Actress 😭❤️ #gta6 |
+| 35.7x | 170,257 | 2,250 | JF | Gaming  | Das ist mit Abstand das BESTE AUTO in GTA 6! 🚙🔥#GTA6 #GTAVI #GTA6Secrets #GTA6Tipps #Gaming |
+| 16.9x | 2,548,296 | 302,000 | GTA Verse | What Happens If You Eat TOO MUCH in GTA 6? |
+| 15.0x | 2,255,966 | 302,000 | GTA Verse | What Happens If You Crouch in a Pool in GTA 6? |
+| 12.0x | 1,254,780 | 443,000 | Mr Balle Tiwari | Sheru Bhai Ne Kharid Liya Poori Free Fire Company! 🔥🦁 | #sheru #animatedcartoon #freefire #shorts |
+| 10.4x | 3,442,063 | 10,500 | JamerJame | Michael Finally Found His Boat In GTA 6 #gta6 #nedluke |
+| 8.6x | 213,058 | 52,700 | Zalker Gaming | GTA 6 Is The Gaming Industry's WORST Nightmare! |
+| 6.7x | 6,230,230 | 49,700 | ZynexAura | Ranking five funniest GTA 6 gift ever moments 🎯#shorts |
+| 4.9x | 148,697 | 433,000 | Jeux Vidéo Magazine | NOUVEAU PATCH GTA 6 ⚠️ Rockstar partage CE QUI CHANGE DANS LE JEU |
+| 4.9x | 2,738,358 | 1,470,000 | Ben Esherick | GTA 6 Graphics CONTROVERSY |
+| 4.1x | 2,705,138 | 1,500,000 | Mentábil | Comprou GTA 6 e esqueceu que NÃO tinha PS5! 😱 |
+| 4.1x | 2,283,973 | 603,000 | Rusher | It's Just a Game, Right? 💔 | GTA 6 Edit | Love Me Not – Ravyn Lenae (Slowed) #edits #gta6 #lucia |
+| 3.9x | 352,963 | 40,200 | Moe. | Fortnite Players Are Hating On Sayori #gaming #news |
+| 3.8x | 2,992,813 | 2,610,000 | Mu Mu Life Diary | It was boring until this shot #gta  #gta6  #shorts #kpop |
+| 3.1x | 2,491,109 | 1,900,000 | Asmongold Clips | GTA 6 is exposing ALL of them.. |
+| 1.8x | 268,518 | 4,220 | Flagrant Gaming | Ajjubhai Made GTA 6 Speak Hindi 🎮 |
+| 1.8x | 4,162,121 | 4,220,000 | CarterPCs | He got GTA 6 running on PC in under a week with Claude code |
+| 1.5x | 1,516,218 | 655,000 | JtheSlopFrog | this is genuinly embarassing to witness #gaming #news |
+| 1.4x | 129,620 | 40,200 | Moe. | Fortnite Players Are Complaining About Free Gold Skins #gaming #news |
