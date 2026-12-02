@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #33",
+  "headline": "SILKSONG COSTS YOU |71¢/HR|",
+  "topic": "Hollow Knight: Silksong on Steam US (appid 1030300): $19.99 full price, no discount (storesearch cc=us, checked 2 Dec 2026 ~00:30 UTC) ÷ main story 28 h (HowLongToBeat 28 h as listed by Dekudeals 2 Dec; launch-period HLTB reads of 26-27 h reported by secondary outlets; Space4Games 22 h main; longer 40-60 h figures from PCGamesN/Beebom include exploration) = 71¢/h (19.99/28 = 71.4¢); vs ~$12 movie for 2 h = $6/h. Hollow Knight was 56¢/h (20c). E6 arm B (even day: c = B, 4 lines).",
+  "vo": "vo/d_2026_12_02c/vo.wav",
+  "timelinePath": "vo/d_2026_12_02c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "71¢/HR",
+    "label": "Silksong, main story",
+    "note": "$19.99 on Steam ÷ 28 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "71¢/HR",
+     "label": "SILKSONG"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: TEAM CHERRY · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

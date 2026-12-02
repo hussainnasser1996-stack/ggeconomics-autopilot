@@ -1,0 +1,14 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "CONTROL Resonant",
+   "prefer": "GAMEPLAY"
+  },
+  {
+   "source": "steam",
+   "game": "CONTROL Resonant"
+  }
+ ],
+ "credit": "GAMEPLAY: REMEDY ENTERTAINMENT"
+}

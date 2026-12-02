@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_02b",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Control Resonant costs you $2.29 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$55.99 Deluxe sale ÷ 24.5 hours to beat"
+  },
+  {
+   "id": "full",
+   "text": "The $59.99 Standard costs more: $2.45 an hour"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket: $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Comment a game. We price it next."
+  }
+ ]
+}

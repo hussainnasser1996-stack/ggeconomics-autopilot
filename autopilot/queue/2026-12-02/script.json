@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_02",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Resident Evil Requiem costs you $6.36 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$69.99 ÷ 11 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "More than a $6 movie hour"
+  },
+  {
+   "id": "full",
+   "text": "Go 100%: $2.19 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Send this to your $6-an-hour movie friend"
+  }
+ ]
+}

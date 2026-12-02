@@ -1,0 +1,50 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #35",
+  "headline": "RE REQUIEM COSTS YOU |$6.36/HR|",
+  "topic": "Resident Evil Requiem on Steam US (appid 3764200): $69.99, no discount (appdetails price_overview cc=us, checked 2 Dec 2026 ~00:30 UTC) ÷ main story 11 h (HowLongToBeat 11 h as listed by Dekudeals; PCGamesN 8-12 h, Nintendo Life just under 10 h first run, PC Gamer ~10 h) = $6.36/h (69.99/11 = 6.363), above the ~$12 / 2 h = $6/h movie hour: the first verdict on the channel above the movie line at its live price. Completionist 32 h (HLTB via Dekudeals; Insider Gaming 30-40 h) = $2.19/h (69.99/32 = 2.187). TGA 2026 GOTY nominee. E7 arm B (send line last), E8 arm A (no sale, no deadline line).",
+  "vo": "vo/d_2026_12_02/vo.wav",
+  "timelinePath": "vo/d_2026_12_02/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$6.36/HR",
+    "label": "RE Requiem, main story",
+    "note": "$69.99 on Steam ÷ 11 h to beat · our math",
+    "color": "#FF5A4E"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$6.36/HR",
+     "label": "RE REQUIEM"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   },
+   {
+    "kind": "big",
+    "line": "full",
+    "value": "$2.19/HR",
+    "label": "Completionist, 32 h",
+    "note": "HowLongToBeat · our math",
+    "color": "#D4FF3A"
+   }
+  ],
+  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
+  "noCaptions": true
+ }
+}
