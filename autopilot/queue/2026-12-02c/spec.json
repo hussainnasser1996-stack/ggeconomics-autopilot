@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #33",
-  "headline": "SILKSONG COSTS YOU |71¢/HR|",
-  "topic": "Hollow Knight: Silksong on Steam US (appid 1030300): $19.99 full price, no discount (storesearch cc=us, checked 2 Dec 2026 ~00:30 UTC) ÷ main story 28 h (HowLongToBeat 28 h as listed by Dekudeals 2 Dec; launch-period HLTB reads of 26-27 h reported by secondary outlets; Space4Games 22 h main; longer 40-60 h figures from PCGamesN/Beebom include exploration) = 71¢/h (19.99/28 = 71.4¢); vs ~$12 movie for 2 h = $6/h. Hollow Knight was 56¢/h (20c). E6 arm B (even day: c = B, 4 lines).",
+  "headline": "SILKSONG COSTS YOU |71\u00a2/HR|",
+  "topic": "Hollow Knight: Silksong on Steam US (appid 1030300): $19.99 full price, no discount (storesearch cc=us, checked 2 Dec 2026 ~00:30 UTC) \u00f7 main story 28 h (HowLongToBeat 28 h as listed by Dekudeals 2 Dec; launch-period HLTB reads of 26-27 h reported by secondary outlets; Space4Games 22 h main; longer 40-60 h figures from PCGamesN/Beebom include exploration) = 71\u00a2/h (19.99/28 = 71.4\u00a2); vs ~$12 movie for 2 h = $6/h. Hollow Knight was 56\u00a2/h (20c). E6 arm B (even day: c = B, 4 lines).",
   "vo": "vo/d_2026_12_02c/vo.wav",
   "timelinePath": "vo/d_2026_12_02c/timeline.json",
   "timeline": {
@@ -11,21 +11,71 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_02c",
+    "from": 78.55,
+    "dur": 2.04,
+    "shot": 28.04
+   },
+   {
+    "src": "d_2026_12_02c",
+    "from": 64.1,
+    "dur": 1.75,
+    "shot": 24
+   },
+   {
+    "src": "d_2026_12_02c",
+    "from": 52.1,
+    "dur": 2.2,
+    "shot": 21.0
+   },
+   {
+    "src": "d_2026_12_02c",
+    "from": 41.63,
+    "dur": 1.42,
+    "shot": 16
+   },
+   {
+    "src": "d_2026_12_02c",
+    "from": 6.9,
+    "dur": 2.2,
+    "shot": 4,
+    "zoom": 1.216
+   },
+   {
+    "src": "d_2026_12_02c",
+    "from": 33.57,
+    "dur": 2.2,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_02c",
+    "from": 62.1,
+    "dur": 1.82,
+    "shot": 23
+   },
+   {
+    "src": "d_2026_12_02c",
+    "from": 45.97,
+    "dur": 1.2,
+    "shot": 19
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "71¢/HR",
+    "value": "71\u00a2/HR",
     "label": "Silksong, main story",
-    "note": "$19.99 on Steam ÷ 28 h to beat · our math",
+    "note": "$19.99 on Steam \u00f7 28 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "71¢/HR",
+     "value": "71\u00a2/HR",
      "label": "SILKSONG"
     },
     "b": {
@@ -35,7 +85,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: TEAM CHERRY · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: TEAM CHERRY \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }

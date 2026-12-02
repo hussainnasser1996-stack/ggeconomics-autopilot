@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-02c · Silksong Costs You 71¢ an Hour. Worth It? · footage: Hollow Knight: Silksong — Release Trailer English · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-02b · Control Resonant Costs You $2.29 an Hour. Worth It? · footage: CONTROL Resonant — ALTERED STATE TRAILER EN ESRB · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-02 · RE Requiem Costs You $6.36 an Hour. Worth It? · footage: Resident Evil Requiem — RE9_PV1_Multi_US_FullHD_ESRB.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-01c · Outer Wilds Costs You 73¢ an Hour. Worth It? · footage: Outer Wilds — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
