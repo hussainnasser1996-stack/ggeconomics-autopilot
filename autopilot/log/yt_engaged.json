@@ -286,11 +286,24 @@
  },
  "rAP9ZTqW7bo": {
   "queue": "2026-12-01",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "Would you start a 48-hour RPG for $7.49, or is the backlog too big already?"
  },
  "djdQIR8n9iI": {
   "queue": "2026-12-01c",
   "comment": "Which game should we price next?",
+  "captions": "skipped: music-only"
+ },
+ "z-XRfKPrSNY": {
+  "queue": "2026-12-02c",
+  "captions": "skipped: music-only"
+ },
+ "g4nPtbJdiT8": {
+  "queue": "2026-12-02b",
+  "captions": "skipped: music-only"
+ },
+ "mmis1ibZliU": {
+  "queue": "2026-12-02",
   "captions": "skipped: music-only"
  }
 }
