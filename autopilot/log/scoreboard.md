@@ -10,14 +10,14 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 |---|---|---|---|---|---|---|
 | 2026-12-03b | — | — | — | — | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | — | — | — | — | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-02c | 418 | 149 | — | — | 567 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02c | 429 | 149 | — | — | 578 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 36 | 115 | — | — | 151 | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 0 | 28 | — | — | 28 | RE Requiem Costs You $6.36 an Hour. Worth It? |
+| 2026-12-02 | 3 | 28 | — | — | 31 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | 92 | 111 | — | — | 203 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
-| 2026-12-01b | 124 | 119 | — | — | 243 | 007 First Light Costs You $2.19 an Hour. Worth It? |
+| 2026-12-01b | 121 | 119 | — | — | 240 | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 232 | 162 | — | — | 394 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-11-30c | 389 | 126 | — | — | 515 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
-| 2026-11-30b | 296 | 123 | — | — | 419 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
+| 2026-11-30b | 298 | 123 | — | — | 421 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30 | 211 | 120 | — | — | 331 | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-29c | 91 | 124 | — | — | 215 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | 171 | 141 | — | — | 312 | It Takes Two Costs You 61¢ an Hour. Worth It? |
@@ -55,7 +55,7 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-18c | 864 | 100 | — | — | 964 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 | 2026-11-18b | 56 | — | — | — | 56 | GTA 6 Beat Cyberpunk's 8M Pre-Order Record? |
 | 2026-11-18 | 1041 | 178 | — | — | 1219 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
-| 2026-11-17c | 1244 | 127 | — | — | 1371 | Elden Ring Costs You $1 an Hour. Worth It? |
+| 2026-11-17c | — | 127 | — | — | 127 | Elden Ring Costs You $1 an Hour. Worth It? |
 | 2026-11-17b | 23 | 126 | — | — | 149 | GTA 6: Take-Two Bets $8 Billion on Your $80 |
 | 2026-11-17 | 672 | 144 | — | — | 816 | Your 2013 Xbox One Can Play GTA 6 on Day One |
 | 2026-11-16c | — | 138 | — | — | 138 | Rockstar Made 2 of the 5 Best-Selling Games Ever |
@@ -65,15 +65,16 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | 0 | — | — | — | — | — | 0 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 0 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-02 | 0 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
+| 2026-12-02 | 3 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02 | 36 | — | — | — | — | — | 0 | — | — | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 418 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02 | 429 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-01 | 232 | — | — | — | — | — | 1 | — | — | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
-| 2026-12-01 | 124 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
+| 2026-12-01 | 121 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 92 | — | — | — | — | — | 0 | — | — | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-11-30 | 211 | 67.5 | 9 | 112 | 112 | 0.32 | 1 | 0 | 0 | Spider-Man Costs You $1.41 an Hour. Worth It? |
-| 2026-11-30 | 296 | 56.4 | 8 | 109 | 108 | 0.19 | 1 | 0 | 0 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
+| 2026-11-30 | 298 | 56.4 | 8 | 109 | 108 | 0.19 | 1 | 0 | 0 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30 | 389 | 72.0 | 9 | 119 | 106 | 0.39 | 0 | 0 | 0 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-29 | 159 | 45.8 | 7 | 103 | 97 | 0.1 | 0 | 0 | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-29 | 171 | 71.5 | 10 | 131 | 111 | 0.44 | 0 | 0 | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
@@ -114,7 +115,6 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-18 | 864 | 77.9 | 11 | 120 | 115 | 0.45 | 3 | 0 | 1 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 | 2026-11-17 | 672 | 71.1 | 17 | 119 | 113 | 0.39 | 12 | 4 | 0 | Your 2013 Xbox One Can Play GTA 6 on Day One |
 | 2026-11-17 | 23 | 51.9 | 12 | — | — | — | 0 | 0 | 0 | GTA 6: Take-Two Bets $8 Billion on Your $80 |
-| 2026-11-17 | 1244 | 82.7 | 12 | 124 | 118 | 0.48 | 9 | 1 | 1 | Elden Ring Costs You $1 an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
@@ -174,4 +174,4 @@ Traffic sources (all time): SHORTS 25118, YT_SEARCH 2952, YT_OTHER_PAGE 905, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 0 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 36 views after 24h: Control Resonant Costs You $2.29 an Hour | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 3 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 36 views after 24h: Control Resonant Costs You $2.29 an Hour | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your 
