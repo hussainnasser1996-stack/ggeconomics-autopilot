@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-03 15:10 UTC · took 12 s
+# Delivery check · 2026-12-03 21:09 UTC · took 10 s
 
 ## Problems
 - none
@@ -11,14 +11,13 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~406 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~410 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-03 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-03 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-03b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-03c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-03c: {'video': 'nYZAEfRctDg', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
