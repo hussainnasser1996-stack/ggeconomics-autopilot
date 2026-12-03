@@ -7,18 +7,6 @@
    "subscriberCount": 15,
    "videoCount": 52
   },
-  "traffic_sources": {
-   "SHORTS": 25118,
-   "YT_SEARCH": 2952,
-   "YT_OTHER_PAGE": 905,
-   "YT_CHANNEL": 271,
-   "EXT_URL": 24,
-   "SUBSCRIBER": 13,
-   "RELATED_VIDEO": 4,
-   "PLAYLIST": 2,
-   "NOTIFICATION": 1,
-   "NO_LINK_OTHER": 0
-  },
   "videos": {
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
@@ -41,7 +29,7 @@
     "published": "2026-12-02",
     "views": 9,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "dur": 14
    },
    "g4nPtbJdiT8": {
@@ -55,9 +43,9 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 429,
+    "views": 443,
     "likes": 1,
-    "comments": 3,
+    "comments": 4,
     "dur": 13
    },
    "rAP9ZTqW7bo": {
@@ -975,6 +963,7 @@
   }
  ],
  "notes": [
+  "YouTube Analytics not available yet: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-17&endDate=2026-12-03&dimensions=insig",
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
   "REACH ALARM: youtube 9 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your "
  ],
@@ -1729,7 +1718,7 @@
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 429,
+   "youtube_short": 443,
    "instagram_reel": 149,
    "instagram_carousel": null,
    "tiktok_video": null
