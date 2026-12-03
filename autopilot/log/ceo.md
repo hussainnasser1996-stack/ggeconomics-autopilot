@@ -10,7 +10,8 @@
      open any video → is there an "Ineligible for For You feed" / "Not eligible for recommendation" note? Also Settings → Account → Account status.
      If it says unoriginal content: TikTok is treating trailer footage as a re-upload, and the fix is more of OUR graphics per frame there.
      If it says nothing: 10 min/day of normal use on the phone for 2-3 days (watch, like, follow gaming creators).
-  6. 🟡 NEW 2 Dec (brain): YouTube reach fell on every slot from 29 Nov (29b 150, 29c 89 at 48 h+, vs 600-1,400 for the same format a week earlier). 2 minutes in YouTube Studio → Content → Shorts: do any of the 29 Nov-1 Dec Shorts show a copyright claim, "Restrictions" or "Limited"? If yes, reply with which ones (the game-soundtrack edits are the suspect). If none, nothing to do.
+  6. 🔴 TOP, 3 Dec (brain): the reach drop is now channel-wide (30b/30c 294/389 at 72 h; 1 Dec Shorts 88-226), and the library-music probe (2b, 17 views) rules out the game soundtrack as the cause. Please do the Studio check below; if a Short shows "Limited" or a claim, say which.
+     (2 Dec, brain): YouTube reach fell on every slot from 29 Nov (29b 150, 29c 89 at 48 h+, vs 600-1,400 for the same format a week earlier). 2 minutes in YouTube Studio → Content → Shorts: do any of the 29 Nov-1 Dec Shorts show a copyright claim, "Restrictions" or "Limited"? If yes, reply with which ones (the game-soundtrack edits are the suspect). If none, nothing to do.
   4. Keymailer, Terminals.io, Steam Curator page, Ubisoft Creators Program → free game keys. See PARTNERSHIPS.md. No milestone reached yet (29 Nov: 13 YouTube subscribers, Instagram 0 followers per Graph API, log/metrics/2026-11-29.json), so nothing new. These need no follower count: signing up early costs nothing.
 
 ## Engineering backlog (from the 16 Nov tools scout; the engineering routine works top-down, measures each change)

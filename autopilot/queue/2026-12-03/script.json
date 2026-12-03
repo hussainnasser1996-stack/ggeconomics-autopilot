@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_03",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Dead Space costs you 50¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$5.99 on sale ÷ 12 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "full",
+   "text": "Full price $59.99: $5 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Send this to your $6-an-hour movie friend"
+  }
+ ]
+}

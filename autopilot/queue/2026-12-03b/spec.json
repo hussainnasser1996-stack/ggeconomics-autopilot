@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #37",
+  "headline": "SPACE MARINE 2 COSTS YOU |$1.58/HR|",
+  "topic": "Warhammer 40,000: Space Marine 2 on Steam US (appid 2183900): $14.99, 75% off $59.99 (appdetails cc=us, 3 Dec 2026 ~00:30 UTC) ÷ main story 9.5 h (HowLongToBeat via Dekudeals 9½ h; Destructoid/Game8 ~10-12 h, GamesRadar 6-8 h fast run) = $1.58/h (14.99/9.5 = 1.578); vs ~$12 / 2 h = $6/h movie. Dawn of War IV (same universe) launched 3 Dec. E6 arm B (odd day: b = B, 4 lines).",
+  "vo": "vo/d_2026_12_03b/vo.wav",
+  "timelinePath": "vo/d_2026_12_03b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.58/HR",
+    "label": "Space Marine 2, campaign",
+    "note": "$14.99 on Steam ÷ 9.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.58/HR",
+     "label": "SPACE MARINE 2"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: FOCUS ENTERTAINMENT · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

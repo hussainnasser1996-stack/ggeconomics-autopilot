@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_03c",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Silent Hill 2 costs you $1.22 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$19.59 on sale ÷ 16 hours to beat"
+  },
+  {
+   "id": "full",
+   "text": "Go 100%: 60¢ an hour"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket: $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Comment a game. We price it next."
+  }
+ ]
+}

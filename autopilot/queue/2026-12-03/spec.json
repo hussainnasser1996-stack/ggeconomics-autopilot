@@ -1,0 +1,50 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #38",
+  "headline": "DEAD SPACE COSTS YOU |50¢/HR|",
+  "topic": "Dead Space (2023 remake) on Steam US (appid 1693980): $5.99, 90% off $59.99 (appdetails price_overview cc=us, checked 3 Dec 2026 ~00:30 UTC) ÷ main story 12 h (HowLongToBeat via Dekudeals 12 h; VideoGamer ~12 h playtest; GFinity 10-12 h) = 50¢/h (5.99/12 = 0.499); full price 59.99/12 = $5.00/h; vs ~$12 / 2 h = $6/h movie. Sale end not readable (mature age gate on the store page): E8 arm A (no deadline line). E7 arm B (send line last).",
+  "vo": "vo/d_2026_12_03/vo.wav",
+  "timelinePath": "vo/d_2026_12_03/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "50¢/HR",
+    "label": "Dead Space, main story",
+    "note": "$5.99 on Steam ÷ 12 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "50¢/HR",
+     "label": "DEAD SPACE"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   },
+   {
+    "kind": "big",
+    "line": "full",
+    "value": "$5/HR",
+    "label": "At full price, $59.99",
+    "note": "90% off today · our math",
+    "color": "#FF5A4E"
+   }
+  ],
+  "credit": "GAMEPLAY: ELECTRONIC ARTS · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
+  "noCaptions": true
+ }
+}

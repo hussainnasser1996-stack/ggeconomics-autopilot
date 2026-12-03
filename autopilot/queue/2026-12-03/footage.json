@@ -1,0 +1,14 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "Dead Space",
+   "prefer": "Launch"
+  },
+  {
+   "source": "steam",
+   "game": "Dead Space"
+  }
+ ],
+ "credit": "GAMEPLAY: ELECTRONIC ARTS"
+}

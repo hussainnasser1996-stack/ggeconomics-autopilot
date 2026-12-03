@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_03b",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Space Marine 2 costs you $1.58 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$14.99 on sale ÷ 9.5 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Comment a game. We price it next."
+  }
+ ]
+}
