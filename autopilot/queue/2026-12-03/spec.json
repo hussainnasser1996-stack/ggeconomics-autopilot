@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #38",
-  "headline": "DEAD SPACE COSTS YOU |50¢/HR|",
-  "topic": "Dead Space (2023 remake) on Steam US (appid 1693980): $5.99, 90% off $59.99 (appdetails price_overview cc=us, checked 3 Dec 2026 ~00:30 UTC) ÷ main story 12 h (HowLongToBeat via Dekudeals 12 h; VideoGamer ~12 h playtest; GFinity 10-12 h) = 50¢/h (5.99/12 = 0.499); full price 59.99/12 = $5.00/h; vs ~$12 / 2 h = $6/h movie. Sale end not readable (mature age gate on the store page): E8 arm A (no deadline line). E7 arm B (send line last).",
+  "headline": "DEAD SPACE COSTS YOU |50\u00a2/HR|",
+  "topic": "Dead Space (2023 remake) on Steam US (appid 1693980): $5.99, 90% off $59.99 (appdetails price_overview cc=us, checked 3 Dec 2026 ~00:30 UTC) \u00f7 main story 12 h (HowLongToBeat via Dekudeals 12 h; VideoGamer ~12 h playtest; GFinity 10-12 h) = 50\u00a2/h (5.99/12 = 0.499); full price 59.99/12 = $5.00/h; vs ~$12 / 2 h = $6/h movie. Sale end not readable (mature age gate on the store page): E8 arm A (no deadline line). E7 arm B (send line last).",
   "vo": "vo/d_2026_12_03/vo.wav",
   "timelinePath": "vo/d_2026_12_03/timeline.json",
   "timeline": {
@@ -11,21 +11,82 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_03",
+    "from": 11.97,
+    "dur": 1.99,
+    "shot": 11.0
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 26.7,
+    "dur": 1.49,
+    "shot": 21
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 70.08,
+    "dur": 1.64,
+    "shot": 45.02
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 39.97,
+    "dur": 1.49,
+    "shot": 31.0
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 82.12,
+    "dur": 2.47,
+    "shot": 49.01
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 23.83,
+    "dur": 1.89,
+    "shot": 19
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 43.85,
+    "dur": 1.8,
+    "shot": 33.02
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 82.42,
+    "dur": 2.1700000000000004,
+    "shot": 49.01
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 12.27,
+    "dur": 1.69,
+    "shot": 11.0
+   },
+   {
+    "src": "d_2026_12_03",
+    "from": 24.13,
+    "dur": 1.5899999999999999,
+    "shot": 19
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "50¢/HR",
+    "value": "50\u00a2/HR",
     "label": "Dead Space, main story",
-    "note": "$5.99 on Steam ÷ 12 h to beat · our math",
+    "note": "$5.99 on Steam \u00f7 12 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "50¢/HR",
+     "value": "50\u00a2/HR",
      "label": "DEAD SPACE"
     },
     "b": {
@@ -39,11 +100,11 @@
     "line": "full",
     "value": "$5/HR",
     "label": "At full price, $59.99",
-    "note": "90% off today · our math",
+    "note": "90% off today \u00b7 our math",
     "color": "#FF5A4E"
    }
   ],
-  "credit": "GAMEPLAY: ELECTRONIC ARTS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ELECTRONIC ARTS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
   "noCaptions": true
  }
