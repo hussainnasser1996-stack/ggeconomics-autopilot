@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-02 21:09 UTC · took 11 s
+# Delivery check · 2026-12-03 03:09 UTC · took 14 s
 
 ## Problems
 - none
@@ -7,26 +7,24 @@
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
 
 ## Old (before yesterday, past the re-book window, no alert)
-- 2026-11-27 instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-27 instagram_carousel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-27b instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
-- 2026-11-27c instagram_reel: not booked at publish time: Buffer call failed: HTTP Error 429: Too Many Requests
+- none
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~212 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~262 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-02 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-02 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-02b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-02c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-03 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-03 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-03b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-03b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-03c: not booked → build re-dispatched (retry 1)
+- 2026-12-03: {'video': 'cCgiBddirV4', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-03b: {'video': 'NpAYnp_3k80', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-11-27 | youtube_short | direct (own API) | 2026-11-27T23:00:00.000Z | https://www.youtube.com/shorts/uOum4uu-jCw | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
-| 2026-11-27b | youtube_short | direct (own API) | 2026-11-27T17:30:00.000Z | https://www.youtube.com/shorts/oDHd6xEtz-w | Silent Hill f Costs You $1.78 an Hour. Worth It? |
-| 2026-11-27c | youtube_short | direct (own API) | 2026-11-27T12:00:00.000Z | https://www.youtube.com/shorts/igQdmMJFXUI | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-28 | youtube_short | direct (own API) | 2026-11-28T23:00:00.000Z | https://www.youtube.com/shorts/n32ANhxsLFo | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28 | instagram_reel | direct (own API) | 2026-11-28T23:00:00.000Z | 18113429015237671 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28b | youtube_short | direct (own API) | 2026-11-28T17:30:00.000Z | https://www.youtube.com/shorts/wJb9fh6iPBA | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
@@ -52,7 +50,10 @@ GitHub Actions minutes used this month: ~212 (public repo: free, no cap)
 | 2026-12-01c | youtube_short | direct (own API) | 2026-12-01T12:00:00.000Z | https://www.youtube.com/shorts/djdQIR8n9iI | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-01c | instagram_reel | direct (own API) | 2026-12-01T12:00:00.000Z | 17883784386553951 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-02 | youtube_short | direct (own API) | 2026-12-02T23:00:00.000Z | https://www.youtube.com/shorts/mmis1ibZliU | RE Requiem Costs You $6.36 an Hour. Worth It? |
+| 2026-12-02 | instagram_reel | direct (own API) | 2026-12-02T23:00:00.000Z | 18091007906303916 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02b | youtube_short | direct (own API) | 2026-12-02T14:00:00.000Z | https://www.youtube.com/shorts/g4nPtbJdiT8 | Control Resonant Costs You $2.29 an Hour. Worth It |
 | 2026-12-02b | instagram_reel | direct (own API) | 2026-12-02T14:00:00.000Z | 17946803709388087 | Control Resonant Costs You $2.29 an Hour. Worth It |
 | 2026-12-02c | youtube_short | direct (own API) | 2026-12-02T12:00:00.000Z | https://www.youtube.com/shorts/z-XRfKPrSNY | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02c | instagram_reel | direct (own API) | 2026-12-02T12:00:00.000Z | 17900362644417805 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-03 | youtube_short | direct (own API) | 2026-12-03T23:00:00.000Z | https://www.youtube.com/shorts/cCgiBddirV4 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03b | youtube_short | direct (own API) | 2026-12-03T14:00:00.000Z | https://www.youtube.com/shorts/NpAYnp_3k80 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
