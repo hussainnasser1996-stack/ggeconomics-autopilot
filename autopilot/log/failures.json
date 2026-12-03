@@ -42,7 +42,7 @@
   "target": "",
   "job": "2026-12-03c: NOT BOOKED after a retry (build failed)",
   "opened": "2026-12-03T08:13Z",
-  "status": "open",
+  "status": "fixing",
   "kind": "delivery",
   "runs": [
    {
@@ -50,6 +50,7 @@
     "at": "2026-12-03T08:13Z",
     "error": "2026-12-03c: NOT BOOKED after a retry (build failed)"
    }
-  ]
+  ],
+  "fix": "root cause: Silent Hill 2 trailers max 4 clean shots; the Steam-screenshot reel (10 stills) counted 0 because autopick's sat>=22/motion>=3 floors reject fog-grey stills (sat 17-18) and the slow Ken Burns push (motion 2.4-3.0), and resolve_footage's trailer-tuned rough pre-count (2) skipped the real count. Stills reels now skip those floors and always get autopick's count. branch eng/2026-12-03-fix-stills @774b964; rebuild 2026-12-03c after the gate merges"
  }
 ]

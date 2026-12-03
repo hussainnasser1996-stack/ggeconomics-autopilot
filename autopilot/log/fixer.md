@@ -117,3 +117,4 @@
 - 2026-12-03 02:25 UTC no open failures
 - 2026-12-03 04:25 UTC no open failures
 - 2026-12-03 06:26 UTC no open failures
+- 2026-12-03 08:25 UTC delivery 2026-12-03c NOT BOOKED (runs 47005774399, 47025496728): resolve_footage gate 'no trailer has 6+ clean shots' (Silent Hill 2: Launch 4, Story 3, Gameplay 2, Release 4, Steam screenshots 0 of 10). Same family as 12-01c (stills reel) but a different hole: autopick's sat>=22/motion>=3 floors reject SH2's fog-grey stills (sat 17-18) and slow Ken Burns pushes (motion 2.4-3.0), and resolve_footage's trailer-tuned rough count (2) skipped the real count. Fix on eng/2026-12-03-fix-stills (774b964): no sat/motion floor for steamshots, reel always gets autopick's count. Rebuild 2026-12-03c (slot 12:00 UTC) once eng-test merges.
