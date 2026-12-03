@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #37",
   "headline": "SPACE MARINE 2 COSTS YOU |$1.58/HR|",
-  "topic": "Warhammer 40,000: Space Marine 2 on Steam US (appid 2183900): $14.99, 75% off $59.99 (appdetails cc=us, 3 Dec 2026 ~00:30 UTC) ÷ main story 9.5 h (HowLongToBeat via Dekudeals 9½ h; Destructoid/Game8 ~10-12 h, GamesRadar 6-8 h fast run) = $1.58/h (14.99/9.5 = 1.578); vs ~$12 / 2 h = $6/h movie. Dawn of War IV (same universe) launched 3 Dec. E6 arm B (odd day: b = B, 4 lines).",
+  "topic": "Warhammer 40,000: Space Marine 2 on Steam US (appid 2183900): $14.99, 75% off $59.99 (appdetails cc=us, 3 Dec 2026 ~00:30 UTC) \u00f7 main story 9.5 h (HowLongToBeat via Dekudeals 9\u00bd h; Destructoid/Game8 ~10-12 h, GamesRadar 6-8 h fast run) = $1.58/h (14.99/9.5 = 1.578); vs ~$12 / 2 h = $6/h movie. Dawn of War IV (same universe) launched 3 Dec. E6 arm B (odd day: b = B, 4 lines).",
   "vo": "vo/d_2026_12_03b/vo.wav",
   "timelinePath": "vo/d_2026_12_03b/timeline.json",
   "timeline": {
@@ -11,14 +11,73 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_03b",
+    "from": 44.43,
+    "dur": 1.29,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 64.5,
+    "dur": 2.2,
+    "shot": 26
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 74.57,
+    "dur": 2.2,
+    "shot": 32,
+    "zoom": 1.347
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 30.77,
+    "dur": 1.88,
+    "shot": 6
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 52.42,
+    "dur": 1.44,
+    "shot": 15.01
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 11.7,
+    "dur": 2.2,
+    "shot": 2.0,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 36.17,
+    "dur": 1.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 15.55,
+    "dur": 1.7,
+    "shot": 2.01,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_03b",
+    "from": 8.77,
+    "dur": 2.2,
+    "shot": 1,
+    "zoom": 1.35
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1.58/HR",
     "label": "Space Marine 2, campaign",
-    "note": "$14.99 on Steam ÷ 9.5 h to beat · our math",
+    "note": "$14.99 on Steam \u00f7 9.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -35,7 +94,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: FOCUS ENTERTAINMENT · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: FOCUS ENTERTAINMENT \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }

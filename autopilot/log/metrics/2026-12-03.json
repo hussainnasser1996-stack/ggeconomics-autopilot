@@ -8,18 +8,26 @@
    "videoCount": 52
   },
   "traffic_sources": {
-   "SHORTS": 26375,
-   "YT_SEARCH": 2998,
-   "YT_OTHER_PAGE": 911,
-   "YT_CHANNEL": 278,
-   "EXT_URL": 30,
-   "SUBSCRIBER": 15,
+   "SHORTS": 25118,
+   "YT_SEARCH": 2952,
+   "YT_OTHER_PAGE": 905,
+   "YT_CHANNEL": 271,
+   "EXT_URL": 24,
+   "SUBSCRIBER": 13,
    "RELATED_VIDEO": 4,
-   "PLAYLIST": 3,
+   "PLAYLIST": 2,
    "NOTIFICATION": 1,
    "NO_LINK_OTHER": 0
   },
   "videos": {
+   "cCgiBddirV4": {
+    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
+    "published": "2026-12-03",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 16
+   },
    "mmis1ibZliU": {
     "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
     "published": "2026-12-02",
@@ -39,7 +47,7 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 410,
+    "views": 418,
     "likes": 1,
     "comments": 3,
     "dur": 13
@@ -826,24 +834,6 @@
     "hold_end": 34,
     "vs_similar_3s": 0.48,
     "dur_s": 15
-   },
-   "xee1vvJZ5L4": {
-    "title": "GTA 6 Might Make $1 Billion Before You Can Even Play It",
-    "published": "2026-11-16",
-    "views": 812,
-    "likes": 12,
-    "comments": 1,
-    "dur": 24,
-    "an_views": 812,
-    "avg_view_s": 14,
-    "avg_view_pct": 61.7,
-    "subs": 0,
-    "shares": 1,
-    "hold_1s": 110,
-    "hold_3s": 106,
-    "hold_end": 20,
-    "vs_similar_3s": 0.24,
-    "dur_s": 24
    }
   }
  },
@@ -852,146 +842,146 @@
   {
    "title": "Suzy Says",
    "channel": "CoryxKenshin",
-   "views": 968928,
+   "views": 1013157,
    "published": "2026-12-02"
   },
   {
    "title": "Marvel's Iron Man - Official Reveal Teaser Trailer",
    "channel": "IGN",
-   "views": 824227,
+   "views": 841939,
    "published": "2026-12-02"
   },
   {
    "title": "It's Finally Over...",
    "channel": "Papa Meat",
-   "views": 344288,
+   "views": 366485,
    "published": "2026-12-02"
   },
   {
    "title": "GTA 6 Review",
    "channel": "penguinz0",
-   "views": 1836090,
+   "views": 1838908,
    "published": "2026-12-02"
   },
   {
    "title": "Someone\u2019s Trying To Get In My Apartment\u2026",
    "channel": "CaseOh",
-   "views": 827026,
+   "views": 829102,
    "published": "2026-12-01"
   },
   {
    "title": "Basically CoD Zombies... But with Rats",
    "channel": "SMii7Y",
-   "views": 372047,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | ROB RUN | WIPE HYPE | NO MORE CHEATERS! | THE DYNASTY BEGINS | JOHN X KONA | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1162461,
+   "views": 385280,
    "published": "2026-12-02"
   },
   {
    "title": "Hermitcraft 11: Episode 33 - Friends?",
    "channel": "Mumbo Jumbo",
-   "views": 259464,
+   "views": 264872,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | ROB RUN | WIPE HYPE | NO MORE CHEATERS! | THE DYNASTY BEGINS | JOHN X KONA | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1163044,
    "published": "2026-12-02"
   },
   {
    "title": "Salesforce FIDE World Championship 2026 Game 7: SINDAROV v. GUKESH! Chess Crown 3.5 Points Away!",
    "channel": "Chess.com",
-   "views": 2162149,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "[A] PGL Major Singapore 2026 - Stage 3 - Day 1",
-   "channel": "PGL",
-   "views": 2599500,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "I Attempted A Gaming Gauntlet...",
-   "channel": "Joe Bart Games",
-   "views": 762191,
-   "published": "2026-12-01"
-  },
-  {
-   "title": "WOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOW",
-   "channel": "GothamChess",
-   "views": 617933,
+   "views": 2162689,
    "published": "2026-12-02"
   },
   {
    "title": "I Faked Being SICK To Skip School in Roblox...",
    "channel": "More Techy",
-   "views": 235883,
+   "views": 243415,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "WOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOW",
+   "channel": "GothamChess",
+   "views": 633511,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "I Attempted A Gaming Gauntlet...",
+   "channel": "Joe Bart Games",
+   "views": 763787,
+   "published": "2026-12-01"
+  },
+  {
+   "title": "[A] PGL Major Singapore 2026 - Stage 3 - Day 1",
+   "channel": "PGL",
+   "views": 2599946,
    "published": "2026-12-02"
   },
   {
    "title": "The Outlast Trials - Project Cerberus | New Prime Asset Cinematic Trailer Reveal",
    "channel": "Red Barrels",
-   "views": 279641,
+   "views": 281884,
    "published": "2026-12-02"
   },
   {
    "title": "GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner",
    "channel": "TGG",
-   "views": 609393,
+   "views": 616291,
    "published": "2026-12-02"
   },
   {
    "title": "Gilla VR FUNNIEST Moments",
    "channel": "RICHLEV",
-   "views": 547332,
+   "views": 550286,
    "published": "2026-12-01"
-  },
-  {
-   "title": "SUZY SAYS.",
-   "channel": "Flamingo",
-   "views": 406785,
-   "published": "2026-12-02"
   },
   {
    "title": "How I accidentally won the most BRUTAL minecraft event... again",
    "channel": "Chuck Nasty",
-   "views": 457760,
+   "views": 462328,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "SUZY SAYS.",
+   "channel": "Flamingo",
+   "views": 408331,
    "published": "2026-12-02"
   },
   {
    "title": "Roblox Stories LIVE \ud83d\udd34New Story Every Few Minutes! #shorts #shortslive #roblox",
    "channel": "Twilight",
-   "views": 2978074,
+   "views": 2978085,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "Grand Theft Auto 6 | Fully Ramblomatic",
+   "channel": "Second Wind",
+   "views": 193596,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "WE TURNED INTO POTATOES!",
+   "channel": "Techy Plays",
+   "views": 228059,
    "published": "2026-12-02"
   },
   {
    "title": "12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
    "channel": "Jynxzi",
-   "views": 1063847,
+   "views": 1064194,
    "published": "2026-12-02"
   },
   {
    "title": "Kirby and the World Beyond \u2013 Pre-Order Trailer \u2013 Nintendo Switch 2",
    "channel": "Nintendo of America",
-   "views": 2234944,
+   "views": 2237097,
    "published": "2026-12-01"
-  },
-  {
-   "title": "Grand Theft Auto 6 | Fully Ramblomatic",
-   "channel": "Second Wind",
-   "views": 190430,
-   "published": "2026-12-02"
   },
   {
    "title": "I Opened a School in Gilla",
    "channel": "Slat",
-   "views": 1052002,
+   "views": 1060553,
    "published": "2026-12-01"
-  },
-  {
-   "title": "Meet the GTA 6 Player who ESCAPED 6 STARS!",
-   "channel": "Swagg",
-   "views": 706888,
-   "published": "2026-12-02"
   }
  ],
  "notes": [
@@ -1000,141 +990,141 @@
  ],
  "outliers": [
   [
-   224.32641408687613,
-   771250,
+   224.37033407200042,
+   771401,
    644,
    "Hansi Ka Pitara by Beena kanpuriya ",
    "Mujhe GTA 6 chahie \ud83d\ude4f #viralGTA6# GamingNews,# RockstarGames#GTA6Trailer, Gaming2026"
   ],
   [
-   163.24047421322388,
-   11456046,
+   163.36150764726972,
+   11464540,
    29600,
    "Anker_eufyMake",
    "The weirdest GTA 6 copy I've ever seen \ud83e\udd40\ud83d\ude02 #gta #funny #shorts"
   ],
   [
-   73.30788718376563,
-   8649125,
+   73.3129048322807,
+   8649717,
    38700,
    "Yogesh gaming 72",
    "GTA 6 IN Middle class family #funny #viral #gta6"
   ],
   [
-   58.28870351297079,
-   9561823,
-   308000,
+   58.4890235864693,
+   9594684,
+   309000,
    "GTA Verse",
    "What Happens If You Crouch in a Pool in GTA 6?"
   ],
   [
-   29.985354730348934,
-   7261323,
+   29.993419568917385,
+   7263276,
    189000,
    "HIMANSHU LEGEND ",
    "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   27.14052014824475,
-   3202135,
+   27.141435530068442,
+   3202243,
    38700,
    "Yogesh gaming 72",
    "Indian Parents vs Ghost \ud83d\udc7b\ud83d\ude02 | GTA 6 Funny Moments \ud83d\udc80"
   ],
   [
-   9.559622246640908,
-   9376842,
+   9.579235247775072,
+   9396080,
    51600,
    "ZynexAura",
    "Ranking five funniest GTA 6 gift ever moments \ud83c\udfaf#shorts"
   ],
   [
-   5.094361962422945,
-   154426,
+   5.094592885542996,
+   154433,
    433000,
    "Jeux Vid\u00e9o Magazine",
    "NOUVEAU PATCH GTA 6 \u26a0\ufe0f Rockstar partage CE QUI CHANGE DANS LE JEU"
   ],
   [
-   4.956087126920546,
-   11930879,
+   4.95615691412041,
+   11931047,
    168000,
    "Mr Ansari Magic ",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   4.666042801429561,
-   424908,
+   4.667064062456731,
+   425001,
    40200,
    "Moe.",
    "Fortnite Players Are Hating On Sayori #gaming #news"
   ],
   [
-   4.00745029817433,
-   3136538,
+   4.007584453182593,
+   3136643,
    2620000,
    "Mu Mu Life Diary",
    "It was boring until this shot #gta  #gta6  #shorts #kpop"
   ],
   [
-   3.5328872716811732,
-   2832754,
+   3.5329321693114584,
+   2832790,
    11500,
    "Tushar Dewangan 2.0",
    "When GTA 6 becomes An Emotion\ud83e\udd79 #gta6 #ps5 #gta #emotions #game #shorts #gtaworld #rockstargames"
   ],
   [
-   2.942107490900033,
-   3391789,
+   2.962371385056075,
+   3413168,
    4270000,
    "EdgarFtw",
    "EL PROBLEMA DE LUCIA EN GTA 6!"
   ],
   [
-   2.1438346707176485,
-   5263057,
+   2.1484074290999873,
+   5274283,
    4930000,
    "TheAnimeMen",
    "Cops in GTA 5 vs GTA 6\ud83d\ude2d"
   ],
   [
-   1.7333983563720878,
-   1712276,
+   1.7339298326861257,
+   1712801,
    656000,
    "JtheSlopFrog",
    "this is genuinly embarassing to witness #gaming #news"
   ],
   [
-   1.479762403554729,
-   333756,
+   1.4884346529265846,
+   335712,
    152000,
    "TonyCeno",
    "Yall CANT be serious\ud83d\ude2d #gaming #gta6 #gta #gamingnews #gamingshorts"
   ],
   [
-   1.3849436796170944,
-   5145747,
+   1.385421409095695,
+   5147522,
    1840000,
    "EverythingDolls",
    "Turning Barbie into Lucia (GTA 6)"
   ],
   [
-   1.3816908004875057,
-   192306,
+   1.3828116379282307,
+   192462,
    331000,
    "SPACE GAMING",
    "Grok Ai von Elon Musk ist einfach anders gebaut\ud83d\udc80 #detroitbecomehuman #grok #elonmusk #gaming"
   ],
   [
-   1.3733416731404346,
-   515811,
+   1.3750909291261606,
+   516468,
    435000,
    "Il Forla",
    "Il nuovo aggiornamento di GTA 6 cambia le cose"
   ],
   [
-   1.37176149250652,
-   213328,
+   1.371877237776082,
+   213346,
    14800,
    "satvikplays",
    "GTA 6 PC Mod Project Deleted by Rockstar!"
@@ -1149,11 +1139,11 @@
    "likes": 0,
    "comments": 0,
    "views": 28,
-   "reach": 22,
+   "reach": 25,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4390
+   "ig_reels_avg_watch_time": 4277
   },
   "17946803709388087": {
    "sent": "2026-12-02",
@@ -1733,6 +1723,13 @@
   "media_count": 42
  },
  "per_post": {
+  "2026-12-03b": {
+   "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-03": {
    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
    "youtube_short": null,
@@ -1742,7 +1739,7 @@
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 410,
+   "youtube_short": 418,
    "instagram_reel": 149,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2092,7 +2089,7 @@
   },
   "2026-11-16": {
    "title": "GTA 6 Might Make $1 Billion Before You Can Even Play It",
-   "youtube_short": 812,
+   "youtube_short": null,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null

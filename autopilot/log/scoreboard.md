@@ -8,8 +8,9 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-03b | — | — | — | — | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | — | — | — | — | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-02c | 410 | 149 | — | — | 559 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02c | 418 | 149 | — | — | 567 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 36 | 115 | — | — | 151 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 0 | 28 | — | — | 28 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | 92 | 111 | — | — | 203 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -59,14 +60,15 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-17 | 672 | 144 | — | — | 816 | Your 2013 Xbox One Can Play GTA 6 on Day One |
 | 2026-11-16c | — | 138 | — | — | 138 | Rockstar Made 2 of the 5 Best-Selling Games Ever |
 | 2026-11-16b | — | 121 | — | — | 121 | GTA 6 Costs You $79.99. GTA 5 Cost More |
-| 2026-11-16 | 812 | 126 | — | — | 938 | GTA 6 Might Make $1 Billion Before You Can Even Play It |
+| 2026-11-16 | — | 126 | — | — | 126 | GTA 6 Might Make $1 Billion Before You Can Even Play It |
 
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | 0 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-02 | 0 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02 | 36 | — | — | — | — | — | 0 | — | — | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 410 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02 | 418 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-01 | 232 | — | — | — | — | — | 1 | — | — | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | 124 | — | — | — | — | — | 0 | — | — | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 92 | — | — | — | — | — | 0 | — | — | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -113,7 +115,6 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-17 | 672 | 71.1 | 17 | 119 | 113 | 0.39 | 12 | 4 | 0 | Your 2013 Xbox One Can Play GTA 6 on Day One |
 | 2026-11-17 | 23 | 51.9 | 12 | — | — | — | 0 | 0 | 0 | GTA 6: Take-Two Bets $8 Billion on Your $80 |
 | 2026-11-17 | 1244 | 82.7 | 12 | 124 | 118 | 0.48 | 9 | 1 | 1 | Elden Ring Costs You $1 an Hour. Worth It? |
-| 2026-11-16 | 812 | 61.7 | 14 | 110 | 106 | 0.24 | 12 | 1 | 0 | GTA 6 Might Make $1 Billion Before You Can Even Play It |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
@@ -121,12 +122,12 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-28 | 7:23 | 8 | 13.6 | 60 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-22 | 8:06 | 10 | 25.4 | 123 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
-Traffic sources (all time): SHORTS 26375, YT_SEARCH 2998, YT_OTHER_PAGE 911, YT_CHANNEL 278, EXT_URL 30, SUBSCRIBER 15, RELATED_VIDEO 4, PLAYLIST 3, NOTIFICATION 1, NO_LINK_OTHER 0
+Traffic sources (all time): SHORTS 25118, YT_SEARCH 2952, YT_OTHER_PAGE 905, YT_CHANNEL 271, EXT_URL 24, SUBSCRIBER 13, RELATED_VIDEO 4, PLAYLIST 2, NOTIFICATION 1, NO_LINK_OTHER 0
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | reel | 28 | 22 | 0 | 0 | 0 | 0 | 4.4 | An hour of Resident Evil Requiem costs more than an hour at  |
+| 2026-12-02 | reel | 28 | 25 | 0 | 0 | 0 | 0 | 4.3 | An hour of Resident Evil Requiem costs more than an hour at  |
 | 2026-12-02 | reel | 115 | 102 | 0 | 0 | 0 | 0 | 4.8 | Right now Control Resonant's Deluxe Edition is $4 cheaper th |
 | 2026-12-02 | reel | 149 | 114 | 2 | 0 | 0 | 0 | 7.3 | 28 hours of Silksong for $19.99. That's 71¢ an hour, and a m |
 | 2026-12-02 | reel | 162 | 138 | 0 | 0 | 0 | 1 | 5.8 | FF7 Rebirth for 15¢ an hour, a movie for $6. The $7.49 Steam |
