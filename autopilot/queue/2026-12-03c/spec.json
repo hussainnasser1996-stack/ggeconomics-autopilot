@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #36",
   "headline": "SILENT HILL 2 COSTS YOU |$1.22/HR|",
-  "topic": "Silent Hill 2 (2024 remake, Bloober Team/Konami) on Steam US (appid 2124490): $19.59, 72% off $69.99 (appdetails cc=us, 3 Dec 2026 ~00:30 UTC) ÷ main story 16 h (HowLongToBeat via Dekudeals 16 h; creative director Mateusz Lenart 16-18 h first run, via GamingBolt) = $1.22/h (19.59/16 = 1.224); completionist 32.5 h (HLTB via Dekudeals) = 60¢/h (19.59/32.5 = 0.603); vs ~$12 / 2 h = $6/h movie. Silent Hill f was 27b (different game). E6 arm A (odd day: c = A, 5 lines).",
+  "topic": "Silent Hill 2 (2024 remake, Bloober Team/Konami) on Steam US (appid 2124490): $19.59, 72% off $69.99 (appdetails cc=us, 3 Dec 2026 ~00:30 UTC) \u00f7 main story 16 h (HowLongToBeat via Dekudeals 16 h; creative director Mateusz Lenart 16-18 h first run, via GamingBolt) = $1.22/h (19.59/16 = 1.224); completionist 32.5 h (HLTB via Dekudeals) = 60\u00a2/h (19.59/32.5 = 0.603); vs ~$12 / 2 h = $6/h movie. Silent Hill f was 27b (different game). E6 arm A (odd day: c = A, 5 lines).",
   "vo": "vo/d_2026_12_03c/vo.wav",
   "timelinePath": "vo/d_2026_12_03c/timeline.json",
   "timeline": {
@@ -11,22 +11,74 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_03c",
+    "from": 4.3,
+    "dur": 2.2,
+    "shot": 1
+   },
+   {
+    "src": "d_2026_12_03c",
+    "from": 37.9,
+    "dur": 2.2,
+    "shot": 9,
+    "zoom": 1.62
+   },
+   {
+    "src": "d_2026_12_03c",
+    "from": 8.5,
+    "dur": 2.2,
+    "shot": 2
+   },
+   {
+    "src": "d_2026_12_03c",
+    "from": 29.5,
+    "dur": 2.2,
+    "shot": 7,
+    "zoom": 1.126
+   },
+   {
+    "src": "d_2026_12_03c",
+    "from": 12.7,
+    "dur": 2.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_03c",
+    "from": 25.3,
+    "dur": 2.2,
+    "shot": 6
+   },
+   {
+    "src": "d_2026_12_03c",
+    "from": 16.9,
+    "dur": 1.42,
+    "shot": 4
+   },
+   {
+    "src": "d_2026_12_03c",
+    "from": 21.1,
+    "dur": 2.2,
+    "shot": 5,
+    "zoom": 1.644
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1.22/HR",
     "label": "Silent Hill 2, main story",
-    "note": "$19.59 on Steam ÷ 16 h to beat · our math",
+    "note": "$19.59 on Steam \u00f7 16 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "big",
     "line": "full",
-    "value": "60¢/HR",
+    "value": "60\u00a2/HR",
     "label": "Completionist, 32.5 h",
-    "note": "HowLongToBeat · our math",
+    "note": "HowLongToBeat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -43,7 +95,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: KONAMI · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: KONAMI \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }

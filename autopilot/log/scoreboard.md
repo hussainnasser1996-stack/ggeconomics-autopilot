@@ -8,6 +8,7 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-03c | — | — | — | — | 0 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | 0 | — | — | — | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 0 | — | — | — | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-02c | 448 | 149 | — | — | 597 | Silksong Costs You 71¢ an Hour. Worth It? |
