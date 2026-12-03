@@ -113,7 +113,9 @@ for c in spec.get("candidates", []) + [{"source": "library", "generic": True}]:
             if r.get("reel"): r["url"] = reel(r["reel"])
             subprocess.run(["python3", "autopilot/scripts/fetch_footage.py", r["label"], tag, "--url", r["url"]], cwd=GN, check=True,
                            stdout=subprocess.DEVNULL)
-            rough = usable(); n = clean(r) if rough >= 3 else 0
+            # a stills reel always gets the real count: the rough filter is tuned for trailers (trims the first 7% / last
+            # 12%, brightness 28+, saturation, motion) and said 2 for Silent Hill 2's 10 screenshots (3 Dec, 12-03c)
+            rough = usable(); n = clean(r) if rough >= 3 or r.get("reel") else 0
             print(f"{r['label']}: {n} clean shots (rough {rough})")
         except Exception as e:
             print(f"{r['label']} failed: {e}", file=sys.stderr); continue
