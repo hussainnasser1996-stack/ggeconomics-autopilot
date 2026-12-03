@@ -161,7 +161,10 @@ STILLS = str(src.get("id", "")).startswith("steamshots:")
 for s0 in shots:
     if not STILLS and (s0["start"] < total * 0.07 or s0["end"] > total * 0.88): continue
     if s0["dur"] < 1.35 or not ((18 if STILLS else 28) <= s0["bright"] <= 225) or s0["sharp"] < 120: continue
-    if s0["sat"] < 22 or s0["motion"] < 3: continue          # grey logo slates / frozen holds
+    # grey logo slates / frozen holds. Not for stills (3 Dec: Silent Hill 2's fog stills are sat 17-18 and the reel's slow
+    # Ken Burns push measures motion 2.4-3.0, so 12-03c's 10 official screenshots counted 0 and the build failed twice;
+    # logo/title/ad-card/poster checks below still catch slates)
+    if not STILLS and (s0["sat"] < 22 or s0["motion"] < 3): continue
     segs = scan(s0["start"] + 0.1, s0["end"] - 0.05)
     for k, (a, b, gmax) in enumerate(segs):                # each piece between hidden cuts is judged on its own
         s = {**s0, "start": round(a - 0.12, 2), "end": round(b + 0.05, 2), "dur": round(b - a + 0.17, 2)}   # clip starts at start+0.12 = a
