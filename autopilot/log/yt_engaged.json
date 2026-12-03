@@ -311,10 +311,16 @@
  },
  "NpAYnp_3k80": {
   "queue": "2026-12-03b",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "How many hours have you put into Space Marine 2?"
  },
  "cCgiBddirV4": {
   "queue": "2026-12-03",
+  "captions": "skipped: music-only"
+ },
+ "nYZAEfRctDg": {
+  "queue": "2026-12-03c",
+  "comment": "How many hours did Silent Hill 2 take you?",
   "captions": "skipped: music-only"
  }
 }

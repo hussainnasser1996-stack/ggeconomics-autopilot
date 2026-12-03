@@ -5,7 +5,7 @@
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
    "viewCount": 31933,
    "subscriberCount": 15,
-   "videoCount": 52
+   "videoCount": 54
   },
   "traffic_sources": {
    "SHORTS": 25112,
@@ -23,10 +23,18 @@
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "dur": 14
+   },
+   "nYZAEfRctDg": {
+    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
+    "published": "2026-12-03",
+    "views": 36,
+    "likes": 0,
+    "comments": 0,
+    "dur": 15
    },
    "cCgiBddirV4": {
     "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
@@ -39,7 +47,7 @@
    "mmis1ibZliU": {
     "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 13,
+    "views": 28,
     "likes": 0,
     "comments": 1,
     "dur": 14
@@ -47,7 +55,7 @@
    "g4nPtbJdiT8": {
     "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 66,
+    "views": 97,
     "likes": 1,
     "comments": 1,
     "dur": 16
@@ -55,7 +63,7 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 448,
+    "views": 468,
     "likes": 1,
     "comments": 4,
     "dur": 13
@@ -63,7 +71,7 @@
    "rAP9ZTqW7bo": {
     "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 279,
+    "views": 298,
     "likes": 1,
     "comments": 5,
     "dur": 15
@@ -71,7 +79,7 @@
    "oKOIpiBGXS8": {
     "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 128,
+    "views": 130,
     "likes": 0,
     "comments": 1,
     "dur": 14
@@ -79,7 +87,7 @@
    "djdQIR8n9iI": {
     "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 105,
+    "views": 112,
     "likes": 0,
     "comments": 1,
     "dur": 15
@@ -105,7 +113,7 @@
    "xvbcEXGoXuI": {
     "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 302,
+    "views": 303,
     "likes": 1,
     "comments": 1,
     "dur": 15,
@@ -123,7 +131,7 @@
    "WgdGedbq3G8": {
     "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 389,
+    "views": 391,
     "likes": 0,
     "comments": 5,
     "dur": 13,
@@ -213,7 +221,7 @@
    "wJb9fh6iPBA": {
     "title": "Persona 5 Royal Costs You 17\u00a2 an Hour. Worth It?",
     "published": "2026-11-28",
-    "views": 444,
+    "views": 446,
     "likes": 5,
     "comments": 1,
     "dur": 15,
@@ -244,7 +252,7 @@
    "OzXgC13eM6c": {
     "title": "Celeste Costs You 59\u00a2 an Hour. Worth It?",
     "published": "2026-11-28",
-    "views": 652,
+    "views": 653,
     "likes": 1,
     "comments": 1,
     "dur": 11,
@@ -370,7 +378,7 @@
    "pqPrl4AgZwo": {
     "title": "5 Steam Black Friday Deals Under $1 an Hour",
     "published": "2026-11-25",
-    "views": 312,
+    "views": 313,
     "likes": 0,
     "comments": 0,
     "dur": 15,
@@ -388,7 +396,7 @@
    "xEybg5ZKlT4": {
     "title": "Fallout 3 Costs You 19\u00a2 an Hour. Worth It?",
     "published": "2026-11-25",
-    "views": 1374,
+    "views": 1375,
     "likes": 20,
     "comments": 5,
     "dur": 13,
@@ -671,7 +679,7 @@
    "rYs3I31mOTs": {
     "title": "Hollow Knight Costs You 56\u00a2 an Hour. Worth It?",
     "published": "2026-11-20",
-    "views": 1653,
+    "views": 1654,
     "likes": 19,
     "comments": 11,
     "dur": 14,
@@ -811,19 +819,6 @@
     "hold_end": 27,
     "vs_similar_3s": 0.39,
     "dur_s": 25
-   },
-   "qk-9G5Knq5U": {
-    "title": "GTA 6: Take-Two Bets $8 Billion on Your $80",
-    "published": "2026-11-17",
-    "views": 23,
-    "likes": 0,
-    "comments": 1,
-    "dur": 24,
-    "an_views": 23,
-    "avg_view_s": 12,
-    "avg_view_pct": 51.9,
-    "subs": 0,
-    "shares": 0
    }
   }
  },
@@ -832,98 +827,128 @@
   {
    "title": "Suzy Says",
    "channel": "CoryxKenshin",
-   "views": 2709957,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "It's Finally Over...",
-   "channel": "Papa Meat",
-   "views": 964059,
+   "views": 3448508,
    "published": "2026-12-02"
   },
   {
    "title": "Merry Nightmares\u2026",
    "channel": "CaseOh",
-   "views": 451853,
+   "views": 692099,
    "published": "2026-12-02"
   },
   {
-   "title": "Marvel's Iron Man - Official Reveal Teaser Trailer",
-   "channel": "IGN",
-   "views": 1387204,
+   "title": "It's Finally Over...",
+   "channel": "Papa Meat",
+   "views": 1198687,
    "published": "2026-12-02"
   },
   {
    "title": "Okay... We Might Actually Clean The Moon",
    "channel": "SMii7Yminus",
-   "views": 135330,
+   "views": 324369,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Marvel's Iron Man - Official Reveal Teaser Trailer",
+   "channel": "IGN",
+   "views": 1694324,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | ROB RUN | BUSINESS TAKEOVER | KONA X JOHN | THE DYNASTY GROWS | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1054700,
    "published": "2026-12-03"
   },
   {
    "title": "bella is in love with me..",
    "channel": "nobrainjames",
-   "views": 688512,
+   "views": 1117849,
    "published": "2026-12-02"
   },
   {
    "title": "Basically CoD Zombies... But with Rats",
    "channel": "SMii7Y",
-   "views": 903947,
+   "views": 1180481,
    "published": "2026-12-02"
+  },
+  {
+   "title": "\ud83d\udd34 LIVE! - 10x PIRATE TOKEN SOON in FORTNITE! (DAY 6 of 10 MARATHON)",
+   "channel": "Typical Gamer",
+   "views": 889324,
+   "published": "2026-12-03"
   },
   {
    "title": "The Chiefs Super Bowl! Wheel of MUT! Ep. #20",
    "channel": "MMG",
-   "views": 230171,
+   "views": 312664,
    "published": "2026-12-02"
   },
   {
    "title": "NEW PACKS IN RAINBOW SIX SIEGE (200 PACK OPENING)",
    "channel": "Jynxzi",
-   "views": 328814,
+   "views": 482877,
    "published": "2026-12-02"
   },
   {
    "title": "Hermitcraft 11: Episode 33 - Friends?",
    "channel": "Mumbo Jumbo",
-   "views": 483910,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "WOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOW",
-   "channel": "GothamChess",
-   "views": 961192,
+   "views": 615260,
    "published": "2026-12-02"
   },
   {
    "title": "I make fake ghost videos in South Korea until a real ghost started showing up to ruin my life",
    "channel": "Kubz Scouts",
-   "views": 150361,
+   "views": 229840,
    "published": "2026-12-02"
   },
   {
-   "title": "GTA 6 Review",
-   "channel": "penguinz0",
-   "views": 1959138,
+   "title": "WOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOW",
+   "channel": "GothamChess",
+   "views": 1190637,
    "published": "2026-12-02"
   },
   {
    "title": "i thought i heard something..",
    "channel": "Tyler & Snowi",
-   "views": 278547,
+   "views": 479302,
    "published": "2026-12-03"
   },
   {
-   "title": "I Faked Being SICK To Skip School in Roblox...",
-   "channel": "More Techy",
-   "views": 388044,
-   "published": "2026-12-02"
+   "title": "Quadrillion Carrots Is Good",
+   "channel": "DangerouslyFunny",
+   "views": 133703,
+   "published": "2026-12-03"
   },
   {
    "title": "We Shredded One BILLION Dollars",
    "channel": "Grizzy",
-   "views": 150313,
+   "views": 239752,
    "published": "2026-12-03"
+  },
+  {
+   "title": "GTA 6 Review",
+   "channel": "penguinz0",
+   "views": 2039922,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "I Faked Being SICK To Skip School in Roblox...",
+   "channel": "More Techy",
+   "views": 469658,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "GTA 6 - Part 43 - Jason Goes Hunting",
+   "channel": "TmarTn2",
+   "views": 126804,
+   "published": "2026-12-02"
+  },
+  {
+   "title": "I Survived 10,000 Days in Minecraft Hardcore [FULL MOVIE]",
+   "channel": "aCookieGod",
+   "views": 271781,
+   "published": "2026-12-02"
   },
   {
    "title": "Roblox Stories LIVE \ud83d\udd34New Story Every Few Minutes! #shorts #shortslive #roblox",
@@ -932,195 +957,193 @@
    "published": "2026-12-03"
   },
   {
-   "title": "Quadrillion Carrots Is Good",
-   "channel": "DangerouslyFunny",
-   "views": 44348,
+   "title": "BO3 Zombies - Every Map Is Broken Now",
+   "channel": "VanossGaming",
+   "views": 182375,
    "published": "2026-12-03"
-  },
-  {
-   "title": "GTA 6 - Part 43 - Jason Goes Hunting",
-   "channel": "TmarTn2",
-   "views": 73266,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "I Survived 10,000 Days in Minecraft Hardcore [FULL MOVIE]",
-   "channel": "aCookieGod",
-   "views": 166834,
-   "published": "2026-12-02"
   },
   {
    "title": "Aphmau\u2019s DAUGHTER Is Being BULLIED!",
    "channel": "Aphmau",
-   "views": 220790,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner",
-   "channel": "TGG",
-   "views": 831120,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "How I accidentally won the most BRUTAL minecraft event... again",
-   "channel": "Chuck Nasty",
-   "views": 667304,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "Spending $8,592,679 For The LONGEST ARMS In Roblox..",
-   "channel": "Foltyn",
-   "views": 304187,
+   "views": 333956,
    "published": "2026-12-02"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 13 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 23 views after 24h: GTA 6: Take-Two Bets $8 Billion on Your "
+  "REACH ALARM: youtube 28 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   149.1938424375958,
-   840201,
-   695,
+   176.71283639144127,
+   989408,
+   734,
    "Hansi Ka Pitara by Beena kanpuriya ",
    "Mujhe GTA 6 chahie \ud83d\ude4f #viralGTA6# GamingNews,# RockstarGames#GTA6Trailer, Gaming2026"
   ],
   [
-   63.92868239877749,
-   8850536,
-   39400,
-   "Yogesh gaming 72",
-   "GTA 6 IN Middle class family #funny #viral #gta6"
+   84.07972657831918,
+   6167704,
+   5100,
+   "Arif Magic Reveal 2",
+   "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   63.67592788139383,
-   11680734,
-   310000,
+   73.53632161147088,
+   13489528,
+   312000,
    "GTA Verse",
    "What Happens If You Crouch in a Pool in GTA 6?"
   ],
   [
-   7.536589065335923,
-   9492475,
-   61200,
+   65.70231780733776,
+   9096085,
+   40100,
+   "Yogesh gaming 72",
+   "GTA 6 IN Middle class family #funny #viral #gta6"
+  ],
+  [
+   40.93505551157081,
+   2946676,
+   156000,
+   "DMS",
+   "Top 1 family friendly moments in gta 6"
+  ],
+  [
+   15.383831285394363,
+   3487788,
+   135000,
+   "JayWayyGaming",
+   "4 Secret Legendary Weapon Locations in GTA 6"
+  ],
+  [
+   8.210191599118417,
+   10340890,
+   61800,
    "Kaishorts",
    "Flower In A Hurricane \u2013 GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed"
   ],
   [
-   6.3195537010089415,
-   5061736,
-   15400,
+   6.595841849768647,
+   5256485,
+   15500,
    "PatchedOut",
    "Just Deleted GTA 6's First-Person Mode"
   ],
   [
-   5.530730012403036,
-   2139165,
-   27200,
-   "HRK HASAN",
-   "\u20b97,500 GTA 6 vs \u20b9750 Desi CD\ud83e\udd23"
-  ],
-  [
-   5.308707797483493,
-   6265332,
-   148000,
-   "Kishan boi ",
-   "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   4.69363557816124,
-   428005,
+   4.711269404891497,
+   429613,
    40200,
    "Moe.",
    "Fortnite Players Are Hating On Sayori #gaming #news"
   ],
   [
-   4.413171351000987,
-   122555,
-   389,
+   4.649251687436169,
+   131065,
+   394,
    "Battle Zone",
    "JONATHAN EXPOSED?! \ud83d\ude31#jonathan #soul #bgminews #shorts #bgmi"
   ],
   [
-   4.0087710895803905,
-   3142670,
-   2620000,
-   "Mu Mu Life Diary",
-   "It was boring until this shot #gta  #gta6  #shorts #kpop"
-  ],
-  [
-   3.652354177939739,
-   4211105,
+   3.765058281970999,
+   4341051,
    4280000,
    "EdgarFtw",
    "EL PROBLEMA DE LUCIA EN GTA 6!"
   ],
   [
-   3.4348608400643146,
-   2808010,
+   3.479005005503982,
+   2844098,
    1900000,
    "Asmongold Clips",
    "GTA 6 is exposing ALL of them.."
   ],
   [
-   2.607041195164755,
-   3487114,
+   2.7736762860076474,
+   615340,
+   35400,
+   "ZaraGaming ",
+   "NEW TREND CAPCUT PRESET FFVIRALSHORT IN YOUTUBE || IT'S ZARA GAMING #shorts #tiktok"
+  ],
+  [
+   2.6652551430835163,
+   3562424,
    1200000,
    "ALEX KING",
    "Who Escapes? BJ vs Jason vs Lucia! \ud83d\ude31\ud83d\udca6 #gta6 #shorts"
   ],
   [
-   2.30527962188447,
-   5663003,
+   2.4498872975647603,
+   6018237,
    4930000,
    "TheAnimeMen",
    "Cops in GTA 5 vs GTA 6\ud83d\ude2d"
   ],
   [
-   1.8780548694199475,
-   423931,
+   2.326783505907689,
+   5010011,
+   4900000,
+   "gta2025",
+   "que pasa al agachar al personaje en el agua en #gta6"
+  ],
+  [
+   1.9913368447082314,
+   449502,
    152000,
    "TonyCeno",
    "Yall CANT be serious\ud83d\ude2d #gaming #gta6 #gta #gamingnews #gamingshorts"
   ],
   [
-   1.7507324662723833,
-   1732132,
-   656000,
+   1.7692370663793697,
+   1750440,
+   657000,
    "JtheSlopFrog",
    "this is genuinly embarassing to witness #gaming #news"
   ],
   [
-   1.411843042005254,
-   530195,
+   1.5216126692170393,
+   4014858,
+   215000,
+   "dimfected",
+   "This GTA 6 Setting Can Make Driving Feel SO Much Better! #gta6 #gaming"
+  ],
+  [
+   1.468101603380682,
+   551322,
    435000,
    "Il Forla",
    "Il nuovo aggiornamento di GTA 6 cambia le cose"
-  ],
-  [
-   1.4028214601873266,
-   195247,
-   331000,
-   "SPACE GAMING",
-   "Grok Ai von Elon Musk ist einfach anders gebaut\ud83d\udc80 #detroitbecomehuman #grok #elonmusk #gaming"
-  ],
-  [
-   1.3844897767571065,
-   217109,
-   14900,
-   "satvikplays",
-   "GTA 6 PC Mod Project Deleted by Rockstar!"
-  ],
-  [
-   1.3603238684251373,
-   3596782,
-   214000,
-   "dimfected",
-   "This GTA 6 Setting Can Make Driving Feel SO Much Better! #gta6 #gaming"
   ]
  ],
  "ig_graph": {
+  "18173661436479323": {
+   "sent": "2026-12-03",
+   "type": "reel",
+   "caption": "A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 costs you $1.58 an hour. A movie costs $6.\nWarhammer 40,000: Space Marine 2 is $14.99 on Steam right now (75% off $59.99). The campaign takes about 9.5 hours (HowLongToBeat): $1.58 an hour. A $12 movie ticket for 2 hours is $6 an hour. Our own",
+   "link": "https://www.instagram.com/reel/DgfTVf2NQu8/",
+   "likes": 0,
+   "comments": 0,
+   "views": 37,
+   "reach": 21,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4421
+  },
+  "18132602230856803": {
+   "sent": "2026-12-03",
+   "type": "reel",
+   "caption": "16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour, and a movie costs you $6.\nSilent Hill 2 (the 2024 remake) is $19.59 on Steam right now, 72% off $69.99. The main story takes about 16 hours (HowLongToBeat; the director said 16-18): $1.22 an hour. Go for 100% (about 32.5 hours) and it's 60\u00a2",
+   "link": "https://www.instagram.com/reel/DgfFjB-hhWw/",
+   "likes": 0,
+   "comments": 0,
+   "views": 53,
+   "reach": 46,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3479
+  },
   "18091007906303916": {
    "sent": "2026-12-02",
    "type": "reel",
@@ -1128,12 +1151,12 @@
    "link": "https://www.instagram.com/reel/DgdsL_dIX8N/",
    "likes": 0,
    "comments": 0,
-   "views": 37,
-   "reach": 33,
+   "views": 42,
+   "reach": 36,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4043
+   "ig_reels_avg_watch_time": 3794
   },
   "17946803709388087": {
    "sent": "2026-12-02",
@@ -1143,11 +1166,11 @@
    "likes": 0,
    "comments": 0,
    "views": 116,
-   "reach": 102,
+   "reach": 103,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4780
+   "ig_reels_avg_watch_time": 4741
   },
   "17900362644417805": {
    "sent": "2026-12-02",
@@ -1710,20 +1733,20 @@
   "username": "ggeconomics",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 42
+  "media_count": 44
  },
  "per_post": {
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
-   "youtube_short": null,
-   "instagram_reel": null,
+   "youtube_short": 36,
+   "instagram_reel": 53,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 7,
+   "instagram_reel": 37,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -1736,56 +1759,56 @@
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 448,
+   "youtube_short": 468,
    "instagram_reel": 149,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02b": {
    "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
-   "youtube_short": 66,
+   "youtube_short": 97,
    "instagram_reel": 116,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02": {
    "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
-   "youtube_short": 13,
-   "instagram_reel": 37,
+   "youtube_short": 28,
+   "instagram_reel": 42,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01c": {
    "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
-   "youtube_short": 105,
+   "youtube_short": 112,
    "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01b": {
    "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
-   "youtube_short": 128,
+   "youtube_short": 130,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01": {
    "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
-   "youtube_short": 279,
+   "youtube_short": 298,
    "instagram_reel": 162,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-30c": {
    "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
-   "youtube_short": 389,
+   "youtube_short": 391,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-30b": {
    "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
-   "youtube_short": 302,
+   "youtube_short": 303,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1820,14 +1843,14 @@
   },
   "2026-11-28c": {
    "title": "Celeste Costs You 59\u00a2 an Hour. Worth It?",
-   "youtube_short": 652,
+   "youtube_short": 653,
    "instagram_reel": 125,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-28b": {
    "title": "Persona 5 Royal Costs You 17\u00a2 an Hour. Worth It?",
-   "youtube_short": 444,
+   "youtube_short": 446,
    "instagram_reel": 215,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1890,14 +1913,14 @@
   },
   "2026-11-25b": {
    "title": "Fallout 3 Costs You 19\u00a2 an Hour. Worth It?",
-   "youtube_short": 1374,
+   "youtube_short": 1375,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-11-25": {
    "title": "5 Steam Black Friday Deals Under $1 an Hour",
-   "youtube_short": 312,
+   "youtube_short": 313,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1988,7 +2011,7 @@
   },
   "2026-11-20c": {
    "title": "Hollow Knight Costs You 56\u00a2 an Hour. Worth It?",
-   "youtube_short": 1653,
+   "youtube_short": 1654,
    "instagram_reel": 151,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2058,7 +2081,7 @@
   },
   "2026-11-17b": {
    "title": "GTA 6: Take-Two Bets $8 Billion on Your $80",
-   "youtube_short": 23,
+   "youtube_short": null,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null

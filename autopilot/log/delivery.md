@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-03 09:10 UTC · took 10 s
+# Delivery check · 2026-12-03 15:10 UTC · took 12 s
 
 ## Problems
 - none
@@ -11,15 +11,14 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~349 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~406 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-02 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-03 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-03 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-03b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-03b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-03c: not booked yet, a build is running/queued → checked again next run
+- 2026-12-03c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-03c: {'video': 'nYZAEfRctDg', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -55,3 +54,6 @@ GitHub Actions minutes used this month: ~349 (public repo: free, no cap)
 | 2026-12-02c | instagram_reel | direct (own API) | 2026-12-02T12:00:00.000Z | 17900362644417805 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-03 | youtube_short | direct (own API) | 2026-12-03T23:00:00.000Z | https://www.youtube.com/shorts/cCgiBddirV4 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03b | youtube_short | direct (own API) | 2026-12-03T14:00:00.000Z | https://www.youtube.com/shorts/NpAYnp_3k80 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03b | instagram_reel | direct (own API) | 2026-12-03T14:00:00.000Z | 18173661436479323 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03c | youtube_short | direct (own API) | 2026-12-03T12:00:00.000Z | https://www.youtube.com/shorts/nYZAEfRctDg | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
+| 2026-12-03c | instagram_reel | direct (own API) | 2026-12-03T12:00:00.000Z | 18132602230856803 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
