@@ -1,0 +1,10 @@
+#10 Football Manager 27: 30.0/30 s, 12 clips, 384 pieces rejected, rule tier 4
+#9 EA SPORTS FC 27: 33.0/40 s, 15 clips, 77 pieces rejected, rule tier 3, 2 screenshots
+#8 Stardew Valley: 34.2/40 s, 11 clips, 50 pieces rejected, rule tier 2
+#7 Warhammer 40,000: Dawn of War IV: 40.0/40 s, 18 clips, 74 pieces rejected, rule tier 1
+#6 Cyberpunk 2077: 40.0/40 s, 18 clips, 65 pieces rejected, rule tier 1
+#5 Red Dead Redemption 2: 33.0/40 s, 13 clips, 35 pieces rejected, rule tier 4, 3 screenshots
+#4 Phantom Blade Zero: 36.0/36 s, 16 clips, 6 pieces rejected, rule tier 1
+#3 Grand Theft Auto V Enhanced: 36.8/45 s, 19 clips, 26 pieces rejected, rule tier 3, 4 screenshots
+#2 Slay the Spire 2: 36.1/45 s, 17 clips, 15 pieces rejected, rule tier 1
+#1 Rust: 58.1/60 s, 28 clips, 87 pieces rejected, rule tier 1
