@@ -8,11 +8,12 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-04c | — | — | — | — | 0 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04b | — | — | — | — | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | — | — | — | — | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | 79 | 73 | — | — | 152 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | 232 | 129 | — | — | 361 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 32 | 8 | — | — | 40 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03 | 35 | 8 | — | — | 43 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-02c | 521 | 152 | — | — | 673 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 131 | 118 | — | — | 249 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 41 | 51 | — | — | 92 | RE Requiem Costs You $6.36 an Hour. Worth It? |
@@ -55,7 +56,7 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-19c | 1709 | 149 | — | — | 1858 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
 | 2026-11-19b | 522 | 113 | — | — | 635 | GTA 6 vs GTA 5: You Waited 4,811 Days |
 | 2026-11-19 | 985 | 249 | — | — | 1234 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
-| 2026-11-18c | 864 | 100 | — | — | 964 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
+| 2026-11-18c | — | 100 | — | — | 100 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 | 2026-11-18b | 56 | — | — | — | 56 | GTA 6 Beat Cyberpunk's 8M Pre-Order Record? |
 | 2026-11-18 | 1042 | 178 | — | — | 1220 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
 | 2026-11-17c | — | 127 | — | — | 127 | Elden Ring Costs You $1 an Hour. Worth It? |
@@ -68,8 +69,9 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-03 | 32 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03 | 35 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03 | 232 | — | — | — | — | — | 0 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 79 | — | — | — | — | — | 0 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-02 | 41 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
@@ -117,7 +119,6 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-19 | 1709 | 92.6 | 12 | 129 | 123 | 0.59 | 15 | 2 | 0 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
 | 2026-11-18 | 1042 | 65.3 | 15 | 113 | 110 | 0.31 | 18 | 1 | 1 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
 | 2026-11-18 | 56 | 71.4 | 11 | 126 | 116 | 0.45 | 0 | 0 | 0 | GTA 6 Beat Cyberpunk's 8M Pre-Order Record? |
-| 2026-11-18 | 864 | 77.8 | 11 | 120 | 115 | 0.45 | 3 | 0 | 1 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
@@ -130,7 +131,7 @@ Traffic sources (all time): SHORTS 24039, YT_SEARCH 3049, YT_OTHER_PAGE 894, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | reel | 8 | 6 | 0 | 0 | 0 | 0 | 2.6 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
+| 2026-12-03 | reel | 8 | 7 | 0 | 0 | 0 | 0 | 2.6 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
 | 2026-12-03 | reel | 129 | 104 | 0 | 0 | 0 | 0 | 4.7 | A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 cos |
 | 2026-12-03 | reel | 73 | 63 | 0 | 0 | 0 | 0 | 3.4 | 16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour,  |
 | 2026-12-02 | reel | 51 | 45 | 0 | 0 | 0 | 0 | 3.9 | An hour of Resident Evil Requiem costs more than an hour at  |
@@ -180,4 +181,4 @@ Traffic sources (all time): SHORTS 24039, YT_SEARCH 3049, YT_OTHER_PAGE 894, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 32 views after 24h: Dead Space Costs You 50¢ an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 35 views after 24h: Dead Space Costs You 50¢ an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t

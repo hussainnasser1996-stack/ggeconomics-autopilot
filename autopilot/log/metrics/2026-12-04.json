@@ -20,6 +20,14 @@
    "NO_LINK_OTHER": 0
   },
   "videos": {
+   "jiWRNwj0y84": {
+    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
+    "published": "2026-12-04",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "NF_Cj_Jsf6w": {
     "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
     "published": "2026-12-04",
@@ -31,7 +39,7 @@
    "cCgiBddirV4": {
     "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 32,
+    "views": 35,
     "likes": 0,
     "comments": 0,
     "dur": 16
@@ -821,24 +829,6 @@
     "hold_end": 32,
     "vs_similar_3s": 0.45,
     "dur_s": 16
-   },
-   "WNOKpKZ_STA": {
-    "title": "Baldur's Gate 3 Costs You 82\u00a2 an Hour. Worth It?",
-    "published": "2026-11-18",
-    "views": 864,
-    "likes": 3,
-    "comments": 1,
-    "dur": 15,
-    "an_views": 864,
-    "avg_view_s": 11,
-    "avg_view_pct": 77.8,
-    "subs": 1,
-    "shares": 0,
-    "hold_1s": 120,
-    "hold_3s": 115,
-    "hold_end": 34,
-    "vs_similar_3s": 0.45,
-    "dur_s": 15
    }
   }
  },
@@ -847,37 +837,37 @@
   {
    "title": "Marvel\u2019s Iron Man | Official Reveal Trailer",
    "channel": "Marvel Entertainment",
-   "views": 8008636,
+   "views": 8212373,
    "published": "2026-12-03"
   },
   {
    "title": "Suzy Says",
    "channel": "CoryxKenshin",
-   "views": 4227559,
+   "views": 4249461,
    "published": "2026-12-02"
   },
   {
    "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
    "channel": "PlayOverwatch",
-   "views": 668107,
+   "views": 695095,
    "published": "2026-12-03"
   },
   {
    "title": "Merry Nightmares\u2026",
    "channel": "CaseOh",
-   "views": 932259,
+   "views": 936156,
    "published": "2026-12-02"
   },
   {
    "title": "It's Finally Over...",
    "channel": "Papa Meat",
-   "views": 1455475,
+   "views": 1460397,
    "published": "2026-12-02"
   },
   {
    "title": "Okay... We Might Actually Clean The Moon",
    "channel": "SMii7Yminus",
-   "views": 459610,
+   "views": 461369,
    "published": "2026-12-03"
   },
   {
@@ -901,31 +891,31 @@
   {
    "title": "How I got the Bills Must be Paid Speedrun WORLD RECORD",
    "channel": "AstralSpiff",
-   "views": 202510,
+   "views": 206386,
    "published": "2026-12-03"
   },
   {
    "title": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
    "channel": "Cash",
-   "views": 315034,
+   "views": 320977,
    "published": "2026-12-03"
   },
   {
    "title": "\ud83d\udd34LIVE | ROB RUN | BUSINESS TAKEOVER | KONA X JOHN | THE DYNASTY GROWS | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1087867,
+   "views": 1088581,
    "published": "2026-12-03"
   },
   {
    "title": "bella is in love with me..",
    "channel": "nobrainjames",
-   "views": 1540281,
+   "views": 1547325,
    "published": "2026-12-02"
   },
   {
    "title": "Suzy Says..",
    "channel": "Foltyn",
-   "views": 716000,
+   "views": 724468,
    "published": "2026-12-03"
   },
   {
@@ -949,13 +939,13 @@
   {
    "title": "Basically CoD Zombies... But with Rats",
    "channel": "SMii7Y",
-   "views": 1472803,
+   "views": 1479813,
    "published": "2026-12-02"
   },
   {
    "title": "NEW PACKS IN RAINBOW SIX SIEGE (200 PACK OPENING)",
    "channel": "Jynxzi",
-   "views": 701032,
+   "views": 707101,
    "published": "2026-12-02"
   },
   {
@@ -967,79 +957,86 @@
   {
    "title": "The Chiefs Super Bowl! Wheel of MUT! Ep. #20",
    "channel": "MMG",
-   "views": 384172,
+   "views": 386089,
    "published": "2026-12-02"
   },
   {
    "title": "Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast",
    "channel": "World of Warcraft",
-   "views": 101624,
+   "views": 105284,
    "published": "2026-12-03"
   },
   {
    "title": "We Built The PERFECT Bridge in Roblox...",
    "channel": "Techys",
-   "views": 150562,
+   "views": 154255,
    "published": "2026-12-03"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 32 views after 24h: Dead Space Costs You 50\u00a2 an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 35 views after 24h: Dead Space Costs You 50\u00a2 an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   181.5240086417172,
-   1091560,
+   181.53248982867964,
+   1091611,
    741,
    "Hansi Ka Pitara by Beena kanpuriya ",
    "Mujhe GTA 6 chahie \ud83d\ude4f #viralGTA6# GamingNews,# RockstarGames#GTA6Trailer, Gaming2026"
   ],
   [
-   132.80611755603638,
-   2502056,
+   132.83631939040353,
+   2502625,
    4450,
    "The Gaming Toad",
    "Beers in GTA 6 are the best weapons \ud83d\ude2d Part 3 #gta6  #gtavi"
   ],
   [
-   85.52705456387633,
-   6995226,
+   85.56763428125751,
+   6998545,
    5480,
    "Arif Magic Reveal 2",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   65.82992214822279,
-   9277736,
+   65.83266809614278,
+   9278123,
    40300,
    "Yogesh gaming 72",
    "GTA 6 IN Middle class family #funny #viral #gta6"
   ],
   [
-   18.48304722494578,
-   5456035,
+   18.535453915989716,
+   5471505,
    23900,
    "Kishormagic1998",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   16.538355884002563,
-   3787144,
+   16.567693209129025,
+   3793862,
    136000,
    "JayWayyGaming",
    "4 Secret Legendary Weapon Locations in GTA 6"
   ],
   [
-   14.500631251541755,
-   4864297,
+   14.511869747015677,
+   4868067,
    14600,
    "Mouse Games",
    "Which one is correct? in GTA 6 Jason and Lucia #gta6 #gaming"
   ],
   [
-   6.83695143131461,
-   5466231,
+   9.45798547788722,
+   2054912,
+   3430,
+   "NobiTalks",
+   "GTA 6 vs RDR2 \u2013 Which Game Is More Realistic?"
+  ],
+  [
+   6.842473543455362,
+   5470646,
    15500,
    "PatchedOut",
    "Just Deleted GTA 6's First-Person Mode"
@@ -1047,34 +1044,27 @@
   [
    5.400834864421216,
    326906,
-   6650,
+   6660,
    "Thruxial",
    "\" Me & My Friends Watching My Prime Be Like \ud83d\ude05 \" #gaming"
   ],
   [
-   5.1469193637853365,
-   2810519,
+   5.147977858459192,
+   2811097,
    191000,
    "\u30d4\u30f3\u30b7\u30fc\u3000",
    "\u7a7a\u4e2d\u6cf3\u304e\u30d0\u30b0 #gta #gta6 #\u30b0\u30e9\u30bb\u30d5"
   ],
   [
-   4.9767749182872745,
-   141358,
-   398,
-   "Battle Zone",
-   "JONATHAN EXPOSED?! \ud83d\ude31#jonathan #soul #bgminews #shorts #bgmi"
+   4.418494645454042,
+   96461,
+   4310,
+   "Peak Clips Gaming",
+   "S-GAME Has Big Plans for Phantom Blade Zero!"
   ],
   [
-   4.106895643101162,
-   930195,
-   36700,
-   "ZaraGaming ",
-   "NEW TREND CAPCUT PRESET FFVIRALSHORT IN YOUTUBE || IT'S ZARA GAMING #shorts #tiktok"
-  ],
-  [
-   3.5079558728808586,
-   2868498,
+   3.5083875651543504,
+   2868851,
    1900000,
    "Asmongold Clips",
    "GTA 6 is exposing ALL of them.."
@@ -1087,46 +1077,46 @@
    "\u5feb\u6765\u5e2e\u5e2e\u4ed6#gta  #gta6  #shorts"
   ],
   [
-   2.438377033356623,
-   5256637,
+   2.855020246730913,
+   45869,
+   1890,
+   "Facts boy 901 ",
+   "#biggboss20 scout support all youtuber community \ud83d\ude31 #fukrainsaan #gamerfleet #shorts"
+  ],
+  [
+   2.441025710231299,
+   5262347,
    4900000,
    "gta2025",
    "que pasa al agachar al personaje en el agua en #gta6"
   ],
   [
-   2.1375265898018756,
-   482986,
+   2.1388454332544002,
+   483284,
    152000,
    "TonyCeno",
    "Yall CANT be serious\ud83d\ude2d #gaming #gta6 #gta #gamingnews #gamingshorts"
   ],
   [
-   1.809663959842435,
-   1779970,
+   2.026327534690614,
+   47444,
+   17900,
+   "Tech_Olek\ud83c\udfae",
+   "Fortnite 2 ju\u017c zaraz\u2049\ufe0f#gaming #gamingnews #epicgames  #fortnite #fortnite2"
+  ],
+  [
+   1.8105393232864393,
+   1780831,
    657000,
    "JtheSlopFrog",
    "this is genuinly embarassing to witness #gaming #news"
   ],
   [
-   1.7877775983081294,
-   4714119,
+   1.7904205146372694,
+   4721088,
    215000,
    "dimfected",
    "This GTA 6 Setting Can Make Driving Feel SO Much Better! #gta6 #gaming"
-  ],
-  [
-   1.5620976139905356,
-   586733,
-   435000,
-   "Il Forla",
-   "Il nuovo aggiornamento di GTA 6 cambia le cose"
-  ],
-  [
-   1.5575499641786907,
-   545487,
-   100000,
-   "Adbhut Insights",
-   "The Last Stand Of The Red Shirt Guy \ud83d\ude31|#shorts"
   ]
  ],
  "ig_graph": {
@@ -1138,7 +1128,7 @@
    "likes": 0,
    "comments": 0,
    "views": 8,
-   "reach": 6,
+   "reach": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -1764,6 +1754,13 @@
   "media_count": 45
  },
  "per_post": {
+  "2026-12-04c": {
+   "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-04b": {
    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
    "youtube_short": null,
@@ -1794,7 +1791,7 @@
   },
   "2026-12-03": {
    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
-   "youtube_short": 32,
+   "youtube_short": 35,
    "instagram_reel": 8,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2095,7 +2092,7 @@
   },
   "2026-11-18c": {
    "title": "Baldur's Gate 3 Costs You 82\u00a2 an Hour. Worth It?",
-   "youtube_short": 864,
+   "youtube_short": null,
    "instagram_reel": 100,
    "instagram_carousel": null,
    "tiktok_video": null

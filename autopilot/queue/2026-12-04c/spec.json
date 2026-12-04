@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #39",
   "headline": "SPLIT FICTION COSTS YOU |$2.22/HR|",
-  "topic": "Split Fiction (Hazelight/EA) on Steam US (appid 2001120): $29.99, 40% off $49.99 (appdetails price_overview cc=us, 4 Dec 2026 ~00:30 UTC) ÷ main story 13.5 h (HowLongToBeat via Dekudeals 13½ h; Digital Trends 10-12 h, Sportskeeda 10-15 h: HLTB players' average used) = $2.22/h (29.99/13.5 = 2.221); vs ~$12 / 2 h = $6/h movie. Co-op: Friend's Pass lets a second player join free. E6 adopted 4 Dec: 4 lines.",
+  "topic": "Split Fiction (Hazelight/EA) on Steam US (appid 2001120): $29.99, 40% off $49.99 (appdetails price_overview cc=us, 4 Dec 2026 ~00:30 UTC) \u00f7 main story 13.5 h (HowLongToBeat via Dekudeals 13\u00bd h; Digital Trends 10-12 h, Sportskeeda 10-15 h: HLTB players' average used) = $2.22/h (29.99/13.5 = 2.221); vs ~$12 / 2 h = $6/h movie. Co-op: Friend's Pass lets a second player join free. E6 adopted 4 Dec: 4 lines.",
   "vo": "vo/d_2026_12_04c/vo.wav",
   "timelinePath": "vo/d_2026_12_04c/timeline.json",
   "timeline": {
@@ -11,14 +11,84 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_04c",
+    "from": 62.17,
+    "dur": 1.89,
+    "shot": 45.0
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 33.83,
+    "dur": 2.2,
+    "shot": 23,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 72.3,
+    "dur": 2.2,
+    "shot": 49,
+    "zoom": 1.367
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 37.1,
+    "dur": 1.22,
+    "shot": 25,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 65.43,
+    "dur": 1.62,
+    "shot": 46,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 39.83,
+    "dur": 1.36,
+    "shot": 28,
+    "zoom": 1.367
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 46.5,
+    "dur": 1.22,
+    "shot": 33,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 67.23,
+    "dur": 1.22,
+    "shot": 47,
+    "zoom": 1.367
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 42.5,
+    "dur": 1.35,
+    "shot": 30,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_04c",
+    "from": 73.99,
+    "dur": 1.53,
+    "shot": 49,
+    "zoom": 1.367
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$2.22/HR",
     "label": "Split Fiction, main story",
-    "note": "$29.99 ÷ 13.5 h to beat · our math",
+    "note": "$29.99 \u00f7 13.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -35,7 +105,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: ELECTRONIC ARTS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ELECTRONIC ARTS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }
