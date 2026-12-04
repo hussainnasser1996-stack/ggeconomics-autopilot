@@ -8,22 +8,30 @@
    "videoCount": 55
   },
   "traffic_sources": {
-   "SHORTS": 25541,
-   "YT_SEARCH": 3176,
-   "YT_OTHER_PAGE": 934,
-   "YT_CHANNEL": 282,
-   "EXT_URL": 24,
-   "SUBSCRIBER": 14,
+   "SHORTS": 24039,
+   "YT_SEARCH": 3049,
+   "YT_OTHER_PAGE": 894,
+   "YT_CHANNEL": 261,
+   "EXT_URL": 23,
+   "SUBSCRIBER": 12,
    "RELATED_VIDEO": 4,
    "PLAYLIST": 2,
    "NOTIFICATION": 1,
    "NO_LINK_OTHER": 0
   },
   "videos": {
+   "NF_Cj_Jsf6w": {
+    "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
+    "published": "2026-12-04",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 12
+   },
    "cCgiBddirV4": {
     "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 27,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "dur": 16
@@ -31,7 +39,7 @@
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 240,
+    "views": 232,
     "likes": 0,
     "comments": 2,
     "dur": 14
@@ -831,24 +839,6 @@
     "hold_end": 34,
     "vs_similar_3s": 0.45,
     "dur_s": 15
-   },
-   "k1zkAfgzYeE": {
-    "title": "Your 2013 Xbox One Can Play GTA 6 on Day One",
-    "published": "2026-11-17",
-    "views": 672,
-    "likes": 12,
-    "comments": 3,
-    "dur": 25,
-    "an_views": 672,
-    "avg_view_s": 17,
-    "avg_view_pct": 71.1,
-    "subs": 0,
-    "shares": 4,
-    "hold_1s": 119,
-    "hold_3s": 113,
-    "hold_end": 27,
-    "vs_similar_3s": 0.39,
-    "dur_s": 25
    }
   }
  },
@@ -857,37 +847,37 @@
   {
    "title": "Marvel\u2019s Iron Man | Official Reveal Trailer",
    "channel": "Marvel Entertainment",
-   "views": 7877037,
+   "views": 8008636,
    "published": "2026-12-03"
   },
   {
    "title": "Suzy Says",
    "channel": "CoryxKenshin",
-   "views": 4211597,
+   "views": 4227559,
    "published": "2026-12-02"
   },
   {
    "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
    "channel": "PlayOverwatch",
-   "views": 642039,
+   "views": 668107,
    "published": "2026-12-03"
   },
   {
    "title": "Merry Nightmares\u2026",
    "channel": "CaseOh",
-   "views": 925314,
+   "views": 932259,
    "published": "2026-12-02"
   },
   {
    "title": "It's Finally Over...",
    "channel": "Papa Meat",
-   "views": 1449714,
+   "views": 1455475,
    "published": "2026-12-02"
   },
   {
    "title": "Okay... We Might Actually Clean The Moon",
    "channel": "SMii7Yminus",
-   "views": 456746,
+   "views": 459610,
    "published": "2026-12-03"
   },
   {
@@ -909,46 +899,34 @@
    "published": "2026-12-03"
   },
   {
-   "title": "\ud83d\udd34LIVE | ROB RUN | BUSINESS TAKEOVER | KONA X JOHN | THE DYNASTY GROWS | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1087529,
-   "published": "2026-12-03"
-  },
-  {
    "title": "How I got the Bills Must be Paid Speedrun WORLD RECORD",
    "channel": "AstralSpiff",
-   "views": 195746,
+   "views": 202510,
    "published": "2026-12-03"
   },
   {
    "title": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
    "channel": "Cash",
-   "views": 304647,
+   "views": 315034,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | ROB RUN | BUSINESS TAKEOVER | KONA X JOHN | THE DYNASTY GROWS | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1087867,
    "published": "2026-12-03"
   },
   {
    "title": "bella is in love with me..",
    "channel": "nobrainjames",
-   "views": 1530378,
+   "views": 1540281,
    "published": "2026-12-02"
   },
   {
    "title": "Suzy Says..",
    "channel": "Foltyn",
-   "views": 708218,
+   "views": 716000,
    "published": "2026-12-03"
-  },
-  {
-   "title": "We Need to Talk About This GTA 6 Online \u201cLeak\u201d",
-   "channel": "TGG",
-   "views": 615965,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "Basically CoD Zombies... But with Rats",
-   "channel": "SMii7Y",
-   "views": 1466824,
-   "published": "2026-12-02"
   },
   {
    "title": "Saving All Famous Monsters In Minecraft!!!",
@@ -963,9 +941,21 @@
    "published": "2026-12-03"
   },
   {
+   "title": "We Need to Talk About This GTA 6 Online \u201cLeak\u201d",
+   "channel": "TGG",
+   "views": 615965,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Basically CoD Zombies... But with Rats",
+   "channel": "SMii7Y",
+   "views": 1472803,
+   "published": "2026-12-02"
+  },
+  {
    "title": "NEW PACKS IN RAINBOW SIX SIEGE (200 PACK OPENING)",
    "channel": "Jynxzi",
-   "views": 698658,
+   "views": 701032,
    "published": "2026-12-02"
   },
   {
@@ -977,79 +967,79 @@
   {
    "title": "The Chiefs Super Bowl! Wheel of MUT! Ep. #20",
    "channel": "MMG",
-   "views": 382272,
+   "views": 384172,
    "published": "2026-12-02"
   },
   {
    "title": "Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast",
    "channel": "World of Warcraft",
-   "views": 100947,
+   "views": 101624,
    "published": "2026-12-03"
   },
   {
-   "title": "We Found A STAIRWAY To HEAVEN In Minecraft...",
-   "channel": "TechyCraft",
-   "views": 222460,
+   "title": "We Built The PERFECT Bridge in Roblox...",
+   "channel": "Techys",
+   "views": 150562,
    "published": "2026-12-03"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 27 views after 24h: Dead Space Costs You 50\u00a2 an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 32 views after 24h: Dead Space Costs You 50\u00a2 an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   181.50388660990433,
-   1091439,
+   181.5240086417172,
+   1091560,
    741,
    "Hansi Ka Pitara by Beena kanpuriya ",
    "Mujhe GTA 6 chahie \ud83d\ude4f #viralGTA6# GamingNews,# RockstarGames#GTA6Trailer, Gaming2026"
   ],
   [
-   132.74608543886717,
-   2500925,
-   4430,
+   132.80611755603638,
+   2502056,
+   4450,
    "The Gaming Toad",
    "Beers in GTA 6 are the best weapons \ud83d\ude2d Part 3 #gta6  #gtavi"
   ],
   [
-   85.44469693318044,
-   6988490,
+   85.52705456387633,
+   6995226,
    5480,
    "Arif Magic Reveal 2",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   65.82412514705838,
-   9276919,
+   65.82992214822279,
+   9277736,
    40300,
    "Yogesh gaming 72",
    "GTA 6 IN Middle class family #funny #viral #gta6"
   ],
   [
-   18.396920029528772,
-   5430611,
+   18.48304722494578,
+   5456035,
    23900,
    "Kishormagic1998",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   16.49203540058244,
-   3776537,
+   16.538355884002563,
+   3787144,
    136000,
    "JayWayyGaming",
    "4 Secret Legendary Weapon Locations in GTA 6"
   ],
   [
-   14.47726293164253,
-   4856458,
+   14.500631251541755,
+   4864297,
    14600,
    "Mouse Games",
    "Which one is correct? in GTA 6 Jason and Lucia #gta6 #gaming"
   ],
   [
-   6.830079747486457,
-   5460737,
+   6.83695143131461,
+   5466231,
    15500,
    "PatchedOut",
    "Just Deleted GTA 6's First-Person Mode"
@@ -1062,29 +1052,29 @@
    "\" Me & My Friends Watching My Prime Be Like \ud83d\ude05 \" #gaming"
   ],
   [
-   5.146445055618333,
-   2810260,
+   5.1469193637853365,
+   2810519,
    191000,
    "\u30d4\u30f3\u30b7\u30fc\u3000",
    "\u7a7a\u4e2d\u6cf3\u304e\u30d0\u30b0 #gta #gta6 #\u30b0\u30e9\u30bb\u30d5"
   ],
   [
-   5.0066763240867385,
-   141141,
-   397,
+   4.9767749182872745,
+   141358,
+   398,
    "Battle Zone",
    "JONATHAN EXPOSED?! \ud83d\ude31#jonathan #soul #bgminews #shorts #bgmi"
   ],
   [
-   4.072855290908009,
-   922485,
+   4.106895643101162,
+   930195,
    36700,
    "ZaraGaming ",
    "NEW TREND CAPCUT PRESET FFVIRALSHORT IN YOUTUBE || IT'S ZARA GAMING #shorts #tiktok"
   ],
   [
-   3.50733585026709,
-   2867991,
+   3.5079558728808586,
+   2868498,
    1900000,
    "Asmongold Clips",
    "GTA 6 is exposing ALL of them.."
@@ -1097,43 +1087,43 @@
    "\u5feb\u6765\u5e2e\u5e2e\u4ed6#gta  #gta6  #shorts"
   ],
   [
-   2.433756924482407,
-   5246677,
+   2.438377033356623,
+   5256637,
    4900000,
    "gta2025",
    "que pasa al agachar al personaje en el agua en #gta6"
   ],
   [
-   2.1355350476755803,
-   482536,
+   2.1375265898018756,
+   482986,
    152000,
    "TonyCeno",
    "Yall CANT be serious\ud83d\ude2d #gaming #gta6 #gta #gamingnews #gamingshorts"
   ],
   [
-   1.8089360153291865,
-   1779254,
+   1.809663959842435,
+   1779970,
    657000,
    "JtheSlopFrog",
    "this is genuinly embarassing to witness #gaming #news"
   ],
   [
-   1.782189132957834,
-   4699383,
+   1.7877775983081294,
+   4714119,
    215000,
    "dimfected",
    "This GTA 6 Setting Can Make Driving Feel SO Much Better! #gta6 #gaming"
   ],
   [
-   1.562707295657672,
-   586962,
+   1.5620976139905356,
+   586733,
    435000,
    "Il Forla",
    "Il nuovo aggiornamento di GTA 6 cambia le cose"
   ],
   [
-   1.5574043419215642,
-   545436,
+   1.5575499641786907,
+   545487,
    100000,
    "Adbhut Insights",
    "The Last Stand Of The Red Shirt Guy \ud83d\ude31|#shorts"
@@ -1147,12 +1137,12 @@
    "link": "https://www.instagram.com/reel/DggQ-8-BhN1/",
    "likes": 0,
    "comments": 0,
-   "views": 7,
-   "reach": 4,
+   "views": 8,
+   "reach": 6,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2545
+   "ig_reels_avg_watch_time": 2561
   },
   "18173661436479323": {
    "sent": "2026-12-03",
@@ -1774,6 +1764,13 @@
   "media_count": 45
  },
  "per_post": {
+  "2026-12-04b": {
+   "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-04": {
    "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
    "youtube_short": null,
@@ -1790,15 +1787,15 @@
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 240,
+   "youtube_short": 232,
    "instagram_reel": 129,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03": {
    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
-   "youtube_short": 27,
-   "instagram_reel": 7,
+   "youtube_short": 32,
+   "instagram_reel": 8,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2133,7 +2130,7 @@
   },
   "2026-11-17": {
    "title": "Your 2013 Xbox One Can Play GTA 6 on Day One",
-   "youtube_short": 672,
+   "youtube_short": null,
    "instagram_reel": 144,
    "instagram_carousel": null,
    "tiktok_video": null

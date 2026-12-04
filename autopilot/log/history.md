@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-04b · Pragmata Costs You $3.30 an Hour. Worth It? · footage: PRAGMATA — 06_PRAGMATA_PV6_Multi_2K_EN__ESRB · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-04 · GTA 6 Costs You $1.52 an Hour. Worth It? · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-03c · Silent Hill 2 Costs You $1.22 an Hour. Worth It? · footage: SILENT HILL 2 — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-03b · Space Marine 2 Costs You $1.58 an Hour. Worth It? · footage: Warhammer 40,000: Space Marine 2 — Warhammer 40,000: Space Marine 2 - Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
