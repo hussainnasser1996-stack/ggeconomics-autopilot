@@ -11,10 +11,10 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-12-04c | 0 | — | — | — | 0 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04b | 0 | — | — | — | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 0 | — | — | — | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-03c | 82 | 82 | — | — | 164 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
-| 2026-12-03b | 291 | 137 | — | — | 428 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 53 | 39 | — | — | 92 | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-02c | 549 | 152 | — | — | 701 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-03c | 89 | 85 | — | — | 174 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
+| 2026-12-03b | 291 | 144 | — | — | 435 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | 62 | 49 | — | — | 111 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-02c | 558 | 152 | — | — | 710 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 140 | 118 | — | — | 258 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 45 | 51 | — | — | 96 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | 115 | 112 | — | — | 227 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -26,9 +26,9 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-29c | 91 | 124 | — | — | 215 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | 171 | 141 | — | — | 312 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 159 | 131 | — | — | 290 | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-28c | 655 | 125 | — | — | 780 | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-28c | 658 | 125 | — | — | 783 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-28b | 447 | 215 | — | — | 662 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 212 | 123 | — | — | 335 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28 | 213 | 123 | — | — | 336 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-27c | 180 | — | — | — | 180 | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-27b | 349 | — | — | — | 349 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 634 | — | — | — | 634 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
@@ -72,12 +72,12 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-03 | 53 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03 | 62 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03 | 291 | — | — | — | — | — | 0 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 82 | — | — | — | — | — | 0 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
+| 2026-12-03 | 89 | — | — | — | — | — | 0 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-02 | 45 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02 | 140 | — | — | — | — | — | 1 | — | — | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 549 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02 | 558 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-01 | 328 | 73.2 | 10 | 111 | 114 | 0.36 | 1 | 0 | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | 132 | 75.7 | 10 | 126 | 113 | 0.36 | 0 | 0 | 0 | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 115 | 50.5 | 7 | 100 | 100 | 0.11 | 0 | 0 | 0 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -87,10 +87,10 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-29 | 159 | 45.1 | 7 | 103 | 97 | 0.1 | 0 | 0 | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-29 | 171 | 73.3 | 10 | 129 | 112 | 0.47 | 0 | 0 | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 91 | 55.2 | 8 | 109 | 100 | 0.24 | 0 | 0 | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
-| 2026-11-28 | 212 | 58.2 | 9 | 111 | 100 | 0.19 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28 | 213 | 58.2 | 9 | 111 | 100 | 0.19 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28 | 447 | 71.5 | 10 | 115 | 111 | 0.37 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 8 | 13.6 | 60 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-28 | 655 | 86.3 | 9 | 128 | 117 | 0.51 | 1 | 0 | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
+| 2026-11-28 | 658 | 86.3 | 9 | 128 | 117 | 0.51 | 1 | 0 | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-27 | 634 | 77.2 | 10 | 122 | 116 | 0.45 | 1 | 0 | 0 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
 | 2026-11-27 | 349 | 70.2 | 9 | 117 | 112 | 0.33 | 2 | 0 | 0 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 180 | 76.7 | 11 | 127 | 125 | 0.49 | 0 | 0 | 0 | Death Stranding Costs You 25¢ an Hour. Worth It? |
@@ -131,9 +131,9 @@ Traffic sources (all time): SHORTS 24038, YT_SEARCH 3048, YT_OTHER_PAGE 894, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | reel | 39 | 30 | 0 | 0 | 0 | 0 | 6.3 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
-| 2026-12-03 | reel | 137 | 106 | 0 | 0 | 0 | 0 | 4.8 | A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 cos |
-| 2026-12-03 | reel | 82 | 69 | 0 | 0 | 0 | 0 | 3.5 | 16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour,  |
+| 2026-12-03 | reel | 49 | 38 | 0 | 0 | 0 | 0 | 6.5 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
+| 2026-12-03 | reel | 144 | 117 | 0 | 0 | 0 | 0 | 4.9 | A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 cos |
+| 2026-12-03 | reel | 85 | 72 | 0 | 0 | 0 | 0 | 3.7 | 16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour,  |
 | 2026-12-02 | reel | 51 | 45 | 0 | 0 | 0 | 0 | 3.9 | An hour of Resident Evil Requiem costs more than an hour at  |
 | 2026-12-02 | reel | 118 | 105 | 0 | 0 | 0 | 0 | 4.7 | Right now Control Resonant's Deluxe Edition is $4 cheaper th |
 | 2026-12-02 | reel | 152 | 116 | 2 | 0 | 0 | 0 | 7.2 | 28 hours of Silksong for $19.99. That's 71¢ an hour, and a m |
