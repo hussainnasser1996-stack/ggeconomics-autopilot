@@ -760,5 +760,50 @@
    "id",
    "pt-BR"
   ]
+ },
+ "2026-12-04": {
+  "video": "NF_Cj_Jsf6w",
+  "series": "cost_per_hour",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "game",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
+ },
+ "2026-12-04b": {
+  "video": "jiWRNwj0y84",
+  "series": "cost_per_hour",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "game",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
+ },
+ "2026-12-04c": {
+  "video": "B5mETBaNEo8",
+  "series": "cost_per_hour",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "game",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
  }
 }

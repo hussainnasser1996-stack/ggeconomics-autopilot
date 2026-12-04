@@ -20,6 +20,14 @@
    "NO_LINK_OTHER": 0
   },
   "videos": {
+   "B5mETBaNEo8": {
+    "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
+    "published": "2026-12-04",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "jiWRNwj0y84": {
     "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
     "published": "2026-12-04",
@@ -47,7 +55,7 @@
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 232,
+    "views": 243,
     "likes": 0,
     "comments": 2,
     "dur": 14
@@ -55,7 +63,7 @@
    "nYZAEfRctDg": {
     "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 79,
+    "views": 82,
     "likes": 0,
     "comments": 1,
     "dur": 15
@@ -71,7 +79,7 @@
    "g4nPtbJdiT8": {
     "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 131,
+    "views": 133,
     "likes": 1,
     "comments": 1,
     "dur": 16
@@ -79,7 +87,7 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 521,
+    "views": 538,
     "likes": 1,
     "comments": 4,
     "dur": 13
@@ -105,7 +113,7 @@
    "oKOIpiBGXS8": {
     "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 131,
+    "views": 132,
     "likes": 0,
     "comments": 1,
     "dur": 14,
@@ -141,7 +149,7 @@
    "Ozq70daEPRU": {
     "title": "Spider-Man Costs You $1.41 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 214,
+    "views": 212,
     "likes": 1,
     "comments": 2,
     "dur": 14,
@@ -334,7 +342,7 @@
    "oDHd6xEtz-w": {
     "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
     "published": "2026-11-27",
-    "views": 347,
+    "views": 349,
     "likes": 2,
     "comments": 3,
     "dur": 14,
@@ -811,24 +819,6 @@
     "hold_end": 23,
     "vs_similar_3s": 0.31,
     "dur_s": 24
-   },
-   "gEIsDaTmYII": {
-    "title": "GTA 6 Beat Cyberpunk's 8M Pre-Order Record?",
-    "published": "2026-11-18",
-    "views": 56,
-    "likes": 0,
-    "comments": 1,
-    "dur": 16,
-    "an_views": 56,
-    "avg_view_s": 11,
-    "avg_view_pct": 71.4,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 126,
-    "hold_3s": 116,
-    "hold_end": 32,
-    "vs_similar_3s": 0.45,
-    "dur_s": 16
    }
   }
  },
@@ -837,43 +827,73 @@
   {
    "title": "Marvel\u2019s Iron Man | Official Reveal Trailer",
    "channel": "Marvel Entertainment",
-   "views": 8212373,
+   "views": 9809182,
    "published": "2026-12-03"
   },
   {
    "title": "Suzy Says",
    "channel": "CoryxKenshin",
-   "views": 4249461,
+   "views": 4474959,
    "published": "2026-12-02"
   },
   {
    "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
    "channel": "PlayOverwatch",
-   "views": 695095,
+   "views": 880435,
    "published": "2026-12-03"
   },
   {
    "title": "Merry Nightmares\u2026",
    "channel": "CaseOh",
-   "views": 936156,
+   "views": 1002626,
    "published": "2026-12-02"
+  },
+  {
+   "title": "'Spectre 35' Update Trailer / War Thunder",
+   "channel": "War Thunder. Official channel.",
+   "views": 151567,
+   "published": "2026-12-03"
   },
   {
    "title": "It's Finally Over...",
    "channel": "Papa Meat",
-   "views": 1460397,
+   "views": 1509541,
    "published": "2026-12-02"
   },
   {
-   "title": "Okay... We Might Actually Clean The Moon",
-   "channel": "SMii7Yminus",
-   "views": 461369,
+   "title": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
+   "channel": "Cash",
+   "views": 430789,
    "published": "2026-12-03"
   },
   {
    "title": "We will never get this back..",
    "channel": "Asmongold TV  ",
-   "views": 715975,
+   "views": 827380,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Okay... We Might Actually Clean The Moon",
+   "channel": "SMii7Yminus",
+   "views": 488011,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Fortnite INFINITE - THE FINAL REVEAL!",
+   "channel": "Top5Gaming",
+   "views": 196803,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "How I got the Bills Must be Paid Speedrun WORLD RECORD",
+   "channel": "AstralSpiff",
+   "views": 266408,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Saving All Famous Monsters In Minecraft!!!",
+   "channel": "PrestonPlayz",
+   "views": 72522,
    "published": "2026-12-03"
   },
   {
@@ -883,93 +903,75 @@
    "published": "2026-12-02"
   },
   {
-   "title": "'Spectre 35' Update Trailer / War Thunder",
-   "channel": "War Thunder. Official channel.",
-   "views": 26445,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "How I got the Bills Must be Paid Speedrun WORLD RECORD",
-   "channel": "AstralSpiff",
-   "views": 206386,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
-   "channel": "Cash",
-   "views": 320977,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | ROB RUN | BUSINESS TAKEOVER | KONA X JOHN | THE DYNASTY GROWS | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1088581,
+   "title": "Suzy Says..",
+   "channel": "Foltyn",
+   "views": 827878,
    "published": "2026-12-03"
   },
   {
    "title": "bella is in love with me..",
    "channel": "nobrainjames",
-   "views": 1547325,
+   "views": 1643420,
    "published": "2026-12-02"
   },
   {
-   "title": "Suzy Says..",
-   "channel": "Foltyn",
-   "views": 724468,
+   "title": "\ud83d\udd34LIVE | ROB RUN | BUSINESS TAKEOVER | KONA X JOHN | THE DYNASTY GROWS | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1099668,
    "published": "2026-12-03"
   },
   {
-   "title": "Saving All Famous Monsters In Minecraft!!!",
-   "channel": "PrestonPlayz",
-   "views": 30147,
+   "title": "welp. my day is ruined.",
+   "channel": "KreekCraft",
+   "views": 91913,
    "published": "2026-12-03"
   },
   {
-   "title": "Fortnite INFINITE - THE FINAL REVEAL!",
-   "channel": "Top5Gaming",
-   "views": 73778,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "We Need to Talk About This GTA 6 Online \u201cLeak\u201d",
-   "channel": "TGG",
-   "views": 615965,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "Basically CoD Zombies... But with Rats",
-   "channel": "SMii7Y",
-   "views": 1479813,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "NEW PACKS IN RAINBOW SIX SIEGE (200 PACK OPENING)",
-   "channel": "Jynxzi",
-   "views": 707101,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "[B] PGL Major Singapore 2026 - Stage 3 - Day 2",
-   "channel": "PGL",
-   "views": 1780626,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "The Chiefs Super Bowl! Wheel of MUT! Ep. #20",
-   "channel": "MMG",
-   "views": 386089,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast",
-   "channel": "World of Warcraft",
-   "views": 105284,
+   "title": "SCARY ROBLOX RAGDOLL GAMES..",
+   "channel": "Tyler & Snowi",
+   "views": 68956,
    "published": "2026-12-03"
   },
   {
    "title": "We Built The PERFECT Bridge in Roblox...",
    "channel": "Techys",
-   "views": 154255,
+   "views": 217775,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "THE CRAZIEST GTA 6 FAILS",
+   "channel": "Clooless Reacts",
+   "views": 41144,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "GTA 6, but I\u2019m just bird watching",
+   "channel": "DougDougDoug",
+   "views": 72142,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "We Need to Talk About This GTA 6 Online \u201cLeak\u201d",
+   "channel": "TGG",
+   "views": 673284,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Every Smash Bros Stage Ranked",
+   "channel": "Schaffrillas Productions",
+   "views": 88019,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "SIDECRAFT RETURNS EP.1",
+   "channel": "MoreSidemen",
+   "views": 659933,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Roblox Stories LIVE \ud83d\udd34New Story Every Few Minutes! #shorts #shortslive #roblox",
+   "channel": "Twilight",
+   "views": 692363,
    "published": "2026-12-03"
   }
  ],
@@ -979,144 +981,144 @@
  ],
  "outliers": [
   [
-   181.53248982867964,
-   1091611,
-   741,
+   182.07299415314296,
+   1091706,
+   735,
    "Hansi Ka Pitara by Beena kanpuriya ",
    "Mujhe GTA 6 chahie \ud83d\ude4f #viralGTA6# GamingNews,# RockstarGames#GTA6Trailer, Gaming2026"
   ],
   [
-   132.83631939040353,
-   2502625,
-   4450,
+   133.25171404024093,
+   2510451,
+   4500,
    "The Gaming Toad",
    "Beers in GTA 6 are the best weapons \ud83d\ude2d Part 3 #gta6  #gtavi"
   ],
   [
-   85.56763428125751,
-   6998545,
-   5480,
+   101.26732866021752,
+   4113890,
+   10700,
+   "Solune",
+   "This Should Be GTA's 6 Ending\ud83e\udd76\ud83e\udd75"
+  ],
+  [
+   86.19210221293692,
+   7049620,
+   5440,
    "Arif Magic Reveal 2",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   65.83266809614278,
-   9278123,
+   65.86007081156133,
+   9281985,
    40300,
    "Yogesh gaming 72",
    "GTA 6 IN Middle class family #funny #viral #gta6"
   ],
   [
-   18.535453915989716,
-   5471505,
-   23900,
+   21.070787303259944,
+   57839937,
+   81400,
+   "GTA6\u2011\u730e\u9b54\u5927\u5927\u54e5",
+   "\u4e2d\u7ebf\u821e\u8e48#gta  #gta6  #shorts"
+  ],
+  [
+   18.635126130074614,
+   5734175,
+   24100,
    "Kishormagic1998",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   16.567693209129025,
-   3793862,
-   136000,
+   16.89934734638033,
+   3869808,
+   137000,
    "JayWayyGaming",
    "4 Secret Legendary Weapon Locations in GTA 6"
   ],
   [
-   14.511869747015677,
-   4868067,
-   14600,
+   14.806869819589641,
+   4967026,
+   14500,
    "Mouse Games",
    "Which one is correct? in GTA 6 Jason and Lucia #gta6 #gaming"
   ],
   [
-   9.45798547788722,
-   2054912,
-   3430,
-   "NobiTalks",
-   "GTA 6 vs RDR2 \u2013 Which Game Is More Realistic?"
+   9.407362557094094,
+   285428,
+   433000,
+   "Jeux Vid\u00e9o Magazine",
+   "GTA 6 : Un joueur a P\u00c9T\u00c9 UN CABLE aux ETATS UNIS \u26a0\ufe0f"
   ],
   [
-   6.842473543455362,
-   5470646,
+   6.908261098241152,
+   5523244,
    15500,
    "PatchedOut",
    "Just Deleted GTA 6's First-Person Mode"
   ],
   [
-   5.400834864421216,
-   326906,
-   6660,
+   5.403213897600407,
+   327050,
+   6730,
    "Thruxial",
    "\" Me & My Friends Watching My Prime Be Like \ud83d\ude05 \" #gaming"
   ],
   [
-   5.147977858459192,
-   2811097,
-   191000,
-   "\u30d4\u30f3\u30b7\u30fc\u3000",
-   "\u7a7a\u4e2d\u6cf3\u304e\u30d0\u30b0 #gta #gta6 #\u30b0\u30e9\u30bb\u30d5"
+   4.284790220700654,
+   999702,
+   37000,
+   "ZaraGaming ",
+   "NEW TREND CAPCUT PRESET FFVIRALSHORT IN YOUTUBE || IT'S ZARA GAMING #shorts #tiktok"
   ],
   [
-   4.418494645454042,
-   96461,
-   4310,
-   "Peak Clips Gaming",
-   "S-GAME Has Big Plans for Phantom Blade Zero!"
+   3.6402090915048886,
+   3795587,
+   402000,
+   "ItShadip Shorts",
+   "Part 2 | Boys After GTA 6\ud83d\udc80\ud83e\udd23 | #shorts #comedy #funny #itshadip"
   ],
   [
-   3.5083875651543504,
-   2868851,
-   1900000,
-   "Asmongold Clips",
-   "GTA 6 is exposing ALL of them.."
-  ],
-  [
-   3.1337161674257956,
-   4166854,
+   3.1398742150339163,
+   4174546,
    2910000,
    "Sichuan couple",
    "\u5feb\u6765\u5e2e\u5e2e\u4ed6#gta  #gta6  #shorts"
   ],
   [
-   2.855020246730913,
-   45869,
-   1890,
-   "Facts boy 901 ",
-   "#biggboss20 scout support all youtuber community \ud83d\ude31 #fukrainsaan #gamerfleet #shorts"
-  ],
-  [
-   2.441025710231299,
-   5262347,
+   2.4869411662292666,
+   5368289,
    4900000,
    "gta2025",
    "que pasa al agachar al personaje en el agua en #gta6"
   ],
   [
-   2.1388454332544002,
-   483284,
+   2.162827146629495,
+   488759,
    152000,
    "TonyCeno",
    "Yall CANT be serious\ud83d\ude2d #gaming #gta6 #gta #gamingnews #gamingshorts"
   ],
   [
-   2.026327534690614,
-   47444,
-   17900,
-   "Tech_Olek\ud83c\udfae",
-   "Fortnite 2 ju\u017c zaraz\u2049\ufe0f#gaming #gamingnews #epicgames  #fortnite #fortnite2"
+   1.5790559787281275,
+   592663,
+   435000,
+   "Il Forla",
+   "Il nuovo aggiornamento di GTA 6 cambia le cose"
   ],
   [
-   1.8105393232864393,
-   1780831,
-   657000,
-   "JtheSlopFrog",
-   "this is genuinly embarassing to witness #gaming #news"
+   1.562757573882511,
+   546214,
+   100000,
+   "Adbhut Insights",
+   "The Last Stand Of The Red Shirt Guy \ud83d\ude31|#shorts"
   ],
   [
-   1.7904205146372694,
-   4721088,
-   215000,
-   "dimfected",
-   "This GTA 6 Setting Can Make Driving Feel SO Much Better! #gta6 #gaming"
+   1.2467645225135027,
+   198524,
+   106000,
+   "GAME JUNCTION",
+   "FREE FIRE \u00d7 BEN 10 \ud83d\udd25\ud83d\udc9a |#shorts|"
   ]
  ],
  "ig_graph": {
@@ -1127,12 +1129,12 @@
    "link": "https://www.instagram.com/reel/DggQ-8-BhN1/",
    "likes": 0,
    "comments": 0,
-   "views": 8,
-   "reach": 7,
+   "views": 19,
+   "reach": 16,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2561
+   "ig_reels_avg_watch_time": 3854
   },
   "18173661436479323": {
    "sent": "2026-12-03",
@@ -1155,12 +1157,12 @@
    "link": "https://www.instagram.com/reel/DgfFjB-hhWw/",
    "likes": 0,
    "comments": 0,
-   "views": 73,
-   "reach": 63,
+   "views": 76,
+   "reach": 65,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3404
+   "ig_reels_avg_watch_time": 3378
   },
   "18091007906303916": {
    "sent": "2026-12-02",
@@ -1756,35 +1758,35 @@
  "per_post": {
   "2026-12-04c": {
    "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04b": {
    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04": {
    "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
-   "youtube_short": 79,
-   "instagram_reel": 73,
+   "youtube_short": 82,
+   "instagram_reel": 76,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 232,
+   "youtube_short": 243,
    "instagram_reel": 129,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1792,20 +1794,20 @@
   "2026-12-03": {
    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
    "youtube_short": 35,
-   "instagram_reel": 8,
+   "instagram_reel": 19,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 521,
+   "youtube_short": 538,
    "instagram_reel": 152,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02b": {
    "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
-   "youtube_short": 131,
+   "youtube_short": 133,
    "instagram_reel": 118,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1826,7 +1828,7 @@
   },
   "2026-12-01b": {
    "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
-   "youtube_short": 131,
+   "youtube_short": 132,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1854,7 +1856,7 @@
   },
   "2026-11-30": {
    "title": "Spider-Man Costs You $1.41 an Hour. Worth It?",
-   "youtube_short": 214,
+   "youtube_short": 212,
    "instagram_reel": 121,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1910,7 +1912,7 @@
   },
   "2026-11-27b": {
    "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
-   "youtube_short": 347,
+   "youtube_short": 349,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2099,7 +2101,7 @@
   },
   "2026-11-18b": {
    "title": "GTA 6 Beat Cyberpunk's 8M Pre-Order Record?",
-   "youtube_short": 56,
+   "youtube_short": null,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null

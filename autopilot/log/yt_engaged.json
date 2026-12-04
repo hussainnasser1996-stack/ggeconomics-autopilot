@@ -316,11 +316,24 @@
  },
  "cCgiBddirV4": {
   "queue": "2026-12-03",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "How many hours did Dead Space take you?"
  },
  "nYZAEfRctDg": {
   "queue": "2026-12-03c",
   "comment": "How many hours did Silent Hill 2 take you?",
+  "captions": "skipped: music-only"
+ },
+ "B5mETBaNEo8": {
+  "queue": "2026-12-04c",
+  "captions": "skipped: music-only"
+ },
+ "jiWRNwj0y84": {
+  "queue": "2026-12-04b",
+  "captions": "skipped: music-only"
+ },
+ "NF_Cj_Jsf6w": {
+  "queue": "2026-12-04",
   "captions": "skipped: music-only"
  }
 }
