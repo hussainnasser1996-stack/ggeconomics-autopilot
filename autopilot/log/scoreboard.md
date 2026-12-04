@@ -11,17 +11,17 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-12-04c | 0 | — | — | — | 0 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04b | 0 | — | — | — | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 0 | — | — | — | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-03c | 82 | 76 | — | — | 158 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
-| 2026-12-03b | 243 | 129 | — | — | 372 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 35 | 19 | — | — | 54 | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-02c | 538 | 152 | — | — | 690 | Silksong Costs You 71¢ an Hour. Worth It? |
-| 2026-12-02b | 133 | 118 | — | — | 251 | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 41 | 51 | — | — | 92 | RE Requiem Costs You $6.36 an Hour. Worth It? |
-| 2026-12-01c | 114 | 112 | — | — | 226 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
+| 2026-12-03c | 82 | 82 | — | — | 164 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
+| 2026-12-03b | 291 | 137 | — | — | 428 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | 53 | 39 | — | — | 92 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-02c | 549 | 152 | — | — | 701 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02b | 140 | 118 | — | — | 258 | Control Resonant Costs You $2.29 an Hour. Worth It? |
+| 2026-12-02 | 45 | 51 | — | — | 96 | RE Requiem Costs You $6.36 an Hour. Worth It? |
+| 2026-12-01c | 115 | 112 | — | — | 227 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-01b | 132 | 119 | — | — | 251 | 007 First Light Costs You $2.19 an Hour. Worth It? |
-| 2026-12-01 | 320 | 164 | — | — | 484 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-12-01 | 328 | 164 | — | — | 492 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-11-30c | 392 | 126 | — | — | 518 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
-| 2026-11-30b | 316 | 123 | — | — | 439 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
+| 2026-11-30b | 318 | 123 | — | — | 441 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30 | 212 | 121 | — | — | 333 | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-29c | 91 | 124 | — | — | 215 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-29b | 171 | 141 | — | — | 312 | It Takes Two Costs You 61¢ an Hour. Worth It? |
@@ -72,17 +72,17 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-03 | 35 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-03 | 243 | — | — | — | — | — | 0 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | 53 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03 | 291 | — | — | — | — | — | 0 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 82 | — | — | — | — | — | 0 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
-| 2026-12-02 | 41 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
-| 2026-12-02 | 133 | — | — | — | — | — | 1 | — | — | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 538 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
-| 2026-12-01 | 320 | 73.2 | 10 | 111 | 114 | 0.36 | 1 | 0 | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-12-02 | 45 | — | — | — | — | — | 0 | — | — | RE Requiem Costs You $6.36 an Hour. Worth It? |
+| 2026-12-02 | 140 | — | — | — | — | — | 1 | — | — | Control Resonant Costs You $2.29 an Hour. Worth It? |
+| 2026-12-02 | 549 | — | — | — | — | — | 1 | — | — | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-01 | 328 | 73.2 | 10 | 111 | 114 | 0.36 | 1 | 0 | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | 132 | 75.7 | 10 | 126 | 113 | 0.36 | 0 | 0 | 0 | 007 First Light Costs You $2.19 an Hour. Worth It? |
-| 2026-12-01 | 114 | 50.5 | 7 | 100 | 100 | 0.11 | 0 | 0 | 0 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
+| 2026-12-01 | 115 | 50.5 | 7 | 100 | 100 | 0.11 | 0 | 0 | 0 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-11-30 | 212 | 70.1 | 9 | 115 | 115 | 0.32 | 1 | 0 | 0 | Spider-Man Costs You $1.41 an Hour. Worth It? |
-| 2026-11-30 | 316 | 54.7 | 8 | 107 | 106 | 0.16 | 1 | 0 | 0 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
+| 2026-11-30 | 318 | 54.7 | 8 | 107 | 106 | 0.16 | 1 | 0 | 0 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30 | 392 | 74.7 | 9 | 122 | 113 | 0.42 | 0 | 0 | 0 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-29 | 159 | 45.1 | 7 | 103 | 97 | 0.1 | 0 | 0 | 0 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-29 | 171 | 73.3 | 10 | 129 | 112 | 0.47 | 0 | 0 | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
@@ -126,14 +126,14 @@ Followers: YouTube 15 subscribers · Instagram 0 followers
 | 2026-11-28 | 7:23 | 8 | 13.6 | 60 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-22 | 8:06 | 10 | 37.2 | 180 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
-Traffic sources (all time): SHORTS 24039, YT_SEARCH 3049, YT_OTHER_PAGE 894, YT_CHANNEL 261, EXT_URL 23, SUBSCRIBER 12, RELATED_VIDEO 4, PLAYLIST 2, NOTIFICATION 1, NO_LINK_OTHER 0
+Traffic sources (all time): SHORTS 24038, YT_SEARCH 3048, YT_OTHER_PAGE 894, YT_CHANNEL 261, EXT_URL 23, SUBSCRIBER 12, RELATED_VIDEO 4, PLAYLIST 2, NOTIFICATION 1, NO_LINK_OTHER 0
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | reel | 19 | 16 | 0 | 0 | 0 | 0 | 3.9 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
-| 2026-12-03 | reel | 129 | 104 | 0 | 0 | 0 | 0 | 4.7 | A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 cos |
-| 2026-12-03 | reel | 76 | 65 | 0 | 0 | 0 | 0 | 3.4 | 16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour,  |
+| 2026-12-03 | reel | 39 | 30 | 0 | 0 | 0 | 0 | 6.3 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
+| 2026-12-03 | reel | 137 | 106 | 0 | 0 | 0 | 0 | 4.8 | A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 cos |
+| 2026-12-03 | reel | 82 | 69 | 0 | 0 | 0 | 0 | 3.5 | 16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour,  |
 | 2026-12-02 | reel | 51 | 45 | 0 | 0 | 0 | 0 | 3.9 | An hour of Resident Evil Requiem costs more than an hour at  |
 | 2026-12-02 | reel | 118 | 105 | 0 | 0 | 0 | 0 | 4.7 | Right now Control Resonant's Deluxe Edition is $4 cheaper th |
 | 2026-12-02 | reel | 152 | 116 | 2 | 0 | 0 | 0 | 7.2 | 28 hours of Silksong for $19.99. That's 71¢ an hour, and a m |
@@ -181,4 +181,4 @@ Traffic sources (all time): SHORTS 24039, YT_SEARCH 3049, YT_OTHER_PAGE 894, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 35 views after 24h: Dead Space Costs You 50¢ an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 45 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t

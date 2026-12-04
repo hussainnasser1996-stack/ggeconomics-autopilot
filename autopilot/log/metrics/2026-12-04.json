@@ -3,13 +3,13 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 32180,
+   "viewCount": 32663,
    "subscriberCount": 15,
    "videoCount": 55
   },
   "traffic_sources": {
-   "SHORTS": 24039,
-   "YT_SEARCH": 3049,
+   "SHORTS": 24038,
+   "YT_SEARCH": 3048,
    "YT_OTHER_PAGE": 894,
    "YT_CHANNEL": 261,
    "EXT_URL": 23,
@@ -47,17 +47,17 @@
    "cCgiBddirV4": {
     "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 35,
+    "views": 53,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "dur": 16
    },
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 243,
+    "views": 291,
     "likes": 0,
-    "comments": 2,
+    "comments": 3,
     "dur": 14
    },
    "nYZAEfRctDg": {
@@ -71,7 +71,7 @@
    "mmis1ibZliU": {
     "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 41,
+    "views": 45,
     "likes": 0,
     "comments": 1,
     "dur": 14
@@ -79,7 +79,7 @@
    "g4nPtbJdiT8": {
     "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 133,
+    "views": 140,
     "likes": 1,
     "comments": 1,
     "dur": 16
@@ -87,7 +87,7 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 538,
+    "views": 549,
     "likes": 1,
     "comments": 4,
     "dur": 13
@@ -95,7 +95,7 @@
    "rAP9ZTqW7bo": {
     "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 320,
+    "views": 328,
     "likes": 1,
     "comments": 5,
     "dur": 15,
@@ -131,7 +131,7 @@
    "djdQIR8n9iI": {
     "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 114,
+    "views": 115,
     "likes": 0,
     "comments": 1,
     "dur": 15,
@@ -167,7 +167,7 @@
    "xvbcEXGoXuI": {
     "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 316,
+    "views": 318,
     "likes": 1,
     "comments": 1,
     "dur": 15,
@@ -207,7 +207,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 16,
-    "an_views": 162,
+    "an_views": 160,
     "avg_view_s": 7,
     "avg_view_pct": 45.1,
     "subs": 0,
@@ -225,7 +225,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 14,
-    "an_views": 169,
+    "an_views": 168,
     "avg_view_s": 10,
     "avg_view_pct": 73.3,
     "subs": 0,
@@ -261,7 +261,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 17,
-    "an_views": 211,
+    "an_views": 209,
     "avg_view_s": 9,
     "avg_view_pct": 58.2,
     "subs": 0,
@@ -827,298 +827,292 @@
   {
    "title": "Marvel\u2019s Iron Man | Official Reveal Trailer",
    "channel": "Marvel Entertainment",
-   "views": 9809182,
+   "views": 12328173,
    "published": "2026-12-03"
   },
   {
    "title": "Suzy Says",
    "channel": "CoryxKenshin",
-   "views": 4474959,
+   "views": 4978201,
    "published": "2026-12-02"
+  },
+  {
+   "title": "I Got A Nightshift Job At A Garage\u2026",
+   "channel": "CaseOh",
+   "views": 330676,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Meet the Smoothest Criminal in GTA 6!",
+   "channel": "Swagg",
+   "views": 152220,
+   "published": "2026-12-04"
   },
   {
    "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
    "channel": "PlayOverwatch",
-   "views": 880435,
+   "views": 1122185,
    "published": "2026-12-03"
-  },
-  {
-   "title": "Merry Nightmares\u2026",
-   "channel": "CaseOh",
-   "views": 1002626,
-   "published": "2026-12-02"
   },
   {
    "title": "'Spectre 35' Update Trailer / War Thunder",
    "channel": "War Thunder. Official channel.",
-   "views": 151567,
+   "views": 367393,
    "published": "2026-12-03"
   },
   {
-   "title": "It's Finally Over...",
-   "channel": "Papa Meat",
-   "views": 1509541,
-   "published": "2026-12-02"
+   "title": "Flight Was Having His BEST Day $$ Financially On GTA 6 Until...",
+   "channel": "NotYourAverageFlight",
+   "views": 16952,
+   "published": "2026-12-04"
   },
   {
-   "title": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
-   "channel": "Cash",
-   "views": 430789,
+   "title": "Fortnite INFINITE - THE FINAL REVEAL!",
+   "channel": "Top5Gaming",
+   "views": 461034,
    "published": "2026-12-03"
   },
   {
    "title": "We will never get this back..",
    "channel": "Asmongold TV  ",
-   "views": 827380,
+   "views": 977336,
    "published": "2026-12-03"
   },
   {
-   "title": "Okay... We Might Actually Clean The Moon",
-   "channel": "SMii7Yminus",
-   "views": 488011,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "Fortnite INFINITE - THE FINAL REVEAL!",
-   "channel": "Top5Gaming",
-   "views": 196803,
-   "published": "2026-12-03"
+   "title": "This is NOT Roblox...",
+   "channel": "Flamingo",
+   "views": 116530,
+   "published": "2026-12-04"
   },
   {
    "title": "How I got the Bills Must be Paid Speedrun WORLD RECORD",
    "channel": "AstralSpiff",
-   "views": 266408,
+   "views": 373808,
    "published": "2026-12-03"
   },
   {
-   "title": "Saving All Famous Monsters In Minecraft!!!",
-   "channel": "PrestonPlayz",
-   "views": 72522,
+   "title": "ZOMBIE APOCALYPSE vs. Doomsday BUS (Minecraft)",
+   "channel": "Cash",
+   "views": 637031,
    "published": "2026-12-03"
   },
   {
-   "title": "Marvel's Iron Man - Official Reveal Teaser Trailer",
-   "channel": "IGN",
-   "views": 2278078,
+   "title": "It's Finally Over...",
+   "channel": "Papa Meat",
+   "views": 1605876,
    "published": "2026-12-02"
-  },
-  {
-   "title": "Suzy Says..",
-   "channel": "Foltyn",
-   "views": 827878,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "bella is in love with me..",
-   "channel": "nobrainjames",
-   "views": 1643420,
-   "published": "2026-12-02"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | ROB RUN | BUSINESS TAKEOVER | KONA X JOHN | THE DYNASTY GROWS | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1099668,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "welp. my day is ruined.",
-   "channel": "KreekCraft",
-   "views": 91913,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "SCARY ROBLOX RAGDOLL GAMES..",
-   "channel": "Tyler & Snowi",
-   "views": 68956,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "We Built The PERFECT Bridge in Roblox...",
-   "channel": "Techys",
-   "views": 217775,
-   "published": "2026-12-03"
   },
   {
    "title": "THE CRAZIEST GTA 6 FAILS",
    "channel": "Clooless Reacts",
-   "views": 41144,
+   "views": 172170,
    "published": "2026-12-03"
   },
   {
    "title": "GTA 6, but I\u2019m just bird watching",
    "channel": "DougDougDoug",
-   "views": 72142,
+   "views": 273712,
    "published": "2026-12-03"
   },
   {
-   "title": "We Need to Talk About This GTA 6 Online \u201cLeak\u201d",
-   "channel": "TGG",
-   "views": 673284,
+   "title": "Okay... We Might Actually Clean The Moon",
+   "channel": "SMii7Yminus",
+   "views": 547901,
    "published": "2026-12-03"
+  },
+  {
+   "title": "welp. my day is ruined.",
+   "channel": "KreekCraft",
+   "views": 457521,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Saving All Famous Monsters In Minecraft!!!",
+   "channel": "PrestonPlayz",
+   "views": 187419,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "SCARY ROBLOX RAGDOLL GAMES..",
+   "channel": "Tyler & Snowi",
+   "views": 253819,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Can You Keep CLAPPING CAT as a Pet?",
+   "channel": "EYstreem",
+   "views": 148840,
+   "published": "2026-12-04"
+  },
+  {
+   "title": "Suzy Says..",
+   "channel": "Foltyn",
+   "views": 1016684,
+   "published": "2026-12-03"
+  },
+  {
+   "title": "Someone Please tell me how a game this cute can disturb me this much (and i kinda love it?)",
+   "channel": "Kubz Scouts",
+   "views": 66526,
+   "published": "2026-12-04"
   },
   {
    "title": "Every Smash Bros Stage Ranked",
    "channel": "Schaffrillas Productions",
-   "views": 88019,
+   "views": 182398,
    "published": "2026-12-03"
   },
   {
    "title": "SIDECRAFT RETURNS EP.1",
    "channel": "MoreSidemen",
-   "views": 659933,
-   "published": "2026-12-03"
-  },
-  {
-   "title": "Roblox Stories LIVE \ud83d\udd34New Story Every Few Minutes! #shorts #shortslive #roblox",
-   "channel": "Twilight",
-   "views": 692363,
+   "views": 1029289,
    "published": "2026-12-03"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 35 views after 24h: Dead Space Costs You 50\u00a2 an Hour. Worth  | youtube 41 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 45 views after 24h: RE Requiem Costs You $6.36 an Hour. Wort | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   182.07299415314296,
-   1091706,
-   735,
+   169.64748798845406,
+   1102501,
+   772,
    "Hansi Ka Pitara by Beena kanpuriya ",
    "Mujhe GTA 6 chahie \ud83d\ude4f #viralGTA6# GamingNews,# RockstarGames#GTA6Trailer, Gaming2026"
   ],
   [
-   133.25171404024093,
-   2510451,
-   4500,
-   "The Gaming Toad",
-   "Beers in GTA 6 are the best weapons \ud83d\ude2d Part 3 #gta6  #gtavi"
-  ],
-  [
-   101.26732866021752,
-   4113890,
-   10700,
+   91.89067741675304,
+   4749074,
+   11300,
    "Solune",
    "This Should Be GTA's 6 Ending\ud83e\udd76\ud83e\udd75"
   ],
   [
-   86.19210221293692,
-   7049620,
-   5440,
-   "Arif Magic Reveal 2",
-   "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   65.86007081156133,
-   9281985,
-   40300,
+   65.0416949120383,
+   9343411,
+   40400,
    "Yogesh gaming 72",
    "GTA 6 IN Middle class family #funny #viral #gta6"
   ],
   [
-   21.070787303259944,
-   57839937,
-   81400,
+   25.067008985222405,
+   67209459,
+   88200,
    "GTA6\u2011\u730e\u9b54\u5927\u5927\u54e5",
    "\u4e2d\u7ebf\u821e\u8e48#gta  #gta6  #shorts"
   ],
   [
-   18.635126130074614,
-   5734175,
-   24100,
+   23.63350979701052,
+   7272217,
+   24600,
    "Kishormagic1998",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   16.89934734638033,
-   3869808,
+   17.261647326379315,
+   3975962,
    137000,
    "JayWayyGaming",
    "4 Secret Legendary Weapon Locations in GTA 6"
   ],
   [
-   14.806869819589641,
-   4967026,
-   14500,
-   "Mouse Games",
-   "Which one is correct? in GTA 6 Jason and Lucia #gta6 #gaming"
+   13.130976012180046,
+   3142798,
+   770,
+   "Hexonida",
+   "What Happens If You Get Arrested In Capri In GTA 6?"
   ],
   [
-   9.407362557094094,
-   285428,
+   9.450855460683158,
+   286971,
    433000,
    "Jeux Vid\u00e9o Magazine",
    "GTA 6 : Un joueur a P\u00c9T\u00c9 UN CABLE aux ETATS UNIS \u26a0\ufe0f"
   ],
   [
-   6.908261098241152,
-   5523244,
+   7.656400288008401,
+   6274931,
+   9980,
+   "Artistic Studioo",
+   "Which one is correct? in GTA 6 Jason & Lucia  #shorts #gta6 #papercraft  #art"
+  ],
+  [
+   6.956207967614513,
+   5578772,
    15500,
    "PatchedOut",
    "Just Deleted GTA 6's First-Person Mode"
   ],
   [
-   5.403213897600407,
-   327050,
-   6730,
-   "Thruxial",
-   "\" Me & My Friends Watching My Prime Be Like \ud83d\ude05 \" #gaming"
+   4.854381509836042,
+   106384,
+   4320,
+   "Peak Clips Gaming",
+   "S-GAME Has Big Plans for Phantom Blade Zero!"
   ],
   [
-   4.284790220700654,
-   999702,
-   37000,
-   "ZaraGaming ",
-   "NEW TREND CAPCUT PRESET FFVIRALSHORT IN YOUTUBE || IT'S ZARA GAMING #shorts #tiktok"
-  ],
-  [
-   3.6402090915048886,
-   3795587,
-   402000,
-   "ItShadip Shorts",
-   "Part 2 | Boys After GTA 6\ud83d\udc80\ud83e\udd23 | #shorts #comedy #funny #itshadip"
-  ],
-  [
-   3.1398742150339163,
-   4174546,
+   3.169963149513334,
+   4214122,
    2910000,
    "Sichuan couple",
    "\u5feb\u6765\u5e2e\u5e2e\u4ed6#gta  #gta6  #shorts"
   ],
   [
-   2.4869411662292666,
-   5368289,
+   2.670366515276963,
+   5760417,
    4900000,
    "gta2025",
    "que pasa al agachar al personaje en el agua en #gta6"
   ],
   [
-   2.162827146629495,
-   488759,
+   2.2117205217757516,
+   499808,
    152000,
    "TonyCeno",
    "Yall CANT be serious\ud83d\ude2d #gaming #gta6 #gta #gamingnews #gamingshorts"
   ],
   [
-   1.5790559787281275,
-   592663,
-   435000,
-   "Il Forla",
-   "Il nuovo aggiornamento di GTA 6 cambia le cose"
+   1.9042713616272084,
+   657476,
+   110000,
+   "J0J0Jetz",
+   "No, it\u2019s not poor Optimization."
   ],
   [
-   1.562757573882511,
-   546214,
-   100000,
-   "Adbhut Insights",
-   "The Last Stand Of The Red Shirt Guy \ud83d\ude31|#shorts"
+   1.7771500021726399,
+   3833603,
+   4900000,
+   "gta2025",
+   "un juego del 2018 es m\u00e1s realista que uno de 2026 #gta6 #rdr2"
   ],
   [
-   1.2467645225135027,
-   198524,
+   1.6508001650747886,
+   78940,
+   2010,
+   "XOTECH",
+   "This Xbox Series X Survived a House Fire! \ud83d\udd25 No Joke \ud83d\udc80 #shorts #xbox"
+  ],
+  [
+   1.2849654664023689,
+   205143,
    106000,
    "GAME JUNCTION",
    "FREE FIRE \u00d7 BEN 10 \ud83d\udd25\ud83d\udc9a |#shorts|"
+  ],
+  [
+   1.2623851309153207,
+   6109762,
+   14400000,
+   "Steven He",
+   "Don\u2019t play #gta6 with your parents around"
+  ],
+  [
+   1.1549897989064837,
+   1135505,
+   657000,
+   "JtheSlopFrog",
+   "GTA 6 #gaming #news"
   ]
  ],
  "ig_graph": {
@@ -1129,12 +1123,12 @@
    "link": "https://www.instagram.com/reel/DggQ-8-BhN1/",
    "likes": 0,
    "comments": 0,
-   "views": 19,
-   "reach": 16,
+   "views": 39,
+   "reach": 30,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3854
+   "ig_reels_avg_watch_time": 6329
   },
   "18173661436479323": {
    "sent": "2026-12-03",
@@ -1143,12 +1137,12 @@
    "link": "https://www.instagram.com/reel/DgfTVf2NQu8/",
    "likes": 0,
    "comments": 0,
-   "views": 129,
-   "reach": 104,
+   "views": 137,
+   "reach": 106,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4713
+   "ig_reels_avg_watch_time": 4753
   },
   "18132602230856803": {
    "sent": "2026-12-03",
@@ -1157,12 +1151,12 @@
    "link": "https://www.instagram.com/reel/DgfFjB-hhWw/",
    "likes": 0,
    "comments": 0,
-   "views": 76,
-   "reach": 65,
+   "views": 82,
+   "reach": 69,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3378
+   "ig_reels_avg_watch_time": 3481
   },
   "18091007906303916": {
    "sent": "2026-12-02",
@@ -1780,48 +1774,48 @@
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
    "youtube_short": 82,
-   "instagram_reel": 76,
+   "instagram_reel": 82,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 243,
-   "instagram_reel": 129,
+   "youtube_short": 291,
+   "instagram_reel": 137,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03": {
    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
-   "youtube_short": 35,
-   "instagram_reel": 19,
+   "youtube_short": 53,
+   "instagram_reel": 39,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 538,
+   "youtube_short": 549,
    "instagram_reel": 152,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02b": {
    "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
-   "youtube_short": 133,
+   "youtube_short": 140,
    "instagram_reel": 118,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02": {
    "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
-   "youtube_short": 41,
+   "youtube_short": 45,
    "instagram_reel": 51,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01c": {
    "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
-   "youtube_short": 114,
+   "youtube_short": 115,
    "instagram_reel": 112,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1835,7 +1829,7 @@
   },
   "2026-12-01": {
    "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
-   "youtube_short": 320,
+   "youtube_short": 328,
    "instagram_reel": 164,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1849,7 +1843,7 @@
   },
   "2026-11-30b": {
    "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
-   "youtube_short": 316,
+   "youtube_short": 318,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
