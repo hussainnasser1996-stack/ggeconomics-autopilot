@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-04 21:09 UTC · took 10 s
+# Delivery check · 2026-12-04 21:11 UTC · took 8 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~674 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~678 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-04 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
