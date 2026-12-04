@@ -7,3 +7,5 @@
 - (28 Nov CEO, E1 closed, 6 posts) Cost-per-hour openers lead with the answer: line 1 "<Game> costs you $X an hour" with the $X/HR card at frame 0. The question-first opener ("Is <Game> worth $X?") held fewer viewers at 3 s (median 0.39 vs 0.53 "3s vs similar", 3 posts per arm) with no clear view gain.
 
 - (29 Nov CEO, 13 test-slot mains vs 30+ cost-per-hour Shorts) The 23:00 main loses whenever it is not a single-game cost-per-hour verdict: head-to-head 379 / 210 (24, 26 main), ranked 255 (25), wallet 340 (27), against 857-1,368 for mature single-game verdicts in the same week. Keep the single-game verdict as the floor; test formats get at most 1 slot a day.
+
+- (4 Dec CEO, E6 closed, 8 posts) Cost-per-hour Shorts run 4 lines: hook "<Game> costs you $X an hour" / math "$P ÷ H hours to beat" / movie "$6 an hour" / last line. The 5th line (full price or 100%) cost viewers: avg view % 55 vs 75 and 48 h views 215 vs 282 (medians, 4 per arm). Extra numbers go in the caption.

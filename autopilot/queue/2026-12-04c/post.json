@@ -1,0 +1,64 @@
+{
+ "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
+ "caption": "Split Fiction is $29.99 on Steam right now (40% off $49.99). The main story takes about 13.5 hours (HowLongToBeat; reviewers say 10-15): $2.22 an hour. A $12 movie ticket for 2 hours is $6 an hour. And the Friend's Pass lets your co-op partner play free. Our own math.\nHow many hours did Split Fiction take you?\n\nSources: Steam store (US price, 4 Dec), HowLongToBeat via Dekudeals, Digital Trends",
+ "ig_first_line": "Split Fiction for $2.22 an hour, and your co-op partner plays free with the Friend's Pass. A movie costs you $6.",
+ "hashtags": [
+  "#SplitFiction",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#ittakestwo"
+ ],
+ "title_candidates": [
+  {
+   "t": "Split Fiction Costs You $2.22 an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Split Fiction Is It Worth It? $2.22 an Hour",
+   "score": 9
+  },
+  {
+   "t": "Split Fiction 40% Off: 13.5 Hours for $29.99",
+   "score": 7
+  },
+  {
+   "t": "Split Fiction vs Your $6 Movie Hour",
+   "score": 6
+  },
+  {
+   "t": "How Long Is Split Fiction?",
+   "score": 4
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Split Fiction te cuesta $2.22 por hora. ¿Vale la pena?"
+  },
+  "pt-BR": {
+   "title": "Split Fiction custa $2.22 por hora. Vale a pena?"
+  },
+  "ar": {
+   "title": "Split Fiction تكلفك $2.22 في الساعة. هل تستحق؟"
+  },
+  "hi": {
+   "title": "Split Fiction की कीमत $2.22 प्रति घंटा. क्या लायक है?"
+  },
+  "id": {
+   "title": "Split Fiction Cuma $2.22 per Jam. Worth It?"
+  }
+ },
+ "keywords": [
+  "split fiction is it worth it",
+  "split fiction how many chapters",
+  "split fiction vs it takes two"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {
+  "E9": "control"
+ }
+}

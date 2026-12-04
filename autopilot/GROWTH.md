@@ -31,14 +31,11 @@ or EXTEND once with a reason. "Too early" is not allowed once an experiment has 
 Measure from scoreboard.md (YouTube retention lands 2-3 days late) and log/metrics/<date>.json. Record each post's variant in
 post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 
-### E6 · Length: 5 lines (~13-14 s, A, control) vs 4 lines (~10-11 s, B), cost-per-hour posts. Started 28 Nov. Decide 4 Dec.
-- A: hook / math / full price / movie / "Comment a game. We price it next." (as now).
-- B: hook / math / movie / CTA: drop the full-price line; lines of 5-7 words so the render stays >= 10 s (gates.py floor).
-- Assignment by day: even days b = A, c = B; odd days b = B, c = A. Main slot not in the test.
-- Metric: YouTube views at 48 h (primary), avg view % (loops), "3s vs similar". Sample: 3 posts per arm with views at 48 h.
-- Rule: B wins if its median 48 h views beat A by >= 10% AND avg view % is higher. Then 4 lines becomes the default.
-- (Picked over "opening frame motion", the top Next-up item, because that one needs a code change to autopick.py's hook rule;
-  it stays first in Next up for engineering.)
+### E9 · GTA VI back on the main slot. Started 4 Dec. Decide 9 Dec.
+- Why: reach fell channel-wide from 29 Nov (single-game verdicts 88-509 at 48 h, vs 650-1,400 a week earlier). The channel has had no GTA post since 27 Nov, while 16 of the top 20 gaming outlier Shorts of the last 72 h (outliers.md, 3 Dec) are GTA 6, and every GTA Short we posted in the launch window reached 985-1,237 YouTube views.
+- B ("GTA"): the 23:00 main is a GTA VI money post (single-game cost-per-hour verdict first, then Day-N / price facts), 1 a day max (game-mix rule), E7 send line kept, 4-9 Dec. A ("control"): the non-GTA mains 30 Nov-3 Dec (213, 306, 32, Dead Space) and the same days' b/c verdicts.
+- Metric: YouTube views at 48 h (primary), "3s vs similar". Sample: 3 GTA mains with 48 h data.
+- Rule: ADOPT if the GTA median is >= 2x the A median (213/306/32/DS3 mains): then 1 GTA VI post a day stays on the main. KILL if it is below 1.5x: the drop is not about topic, go back to rotating non-GTA mains.
 
 ### E7 · On-screen send trigger (replaces E3's caption line). Started 29 Nov. Decide 6 Dec.
 - B: the last on-screen line of the MAIN slot (23:00, not in E6) is a send trigger with the number: "Send this to your $6-an-hour movie friend".
@@ -61,6 +58,7 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
   style, thumbnail, length via `T`) and run 4 more.
 
 ## Adopted
+- (4 Dec) E6: 4-line cost-per-hour posts (hook / math / movie / last line, ~10-11 s) replace the 5-line version. 48 h YouTube views, 4 pairs: B 653 / 171 / 392 / 131 (median 282) vs A 446 / 91 / 316 / 113 (median 215), +31%; avg view % B 86.3 / 73.3 / 74.7 / 75.7 (median 75.2) vs A 71.5 / 55.2 / 54.7 / 50.5 (median 55.0); "3s vs similar" B 0.51 / 0.47 / 0.42 / 0.36 vs A 0.37 / 0.24 / 0.16 / 0.11. B led every pair. The full-price / 100% line moves to the caption.
 - (21 Nov) Lines without a number card are shown on screen in music-only edits (code fix, NewsShort.tsx).
 - (21 Nov) 3 posts a day stays after the launch window: each Short is a ~1,000-view test; more tests, faster learning.
 

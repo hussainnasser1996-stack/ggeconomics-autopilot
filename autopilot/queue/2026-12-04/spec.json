@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #41",
+  "headline": "GTA 6 COSTS YOU |$1.52/HR|",
+  "topic": "Grand Theft Auto VI (Rockstar, PS5/Xbox Series, out 19 Nov 2026): Standard Edition $79.99 (Rockstar-confirmed; PlayStation Store/Xbox Store US, Windows Central, Smartprix) ÷ main story 52.5 h (HowLongToBeat via Dekudeals 52½ h, Main+Extra 78 h, Completionist 104 h; Beebom 18 Nov: story 50-65 h) = $1.52/h (79.99/52.5 = 1.524); completionist 79.99/104 = 77¢/h (caption only); vs ~$12 / 2 h = $6/h movie. No sale: E8 arm A. E7 arm B send line last. E9 arm GTA (first GTA post since 26 Nov). 4 lines (E6 adopted).",
+  "vo": "vo/d_2026_12_04/vo.wav",
+  "timelinePath": "vo/d_2026_12_04/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.52/HR",
+    "label": "GTA 6, main story",
+    "note": "$79.99 ÷ 52.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.52/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, HOWLONGTOBEAT",
+  "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
+  "noCaptions": true
+ }
+}
