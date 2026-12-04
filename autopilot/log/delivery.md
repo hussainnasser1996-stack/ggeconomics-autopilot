@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-04 09:09 UTC · took 10 s
+# Delivery check · 2026-12-04 15:09 UTC · took 10 s
 
 ## Problems
 - none
@@ -11,15 +11,12 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~469 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~480 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-03 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-04 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-04 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-04b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-04b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-04c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-04c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |
@@ -56,4 +53,6 @@ GitHub Actions minutes used this month: ~469 (public repo: free, no cap)
 | 2026-12-03c | instagram_reel | direct (own API) | 2026-12-03T12:00:00.000Z | 18132602230856803 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-04 | youtube_short | direct (own API) | 2026-12-04T23:00:00.000Z | https://www.youtube.com/shorts/NF_Cj_Jsf6w | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-04b | youtube_short | direct (own API) | 2026-12-04T14:00:00.000Z | https://www.youtube.com/shorts/jiWRNwj0y84 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04b | instagram_reel | direct (own API) | 2026-12-04T14:00:00.000Z | 17897471850685992 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04c | youtube_short | direct (own API) | 2026-12-04T12:00:00.000Z | https://www.youtube.com/shorts/B5mETBaNEo8 | Split Fiction Costs You $2.22 an Hour. Worth It? |
+| 2026-12-04c | instagram_reel | direct (own API) | 2026-12-04T12:00:00.000Z | 18120795953120083 | Split Fiction Costs You $2.22 an Hour. Worth It? |
