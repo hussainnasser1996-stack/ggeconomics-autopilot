@@ -146,3 +146,4 @@
 - 2026-12-05 10:25 UTC no open failures
 - 2026-12-05 12:25 UTC no open failures
 - 2026-12-05 14:25 UTC no open failures
+- 2026-12-05 16:25 UTC delivery 2026-12-05c NOT BOOKED (runs 47455667439, 47471623591, 47502724281): resolve_footage gate 'no trailer has 6+ clean shots' (Red Dead 2: Launch 3, 60 FPS 5, Steam screenshots 3 of only 5, no DLC). Same family as 12-01c/12-03c; the stills-reel padding has nothing to pad with here. Fix on eng/2026-12-05-fix-mix (3026dbf): when no single source reaches 6, join the game's own trailers (each trimmed 7%/12% like autopick) into one steammix source (3+5=8 expected); autopick skips its global trim for it. gates_failed cleared; rebuild 2026-12-05c (slot 12:00 UTC, 4.4 h past, within 12 h) once eng-test merges.
