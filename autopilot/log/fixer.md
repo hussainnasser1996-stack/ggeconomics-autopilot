@@ -150,3 +150,4 @@
 - 2026-12-05 17:17 UTC result: eng/2026-12-05-fix-mix merged by gate (8879e99); rebuild run 47545013929 green: 'trailers combined' (steammix:1174180) 10 clean shots, gates passed, 2026-12-05c posted late (slot was 12:00 UTC): YouTube direct cj_QGnRzGGo, Instagram direct 17921317725516021; TikTok = known Buffer pause until 15 Dec. Entry left 'fixing' for triage/monitor to close.
 - 2026-12-05 18:25 UTC no open failures (2026-12-05c 'fixing': rebuild 47545013929 green and booked, buffer_ids.json present; waiting for monitor to close it)
 - 2026-12-05 20:25 UTC no open failures (2026-12-05c still 'fixing': rebuild 47545013929 booked; last monitor run 15:10, before the rebuild, so it closes on the next monitor run)
+- 2026-12-05 22:25 UTC no open failures (2026-12-05c closed by monitor 20:53)
