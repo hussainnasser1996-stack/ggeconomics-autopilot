@@ -69,6 +69,28 @@ def reel(appid):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(W / "list.txt"), "-f", "lavfi", "-i",
                     "anullsrc=r=48000:cl=stereo", "-shortest", "-c:v", "copy", "-c:a", "aac", str(vid)], check=True, stdin=subprocess.DEVNULL)
     return str(vid)
+def mix(appid, parts):
+    """the game's own trailers, each trimmed like autopick trims one (first 7% / last 12%: rating cards, end slates),
+    joined into one 1080p30 source so their clean shots add up. 5 Dec: Red Dead 2 has 2 trailers (3 + 5 clean shots),
+    only 5 store screenshots and no DLC, so no single source reached 6 and 12-05c failed three times."""
+    W = GN / "work/mix" / str(appid); W.mkdir(parents=True, exist_ok=True); outs = []
+    for i, p in enumerate(parts):
+        pr = lambda sel: subprocess.run(["ffprobe", "-v", "error", "-select_streams", sel, "-show_entries", "stream=index:format=duration",
+                                         "-of", "json", str(p)], capture_output=True, text=True).stdout
+        dur = float(json.loads(pr("v:0"))["format"]["duration"]); has_a = bool(json.loads(pr("a:0")).get("streams"))
+        o = W / f"t{i}.mp4"
+        ins = ["-ss", f"{dur * 0.07:.2f}", "-t", f"{dur * 0.81:.2f}", "-i", str(p)] + ([] if has_a else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"])
+        r = subprocess.run(["ffmpeg", "-v", "error", "-y"] + ins + ["-map", "0:v:0", "-map", "0:a:0" if has_a else "1:a:0", "-vf",
+                            "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-shortest", str(o)],
+                           stdin=subprocess.DEVNULL)
+        if r.returncode == 0: outs.append(o)
+    if len(outs) < 2: raise RuntimeError("trailer mix: fewer than 2 parts rendered")
+    (W / "list.txt").write_text("".join(f"file '{o}'\n" for o in outs))
+    vid = GN / f"work/dl/mix_{appid}.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(W / "list.txt"), "-c", "copy", str(vid)],
+                   check=True, stdin=subprocess.DEVNULL)
+    return str(vid)
 def library(c):
     f = c.get("file") or ""
     if any(b in f for b in ("features", "preload")):   # ad files even when named outright (21 Nov: 12-31c named the features
@@ -105,6 +127,7 @@ for c in spec.get("candidates", []) + [{"source": "library", "generic": True}]:
     if c.get("generic") and game_topic: break                    # never another game's footage on a Steam game's Short
     try: opts = (steam if c["source"] == "steam" else library)(c)
     except Exception as e: print(f"candidate {c} failed: {e}", file=sys.stderr); continue
+    trailers = {}                                                    # appid -> kept copies of its downloaded trailers
     for r in opts:
         if r["id"] in seen: continue
         seen.add(r["id"])
@@ -113,6 +136,10 @@ for c in spec.get("candidates", []) + [{"source": "library", "generic": True}]:
             if r.get("reel"): r["url"] = reel(r["reel"])
             subprocess.run(["python3", "autopilot/scripts/fetch_footage.py", r["label"], tag, "--url", r["url"]], cwd=GN, check=True,
                            stdout=subprocess.DEVNULL)
+            if r["id"].startswith("steam:"):
+                k = GN / "work/mix" / str(r["appid"]); k.mkdir(parents=True, exist_ok=True)
+                kp = k / f"src{len(trailers.get(r['appid'], []))}.mp4"; subprocess.run(["cp", str(GN / f"work/dl/{tag}.mp4"), str(kp)], check=True)
+                trailers.setdefault(r["appid"], []).append(kp)
             # a stills reel always gets the real count: the rough filter is tuned for trailers (trims the first 7% / last
             # 12%, brightness 28+, saturation, motion) and said 2 for Silent Hill 2's 10 screenshots (3 Dec, 12-03c)
             rough = usable(); n = clean(r) if rough >= 3 or r.get("reel") else 0
@@ -121,6 +148,17 @@ for c in spec.get("candidates", []) + [{"source": "library", "generic": True}]:
             print(f"{r['label']} failed: {e}", file=sys.stderr); continue
         if not best or n > best[0]: best = (n, r)
         if n >= 10: break
+    for appid, parts in trailers.items():                            # no single source reached 6: pool the game's trailers
+        if best and best[0] >= 6 or len(parts) < 2: continue
+        r = {"id": f"steammix:{appid}", "label": f"{opts[0]['label'].split(' — ')[0]} — trailers combined", "appid": appid}
+        try:
+            r["url"] = mix(appid, parts)
+            subprocess.run(["python3", "autopilot/scripts/fetch_footage.py", r["label"], tag, "--url", r["url"]], cwd=GN, check=True,
+                           stdout=subprocess.DEVNULL)
+            n = clean(r); print(f"{r['label']}: {n} clean shots (rough {usable()})")
+        except Exception as e:
+            print(f"{r['label']} failed: {e}", file=sys.stderr); continue
+        if not best or n > best[0]: best = (n, r)
     if best and best[0] >= 10: break
 if best and best[0] < 6:
     sys.exit(f"no trailer has 6+ clean shots (best: {best[1]['label']} = {best[0]})")

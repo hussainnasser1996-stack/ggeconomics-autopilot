@@ -158,8 +158,10 @@ cands = []
 # heuristics built for trailers are off; their HUD numbers + dark caves read as "text" (23c Terraria: 2 of 14 kept).
 # Logo, title-word, ad-card, poster-type and black checks still apply.
 STILLS = str(src.get("id", "")).startswith("steamshots:")
+# a trailer mix (resolve_footage.mix, 5 Dec) already had each trailer's first 7% / last 12% cut before joining
+MIX = str(src.get("id", "")).startswith("steammix:")
 for s0 in shots:
-    if not STILLS and (s0["start"] < total * 0.07 or s0["end"] > total * 0.88): continue
+    if not (STILLS or MIX) and (s0["start"] < total * 0.07 or s0["end"] > total * 0.88): continue
     if s0["dur"] < 1.35 or not ((18 if STILLS else 28) <= s0["bright"] <= 225) or s0["sharp"] < 120: continue
     # grey logo slates / frozen holds. Not for stills (3 Dec: Silent Hill 2's fog stills are sat 17-18 and the reel's slow
     # Ken Burns push measures motion 2.4-3.0, so 12-03c's 10 official screenshots counted 0 and the build failed twice;
