@@ -8,20 +8,21 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-05b | 0 | 111 | — | — | 111 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
+| 2026-12-05c | — | 0 | — | — | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-05b | 0 | 120 | — | — | 120 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05 | 0 | — | — | — | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-04c | 345 | 134 | — | — | 479 | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-04b | 167 | 119 | — | — | 286 | Pragmata Costs You $3.30 an Hour. Worth It? |
-| 2026-12-04 | 876 | 111 | — | — | 987 | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-03c | 173 | 98 | — | — | 271 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
-| 2026-12-03b | 649 | 151 | — | — | 800 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 104 | 120 | — | — | 224 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-04b | 182 | 119 | — | — | 301 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04 | 885 | 111 | — | — | 996 | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-03c | 174 | 98 | — | — | 272 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
+| 2026-12-03b | 682 | 151 | — | — | 833 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | 106 | 120 | — | — | 226 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-02c | 576 | 152 | — | — | 728 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 166 | 118 | — | — | 284 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 58 | 51 | — | — | 109 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | 120 | 112 | — | — | 232 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-01b | 133 | 119 | — | — | 252 | 007 First Light Costs You $2.19 an Hour. Worth It? |
-| 2026-12-01 | 340 | 164 | — | — | 504 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-12-01 | 341 | 164 | — | — | 505 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-11-30c | 392 | 126 | — | — | 518 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-30b | 326 | 123 | — | — | 449 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30 | 214 | 121 | — | — | 335 | Spider-Man Costs You $1.41 an Hour. Worth It? |
@@ -57,7 +58,7 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 | 2026-11-20 | 1237 | 118 | — | — | 1355 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
 | 2026-11-19c | — | 149 | — | — | 149 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
 | 2026-11-19b | — | 113 | — | — | 113 | GTA 6 vs GTA 5: You Waited 4,811 Days |
-| 2026-11-19 | 985 | 249 | — | — | 1234 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
+| 2026-11-19 | — | 249 | — | — | 249 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
 | 2026-11-18c | — | 100 | — | — | 100 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 | 2026-11-18b | — | — | — | — | 0 | GTA 6 Beat Cyberpunk's 8M Pre-Order Record? |
 | 2026-11-18 | — | 178 | — | — | 178 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
@@ -71,19 +72,20 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-05 | 0 | — | — | — | — | — | 0 | — | — | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-05 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 0 | — | — | — | — | — | 0 | — | — | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
-| 2026-12-04 | 876 | — | — | — | — | — | 5 | — | — | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-04 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
-| 2026-12-04 | 167 | — | — | — | — | — | 1 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04 | 885 | — | — | — | — | — | 5 | — | — | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-04 | 182 | — | — | — | — | — | 1 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 345 | — | — | — | — | — | 0 | — | — | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-03 | 104 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-03 | 649 | — | — | — | — | — | 1 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 173 | — | — | — | — | — | 1 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
+| 2026-12-03 | 106 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03 | 682 | — | — | — | — | — | 1 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | 174 | — | — | — | — | — | 1 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-02 | 58 | 78.0 | 10 | — | — | — | 0 | 0 | 0 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02 | 166 | 59.9 | 9 | 113 | 109 | 0.24 | 1 | 0 | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 576 | 77.2 | 10 | 121 | 112 | 0.43 | 2 | 0 | 0 | Silksong Costs You 71¢ an Hour. Worth It? |
-| 2026-12-01 | 340 | 80.7 | 12 | 121 | 119 | 0.46 | 1 | 0 | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-12-01 | 341 | 80.7 | 12 | 121 | 119 | 0.46 | 1 | 0 | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | 133 | 75.8 | 10 | 126 | 111 | 0.38 | 0 | 0 | 0 | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 120 | 54.4 | 8 | 104 | 100 | 0.12 | 0 | 0 | 0 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-11-30 | 214 | 70.1 | 9 | 115 | 115 | 0.32 | 1 | 0 | 0 | Spider-Man Costs You $1.41 an Hour. Worth It? |
@@ -119,22 +121,22 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 | 2026-11-21 | 1295 | 84.1 | 11 | 134 | 122 | 0.58 | 4 | 1 | 1 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
 | 2026-11-21 | 1237 | 61.3 | 10 | 114 | 112 | 0.31 | 6 | 0 | 1 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
 | 2026-11-20 | 1138 | 62.8 | 11 | 116 | 114 | 0.35 | 7 | 1 | 0 | GTA 6 Got 8 Game Awards Nominations Before Launch |
-| 2026-11-20 | 1657 | 92.8 | 12 | 128 | 121 | 0.66 | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
-| 2026-11-19 | 985 | 70.9 | 16 | 114 | 110 | 0.32 | 14 | 0 | 0 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
+| 2026-11-20 | 1657 | 92.7 | 12 | 128 | 121 | 0.66 | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | 7:28 | 0 | — | — | — | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
+| 2026-12-05 | 7:28 | 0 | — | — | — | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-11-28 | 7:23 | 8 | 13.6 | 60 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-22 | 8:06 | 12 | 37.2 | 180 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
-Traffic sources (all time): SHORTS 23076, YT_SEARCH 3111, YT_OTHER_PAGE 859, YT_CHANNEL 261, EXT_URL 16, SUBSCRIBER 10, RELATED_VIDEO 4, PLAYLIST 2, NOTIFICATION 1, NO_LINK_OTHER 0
+Traffic sources (all time): SHORTS 20333, YT_SEARCH 2962, YT_OTHER_PAGE 783, YT_CHANNEL 237, SUBSCRIBER 10, EXT_URL 6, RELATED_VIDEO 4, PLAYLIST 2, NOTIFICATION 1, NO_LINK_OTHER 0
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 | reel | 111 | 59 | 0 | 0 | 0 | 0 | 6.0 | Cyberpunk 2077 just dropped to 69¢ an hour on Steam. Two wee |
+| 2026-12-05 | reel | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | Red Dead 2 for 30¢ an hour. That's 20 hours of Arthur Morgan |
+| 2026-12-05 | reel | 120 | 102 | 0 | 0 | 0 | 0 | 5.9 | Cyberpunk 2077 just dropped to 69¢ an hour on Steam. Two wee |
 | 2026-12-04 | reel | 111 | 107 | 0 | 0 | 0 | 0 | 5.7 | $79.99 sounded expensive. GTA 6 works out to $1.52 an hour,  |
 | 2026-12-04 | reel | 119 | 106 | 0 | 0 | 0 | 0 | 5.0 | Capcom's Pragmata costs you $3.30 an hour on sale. Still abo |
 | 2026-12-04 | reel | 134 | 119 | 0 | 0 | 0 | 0 | 5.3 | Split Fiction for $2.22 an hour, and your co-op partner play |
@@ -188,4 +190,4 @@ Traffic sources (all time): SHORTS 23076, YT_SEARCH 3111, YT_OTHER_PAGE 859, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 0 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t
