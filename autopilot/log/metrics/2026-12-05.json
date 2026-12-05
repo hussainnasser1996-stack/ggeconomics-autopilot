@@ -20,6 +20,14 @@
    "NO_LINK_OTHER": 0
   },
   "videos": {
+   "vBBgdi5ugtI": {
+    "title": "Cyberpunk 2077 Costs You 69\u00a2 an Hour. Worth It?",
+    "published": "2026-12-05",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "zbzyrDM-Keg": {
     "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
     "published": "2026-12-05",
@@ -31,7 +39,7 @@
    "NF_Cj_Jsf6w": {
     "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 279,
+    "views": 318,
     "likes": 0,
     "comments": 0,
     "dur": 12
@@ -47,7 +55,7 @@
    "jiWRNwj0y84": {
     "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 92,
+    "views": 114,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -71,7 +79,7 @@
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 532,
+    "views": 533,
     "likes": 1,
     "comments": 3,
     "dur": 14
@@ -87,7 +95,7 @@
    "mmis1ibZliU": {
     "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "comments": 1,
     "dur": 14,
@@ -118,7 +126,7 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 574,
+    "views": 575,
     "likes": 2,
     "comments": 4,
     "dur": 13,
@@ -136,7 +144,7 @@
    "rAP9ZTqW7bo": {
     "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 334,
+    "views": 336,
     "likes": 1,
     "comments": 5,
     "dur": 15,
@@ -172,7 +180,7 @@
    "djdQIR8n9iI": {
     "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 118,
+    "views": 119,
     "likes": 0,
     "comments": 1,
     "dur": 15,
@@ -208,7 +216,7 @@
    "xvbcEXGoXuI": {
     "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 323,
+    "views": 326,
     "likes": 1,
     "comments": 1,
     "dur": 15,
@@ -806,24 +814,6 @@
     "hold_end": 23,
     "vs_similar_3s": 0.32,
     "dur_s": 23
-   },
-   "aN_kp9u4ZXo": {
-    "title": "GTA 6 vs GTA 5: You Waited 4,811 Days",
-    "published": "2026-11-19",
-    "views": 522,
-    "likes": 2,
-    "comments": 1,
-    "dur": 18,
-    "an_views": 522,
-    "avg_view_s": 9,
-    "avg_view_pct": 51.7,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 112,
-    "hold_3s": 109,
-    "hold_end": 15,
-    "vs_similar_3s": 0.27,
-    "dur_s": 18
    }
   }
  },
@@ -832,139 +822,139 @@
   {
    "title": "Marvel\u2019s Iron Man | Official Reveal Trailer",
    "channel": "Marvel Entertainment",
-   "views": 17351200,
+   "views": 17360481,
    "published": "2026-12-03"
   },
   {
    "title": "skibidi toilet 83 (part 3)",
    "channel": "skibidi",
-   "views": 3632455,
+   "views": 3659698,
    "published": "2026-12-04"
   },
   {
    "title": "Final Life: Episode 6 - MY FINAL LIFE!",
    "channel": "Grian",
-   "views": 282738,
+   "views": 292580,
    "published": "2026-12-04"
   },
   {
    "title": "I Got A Nightshift Job At A Garage\u2026",
    "channel": "CaseOh",
-   "views": 856656,
+   "views": 858315,
    "published": "2026-12-03"
   },
   {
    "title": "GTA 3: The \"Definitive\" Review - Angry Video Game Nerd (AVGN)",
    "channel": "Cinemassacre",
-   "views": 673496,
+   "views": 682915,
    "published": "2026-12-04"
   },
   {
    "title": "Meet the Smoothest Criminal in GTA 6!",
    "channel": "Swagg",
-   "views": 631385,
+   "views": 632506,
    "published": "2026-12-04"
   },
   {
    "title": "MOST INSANE GAME OF THE WORLD CHESS CHAMPIONSHIP",
    "channel": "GothamChess",
-   "views": 608631,
+   "views": 611686,
    "published": "2026-12-04"
   },
   {
    "title": "FINAL LIFE: Episode 6 - Panic",
    "channel": "Mumbo Jumbo",
-   "views": 401849,
+   "views": 403565,
    "published": "2026-12-04"
   },
   {
    "title": "Suzy Says",
    "channel": "CoryxKenshin",
-   "views": 5783114,
+   "views": 5787146,
    "published": "2026-12-02"
   },
   {
    "title": "Genshin Impact Version 7.3 Special Program #GenshinImpact #SpecialProgram",
    "channel": "Genshin Impact",
-   "views": 1321366,
+   "views": 1322168,
    "published": "2026-12-04"
   },
   {
    "title": "\ud83d\udd34LIVE | ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1272593,
+   "views": 1273285,
    "published": "2026-12-04"
   },
   {
    "title": "My Soulmate is Here! | Final Life | Ep.6",
    "channel": "SmallishBeans",
-   "views": 222973,
+   "views": 224911,
    "published": "2026-12-04"
   },
   {
    "title": "Escaping Max Stars in Every GTA",
    "channel": "Ludwig",
-   "views": 662556,
+   "views": 663485,
    "published": "2026-12-04"
   },
   {
    "title": "Salesforce FIDE World Championship 2026 Game 9: GUKESH v. SINDAROV! 6 Games Left, 1 Chess Crown!",
    "channel": "Chess.com",
-   "views": 1765931,
+   "views": 1766085,
    "published": "2026-12-04"
   },
   {
    "title": "Millennials keep ruining everything..",
    "channel": "Asmongold TV  ",
-   "views": 407933,
+   "views": 413186,
    "published": "2026-12-04"
   },
   {
    "title": "[A] PGL Major Singapore 2026 - Stage 3 - Day 3",
    "channel": "PGL",
-   "views": 2818597,
+   "views": 2818978,
    "published": "2026-12-04"
   },
   {
    "title": "We Survived CAT in The HAT.. (Minecraft)",
    "channel": "Cash",
-   "views": 336511,
+   "views": 339263,
    "published": "2026-12-04"
   },
   {
    "title": "UNAVOIDABLE REACTIONS to Musical Moments 6",
    "channel": "GameGrumps",
-   "views": 138378,
+   "views": 142120,
    "published": "2026-12-04"
   },
   {
    "title": "ROBLOX PINKY PROMISE...",
    "channel": "Techys",
-   "views": 165802,
+   "views": 168710,
    "published": "2026-12-04"
   },
   {
    "title": "Flight Was Having His BEST Day $$ Financially On GTA 6 Until...",
    "channel": "NotYourAverageFlight",
-   "views": 153984,
+   "views": 154265,
    "published": "2026-12-04"
   },
   {
    "title": "ROBLOX SNIPE FOR ANIMALS..",
    "channel": "Foltyn",
-   "views": 151064,
+   "views": 155340,
    "published": "2026-12-04"
   },
   {
    "title": "Minecraft but I have 1,000,000 HEARTS!",
    "channel": "TechyCraft",
-   "views": 321323,
+   "views": 322836,
    "published": "2026-12-04"
   },
   {
    "title": "We RAISED The BIGGEST FAMILY In Roblox...",
    "channel": "More Techy",
-   "views": 219009,
+   "views": 223044,
    "published": "2026-12-04"
   }
  ],
@@ -974,141 +964,141 @@
  ],
  "outliers": [
   [
-   292.3351427716075,
-   2019746,
+   292.35106401403345,
+   2019856,
    1010,
    "Hansi Ka Pitara by Beena kanpuriya ",
    "Mujhe GTA 6 chahie \ud83d\ude4f #viralGTA6# GamingNews,# RockstarGames#GTA6Trailer, Gaming2026"
   ],
   [
-   118.71549070967679,
-   6839573,
+   118.87465577009908,
+   6848743,
    13100,
    "Solune",
    "This Should Be GTA's 6 Ending\ud83e\udd76\ud83e\udd75"
   ],
   [
-   10.209956810058927,
-   2741216,
+   10.210705456396473,
+   2741417,
    4100,
    "NobiTalks",
    "GTA 6 vs RDR2 \u2013 Which Game Is More Realistic?"
   ],
   [
-   5.077150931301261,
-   139898,
+   5.077477557545966,
+   139907,
    20700,
    "FF Esport Zone ",
    "Aura Gaming Reveals Caster Salary! \ud83d\ude31\ud83d\udcb0 | Free Fire Esports Big Discussion"
   ],
   [
-   3.2488960503176427,
-   4316081,
+   3.248969066305267,
+   4316178,
    2910000,
    "Sichuan couple",
    "\u5feb\u6765\u5e2e\u5e2e\u4ed6#gta  #gta6  #shorts"
   ],
   [
-   3.115640017097371,
-   322007,
+   3.117768668970658,
+   322227,
    3070,
    "DavoTheWise",
    "Nintendo BETRAYS Fans?! #nintendo #switch2 #kirby"
   ],
   [
-   2.650304438807861,
-   3684153,
+   2.6512741624820713,
+   3685501,
    1350000,
    "Matthew Beaver",
    "Money in GTA 5 vs GTA 6"
   ],
   [
-   2.4642625341291198,
-   3348101,
+   2.467066026614113,
+   3351910,
    322000,
    "Leonida Stunts",
    "BIKE GLIDING IS BACK IN GTA 6 \ud83d\udd25"
   ],
   [
-   2.4094875283715633,
-   845185,
+   2.409518887615767,
+   845196,
    101000,
    "Adbhut Insights",
    "The Last Stand Of The Red Shirt Guy \ud83d\ude31|#shorts"
   ],
   [
-   2.3571243596085103,
-   533700,
+   2.360295832665367,
+   533866,
    152000,
    "TonyCeno",
    "Yall CANT be serious\ud83d\ude2d #gaming #gta6 #gta #gamingnews #gamingshorts"
   ],
   [
-   2.0996798037591757,
-   6146652,
+   2.0998092691405943,
+   6147031,
    1000,
    "GTA6 Spider-Man Hulk ",
    "gta 6 hulk vs spiderman challenge14\ud83d\ude31#hulk #spiderman #gta"
   ],
   [
-   1.9884312340659431,
-   2678102,
+   1.9947044288496456,
+   2686551,
    111000,
    "RARELY",
    "HE JUST WANTED TO PLAY GTA 6\u2764\ufe0f\u200d\ud83e\ude79\ud83d\ude2d"
   ],
   [
-   1.4901124826111862,
-   2754530,
+   1.4904348995170236,
+   2755126,
    6980000,
    "\u730e\u9b54\u7684\u5951\u7ea6",
    "\u9009\u62e9\u81ea\u5df1\u6700\u7231\u7684\u8bf4yes #gta  #gta6  #shorts"
   ],
   [
-   1.3274710565649928,
-   2973883,
+   1.330447047730119,
+   2980550,
    189000,
    "Cryzvex",
    "GTA 6 Turned Into a Book #gta6"
   ],
   [
-   1.2731483471329925,
-   5705335,
+   1.276073180711717,
+   5718442,
    1370000,
    "YargilPlays",
    "Cuando quieres jugar GTA 6"
   ],
   [
-   1.2102384373824926,
-   1190497,
+   1.2104376875559302,
+   1190693,
    657000,
    "JtheSlopFrog",
    "GTA 6 #gaming #news"
   ],
   [
-   1.0501492914787451,
-   3289179,
+   1.0516106085147283,
+   3293756,
    2930000,
    "Cano",
    "NUNCA BEBAS ESTE LIQUIDO EN GTA 6"
   ],
   [
-   1.0411607942163048,
-   2549472,
+   1.041459730506394,
+   2550204,
    2370000,
    "jacobweeby",
    "GTA 6 EXPANSIONS CONFIRMED #shorts"
   ],
   [
-   0.8799312622489074,
-   199234,
+   0.8812347035667357,
+   199323,
    152000,
    "TonyCeno",
    "Lowkey best GTA #gaming #gamingnews #gta6 #gta #gamingshorts"
   ],
   [
-   0.7671564002368816,
-   183699,
+   0.7671981618360322,
+   183709,
    797000,
    "Luke Stephens",
    "Will we see more GTA VI? Subscribe for more Gaming News!"
@@ -1814,14 +1804,14 @@
   },
   "2026-12-04b": {
    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
-   "youtube_short": 92,
+   "youtube_short": 114,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04": {
    "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
-   "youtube_short": 279,
+   "youtube_short": 318,
    "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1835,7 +1825,7 @@
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 532,
+   "youtube_short": 533,
    "instagram_reel": 151,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1849,7 +1839,7 @@
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 574,
+   "youtube_short": 575,
    "instagram_reel": 152,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1863,14 +1853,14 @@
   },
   "2026-12-02": {
    "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
-   "youtube_short": 57,
+   "youtube_short": 58,
    "instagram_reel": 51,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01c": {
    "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
-   "youtube_short": 118,
+   "youtube_short": 119,
    "instagram_reel": 112,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1884,7 +1874,7 @@
   },
   "2026-12-01": {
    "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
-   "youtube_short": 334,
+   "youtube_short": 336,
    "instagram_reel": 164,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1898,7 +1888,7 @@
   },
   "2026-11-30b": {
    "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
-   "youtube_short": 323,
+   "youtube_short": 326,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2129,7 +2119,7 @@
   },
   "2026-11-19b": {
    "title": "GTA 6 vs GTA 5: You Waited 4,811 Days",
-   "youtube_short": 522,
+   "youtube_short": null,
    "instagram_reel": 113,
    "instagram_carousel": null,
    "tiktok_video": null
