@@ -30,3 +30,4 @@
 - 2026-11-30: merged eng/2026-11-30-slot-tick after a passing dry build
 - 2026-12-01: merged eng/2026-12-01-fix-reel after a passing dry build
 - 2026-12-03: merged eng/2026-12-03-fix-stills after a passing dry build
+- 2026-12-05: merged eng/2026-12-05-fix-mix after a passing dry build
