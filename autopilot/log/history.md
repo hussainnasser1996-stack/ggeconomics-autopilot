@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-05b · Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? · footage: Cyberpunk 2077 — Cyberpunk 2077: Ultimate Edition — City of Dreams · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-05 · GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? · footage: gta6_official_launch.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-04c · Split Fiction Costs You $2.22 an Hour. Worth It? · footage: Split Fiction — Official Story Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-04b · Pragmata Costs You $3.30 an Hour. Worth It? · footage: PRAGMATA — 06_PRAGMATA_PV6_Multi_2K_EN__ESRB · VO similarity 1.00 ·  · due 23:00 UTC

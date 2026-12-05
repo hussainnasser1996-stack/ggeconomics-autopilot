@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #43",
-  "headline": "CYBERPUNK 2077 COSTS YOU |69¢/HR|",
-  "topic": "Cyberpunk 2077 (CD Projekt Red) on Steam US (appid 1091500): $17.99, 70% off $59.99 (appdetails cc=us, 5 Dec 2026 ~00:30 UTC; store page 'Offer ends December 10') ÷ main story 26 h (HowLongToBeat via Dekudeals 26 h; HLTB mirror 25 h) = 69¢/h (17.99/26 = 0.692); 19c priced it at full $59.99 = $2.31/h (16 days ago). vs ~$12 / 2 h = $6/h movie. 4 lines (E6).",
+  "headline": "CYBERPUNK 2077 COSTS YOU |69\u00a2/HR|",
+  "topic": "Cyberpunk 2077 (CD Projekt Red) on Steam US (appid 1091500): $17.99, 70% off $59.99 (appdetails cc=us, 5 Dec 2026 ~00:30 UTC; store page 'Offer ends December 10') \u00f7 main story 26 h (HowLongToBeat via Dekudeals 26 h; HLTB mirror 25 h) = 69\u00a2/h (17.99/26 = 0.692); 19c priced it at full $59.99 = $2.31/h (16 days ago). vs ~$12 / 2 h = $6/h movie. 4 lines (E6).",
   "vo": "vo/d_2026_12_05b/vo.wav",
   "timelinePath": "vo/d_2026_12_05b/timeline.json",
   "timeline": {
@@ -11,21 +11,78 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_05b",
+    "from": 30.57,
+    "dur": 2.2,
+    "shot": 12,
+    "zoom": 1.367
+   },
+   {
+    "src": "d_2026_12_05b",
+    "from": 7.43,
+    "dur": 2.2,
+    "shot": 3,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_05b",
+    "from": 71.1,
+    "dur": 1.75,
+    "shot": 28,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_05b",
+    "from": 45.83,
+    "dur": 2.2,
+    "shot": 20,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_05b",
+    "from": 20.43,
+    "dur": 1.36,
+    "shot": 6,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_05b",
+    "from": 42.03,
+    "dur": 1.42,
+    "shot": 18,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_05b",
+    "from": 66.5,
+    "dur": 2.2,
+    "shot": 26,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_05b",
+    "from": 68.97,
+    "dur": 1.44,
+    "shot": 27,
+    "zoom": 1.37
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "69¢/HR",
+    "value": "69\u00a2/HR",
     "label": "Cyberpunk 2077, main story",
-    "note": "$17.99 ÷ 26 h to beat · our math",
+    "note": "$17.99 \u00f7 26 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "69¢/HR",
+     "value": "69\u00a2/HR",
      "label": "CYBERPUNK"
     },
     "b": {
@@ -35,7 +92,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: CD PROJEKT RED · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: CD PROJEKT RED \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "noCaptions": true
  }
