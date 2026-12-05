@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-05 15:09 UTC · took 8 s
+# Delivery check · 2026-12-05 20:53 UTC · took 9 s
 
 ## Problems
-- 2026-12-05c: NOT BOOKED after a retry (build failed)
+- none
 
 ## Known pause (no alert)
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
@@ -11,12 +11,14 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~746 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~831 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-05 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-05 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-05b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-05c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-05c: {'video': 'cj_QGnRzGGo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -53,3 +55,5 @@ GitHub Actions minutes used this month: ~746 (public repo: free, no cap)
 | 2026-12-05 | youtube_short | direct (own API) | 2026-12-05T23:00:00.000Z | https://www.youtube.com/shorts/zbzyrDM-Keg | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05b | youtube_short | direct (own API) | 2026-12-05T14:00:00.000Z | https://www.youtube.com/shorts/vBBgdi5ugtI | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05b | instagram_reel | direct (own API) | 2026-12-05T14:00:00.000Z | 18127370812939809 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
+| 2026-12-05c | youtube_short | direct (own API) | 2026-12-05T17:19:00.000Z | https://www.youtube.com/shorts/cj_QGnRzGGo | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-05c | instagram_reel | direct (own API) | 2026-12-05T17:19:00.000Z | 17921317725516021 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
