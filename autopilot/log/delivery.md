@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-04 21:11 UTC · took 8 s
+# Delivery check · 2026-12-05 03:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -11,22 +11,20 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~678 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~713 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-04 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-04 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-04b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-04c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-05 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-05 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-05b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-05b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-05c: not booked → build re-dispatched (retry 1)
+- 2026-12-05: {'video': 'zbzyrDM-Keg', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-05b: {'video': 'vBBgdi5ugtI', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-11-29 | youtube_short | direct (own API) | 2026-11-29T23:00:00.000Z | https://www.youtube.com/shorts/VfbRNX5ENI8 | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-29 | instagram_reel | direct (own API) | 2026-11-29T23:00:00.000Z | 18114725642350894 | Black Friday: 4 Steam Games Under 25¢ an Hour |
-| 2026-11-29b | youtube_short | direct (own API) | 2026-11-29T17:30:00.000Z | https://www.youtube.com/shorts/a7utVzS9vaM | It Takes Two Costs You 61¢ an Hour. Worth It? |
-| 2026-11-29b | instagram_reel | direct (own API) | 2026-11-29T17:30:00.000Z | 18642927781060372 | It Takes Two Costs You 61¢ an Hour. Worth It? |
-| 2026-11-29c | youtube_short | direct (own API) | 2026-11-29T12:00:00.000Z | https://www.youtube.com/shorts/O75bg0xdtCo | Arkham Knight Costs You 23¢ an Hour. Worth It? |
-| 2026-11-29c | instagram_reel | direct (own API) | 2026-11-29T12:00:00.000Z | 18151987405601840 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-30 | youtube_short | direct (own API) | 2026-11-30T23:00:00.000Z | https://www.youtube.com/shorts/Ozq70daEPRU | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-30 | instagram_reel | direct (own API) | 2026-11-30T23:00:00.000Z | 18150971482573483 | Spider-Man Costs You $1.41 an Hour. Worth It? |
 | 2026-11-30b | youtube_short | direct (own API) | 2026-11-30T14:00:00.000Z | https://www.youtube.com/shorts/xvbcEXGoXuI | Disco Elysium Costs You 43¢ an Hour. Worth It? |
@@ -52,7 +50,10 @@ GitHub Actions minutes used this month: ~678 (public repo: free, no cap)
 | 2026-12-03c | youtube_short | direct (own API) | 2026-12-03T12:00:00.000Z | https://www.youtube.com/shorts/nYZAEfRctDg | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03c | instagram_reel | direct (own API) | 2026-12-03T12:00:00.000Z | 18132602230856803 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-04 | youtube_short | direct (own API) | 2026-12-04T23:00:00.000Z | https://www.youtube.com/shorts/NF_Cj_Jsf6w | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-04 | instagram_reel | direct (own API) | 2026-12-04T23:00:00.000Z | 18084378527750108 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-04b | youtube_short | direct (own API) | 2026-12-04T14:00:00.000Z | https://www.youtube.com/shorts/jiWRNwj0y84 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04b | instagram_reel | direct (own API) | 2026-12-04T14:00:00.000Z | 17897471850685992 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04c | youtube_short | direct (own API) | 2026-12-04T12:00:00.000Z | https://www.youtube.com/shorts/B5mETBaNEo8 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04c | instagram_reel | direct (own API) | 2026-12-04T12:00:00.000Z | 18120795953120083 | Split Fiction Costs You $2.22 an Hour. Worth It? |
+| 2026-12-05 | youtube_short | direct (own API) | 2026-12-05T23:00:00.000Z | https://www.youtube.com/shorts/zbzyrDM-Keg | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-05b | youtube_short | direct (own API) | 2026-12-05T14:00:00.000Z | https://www.youtube.com/shorts/vBBgdi5ugtI | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
