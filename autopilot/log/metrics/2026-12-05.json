@@ -3,9 +3,9 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 33619,
+   "viewCount": 34842,
    "subscriberCount": 16,
-   "videoCount": 58
+   "videoCount": 59
   },
   "traffic_sources": {
    "SHORTS": 23076,
@@ -55,7 +55,7 @@
    "jiWRNwj0y84": {
     "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 153,
+    "views": 167,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -71,7 +71,7 @@
    "cCgiBddirV4": {
     "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 97,
+    "views": 104,
     "likes": 0,
     "comments": 1,
     "dur": 16
@@ -79,7 +79,7 @@
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 621,
+    "views": 649,
     "likes": 1,
     "comments": 3,
     "dur": 14
@@ -87,7 +87,7 @@
    "nYZAEfRctDg": {
     "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 168,
+    "views": 173,
     "likes": 1,
     "comments": 1,
     "dur": 15
@@ -108,7 +108,7 @@
    "g4nPtbJdiT8": {
     "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 163,
+    "views": 166,
     "likes": 1,
     "comments": 1,
     "dur": 16,
@@ -126,7 +126,7 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 575,
+    "views": 576,
     "likes": 2,
     "comments": 4,
     "dur": 13,
@@ -180,7 +180,7 @@
    "djdQIR8n9iI": {
     "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 119,
+    "views": 120,
     "likes": 0,
     "comments": 1,
     "dur": 15,
@@ -206,7 +206,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 70.1,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 115,
+    "hold_3s": 115,
+    "hold_end": 20,
+    "vs_similar_3s": 0.32,
+    "dur_s": 14
    },
    "xvbcEXGoXuI": {
     "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
@@ -219,7 +224,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 55.6,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 108,
+    "hold_3s": 106,
+    "hold_end": 8,
+    "vs_similar_3s": 0.17,
+    "dur_s": 15
    },
    "WgdGedbq3G8": {
     "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
@@ -232,7 +242,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 74.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 122,
+    "hold_3s": 113,
+    "hold_end": 34,
+    "vs_similar_3s": 0.41,
+    "dur_s": 13
    },
    "VfbRNX5ENI8": {
     "title": "Black Friday: 4 Steam Games Under 25\u00a2 an Hour",
@@ -245,12 +260,17 @@
     "avg_view_s": 7,
     "avg_view_pct": 45.1,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 103,
+    "hold_3s": 97,
+    "hold_end": 5,
+    "vs_similar_3s": 0.1,
+    "dur_s": 16
    },
    "a7utVzS9vaM": {
     "title": "It Takes Two Costs You 61\u00a2 an Hour. Worth It?",
     "published": "2026-11-29",
-    "views": 171,
+    "views": 172,
     "likes": 0,
     "comments": 1,
     "dur": 14,
@@ -258,7 +278,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 73.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 129,
+    "hold_3s": 112,
+    "hold_end": 34,
+    "vs_similar_3s": 0.47,
+    "dur_s": 14
    },
    "O75bg0xdtCo": {
     "title": "Arkham Knight Costs You 23\u00a2 an Hour. Worth It?",
@@ -271,12 +296,17 @@
     "avg_view_s": 8,
     "avg_view_pct": 55.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 109,
+    "hold_3s": 100,
+    "hold_end": 9,
+    "vs_similar_3s": 0.24,
+    "dur_s": 15
    },
    "n32ANhxsLFo": {
     "title": "Mass Effect Trilogy: $8.99 vs Your $12 Movie",
     "published": "2026-11-28",
-    "views": 214,
+    "views": 216,
     "likes": 1,
     "comments": 1,
     "dur": 17,
@@ -284,7 +314,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 58.6,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 111,
+    "hold_3s": 100,
+    "hold_end": 18,
+    "vs_similar_3s": 0.2,
+    "dur_s": 17
    },
    "wJb9fh6iPBA": {
     "title": "Persona 5 Royal Costs You 17\u00a2 an Hour. Worth It?",
@@ -297,7 +332,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 71.6,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 115,
+    "hold_3s": 110,
+    "hold_end": 27,
+    "vs_similar_3s": 0.37,
+    "dur_s": 15
    },
    "qljWhrefkuQ": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Nov 2026)",
@@ -323,7 +363,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 86.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 128,
+    "hold_3s": 117,
+    "hold_end": 36,
+    "vs_similar_3s": 0.51,
+    "dur_s": 11
    },
    "uOum4uu-jCw": {
     "title": "Black Friday: Your $80 Buys 1 GTA 6 or 3 Games",
@@ -336,7 +381,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 77.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 122,
+    "hold_3s": 116,
+    "hold_end": 32,
+    "vs_similar_3s": 0.45,
+    "dur_s": 14
    },
    "oDHd6xEtz-w": {
     "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
@@ -349,7 +399,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 70.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 117,
+    "hold_3s": 112,
+    "hold_end": 19,
+    "vs_similar_3s": 0.33,
+    "dur_s": 14
    },
    "igQdmMJFXUI": {
     "title": "Death Stranding Costs You 25\u00a2 an Hour. Worth It?",
@@ -516,7 +571,7 @@
    "ovLHC3cAGr8": {
     "title": "Portal 2 Costs You $1.18 an Hour. Worth It?",
     "published": "2026-11-24",
-    "views": 1106,
+    "views": 1108,
     "likes": 7,
     "comments": 3,
     "dur": 13,
@@ -624,7 +679,7 @@
    "lU8HjtuYbzw": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Nov 2026)",
     "published": "2026-11-22",
-    "views": 10,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "dur": 486,
@@ -765,286 +820,299 @@
  "instagram": {},
  "trending": [
   {
-   "title": "Final Life: Episode 6 - MY FINAL LIFE!",
-   "channel": "Grian",
-   "views": 817373,
-   "published": "2026-12-04"
-  },
-  {
    "title": "We Pitched Offensive Video Games To Strangers 2",
    "channel": "Family Friendly",
-   "views": 694066,
+   "views": 1177333,
    "published": "2026-12-05"
   },
   {
-   "title": "skibidi toilet 83 (part 3)",
-   "channel": "skibidi",
-   "views": 5134033,
+   "title": "Final Life: Episode 6 - MY FINAL LIFE!",
+   "channel": "Grian",
+   "views": 1049104,
    "published": "2026-12-04"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | ROB RUN | CLOAKZY X JOHN | FREAK A FAN FRIDAY | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1084261,
+   "published": "2026-12-05"
   },
   {
    "title": "Mama\u2026",
    "channel": "CaseOh",
-   "views": 411161,
+   "views": 558186,
+   "published": "2026-12-04"
+  },
+  {
+   "title": "skibidi toilet 83 (part 3)",
+   "channel": "skibidi",
+   "views": 5825148,
    "published": "2026-12-04"
   },
   {
    "title": "Marvel\u2019s Iron Man | Official Reveal Trailer",
    "channel": "Marvel Entertainment",
-   "views": 18165253,
+   "views": 18619209,
    "published": "2026-12-03"
-  },
-  {
-   "title": "GTA 3: The \"Definitive\" Review - Angry Video Game Nerd (AVGN)",
-   "channel": "Cinemassacre",
-   "views": 1251861,
-   "published": "2026-12-04"
   },
   {
    "title": "EVERYONE IS BUTTER in Roblox!",
    "channel": "Tyler & Snowi",
-   "views": 451860,
+   "views": 711642,
    "published": "2026-12-05"
+  },
+  {
+   "title": "GTA 3: The \"Definitive\" Review - Angry Video Game Nerd (AVGN)",
+   "channel": "Cinemassacre",
+   "views": 1495212,
+   "published": "2026-12-04"
   },
   {
    "title": "MOST INSANE GAME OF THE WORLD CHESS CHAMPIONSHIP",
    "channel": "GothamChess",
-   "views": 1006613,
-   "published": "2026-12-04"
-  },
-  {
-   "title": "ROBLOX SNIPE FOR ANIMALS!",
-   "channel": "Foltyn",
-   "views": 619956,
-   "published": "2026-12-04"
-  },
-  {
-   "title": "FINAL LIFE: Episode 6 - Panic",
-   "channel": "Mumbo Jumbo",
-   "views": 542342,
+   "views": 1186599,
    "published": "2026-12-04"
   },
   {
    "title": "I Rebuilt the Raiders for 10 Years\u2026",
    "channel": "MMG",
-   "views": 121352,
+   "views": 164809,
    "published": "2026-12-05"
   },
   {
    "title": "Countdown to Out of Time | A New Era Begins",
    "channel": "Fortnite",
-   "views": 475413,
+   "views": 663775,
    "published": "2026-12-04"
   },
   {
-   "title": "I Found the FUNNIEST Roblox Story on YouTube...",
-   "channel": "LouisAyy",
-   "views": 317008,
+   "title": "ROBLOX SNIPE FOR ANIMALS!",
+   "channel": "Foltyn",
+   "views": 963284,
+   "published": "2026-12-04"
+  },
+  {
+   "title": "FINAL LIFE: Episode 6 - Panic",
+   "channel": "Mumbo Jumbo",
+   "views": 603672,
    "published": "2026-12-04"
   },
   {
    "title": "Millennials keep ruining everything..",
    "channel": "Asmongold TV  ",
-   "views": 722108,
+   "views": 860241,
    "published": "2026-12-04"
   },
   {
-   "title": "#CDL2027 Kickoff Classic | Day 1 Alpha",
-   "channel": "Call of Duty League",
-   "views": 303671,
-   "published": "2026-12-05"
-  },
-  {
-   "title": "My Soulmate is Here! | Final Life | Ep.6",
-   "channel": "SmallishBeans",
-   "views": 342367,
+   "title": "I Found the FUNNIEST Roblox Story on YouTube...",
+   "channel": "LouisAyy",
+   "views": 536073,
    "published": "2026-12-04"
   },
   {
    "title": "UNAVOIDABLE REACTIONS to Musical Moments 6",
    "channel": "GameGrumps",
-   "views": 320995,
+   "views": 364135,
    "published": "2026-12-04"
+  },
+  {
+   "title": "My Soulmate is Here! | Final Life | Ep.6",
+   "channel": "SmallishBeans",
+   "views": 392292,
+   "published": "2026-12-04"
+  },
+  {
+   "title": "#CDL2027 Kickoff Classic | Day 1 Alpha",
+   "channel": "Call of Duty League",
+   "views": 309149,
+   "published": "2026-12-05"
   },
   {
    "title": "Meet the Smoothest Criminal in GTA 6!",
    "channel": "Swagg",
-   "views": 758130,
+   "views": 801992,
    "published": "2026-12-04"
   },
   {
    "title": "OpTic TEXAS vs. OMIT!! SCUMP WATCH PARTY - CDL KICKOFF PRO AM DAY 1",
    "channel": "Scump",
-   "views": 275280,
+   "views": 286411,
    "published": "2026-12-05"
-  },
-  {
-   "title": "We Survived CAT in The HAT.. (Minecraft)",
-   "channel": "Cash",
-   "views": 574362,
-   "published": "2026-12-04"
   },
   {
    "title": "The RageBait Trees Got Stronger...",
    "channel": "Aimin",
-   "views": 365684,
+   "views": 491088,
    "published": "2026-12-04"
   },
   {
-   "title": "We RAISED The BIGGEST FAMILY In Roblox...",
-   "channel": "More Techy",
-   "views": 421471,
+   "title": "We Survived CAT in The HAT.. (Minecraft)",
+   "channel": "Cash",
+   "views": 681035,
    "published": "2026-12-04"
   }
  ],
  "notes": [
-  "retention Ozq70daEPRU: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM",
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 0 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 0 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   24.568389465087026,
-   76038623,
-   100000,
+   27.900165541079833,
+   32106013,
+   187000,
+   "Rvd Magic 2.0",
+   "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
+  ],
+  [
+   24.484559955262828,
+   76120573,
+   103000,
    "GTA6\u2011\u730e\u9b54\u5927\u5927\u54e5",
    "\u4e2d\u7ebf\u821e\u8e48#gta  #gta6  #shorts"
   ],
   [
-   6.232152481134907,
-   4879863,
+   9.63313647348794,
+   85984,
+   84,
+   "Bixoer",
+   "Why Nobody Likes How GTA 6 Ends \ud83d\ude2d"
+  ],
+  [
+   6.309450292943115,
+   4919850,
    2630000,
    "Mu Mu Life Diary",
    "\u4e00\u8d77\u5bfb\u627e\u95e8#gta  #gta6  #shorts #kpop"
   ],
   [
-   5.535712129002096,
-   121712,
-   4340,
-   "Peak Clips Gaming",
-   "S-GAME Has Big Plans for Phantom Blade Zero!"
-  ],
-  [
-   4.0386432836322905,
-   212324,
-   2770,
-   "DEXA ESPORTS ",
-   "8Bit Thug Hits Back at Jonathan Gaming! \ud83d\ude31 | BGMI News #S8ulThug #Jonathan #BGMIcommunity #Shorts"
-  ],
-  [
-   3.286128686744449,
-   4362784,
-   2910000,
-   "Sichuan couple",
-   "\u5feb\u6765\u5e2e\u5e2e\u4ed6#gta  #gta6  #shorts"
-  ],
-  [
-   3.2001042715991397,
-   2518633,
-   19000,
+   4.367191885789141,
+   3437186,
+   19400,
    "Drifty",
    "The Bike Glide is in GTA 6"
   ],
   [
-   3.170294216052032,
-   2252950,
+   4.2195639159692995,
+   221530,
+   2780,
+   "DEXA ESPORTS ",
+   "8Bit Thug Hits Back at Jonathan Gaming! \ud83d\ude31 | BGMI News #S8ulThug #Jonathan #BGMIcommunity #Shorts"
+  ],
+  [
+   3.251346070975746,
+   2310549,
    358000,
    "Farzam",
    "Robbing malls in GTA VI #gta6"
   ],
   [
-   2.7466815067978056,
-   197835,
-   15000,
-   "LolzZzOnTop",
-   "Admino TroLL Jonny?\ud83d\ude33 Fan Ask Why??\ud83d\ude10 Wait for Reply\ud83d\udc40 #adminotrolljonny #adminoleavegodlike #jonnyfan"
+   2.9198146179784796,
+   3972201,
+   323000,
+   "Leonida Stunts",
+   "BIKE GLIDING IS BACK IN GTA 6 \ud83d\udd25"
   ],
   [
-   2.711487283303038,
-   3773475,
-   1350000,
+   2.7438408847080265,
+   3832950,
+   1360000,
    "Matthew Beaver",
    "Money in GTA 5 vs GTA 6"
   ],
   [
-   2.2448471663693996,
-   3133430,
-   114000,
-   "RARELY",
-   "HE JUST WANTED TO PLAY GTA 6\u2764\ufe0f\u200d\ud83e\ude79\ud83d\ude2d"
-  ],
-  [
-   1.8215995822962314,
-   6171665,
+   2.735410842883821,
+   6178467,
    1010,
    "GTA6 Spider-Man Hulk ",
    "gta 6 hulk vs spiderman challenge14\ud83d\ude31#hulk #spiderman #gta"
   ],
   [
-   1.5421839417784051,
-   2849125,
+   2.709287311455573,
+   106991,
+   58600,
+   "Mo'din",
+   "\ud83c\udf99\ufe0f\ud83d\ude24 LA PLUIE INEXISTANTE DANS GTA 6 c'est un bug connu certains joueurs n'ont ni temp\u00eate ni  #GTAVI"
+  ],
+  [
+   1.6225877309428784,
+   2993286,
    6980000,
    "\u730e\u9b54\u7684\u5951\u7ea6",
    "\u9009\u62e9\u81ea\u5df1\u6700\u7231\u7684\u8bf4yes #gta  #gta6  #shorts"
   ],
   [
-   1.4569498909065974,
-   6551358,
+   1.4713580288120602,
+   6616146,
    1370000,
    "YargilPlays",
    "Cuando quieres jugar GTA 6"
   ],
   [
-   1.2241768267849842,
-   1205843,
+   1.3241530215569957,
+   752079,
+   58000,
+   "Moldonia",
+   "Insane Toby Fox News"
+  ],
+  [
+   1.2342963818260573,
+   1215811,
    658000,
    "JtheSlopFrog",
    "GTA 6 #gaming #news"
   ],
   [
-   1.1433279339296112,
-   2112254,
-   6980000,
-   "\u730e\u9b54\u7684\u5951\u7ea6",
-   "\u53ef\u6076\u7684\u9c7c\u523a #gta  #gta6  #shorts"
+   1.143324114435935,
+   2487583,
+   4910000,
+   "gta2025",
+   "mas de una d\u00e9cada para esto... #gta6"
   ],
   [
-   1.0698497233266133,
-   2620190,
-   2370000,
-   "jacobweeby",
-   "GTA 6 EXPANSIONS CONFIRMED #shorts"
-  ],
-  [
-   1.0608626398329286,
-   602538,
-   57900,
-   "Moldonia",
-   "Insane Toby Fox News"
-  ],
-  [
-   0.9375643890647032,
-   923523,
+   1.1052954047479955,
+   1088742,
    658000,
    "JtheSlopFrog",
    "Rockstar is the only studio that can make GTA games #gaming #news"
   ],
   [
-   0.9267729982776775,
-   209827,
+   1.0787239324056421,
+   2641924,
+   2370000,
+   "jacobweeby",
+   "GTA 6 EXPANSIONS CONFIRMED #shorts"
+  ],
+  [
+   0.9498951734314166,
+   215062,
    152000,
    "TonyCeno",
    "Lowkey best GTA #gaming #gamingnews #gta6 #gta #gamingshorts"
   ],
   [
-   0.7773649114813552,
-   186230,
+   0.7846006147934459,
+   188097,
    797000,
    "Luke Stephens",
    "Will we see more GTA VI? Subscribe for more Gaming News!"
   ]
  ],
  "ig_graph": {
+  "18127370812939809": {
+   "sent": "2026-12-05",
+   "type": "reel",
+   "caption": "Cyberpunk 2077 just dropped to 69\u00a2 an hour on Steam. Two weeks ago we priced it at $2.31.\nCyberpunk 2077 is $17.99 on Steam right now (70% off $59.99, until 10 Dec). The main story takes about 26 hours (HowLongToBeat): 69\u00a2 an hour. At full price it was $2.31. A $12 movie ticket for 2 hours is $6 an ",
+   "link": "https://www.instagram.com/reel/DgkcvZRBAtf/",
+   "likes": 0,
+   "comments": 0,
+   "views": 111,
+   "reach": 59,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5960
+  },
   "18084378527750108": {
    "sent": "2026-12-04",
    "type": "reel",
@@ -1080,12 +1148,12 @@
    "link": "https://www.instagram.com/reel/DghqPfOv-qR/",
    "likes": 0,
    "comments": 0,
-   "views": 133,
-   "reach": 118,
+   "views": 134,
+   "reach": 119,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5276
+   "ig_reels_avg_watch_time": 5279
   },
   "17881449993636798": {
    "sent": "2026-12-03",
@@ -1718,13 +1786,13 @@
   "username": "ggeconomics",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 48
+  "media_count": 49
  },
  "per_post": {
   "2026-12-05b": {
    "title": "Cyberpunk 2077 Costs You 69\u00a2 an Hour. Worth It?",
    "youtube_short": 0,
-   "instagram_reel": null,
+   "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -1738,13 +1806,13 @@
   "2026-12-04c": {
    "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
    "youtube_short": 345,
-   "instagram_reel": 133,
+   "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04b": {
    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
-   "youtube_short": 153,
+   "youtube_short": 167,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1758,35 +1826,35 @@
   },
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
-   "youtube_short": 168,
+   "youtube_short": 173,
    "instagram_reel": 98,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 621,
+   "youtube_short": 649,
    "instagram_reel": 151,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03": {
    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
-   "youtube_short": 97,
+   "youtube_short": 104,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 575,
+   "youtube_short": 576,
    "instagram_reel": 152,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-02b": {
    "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
-   "youtube_short": 163,
+   "youtube_short": 166,
    "instagram_reel": 118,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1800,7 +1868,7 @@
   },
   "2026-12-01c": {
    "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
-   "youtube_short": 119,
+   "youtube_short": 120,
    "instagram_reel": 112,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1849,7 +1917,7 @@
   },
   "2026-11-29b": {
    "title": "It Takes Two Costs You 61\u00a2 an Hour. Worth It?",
-   "youtube_short": 171,
+   "youtube_short": 172,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1877,7 +1945,7 @@
   },
   "2026-11-28": {
    "title": "Mass Effect Trilogy: $8.99 vs Your $12 Movie",
-   "youtube_short": 214,
+   "youtube_short": 216,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1947,7 +2015,7 @@
   },
   "2026-11-24c": {
    "title": "Portal 2 Costs You $1.18 an Hour. Worth It?",
-   "youtube_short": 1106,
+   "youtube_short": 1108,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null

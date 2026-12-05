@@ -72,5 +72,21 @@
   ],
   "resolved": "2026-12-05T09:09Z",
   "resolved_by": "monitor: no longer reported"
+ },
+ {
+  "id": "delivery--2026-12-05c: NOT BOOKED after a retry (build failed)",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "",
+  "job": "2026-12-05c: NOT BOOKED after a retry (build failed)",
+  "opened": "2026-12-05T15:09Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-05T15:09Z",
+    "error": "2026-12-05c: NOT BOOKED after a retry (build failed)"
+   }
+  ]
  }
 ]

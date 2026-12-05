@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-05 09:09 UTC · took 6 s
+# Delivery check · 2026-12-05 15:09 UTC · took 8 s
 
 ## Problems
-- none
+- 2026-12-05c: NOT BOOKED after a retry (build failed)
 
 ## Known pause (no alert)
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
@@ -11,15 +11,12 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~728 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~746 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-04 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-05 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-05 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-05b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-05b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-05c: not booked yet, a build is running/queued → checked again next run
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -55,3 +52,4 @@ GitHub Actions minutes used this month: ~728 (public repo: free, no cap)
 | 2026-12-04c | instagram_reel | direct (own API) | 2026-12-04T12:00:00.000Z | 18120795953120083 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-05 | youtube_short | direct (own API) | 2026-12-05T23:00:00.000Z | https://www.youtube.com/shorts/zbzyrDM-Keg | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05b | youtube_short | direct (own API) | 2026-12-05T14:00:00.000Z | https://www.youtube.com/shorts/vBBgdi5ugtI | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
+| 2026-12-05b | instagram_reel | direct (own API) | 2026-12-05T14:00:00.000Z | 18127370812939809 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
