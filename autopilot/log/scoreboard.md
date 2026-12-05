@@ -17,7 +17,7 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 | 2026-12-03b | 593 | 151 | — | — | 744 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 97 | 120 | — | — | 217 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-02c | 575 | 152 | — | — | 727 | Silksong Costs You 71¢ an Hour. Worth It? |
-| 2026-12-02b | 165 | 118 | — | — | 283 | Control Resonant Costs You $2.29 an Hour. Worth It? |
+| 2026-12-02b | 163 | 118 | — | — | 281 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 58 | 51 | — | — | 109 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | 119 | 112 | — | — | 231 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-01b | 133 | 119 | — | — | 252 | 007 First Light Costs You $2.19 an Hour. Worth It? |
@@ -30,7 +30,7 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 | 2026-11-29 | 159 | 131 | — | — | 290 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28c | 658 | 125 | — | — | 783 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-28b | 449 | 215 | — | — | 664 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 215 | 123 | — | — | 338 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
+| 2026-11-28 | 214 | 123 | — | — | 337 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-27c | 180 | — | — | — | 180 | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-27b | 349 | — | — | — | 349 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 634 | — | — | — | 634 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
@@ -78,10 +78,10 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 | 2026-12-04 | 151 | — | — | — | — | — | 1 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 345 | — | — | — | — | — | 0 | — | — | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-03 | 97 | — | — | — | — | — | 0 | — | — | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-03 | 593 | — | — | — | — | — | 1 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 167 | — | — | — | — | — | 1 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
+| 2026-12-03 | 621 | — | — | — | — | — | 1 | — | — | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | 168 | — | — | — | — | — | 1 | — | — | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-02 | 58 | 78.0 | 10 | — | — | — | 0 | 0 | 0 | RE Requiem Costs You $6.36 an Hour. Worth It? |
-| 2026-12-02 | 165 | 59.9 | 9 | 113 | 109 | 0.24 | 1 | 0 | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
+| 2026-12-02 | 163 | 59.9 | 9 | 113 | 109 | 0.24 | 1 | 0 | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 575 | 77.2 | 10 | 121 | 112 | 0.43 | 2 | 0 | 0 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-01 | 340 | 80.7 | 12 | 121 | 119 | 0.46 | 1 | 0 | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | 133 | 75.8 | 10 | 126 | 111 | 0.38 | 0 | 0 | 0 | 007 First Light Costs You $2.19 an Hour. Worth It? |
@@ -114,13 +114,13 @@ Followers: YouTube 16 subscribers · Instagram 0 followers
 | 2026-11-23 | 1066 | 79.9 | 11 | — | — | — | 6 | 1 | 2 | Witcher 3 Worth It in 2026? 96¢ an Hour |
 | 2026-11-23 | 1014 | 80.2 | 10 | — | — | — | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
 | 2026-11-22 | 10 | 37.2 | 180 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-21 | 1019 | 91.8 | 12 | — | — | — | 4 | 0 | 0 | GTA 6 Sales: 32.5M Copies. Are You One? |
-| 2026-11-21 | 1405 | 73.7 | 10 | — | — | — | 7 | 0 | 1 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
-| 2026-11-21 | 1295 | 84.1 | 11 | — | — | — | 4 | 1 | 1 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
-| 2026-11-21 | 1237 | 61.3 | 10 | — | — | — | 6 | 0 | 1 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
-| 2026-11-20 | 1138 | 62.8 | 11 | — | — | — | 7 | 1 | 0 | GTA 6 Got 8 Game Awards Nominations Before Launch |
-| 2026-11-20 | 1657 | 92.8 | 12 | — | — | — | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
-| 2026-11-19 | 985 | 70.9 | 16 | — | — | — | 14 | 0 | 0 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
+| 2026-11-21 | 1019 | 91.8 | 12 | 139 | 128 | 0.48 | 4 | 0 | 0 | GTA 6 Sales: 32.5M Copies. Are You One? |
+| 2026-11-21 | 1405 | 73.7 | 10 | 120 | 112 | 0.42 | 7 | 0 | 1 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
+| 2026-11-21 | 1295 | 84.1 | 11 | 134 | 122 | 0.58 | 4 | 1 | 1 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
+| 2026-11-21 | 1237 | 61.3 | 10 | 114 | 112 | 0.31 | 6 | 0 | 1 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
+| 2026-11-20 | 1138 | 62.8 | 11 | 116 | 114 | 0.35 | 7 | 1 | 0 | GTA 6 Got 8 Game Awards Nominations Before Launch |
+| 2026-11-20 | 1657 | 92.8 | 12 | 128 | 121 | 0.66 | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
+| 2026-11-19 | 985 | 70.9 | 16 | 114 | 110 | 0.32 | 14 | 0 | 0 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |

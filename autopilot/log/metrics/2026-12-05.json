@@ -55,7 +55,7 @@
    "jiWRNwj0y84": {
     "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 151,
+    "views": 153,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -79,7 +79,7 @@
    "NpAYnp_3k80": {
     "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 593,
+    "views": 621,
     "likes": 1,
     "comments": 3,
     "dur": 14
@@ -87,7 +87,7 @@
    "nYZAEfRctDg": {
     "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 167,
+    "views": 168,
     "likes": 1,
     "comments": 1,
     "dur": 15
@@ -108,7 +108,7 @@
    "g4nPtbJdiT8": {
     "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 165,
+    "views": 163,
     "likes": 1,
     "comments": 1,
     "dur": 16,
@@ -276,7 +276,7 @@
    "n32ANhxsLFo": {
     "title": "Mass Effect Trilogy: $8.99 vs Your $12 Movie",
     "published": "2026-11-28",
-    "views": 215,
+    "views": 214,
     "likes": 1,
     "comments": 1,
     "dur": 17,
@@ -362,7 +362,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 76.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 127,
+    "hold_3s": 125,
+    "hold_end": 35,
+    "vs_similar_3s": 0.49,
+    "dur_s": 15
    },
    "xtKrJxjitWg": {
     "title": "GTA 5 vs GTA 6: 62\u00a2 an Hour vs $79.99",
@@ -375,7 +380,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 59.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 110,
+    "hold_3s": 108,
+    "hold_end": 15,
+    "vs_similar_3s": 0.24,
+    "dur_s": 16
    },
    "lJlqZTl47Pw": {
     "title": "Detroit Costs You 33\u00a2 an Hour. Worth It?",
@@ -388,7 +398,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 63.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 108,
+    "hold_3s": 103,
+    "hold_end": 21,
+    "vs_similar_3s": 0.21,
+    "dur_s": 15
    },
    "gPYM6InNBmw": {
     "title": "Hogwarts Legacy Costs You 22\u00a2 an Hour. Worth It?",
@@ -401,7 +416,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 81.8,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 118,
+    "hold_end": 33,
+    "vs_similar_3s": 0.44,
+    "dur_s": 13
    },
    "pqPrl4AgZwo": {
     "title": "5 Steam Black Friday Deals Under $1 an Hour",
@@ -414,7 +434,12 @@
     "avg_view_s": 13,
     "avg_view_pct": 92.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 140,
+    "hold_3s": 126,
+    "hold_end": 57,
+    "vs_similar_3s": 0.63,
+    "dur_s": 15
    },
    "xEybg5ZKlT4": {
     "title": "Fallout 3 Costs You 19\u00a2 an Hour. Worth It?",
@@ -427,7 +452,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 85.1,
     "subs": 2,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 127,
+    "hold_3s": 121,
+    "hold_end": 37,
+    "vs_similar_3s": 0.5,
+    "dur_s": 13
    },
    "OYoousVCfr4": {
     "title": "God of War Costs You 97\u00a2 an Hour. Worth It?",
@@ -440,7 +470,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 65.1,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 114,
+    "hold_3s": 108,
+    "hold_end": 22,
+    "vs_similar_3s": 0.29,
+    "dur_s": 15
    },
    "B4aNku7qn-w": {
     "title": "Witcher 3 vs Cyberpunk 2077: 96\u00a2 vs $2.31 an Hour",
@@ -453,7 +488,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 78.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 121,
+    "hold_3s": 113,
+    "hold_end": 28,
+    "vs_similar_3s": 0.42,
+    "dur_s": 14
    },
    "NV68PquX-c4": {
     "title": "Sekiro Costs You $2 an Hour. Worth It?",
@@ -466,7 +506,12 @@
     "avg_view_s": 13,
     "avg_view_pct": 98.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 145,
+    "hold_3s": 138,
+    "hold_end": 50,
+    "vs_similar_3s": 0.52,
+    "dur_s": 14
    },
    "ovLHC3cAGr8": {
     "title": "Portal 2 Costs You $1.18 an Hour. Worth It?",
@@ -479,7 +524,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 77.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 115,
+    "hold_3s": 111,
+    "hold_end": 25,
+    "vs_similar_3s": 0.35,
+    "dur_s": 13
    },
    "ADfZBoXguwQ": {
     "title": "Hades Costs You $1.06 an Hour. Worth It?",
@@ -492,7 +542,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 74.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 119,
+    "hold_3s": 115,
+    "hold_end": 26,
+    "vs_similar_3s": 0.38,
+    "dur_s": 13
    },
    "gJMhhENbwVY": {
     "title": "Is Skyrim Worth It in 2026? $1.14 an Hour",
@@ -505,7 +560,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 86.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 128,
+    "hold_3s": 121,
+    "hold_end": 39,
+    "vs_similar_3s": 0.52,
+    "dur_s": 13
    },
    "h3Kf9DKZOiY": {
     "title": "Terraria Costs You 19\u00a2 an Hour. Worth It?",
@@ -518,7 +578,12 @@
     "avg_view_s": 14,
     "avg_view_pct": 103.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 150,
+    "hold_3s": 144,
+    "hold_end": 55,
+    "vs_similar_3s": 0.56,
+    "dur_s": 14
    },
    "6VsvsznbSSs": {
     "title": "Witcher 3 Worth It in 2026? 96\u00a2 an Hour",
@@ -531,7 +596,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 79.9,
     "subs": 2,
-    "shares": 1
+    "shares": 1,
+    "hold_1s": 121,
+    "hold_3s": 115,
+    "hold_end": 32,
+    "vs_similar_3s": 0.43,
+    "dur_s": 14
    },
    "89SF-Xex84A": {
     "title": "GTA 6 Sales Numbers: Week 1 in 4 Numbers",
@@ -544,7 +614,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 80.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 121,
+    "hold_3s": 117,
+    "hold_end": 38,
+    "vs_similar_3s": 0.49,
+    "dur_s": 13
    },
    "lU8HjtuYbzw": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Nov 2026)",
@@ -570,7 +645,12 @@
     "avg_view_s": 12,
     "avg_view_pct": 91.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 139,
+    "hold_3s": 128,
+    "hold_end": 15,
+    "vs_similar_3s": 0.48,
+    "dur_s": 14
    },
    "f-ggW4ZXA4g": {
     "title": "Red Dead 2 Costs You $1.18 an Hour. Worth It?",
@@ -583,7 +663,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 73.7,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 120,
+    "hold_3s": 112,
+    "hold_end": 32,
+    "vs_similar_3s": 0.42,
+    "dur_s": 14
    },
    "6hWXm7KaFMo": {
     "title": "Stardew Valley Costs You 28\u00a2 an Hour. Worth It?",
@@ -596,7 +681,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 84.1,
     "subs": 1,
-    "shares": 1
+    "shares": 1,
+    "hold_1s": 134,
+    "hold_3s": 122,
+    "hold_end": 43,
+    "vs_similar_3s": 0.58,
+    "dur_s": 14
    },
    "xJKDG8gJ8X8": {
     "title": "GTA 6 Sales: Est. 19M Copies. Did You Buy It?",
@@ -609,7 +699,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 61.3,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 114,
+    "hold_3s": 112,
+    "hold_end": 18,
+    "vs_similar_3s": 0.31,
+    "dur_s": 17
    },
    "nKFE5F2_bvs": {
     "title": "GTA 6 Got 8 Game Awards Nominations Before Launch",
@@ -622,7 +717,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 62.8,
     "subs": 0,
-    "shares": 1
+    "shares": 1,
+    "hold_1s": 116,
+    "hold_3s": 114,
+    "hold_end": 22,
+    "vs_similar_3s": 0.35,
+    "dur_s": 18
    },
    "rYs3I31mOTs": {
     "title": "Hollow Knight Costs You 56\u00a2 an Hour. Worth It?",
@@ -635,7 +735,12 @@
     "avg_view_s": 12,
     "avg_view_pct": 92.8,
     "subs": 1,
-    "shares": 1
+    "shares": 1,
+    "hold_1s": 128,
+    "hold_3s": 121,
+    "hold_end": 58,
+    "vs_similar_3s": 0.66,
+    "dur_s": 14
    },
    "NxhZJnczHb4": {
     "title": "GTA 6 Is Out: Your Console Runs It at 30 FPS",
@@ -648,7 +753,12 @@
     "avg_view_s": 16,
     "avg_view_pct": 70.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 114,
+    "hold_3s": 110,
+    "hold_end": 23,
+    "vs_similar_3s": 0.32,
+    "dur_s": 23
    }
   }
  },
@@ -1634,7 +1744,7 @@
   },
   "2026-12-04b": {
    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
-   "youtube_short": 151,
+   "youtube_short": 153,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1648,14 +1758,14 @@
   },
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
-   "youtube_short": 167,
+   "youtube_short": 168,
    "instagram_reel": 98,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 593,
+   "youtube_short": 621,
    "instagram_reel": 151,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1676,7 +1786,7 @@
   },
   "2026-12-02b": {
    "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
-   "youtube_short": 165,
+   "youtube_short": 163,
    "instagram_reel": 118,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1767,7 +1877,7 @@
   },
   "2026-11-28": {
    "title": "Mass Effect Trilogy: $8.99 vs Your $12 Movie",
-   "youtube_short": 215,
+   "youtube_short": 214,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
