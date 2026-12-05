@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #42",
+  "headline": "RED DEAD 2 COSTS YOU |30¢/HR|",
+  "topic": "Red Dead Redemption 2 (Rockstar) on Steam US (appid 1174180): $14.99, 75% off $59.99 (appdetails cc=us, 5 Dec 2026 ~00:30 UTC; store page 'Offer ends December 7') ÷ main story 50.5 h (HowLongToBeat via Dekudeals 50.5 h; HLTB mirror 50 h) = 30¢/h (14.99/50.5 = 0.297; 14.99/50 = 0.300); 21b priced it at full $59.99 = $1.18/h (14 days ago). vs ~$12 / 2 h = $6/h movie. 4 lines (E6).",
+  "vo": "vo/d_2026_12_05c/vo.wav",
+  "timelinePath": "vo/d_2026_12_05c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "30¢/HR",
+    "label": "Red Dead 2, main story",
+    "note": "$14.99 ÷ 50.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "30¢/HR",
+     "label": "RED DEAD 2"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

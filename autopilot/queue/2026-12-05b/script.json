@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_05b",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Cyberpunk 2077 costs you 69¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$17.99 on sale ÷ 26 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Comment a game. We price it next."
+  }
+ ]
+}

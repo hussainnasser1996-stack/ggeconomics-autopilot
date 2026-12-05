@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_05",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 Ultimate costs you $1.90 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$99.99 ÷ 52.5 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Send this to your $6-an-hour movie friend"
+  }
+ ]
+}

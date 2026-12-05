@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #43",
+  "headline": "CYBERPUNK 2077 COSTS YOU |69¢/HR|",
+  "topic": "Cyberpunk 2077 (CD Projekt Red) on Steam US (appid 1091500): $17.99, 70% off $59.99 (appdetails cc=us, 5 Dec 2026 ~00:30 UTC; store page 'Offer ends December 10') ÷ main story 26 h (HowLongToBeat via Dekudeals 26 h; HLTB mirror 25 h) = 69¢/h (17.99/26 = 0.692); 19c priced it at full $59.99 = $2.31/h (16 days ago). vs ~$12 / 2 h = $6/h movie. 4 lines (E6).",
+  "vo": "vo/d_2026_12_05b/vo.wav",
+  "timelinePath": "vo/d_2026_12_05b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "69¢/HR",
+    "label": "Cyberpunk 2077, main story",
+    "note": "$17.99 ÷ 26 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "69¢/HR",
+     "label": "CYBERPUNK"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: CD PROJEKT RED · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

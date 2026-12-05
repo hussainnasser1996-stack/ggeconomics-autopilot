@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #44",
+  "headline": "GTA 6 ULTIMATE COSTS YOU |$1.90/HR|",
+  "topic": "Grand Theft Auto VI Ultimate Edition (Rockstar, out 19 Nov 2026): $99.99 (Rockstar-confirmed; Windows Central, Tom's Guide, PC Gamer; Standard $79.99, Ultimate upgrade $20 on Xbox Store) ÷ main story 52.5 h (HowLongToBeat via Dekudeals, Beebom 50-65 h; same as 4 Dec main) = $1.90/h (99.99/52.5 = 1.905); Standard $1.52/h, so the extra $20 adds 38¢ an hour (caption only); vs ~$12 / 2 h = $6/h movie. No sale: E8 arm A. E7 arm B send line last. E9 arm GTA (#2). 4 lines (E6).",
+  "vo": "vo/d_2026_12_05/vo.wav",
+  "timelinePath": "vo/d_2026_12_05/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.90/HR",
+    "label": "GTA 6 Ultimate, main story",
+    "note": "$99.99 ÷ 52.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.90/HR",
+     "label": "GTA 6 ULTIMATE"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, HOWLONGTOBEAT",
+  "endLine": "SEND THIS TO YOUR MOVIE FRIEND",
+  "noCaptions": true
+ }
+}
