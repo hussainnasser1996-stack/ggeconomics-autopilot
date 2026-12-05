@@ -61,7 +61,7 @@
   "target": "",
   "job": "2026-12-05c: NOT BOOKED after a retry (build failed)",
   "opened": "2026-12-05T08:25Z",
-  "status": "open",
+  "status": "resolved",
   "kind": "delivery",
   "runs": [
    {
@@ -69,6 +69,8 @@
     "at": "2026-12-05T08:25Z",
     "error": "2026-12-05c: NOT BOOKED after a retry (build failed)"
    }
-  ]
+  ],
+  "resolved": "2026-12-05T09:09Z",
+  "resolved_by": "monitor: no longer reported"
  }
 ]
