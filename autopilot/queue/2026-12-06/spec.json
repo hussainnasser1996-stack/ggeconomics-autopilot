@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #47",
   "headline": "GTA 6 COSTS YOU |$1/HR|",
-  "topic": "Grand Theft Auto VI Standard $79.99 (Rockstar; used 4 Dec) ÷ 80 h story + extras: HowLongToBeat Main + Extra 80.5 h (via Dekudeals, 6 Dec) and Rockstar North co-studio head Rob Nelson's own playthrough 'about 80 hours' incl. main story + optional goals (New York Times via TechRadar, 28 Aug 2026) = $1.00/h (79.99/80 = 0.9999; /80.5 = 99¢). Main story only (52.5 h) = $1.52/h, the 4 Dec main (caption). Completionist dropped: HLTB 107.5 h vs press ~200 h disagree. vs ~$12 / 2 h = $6/h movie. E9 arm GTA (#3). E7 KILLED 6 Dec: no send line; E10 arm B (hours question last). No sale: E8 n/a.",
+  "topic": "Grand Theft Auto VI Standard $79.99 (Rockstar; used 4 Dec) \u00f7 80 h story + extras: HowLongToBeat Main + Extra 80.5 h (via Dekudeals, 6 Dec) and Rockstar North co-studio head Rob Nelson's own playthrough 'about 80 hours' incl. main story + optional goals (New York Times via TechRadar, 28 Aug 2026) = $1.00/h (79.99/80 = 0.9999; /80.5 = 99\u00a2). Main story only (52.5 h) = $1.52/h, the 4 Dec main (caption). Completionist dropped: HLTB 107.5 h vs press ~200 h disagree. vs ~$12 / 2 h = $6/h movie. E9 arm GTA (#3). E7 KILLED 6 Dec: no send line; E10 arm B (hours question last). No sale: E8 n/a.",
   "vo": "vo/d_2026_12_06/vo.wav",
   "timelinePath": "vo/d_2026_12_06/timeline.json",
   "timeline": {
@@ -11,14 +11,78 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_06",
+    "from": 96.23,
+    "dur": 1.36,
+    "shot": 36,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 49.97,
+    "dur": 1.82,
+    "shot": 16,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 92.1,
+    "dur": 2.2,
+    "shot": 35,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 117.23,
+    "dur": 1.56,
+    "shot": 52,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 83.23,
+    "dur": 1.82,
+    "shot": 28,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 141.97,
+    "dur": 1.68,
+    "shot": 66,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 18.97,
+    "dur": 1.42,
+    "shot": 6,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 41.7,
+    "dur": 2.2,
+    "shot": 14,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_06",
+    "from": 38.5,
+    "dur": 1.2,
+    "shot": 13,
+    "zoom": 1.275
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1/HR",
     "label": "GTA 6, story + side content",
-    "note": "$79.99 ÷ 80 h · our math",
+    "note": "$79.99 \u00f7 80 h \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -35,7 +99,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
