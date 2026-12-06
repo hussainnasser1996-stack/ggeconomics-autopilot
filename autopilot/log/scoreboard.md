@@ -8,12 +8,13 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-06b | — | — | — | — | 0 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | — | — | — | — | 0 | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-05c | 899 | 118 | — | — | 1017 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05b | 4 | 121 | — | — | 125 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05 | 9 | 124 | — | — | 133 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-04c | 366 | 134 | — | — | 500 | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-04b | 214 | 119 | — | — | 333 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04b | 209 | 119 | — | — | 328 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 903 | 111 | — | — | 1014 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | 175 | 98 | — | — | 273 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | 687 | 151 | — | — | 838 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
@@ -54,7 +55,7 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 | 2026-11-21c | 1295 | 173 | — | — | 1468 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
 | 2026-11-21b | 1405 | 130 | — | — | 1535 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-21 | 1019 | 122 | — | — | 1141 | GTA 6 Sales: 32.5M Copies. Are You One? |
-| 2026-11-20c | 1657 | 151 | — | — | 1808 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
+| 2026-11-20c | — | 151 | — | — | 151 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
 | 2026-11-20b | 1138 | 128 | — | — | 1266 | GTA 6 Got 8 Game Awards Nominations Before Launch |
 | 2026-11-20 | 1237 | 118 | — | — | 1355 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
 | 2026-11-19c | — | 149 | — | — | 149 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
@@ -73,12 +74,13 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-05 | 9 | — | — | — | — | — | 0 | — | — | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05 | 899 | — | — | — | — | — | 3 | — | — | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05 | 4 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 4 | — | — | — | — | — | 0 | — | — | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-04 | 903 | — | — | — | — | — | 5 | — | — | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-04 | 214 | — | — | — | — | — | 1 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04 | 209 | — | — | — | — | — | 1 | — | — | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 366 | — | — | — | — | — | 0 | — | — | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-03 | 117 | 54.4 | 8 | 106 | 100 | 0.11 | 0 | 0 | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03 | 687 | 80.5 | 11 | 130 | 119 | 0.42 | 1 | 0 | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
@@ -122,7 +124,6 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 | 2026-11-21 | 1295 | 84.1 | 11 | 134 | 122 | 0.58 | 4 | 1 | 1 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
 | 2026-11-21 | 1237 | 61.3 | 10 | 114 | 112 | 0.31 | 6 | 0 | 1 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
 | 2026-11-20 | 1138 | 62.8 | 11 | 116 | 114 | 0.35 | 7 | 1 | 0 | GTA 6 Got 8 Game Awards Nominations Before Launch |
-| 2026-11-20 | 1657 | 92.6 | 12 | 128 | 121 | 0.66 | 19 | 1 | 1 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
