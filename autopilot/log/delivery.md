@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-06 08:09 UTC · took 6 s
+# Delivery check · 2026-12-06 09:09 UTC · took 8 s
 
 ## Problems
 - none
@@ -10,11 +10,11 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-05b: 7 views 18 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-05b: 7 views 19 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~940 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~944 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-05 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
