@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-06c · Resident Evil 4 Costs You 59¢ an Hour. Worth It? · footage: Resident Evil 4 — 07【RE4】_PV3_Multi_US_FullHD_ESRB_AfterRelease · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-06b · Dark Souls 3 Costs You 97¢ an Hour. Worth It? · footage: DARK SOULS™ III — DS3 _ The Movie (EN-ESRB) · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-06 · GTA 6 Costs You $1 an Hour. Worth It? · footage: gta6_trailer_VQRLujxTm3c.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-05c · Red Dead 2 Costs You 30¢ an Hour. Worth It? · footage: Red Dead Redemption 2 — trailers combined · VO similarity 1.00 ·  · due 23:00 UTC
