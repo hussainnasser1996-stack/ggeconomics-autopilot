@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-06 20:55 UTC · took 10 s
+# Delivery check · 2026-12-06 21:09 UTC · took 8 s
 
 ## Problems
 - none
@@ -11,11 +11,11 @@
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
 - 2026-12-05b: 10 views 31 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
-- 2026-12-06b: 12 views 7 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-06b: 4 views 7 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~959 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~963 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-06 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
