@@ -346,11 +346,24 @@
  },
  "zbzyrDM-Keg": {
   "queue": "2026-12-05",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "Did you pay the extra $20 for Ultimate?"
  },
  "cj_QGnRzGGo": {
   "queue": "2026-12-05c",
   "comment": "How many hours did Red Dead 2 take you?",
+  "captions": "skipped: music-only"
+ },
+ "bhxXBiYONGs": {
+  "queue": "2026-12-06c",
+  "captions": "skipped: music-only"
+ },
+ "4OP-ZecVf8g": {
+  "queue": "2026-12-06b",
+  "captions": "skipped: music-only"
+ },
+ "lpJmz59riTg": {
+  "queue": "2026-12-06",
   "captions": "skipped: music-only"
  }
 }

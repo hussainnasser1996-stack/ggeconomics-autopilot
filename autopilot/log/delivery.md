@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-05 21:09 UTC · took 6 s
+# Delivery check · 2026-12-06 03:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -11,22 +11,23 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~835 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~894 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-05 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-05 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-05b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-05c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-06 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-06 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-06b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-06b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-06c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-06c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-06: {'video': 'lpJmz59riTg', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-06b: {'video': '4OP-ZecVf8g', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-06c: {'video': 'bhxXBiYONGs', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-11-30 | youtube_short | direct (own API) | 2026-11-30T23:00:00.000Z | https://www.youtube.com/shorts/Ozq70daEPRU | Spider-Man Costs You $1.41 an Hour. Worth It? |
-| 2026-11-30 | instagram_reel | direct (own API) | 2026-11-30T23:00:00.000Z | 18150971482573483 | Spider-Man Costs You $1.41 an Hour. Worth It? |
-| 2026-11-30b | youtube_short | direct (own API) | 2026-11-30T14:00:00.000Z | https://www.youtube.com/shorts/xvbcEXGoXuI | Disco Elysium Costs You 43¢ an Hour. Worth It? |
-| 2026-11-30b | instagram_reel | direct (own API) | 2026-11-30T14:00:00.000Z | 18172454848516771 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
-| 2026-11-30c | youtube_short | direct (own API) | 2026-11-30T12:00:00.000Z | https://www.youtube.com/shorts/WgdGedbq3G8 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
-| 2026-11-30c | instagram_reel | direct (own API) | 2026-11-30T12:00:00.000Z | 18117232619030830 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-12-01 | youtube_short | direct (own API) | 2026-12-01T23:00:00.000Z | https://www.youtube.com/shorts/rAP9ZTqW7bo | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | instagram_reel | direct (own API) | 2026-12-01T23:00:00.000Z | 18231754333336708 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01b | youtube_short | direct (own API) | 2026-12-01T14:00:00.000Z | https://www.youtube.com/shorts/oKOIpiBGXS8 | 007 First Light Costs You $2.19 an Hour. Worth It? |
@@ -52,7 +53,11 @@ GitHub Actions minutes used this month: ~835 (public repo: free, no cap)
 | 2026-12-04c | youtube_short | direct (own API) | 2026-12-04T12:00:00.000Z | https://www.youtube.com/shorts/B5mETBaNEo8 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04c | instagram_reel | direct (own API) | 2026-12-04T12:00:00.000Z | 18120795953120083 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-05 | youtube_short | direct (own API) | 2026-12-05T23:00:00.000Z | https://www.youtube.com/shorts/zbzyrDM-Keg | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-05 | instagram_reel | direct (own API) | 2026-12-05T23:00:00.000Z | 18652861786031488 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05b | youtube_short | direct (own API) | 2026-12-05T14:00:00.000Z | https://www.youtube.com/shorts/vBBgdi5ugtI | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05b | instagram_reel | direct (own API) | 2026-12-05T14:00:00.000Z | 18127370812939809 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05c | youtube_short | direct (own API) | 2026-12-05T17:19:00.000Z | https://www.youtube.com/shorts/cj_QGnRzGGo | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05c | instagram_reel | direct (own API) | 2026-12-05T17:19:00.000Z | 17921317725516021 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-06 | youtube_short | direct (own API) | 2026-12-06T23:00:00.000Z | https://www.youtube.com/shorts/lpJmz59riTg | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-06b | youtube_short | direct (own API) | 2026-12-06T14:00:00.000Z | https://www.youtube.com/shorts/4OP-ZecVf8g | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06c | youtube_short | direct (own API) | 2026-12-06T12:00:00.000Z | https://www.youtube.com/shorts/bhxXBiYONGs | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
