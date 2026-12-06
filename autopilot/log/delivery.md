@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-06 09:09 UTC · took 8 s
+# Delivery check · 2026-12-06 15:09 UTC · took 9 s
 
 ## Problems
 - none
@@ -10,19 +10,16 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-05b: 7 views 19 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-05b: 8 views 25 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~944 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~955 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-05 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-06 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-06 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-06b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-06b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-06c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-06c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |
@@ -59,4 +56,6 @@ GitHub Actions minutes used this month: ~944 (public repo: free, no cap)
 | 2026-12-05c | instagram_reel | direct (own API) | 2026-12-05T17:19:00.000Z | 17921317725516021 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-06 | youtube_short | direct (own API) | 2026-12-06T23:00:00.000Z | https://www.youtube.com/shorts/lpJmz59riTg | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-06b | youtube_short | direct (own API) | 2026-12-06T14:00:00.000Z | https://www.youtube.com/shorts/4OP-ZecVf8g | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06b | instagram_reel | direct (own API) | 2026-12-06T14:00:00.000Z | 17876890398640531 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06c | youtube_short | direct (own API) | 2026-12-06T12:00:00.000Z | https://www.youtube.com/shorts/bhxXBiYONGs | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
+| 2026-12-06c | instagram_reel | direct (own API) | 2026-12-06T12:00:00.000Z | 17902472091397332 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |

@@ -5,7 +5,7 @@
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
    "viewCount": 35910,
    "subscriberCount": 17,
-   "videoCount": 62
+   "videoCount": 64
   },
   "traffic_sources": {
    "SHORTS": 17256,
@@ -20,21 +20,21 @@
    "NO_LINK_OTHER": 0
   },
   "videos": {
-   "bhxXBiYONGs": {
-    "title": "Resident Evil 4 Costs You 59\u00a2 an Hour. Worth It?",
-    "published": "2026-12-06",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "dur": 14
-   },
    "4OP-ZecVf8g": {
     "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "dur": 12
+   },
+   "bhxXBiYONGs": {
+    "title": "Resident Evil 4 Costs You 59\u00a2 an Hour. Worth It?",
+    "published": "2026-12-06",
+    "views": 143,
+    "likes": 0,
+    "comments": 0,
+    "dur": 14
    },
    "lpJmz59riTg": {
     "title": "GTA 6 Costs You $1 an Hour. Worth It?",
@@ -47,7 +47,7 @@
    "zbzyrDM-Keg": {
     "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
     "published": "2026-12-05",
-    "views": 364,
+    "views": 393,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -55,7 +55,7 @@
    "cj_QGnRzGGo": {
     "title": "Red Dead 2 Costs You 30\u00a2 an Hour. Worth It?",
     "published": "2026-12-05",
-    "views": 926,
+    "views": 951,
     "likes": 4,
     "comments": 1,
     "dur": 14
@@ -79,7 +79,7 @@
    "NF_Cj_Jsf6w": {
     "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 1023,
+    "views": 1026,
     "likes": 5,
     "comments": 1,
     "dur": 12
@@ -87,7 +87,7 @@
    "jiWRNwj0y84": {
     "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 234,
+    "views": 247,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -95,7 +95,7 @@
    "B5mETBaNEo8": {
     "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 370,
+    "views": 380,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -139,7 +139,7 @@
    "nYZAEfRctDg": {
     "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 178,
+    "views": 179,
     "likes": 1,
     "comments": 1,
     "dur": 15,
@@ -242,7 +242,7 @@
    "djdQIR8n9iI": {
     "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 122,
+    "views": 121,
     "likes": 0,
     "comments": 1,
     "dur": 15,
@@ -404,7 +404,7 @@
    "qljWhrefkuQ": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Nov 2026)",
     "published": "2026-11-28",
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "dur": 443,
@@ -417,7 +417,7 @@
    "OzXgC13eM6c": {
     "title": "Celeste Costs You 59\u00a2 an Hour. Worth It?",
     "published": "2026-11-28",
-    "views": 658,
+    "views": 659,
     "likes": 1,
     "comments": 1,
     "dur": 11,
@@ -579,7 +579,7 @@
    "OYoousVCfr4": {
     "title": "God of War Costs You 97\u00a2 an Hour. Worth It?",
     "published": "2026-11-25",
-    "views": 871,
+    "views": 873,
     "likes": 7,
     "comments": 1,
     "dur": 15,
@@ -741,7 +741,7 @@
    "lU8HjtuYbzw": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Nov 2026)",
     "published": "2026-11-22",
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "dur": 486,
@@ -812,289 +812,317 @@
   {
    "title": "I Explored Beyond the Minecraft Nether",
    "channel": "Wemmbu",
-   "views": 5685079,
+   "views": 6937421,
    "published": "2026-12-05"
   },
   {
    "title": "Fortnite Out of Time | Full Event",
    "channel": "Fortnite",
-   "views": 1447543,
+   "views": 1600224,
    "published": "2026-12-05"
   },
   {
    "title": "\ud83d\udd34 LIVE! - FREE GOLD JONESY SKIN in FORTNITE! (Type !drops for info)",
    "channel": "Typical Gamer",
-   "views": 3603167,
+   "views": 3624431,
    "published": "2026-12-06"
   },
   {
    "title": "GTA 6 Without Breaking Any Laws!",
    "channel": "MrBeast Gaming",
-   "views": 16030697,
+   "views": 22737466,
    "published": "2026-12-05"
   },
   {
    "title": "My Neighbor Has A Dark Secret\u2026",
    "channel": "CaseOh",
-   "views": 508711,
+   "views": 747630,
    "published": "2026-12-05"
   },
   {
    "title": "BADGER'S BEST OF 2026",
    "channel": "TheRussianBadger",
-   "views": 721710,
+   "views": 852634,
    "published": "2026-12-05"
   },
   {
    "title": "BODYCAM Zombies is Absolutely Horrifying...",
    "channel": "SMii7Yplus",
-   "views": 1068566,
+   "views": 1337707,
    "published": "2026-12-05"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | ROB RUN | NEW WIPE | SLUR SATURDAY | w/ HutchMF | THE DYNASTY BEGINS | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 967618,
+   "published": "2026-12-06"
   },
   {
    "title": "Who Are You?... | MyStreet: Faded Memories [Ep.1]",
    "channel": "Aphmau Diaries",
-   "views": 505251,
+   "views": 642373,
    "published": "2026-12-05"
   },
   {
    "title": "GTA 6 Meme Olympics",
    "channel": "LazarBeam",
-   "views": 691912,
+   "views": 1426404,
+   "published": "2026-12-06"
+  },
+  {
+   "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
+   "channel": "PlayOverwatch",
+   "views": 1081552,
    "published": "2026-12-06"
   },
   {
    "title": "I Entered a Tournament with a Legendary Mega Pokemon",
    "channel": "WolfeyVGC",
-   "views": 779063,
+   "views": 941024,
    "published": "2026-12-05"
-  },
-  {
-   "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
-   "channel": "PlayOverwatch",
-   "views": 586007,
-   "published": "2026-12-06"
   },
   {
    "title": "The New Switch Sports Is UNBEARABLE",
    "channel": "Joe Bart Games",
-   "views": 427702,
+   "views": 566510,
    "published": "2026-12-05"
   },
   {
    "title": "I'm on the NAUGHTY LIST this year..",
    "channel": "Tyler & Snowi",
-   "views": 504571,
+   "views": 708513,
    "published": "2026-12-06"
   },
   {
    "title": "Fortnite Drake Concert | Official Full Live Event (4K)",
    "channel": "FortniteBRFeed",
-   "views": 260778,
+   "views": 310749,
    "published": "2026-12-05"
+  },
+  {
+   "title": "Fortnite *INFINITE* is HERE! (New Weapons, Map, Mythics)",
+   "channel": "TG Plays",
+   "views": 648650,
+   "published": "2026-12-06"
   },
   {
    "title": "BIRTH to DEATH of VERITY in Minecraft!",
    "channel": "Cash",
-   "views": 702003,
+   "views": 816738,
    "published": "2026-12-05"
   },
   {
    "title": "NEW INFINITE FORTNITE SEASON",
    "channel": "Lacy ",
-   "views": 864762,
+   "views": 868018,
    "published": "2026-12-06"
   },
   {
    "title": "We Pitched Offensive Video Games To Strangers 2",
    "channel": "Family Friendly",
-   "views": 2422954,
-   "published": "2026-12-05"
-  },
-  {
-   "title": "Fortnite *OUT OF TIME* FULL LIVE EVENT!",
-   "channel": "TG Plays",
-   "views": 421824,
+   "views": 2634245,
    "published": "2026-12-05"
   },
   {
    "title": "I Caught a Scary Monster Hidden on Camera",
    "channel": "PrestonPlayz",
-   "views": 697665,
+   "views": 866741,
    "published": "2026-12-05"
   },
   {
    "title": "We Played Ghillie Suit Hide & Seek! ",
    "channel": "daukey",
-   "views": 403340,
-   "published": "2026-12-05"
-  },
-  {
-   "title": "BEAUTIFUL SATURDAY\ud83c\udf84\ud83d\ude0d",
-   "channel": "Kai Cenat Live",
-   "views": 1430790,
-   "published": "2026-12-05"
-  },
-  {
-   "title": "ROBLOX ANIMAL RAGDOLL..",
-   "channel": "Foltyn",
-   "views": 424853,
+   "views": 541383,
    "published": "2026-12-05"
   },
   {
    "title": "What is GTA 6 about?",
    "channel": "Slushy Noobz",
-   "views": 159598,
+   "views": 265381,
    "published": "2026-12-06"
+  },
+  {
+   "title": "Ruining Minecraft's Most Brutal SMP",
+   "channel": "Mugm",
+   "views": 432674,
+   "published": "2026-12-05"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 8 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 8 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 10 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   128.36416644716647,
-   10211935,
-   41600,
-   "GoCrazy Uttam",
-   "Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   60.03266026603662,
-   20790426,
-   59500,
+   60.13573643704701,
+   21137503,
+   60400,
    "DPEX EDITZ",
    "\u2764 We Grew Up With GTA 5... Now lt'sTime to Move On! #gta #shorts #gta6 #gta5"
   ],
   [
-   20.600004271405076,
-   152298,
+   28.289696710264387,
+   4425107,
+   109000,
+   "Magic by Ommi",
+   "Gangnam styleTrend |VICE CITY | GTA 6 GAMEPLAY #shorts #viral #fyp"
+  ],
+  [
+   24.901416397575293,
+   3808602,
+   228000,
+   "Relishh",
+   "GTA 6 Launch Flying across the Map glitch \ud83d\udc80 #gta #gta6 #relishh"
+  ],
+  [
+   21.141814634595416,
+   157130,
    2690,
    "OnlyGames | Gaming",
    "Das BESTE Game f\u00fcr 2027! IRON MAN bekommt ENDLICH ein eigenes Game"
   ],
   [
-   13.68394924932667,
-   16749625,
-   19300,
+   20.18857954625693,
+   23064082,
+   24300,
    "Art Paper Frames",
    "GTA VI New Character Style \ud83d\udd25 #gta #gta6 #grandtheftauto6 #shorts"
   ],
   [
-   12.626848707411419,
-   15050856,
-   6580,
+   12.683919214202154,
+   15538570,
+   6950,
    "MR KISHAN CARTOONS ",
    "Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   9.675451135494457,
-   3566617,
-   19000,
+   9.712003147835466,
+   3580091,
+   20100,
    "Mago",
    "Minha c\u00f4moda virou uma fortaleza contra meu irm\u00e3o \ud83c\udff0"
   ],
   [
-   8.680598119262955,
-   3737720,
-   454000,
-   "Jenny USA\ud83c\uddfa\ud83c\uddf8 ",
-   "Eating GTA 6 Patches : Burger Shot vs eCola! \ud83d\ude31\ud83c\udf54"
-  ],
-  [
-   7.737151523051437,
-   103890,
-   36600,
-   "Huuge",
-   "\ud83e\udd2f Emperor Beacons Actually Count For THIS #arcraiders #gaming #shorts"
-  ],
-  [
-   7.14629524341466,
-   6053403,
-   20000,
+   8.001152709627823,
+   6777526,
+   20200,
    "Drifty",
    "The Bike Glide is in GTA 6"
   ],
   [
-   6.783656948611021,
-   6691,
-   5490,
-   "\u0422\u0430\u0440\u043e\u043c\u0430\u043d\u0438\u044f",
-   "\u2649\ufe0f\u0422\u0435\u043b\u044c\u0446\u044b \u2649\ufe0f \u041f\u043e\u0434\u0441\u043a\u0430\u0437\u043a\u0438 \u043a\u0430\u0440\u0442 \u043d\u0430 7-13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f \u2744\ufe0f #\u0442\u0430\u0440\u043e #\u0445\u043e\u0447\u0443\u0432\u0440\u0435\u043a #\u0430\u043a\u0442\u0438\u0432 #tarot #shorts #shortvideo"
-  ],
-  [
-   6.557821741053268,
-   11116716,
-   70800,
-   "GTA6-\u76f4\u9a71\u8d5b\u9053",
-   "#gta#gta6#shorts"
-  ],
-  [
-   6.356098719526779,
-   4967259,
-   2630000,
-   "Mu Mu Life Diary",
-   "\u4e00\u8d77\u5bfb\u627e\u95e8#gta  #gta6  #shorts #kpop"
-  ],
-  [
-   5.097835266257346,
-   3423807,
-   167000,
+   5.683581862344792,
+   3817206,
+   168000,
    "StarLevor",
    "Can You Stop the Living Statue in GTA 6?"
   ],
   [
-   4.825601969518425,
-   10520877,
+   5.682346216178866,
+   129229,
+   196,
+   "Jayant Sharma",
+   "Jonathan Aura Farming At Redbull Lan\ud83d\udc80 #apexgaming #bgmi #jonathan #jonathangaming #tagontop #gaming"
+  ],
+  [
+   4.883840111954051,
+   10647849,
    4910000,
    "gta2025",
    "Es dif\u00edcil de creer como #rdr2 pueda ser m\u00e1s realista qu\u00e9 #gta6"
   ],
   [
-   4.584163383007726,
-   244615,
-   2810,
+   4.737713625792826,
+   252115,
+   2830,
    "DEXA ESPORTS ",
    "8Bit Thug Hits Back at Jonathan Gaming! \ud83d\ude31 | BGMI News #S8ulThug #Jonathan #BGMIcommunity #Shorts"
   ],
   [
-   3.807892332792143,
-   206092,
-   6340,
+   4.38648901971539,
+   237407,
+   6350,
    "\u30d3\u30eb\u30c9\u30b2\u30fc\u30df\u30f3\u30b0\u30e9\u30dc\u3010\u516c\u5f0f\u3011",
    "\u3010\u60b2\u5831\u3011\u30b2\u30fc\u30df\u30f3\u30b0PC\u5c4b\u3055\u3093\u306e\u73fe\u5b9f #shorts #\u30d3\u30eb\u30c9\u30b2\u30fc\u30df\u30f3\u30b0\u30e9\u30dc #\u81ea\u4f5cPC"
   ],
   [
-   2.588086086974419,
-   1059408,
-   541000,
-   "LidlRomania",
-   "Ofertele saptamanii la Lidl \u2022 7 - 13 decembrie 2026"
-  ],
-  [
-   2.4701133184614723,
-   8670,
-   28100,
+   2.5026586094816996,
+   8782,
+   28200,
    "Astrologer Vijay Goel",
    "\u092e\u093f\u0925\u0941\u0928 \u0930\u093e\u0936\u093f \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 2026 | Mithun Rashi #weeklyrashifal #saptahikrashifal"
   ],
   [
-   2.357200541550615,
-   26258,
-   4200,
-   "\u041c\u0430\u0440\u0444\u0430 \u041b\u0443\u043d\u0430\u0440\u0456\u044f",
-   "\ud83c\udf40 \u0421\u0430\u043c\u044b\u0439 \u0432\u0435\u0437\u0443\u0447\u0438\u0439 \u0437\u043d\u0430\u043a \u043d\u0435\u0434\u0435\u043b\u0438 7\u201313 \u0434\u0435\u043a\u0430\u0431\u0440\u044f"
+   2.260476977336169,
+   235990,
+   17000000,
+   "Star Jalsha",
+   "7 - 13 \u09a1\u09bf\u09b8\u09c7\u09ae\u09cd\u09ac\u09b0 6:30 PM \u0964 \u09a4\u09bf\u09b2\u09cb\u09a4\u09cd\u09a4\u09ae\u09be - \u09ae\u09b9\u09be\u09b8\u09aa\u09cd\u09a4\u09be\u09b9"
   ],
   [
-   2.2683618372102794,
-   6715100,
-   63000,
-   "PujaDip",
-   "Atrangi log After GTA 6\ud83d\udc80\ud83d\udc94 | #shorts #comedy #funny"
+   1.9336778092784115,
+   551073,
+   18500,
+   "Lumpyish",
+   "Craig Is TAKING OVER Deadlock..."
+  ],
+  [
+   1.7802446291769731,
+   6247,
+   28200,
+   "Astrologer Vijay Goel",
+   "\u0935\u0943\u0936\u094d\u091a\u093f\u0915 \u0930\u093e\u0936\u093f \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 2026 | Vrishchik Rashi #weeklyrashifal #saptahikrashifal"
+  ],
+  [
+   1.6483723054598975,
+   111117,
+   393000,
+   "CFB ON FOX",
+   "Might be the most heartbroken fan about the Ohio State bowl news #ohiostate #collegefootball"
+  ],
+  [
+   1.6091816307139917,
+   3508371,
+   4910000,
+   "gta2025",
+   "de nuevo #rdr2 le dio su leccion al #gta6"
+  ],
+  [
+   1.4044854099248705,
+   105652,
+   28500,
+   "LoreZone",
+   "\u0646\u0632\u0648\u0644 GTA 6 \u0639\u0644\u064a \u0627\u0644\u0641\u062a\u0627\u0629 \u0627\u0644\u0631\u0634\u064a\u0642\u0629 \u061f  #gaming #gamingnews #gta6"
   ]
  ],
  "ig_graph": {
+  "17876890398640531": {
+   "sent": "2026-12-06",
+   "type": "reel",
+   "caption": "Dark Souls 3 is half price until tomorrow: 97\u00a2 an hour of dying, a movie is $6.\nDark Souls 3 is $29.99 on Steam (50% off $59.99), and the deal ends 7 Dec at 10 AM PT. HowLongToBeat players average about 31 hours for the main story: 97\u00a2 an hour. Main + extras (48.5 h) brings it to 62\u00a2. A $12 movie ti",
+   "link": "https://www.instagram.com/reel/DgnBj4lCx1G/",
+   "likes": 0,
+   "comments": 0,
+   "views": 115,
+   "reach": 84,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4772
+  },
+  "17902472091397332": {
+   "sent": "2026-12-06",
+   "type": "reel",
+   "caption": "Resident Evil 4 for $9.99: that's 17 hours of Leon for less than two hours of a movie.\nThe Resident Evil 4 remake is $9.99 on Steam right now (75% off $39.99, until 17 Dec). HowLongToBeat players average about 17 hours for the main story: 59\u00a2 an hour. Rush it in 15 and it's still 67\u00a2. A $12 movie ti",
+   "link": "https://www.instagram.com/reel/Dgmz0LkPY2L/",
+   "likes": 1,
+   "comments": 0,
+   "views": 127,
+   "reach": 101,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6484
+  },
   "18652861786031488": {
    "sent": "2026-12-05",
    "type": "reel",
@@ -1107,7 +1135,7 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4545
+   "ig_reels_avg_watch_time": 4530
   },
   "17921317725516021": {
    "sent": "2026-12-05",
@@ -1219,7 +1247,7 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3729
+   "ig_reels_avg_watch_time": 3686
   },
   "18091007906303916": {
    "sent": "2026-12-02",
@@ -1763,53 +1791,26 @@
    "shares": 0,
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 4521
-  },
-  "18380957152240342": {
-   "sent": "2026-11-16",
-   "type": "reel",
-   "caption": "GTA 6 Standard is $79.99. GTA 5 launched at $59.99 in 2013, which is about $86 today after inflation (our calculation with US BLS CPI data), so GTA 6 is roughly $6.50 cheaper in real terms. Day 3 of our GTA 6 countdown.\nDoes $80 feel cheap or expensive to you?\n\nSources: Rockstar Games, US Bureau of ",
-   "link": "https://www.instagram.com/reel/DfzvK0aNWmC/",
-   "likes": 0,
-   "comments": 0,
-   "views": 121,
-   "reach": 115,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5280
-  },
-  "17871519012660678": {
-   "sent": "2026-11-16",
-   "type": "post",
-   "caption": "GTA 6 may pass $1 billion before launch day: Sensor Tower estimates $1B+ in digital pre-orders (Take-Two hasn't confirmed). GTA V took three days to hit $1B in 2013.\nAre you buying day one?\n\nSources: Sensor Tower, Take-Two (Sept 2013)\n\n#GTA6 #GTAVI #gaming #gamingnews #Rockstar",
-   "link": "https://www.instagram.com/p/DfzokZxES-1/",
-   "likes": 0,
-   "comments": 0,
-   "views": 0,
-   "reach": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0
   }
  },
  "ig_account": {
   "username": "ggeconomics",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 51
+  "media_count": 53
  },
  "per_post": {
   "2026-12-06c": {
    "title": "Resident Evil 4 Costs You 59\u00a2 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 143,
+   "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-06b": {
    "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 1,
+   "instagram_reel": 115,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -1822,7 +1823,7 @@
   },
   "2026-12-05c": {
    "title": "Red Dead 2 Costs You 30\u00a2 an Hour. Worth It?",
-   "youtube_short": 926,
+   "youtube_short": 951,
    "instagram_reel": 118,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1836,35 +1837,35 @@
   },
   "2026-12-05": {
    "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
-   "youtube_short": 364,
+   "youtube_short": 393,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04c": {
    "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
-   "youtube_short": 370,
+   "youtube_short": 380,
    "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04b": {
    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
-   "youtube_short": 234,
+   "youtube_short": 247,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04": {
    "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
-   "youtube_short": 1023,
+   "youtube_short": 1026,
    "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
-   "youtube_short": 178,
+   "youtube_short": 179,
    "instagram_reel": 98,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1906,7 +1907,7 @@
   },
   "2026-12-01c": {
    "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
-   "youtube_short": 122,
+   "youtube_short": 121,
    "instagram_reel": 112,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1969,7 +1970,7 @@
   },
   "2026-11-28c": {
    "title": "Celeste Costs You 59\u00a2 an Hour. Worth It?",
-   "youtube_short": 658,
+   "youtube_short": 659,
    "instagram_reel": 125,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2032,7 +2033,7 @@
   },
   "2026-11-25c": {
    "title": "God of War Costs You 97\u00a2 an Hour. Worth It?",
-   "youtube_short": 871,
+   "youtube_short": 873,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2229,7 +2230,7 @@
   "2026-11-16b": {
    "title": "GTA 6 Costs You $79.99. GTA 5 Cost More",
    "youtube_short": null,
-   "instagram_reel": 121,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
