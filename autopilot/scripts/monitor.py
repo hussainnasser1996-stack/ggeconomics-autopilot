@@ -145,15 +145,17 @@ for q in sorted(Qd.iterdir()):
 for d in [today + datetime.timedelta(days=i) for i in range(0, 2)]:
     if not (Qd / d.isoformat() / "script.json").exists() and now.hour >= 2 and d == today:
         problems.append(f"{d}: the brain wrote nothing for today (routine did not run or stopped)")
-sent_yt = []
+sent_yt = []; vis = []   # vis: Shorts under 20 views 6-48 h after the slot, with YouTube's own status (yt_after.py)
 for r in rows:
     c = [x.strip() for x in r.strip("|").split("|")]
-    if c[1] == "youtube_short" and c[2] in ("sent", "direct (own API)") and c[4]: sent_yt.append({"queue": c[0], "link": c[4]})
+    if c[1] == "youtube_short" and c[2] in ("sent", "direct (own API)") and c[4]: sent_yt.append({"queue": c[0], "link": c[4], "due": c[3]})
 if sent_yt and (AP / "keys/youtube-token.json").exists():
     py = str(AP.parent / ".venv/bin/python") if (AP.parent / ".venv/bin/python").exists() else "python3"
     try:
         r = subprocess.run([py, str(AP / "scripts/yt_after.py")], input=json.dumps(sent_yt), capture_output=True, text=True, timeout=180)
-        actions += [l for l in (r.stdout + r.stderr[-300:]).splitlines() if l.strip() and "nothing new" not in l]
+        ls = [l for l in (r.stdout + r.stderr[-300:]).splitlines() if l.strip() and "nothing new" not in l]
+        vis = [l[len("VISIBILITY "):] for l in ls if l.startswith("VISIBILITY ")]; actions += [l for l in ls if not l.startswith("VISIBILITY ")]
+        problems += [f"{v.split(':')[0]} youtube_short: low reach and YouTube reports it RESTRICTED/STUCK ({v})" for v in vis if "RESTRICTED/STUCK" in v]
     except subprocess.TimeoutExpired: problems.append("yt_after.py timed out after 180 s (yt_done.json may be incomplete)")
 # Buffer free plan caps scheduled posts per channel (~10): count what's queued per channel and warn early
 from collections import Counter
@@ -194,6 +196,7 @@ if BUF["limited"]: (known if bufferapi.blocked_until() else problems).append(f"B
 out = [f"# Delivery check · {now:%Y-%m-%d %H:%M} UTC · took {int(time.monotonic() - T0)} s", "", "## Problems", *(["- " + p for p in problems] or ["- none"]),
        *(["", "## Known pause (no alert)", *["- " + k for k in known]] if known else []),
        "", "## Old (before yesterday, past the re-book window, no alert)", *(["- " + p for p in _old] or ["- none"]),
+       "", "## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)", *(["- " + v for v in vis] or ["- none"]),
        "", "Buffer scheduled per channel: " + (", ".join(f"{k} {v}" for k, v in queued.items()) or "0"),
        "", f"GitHub Actions minutes used this month: ~{mins} (public repo: free, no cap)",
        "", "## Actions taken", *(["- " + a for a in actions] or ["- none"]), "",
