@@ -9,7 +9,7 @@ extra_slots_utc: ["14:00", "12:00"]   # CEO 29 Nov: b 17:30→14:00 (slot rotati
 # 30 Nov: changing a slot hour above? Also change the cron hours in .github/workflows/slot.yml (eng branch), or Instagram posts for the new slot wait up to 6 h for the monitor.
 carousel_days: []   # CEO 30 Nov: E4 killed (every delivered carousel reach 0-1); was [Mon, Wed, Fri]
 longform_day: Sun           # phase 2: needs the new channel's YouTube API token
-focus_this_week: "Weekday mains = single-game cost-per-hour verdicts, test formats Sundays only; Cyber Monday 30 Nov; sale-end deadlines (Fallout 3 30 Nov, Ghost of Tsushima 1 Dec, Hogwarts 7 Dec); The Game Awards 10 Dec (GOTY nominees per hour 8-10 Dec, winner 11 Dec); Steam Winter Sale 17 Dec"   # CEO 29 Nov
+focus_this_week: "7-13 Dec: weekday b/c = famous single-game cost-per-hour verdicts (4 lines, game music, deadline line when a Steam countdown ends within 48 h). Main = E9 GTA VI until it is decided 9 Dec, but a DIFFERENT angle each day: never a 4th 'GTA 6 Costs You $X an Hour' title in a row (4, 5 and 6 Dec already used it) - e.g. GTA VI in-game money vs real money, GTA VI vs RDR2 per hour, Online/Shark Card prices. TGA week: GOTY nominees per hour 8-9 Dec, ranked nominees 10 Dec, winner per hour 11 Dec 12:00. Winter Sale run-up 16 Dec."   # CEO 6 Dec
 launch_window_until: 2026-11-23   # posts_per_day is raised to 3 until this date
 skip_dates: []
 max_short_seconds: 35
