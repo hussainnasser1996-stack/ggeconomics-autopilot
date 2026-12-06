@@ -1,0 +1,65 @@
+{
+ "title": "Resident Evil 4 Costs You 59¢ an Hour. Worth It?",
+ "caption": "The Resident Evil 4 remake is $9.99 on Steam right now (75% off $39.99, until 17 Dec). HowLongToBeat players average about 17 hours for the main story: 59¢ an hour. Rush it in 15 and it's still 67¢. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Resident Evil 4 take you?\n\nSources: Steam store (US price, 6 Dec), HowLongToBeat, GameSpot",
+ "ig_first_line": "Resident Evil 4 for $9.99: that's 17 hours of Leon for less than two hours of a movie.",
+ "hashtags": [
+  "#ResidentEvil4",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#re4remake"
+ ],
+ "title_candidates": [
+  {
+   "t": "Resident Evil 4 Costs You 59¢ an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Resident Evil 4 Remake Worth It? 59¢ an Hour",
+   "score": 9
+  },
+  {
+   "t": "RE4 Remake 75% Off: 17 Hours for $9.99",
+   "score": 7
+  },
+  {
+   "t": "Resident Evil 4 vs Your $6 Movie Hour",
+   "score": 6
+  },
+  {
+   "t": "How Long Is Resident Evil 4 Remake?",
+   "score": 4
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Resident Evil 4 te cuesta 59¢ por hora. ¿Vale la pena?"
+  },
+  "pt-BR": {
+   "title": "Resident Evil 4 custa 59¢ por hora. Vale a pena?"
+  },
+  "ar": {
+   "title": "Resident Evil 4 تكلفك 59¢ في الساعة. هل تستحق؟"
+  },
+  "hi": {
+   "title": "Resident Evil 4 की कीमत 59¢ प्रति घंटा. क्या लायक है?"
+  },
+  "id": {
+   "title": "Resident Evil 4 Cuma 59¢ per Jam. Worth It?"
+  }
+ },
+ "keywords": [
+  "resident evil 4 remake is it worth it",
+  "resident evil 4 remake",
+  "resident evil 4 sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "A"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_06b",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Dark Souls 3 costs you 97¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$29.99 on sale ÷ 31 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "deadline",
+   "text": "The sale ends tomorrow"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #45",
+  "headline": "RESIDENT EVIL 4 COSTS YOU |59¢/HR|",
+  "topic": "Resident Evil 4 (2023 remake, Capcom) on Steam US (appid 2050650): $9.99, 75% off $39.99 (appdetails cc=us, 6 Dec 2026 ~00:40 UTC; store page 'Offer ends December 17') ÷ main story 17 h (HowLongToBeat mirror howlongto.gametimes.workers.dev 'Resident Evil 4 Remake' 17 h; GameSpot/GameRant HLTB reads ~15 h, GamesRadar 10-12 h critical path) = 59¢/h (9.99/17 = 0.588; at 15 h = 67¢, caption notes the spread). vs ~$12 / 2 h = $6/h movie. 4 lines (E6). E10 arm A (CTA last line). No deadline within 48 h (E8 rule n/a).",
+  "vo": "vo/d_2026_12_06c/vo.wav",
+  "timelinePath": "vo/d_2026_12_06c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "59¢/HR",
+    "label": "Resident Evil 4, main story",
+    "note": "$9.99 ÷ 17 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "59¢/HR",
+     "label": "RESIDENT EVIL 4"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "noCaptions": true
+ }
+}

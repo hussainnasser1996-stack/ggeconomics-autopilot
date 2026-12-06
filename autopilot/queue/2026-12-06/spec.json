@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #47",
+  "headline": "GTA 6 COSTS YOU |$1/HR|",
+  "topic": "Grand Theft Auto VI Standard $79.99 (Rockstar; used 4 Dec) ÷ 80 h story + extras: HowLongToBeat Main + Extra 80.5 h (via Dekudeals, 6 Dec) and Rockstar North co-studio head Rob Nelson's own playthrough 'about 80 hours' incl. main story + optional goals (New York Times via TechRadar, 28 Aug 2026) = $1.00/h (79.99/80 = 0.9999; /80.5 = 99¢). Main story only (52.5 h) = $1.52/h, the 4 Dec main (caption). Completionist dropped: HLTB 107.5 h vs press ~200 h disagree. vs ~$12 / 2 h = $6/h movie. E9 arm GTA (#3). E7 KILLED 6 Dec: no send line; E10 arm B (hours question last). No sale: E8 n/a.",
+  "vo": "vo/d_2026_12_06/vo.wav",
+  "timelinePath": "vo/d_2026_12_06/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1/HR",
+    "label": "GTA 6, story + side content",
+    "note": "$79.99 ÷ 80 h · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

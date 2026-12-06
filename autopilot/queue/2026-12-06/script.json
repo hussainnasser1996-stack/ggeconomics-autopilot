@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_06",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 costs you $1 an hour"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 80 hours, story plus side stuff"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}

@@ -1,5 +1,14 @@
 # Weekly report (newest week on top)
 
+## Week of 30 Nov-6 Dec 2026
+- Totals (scoreboard 5 Dec 21:10): 18 YouTube Shorts published 30 Nov-5 Dec, 5,370 views so far (5 Dec posts barely read); the week before had 11,339 from 20 Shorts. Subscribers 13 → 17. Avg view % on mature Shorts: median ~74% (range 54-95). Instagram: 17 Reels delivered through the Graph fallback, 2,057 views (51-164 each), 4 saves, 0 shares. TikTok paused (Buffer allowance to 15 Dec). Long video ep 3: 2 views (eps 1-2: 12 and 8).
+- Best: 4 Dec main GTA 6 $1.52 an hour, 899 at ~22 h, the first GTA post since 27 Nov (E9). Best non-GTA: 3b Space Marine 2 687 (0.42 vs similar, 80.5%).
+- Worst: 2 Dec main RE Requiem $6.36 an hour, 58 views: the only verdict above the $6 movie hour, at full price. 3 Dec main Dead Space 109 (0.11 vs similar).
+- Pillar ranking (YouTube views): GTA cost per hour 899 (1 post, young) > single-game non-GTA cost per hour median 214 (13 posts) > above-movie verdict 58 (1). Cheapest-per-hour famous games (Silksong 71¢ 576, Space Marine 2 687) beat $2+/h ones (Control 166, Pragmata 205, 007 133).
+- Experiments: E6 adopted (4 lines). E7 killed (0 shares). E8 adopted (sale-deadline line). E9 GTA on the main leading. E10 (hours question last line) started today.
+- 3 changes for next week: (1) One GTA VI money verdict on the main every day through E9's 9 Dec decision. (2) b/c: famous games under $1 an hour, with the deadline line when a Steam countdown ends within 48 h. (3) TGA week: price the GOTY nominees 8-10 Dec and the winner on 11 Dec.
+- BENCHMARK check: outliers.md (5 Dec) is GTA 6 dance/trend/gameplay clips (Jason & Lucia 31.9x, Vice City trend 30.8x) plus "RDR2 more realistic than GTA 6" (4.4x). That supports E9 (GTA demand) but not the content style; the money lens stays. No BENCHMARK change.
+
 ## Week of 23-29 Nov 2026
 - Totals (scoreboard 28 Nov): 20 YouTube Shorts published 23-28 Nov, 11,339 views so far (the 26-28 posts are still young); subscribers 8 → 13. Instagram: 3 Reels delivered all week (all 23 Nov: 345 / 171 / 125 views, 0 shares, 0 saves), then Buffer 429 blocked every Reel, carousel and TikTok from 24 Nov. Carousel reach 0. Long video: ep 1 7 views (31.5% avg view), ep 2 0 views.
 - Best: 25b Fallout 3 cost per hour, 1,320 views, 19 likes, 2 subs, 84% avg view. A famous cheap game ($4.99) and a tiny number (19¢) in line 1.

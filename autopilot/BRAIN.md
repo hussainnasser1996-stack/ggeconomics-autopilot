@@ -24,7 +24,7 @@ different format (see the format menu). Do steps 2–6 once per post.
 1. **Daily series with a number:** "GTA VI: Day N after launch" / "N days to <big launch>": one money fact a day; the last
    line teases tomorrow ("Day N+1 tomorrow"). Series give people a reason to subscribe. Tag `<GAME> · DAY N`.
 2. **Cost per hour verdict:** price ÷ hours to beat (HowLongToBeat main story) = $/hour, vs a movie ticket (~$12 for 2 h = $6/h).
-   Our own calculation = original content. Tag `COST PER HOUR #N`. 4 lines since E6 (adopted 4 Dec): hook / math / movie / last line; the full-price or 100% number goes in the caption. Last line on b/c: "Comment a game. We price it next." until E7 decides (6 Dec); main: the E7 send line.
+   Our own calculation = original content. Tag `COST PER HOUR #N`. 4 lines since E6 (adopted 4 Dec): hook / math / movie / last line; the full-price or 100% number goes in the caption. Last line: the E10 arm (GROWTH.md; A "Comment a game. We price it next." / B "How many hours did yours take?"; E7 send line killed 6 Dec). E8 adopted 6 Dec: if the Steam countdown (cc=us store page `InitDailyDealTimer`) ends within 48 h after publish, the last line is "The sale ends tomorrow" (or "tonight") with a `date` card instead (still 4 lines; that post sits out E10).
 3. **Ranked 5 → 1:** "Top 5 most expensive games ever made" etc. Hook line names the list and promises #1; one card per
    rank, short lines; #1 last.
 4. **Real or rumour?** A claim → "Real or rumour? Comment before the answer." → the answer with its source. Only verified
