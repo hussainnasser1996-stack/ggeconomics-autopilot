@@ -36,5 +36,9 @@ counts = {int(n) if n.isdigit() else WN[n] for n in re.findall(r"\b(\d+|one|two|
 if len(counts) > 1: bad.append(f"countdown disagrees with itself: {sorted(counts)} days")
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(Q / "short.mp4")], capture_output=True, text=True).stdout or 0)
 if not (10 if edit else 15) <= dur <= 40: bad.append(f"duration {dur:.1f}s outside 15-40")
-(Q / "gates.txt").write_text(f"VO similarity {sim:.2f}\nduration {dur:.1f}s\n" + ("PASS\n" if not bad else "FAIL\n" + "\n".join(bad) + "\n"))
+# not a gate: which music bed went in, and why a requested game track fell back (6 Dec CEO request 2)
+mj = json.load(open(Q / "music.json")) if (Q / "music.json").exists() else {}
+mline = (f"music: game ({mj.get('source', 'footage')})" if mj.get("game") else f"music: library {mj.get('file', '?')}"
+         + (f" (fallback: {mj['fallback']})" if mj.get("fallback") else "")) + "\n" if mj else ""
+(Q / "gates.txt").write_text(f"VO similarity {sim:.2f}\nduration {dur:.1f}s\n" + mline + ("PASS\n" if not bad else "FAIL\n" + "\n".join(bad) + "\n"))
 print((Q / "gates.txt").read_text()); sys.exit(1 if bad else 0)
