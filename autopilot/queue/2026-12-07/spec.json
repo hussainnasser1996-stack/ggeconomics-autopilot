@@ -1,0 +1,47 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #50",
+  "headline": "GTA 6 |$1.52/HR| VS RED DEAD 2 $1.19",
+  "topic": "Rockstar vs Rockstar, main story per hour at full price. GTA VI Standard $79.99 (Rockstar; Windows Central/Tom's Guide, used 4-6 Dec) ÷ HLTB main 52.5 h (via Dekudeals, 4 Dec; Beebom 50-65 h) = $1.52/h (79.99/52.5 = 1.524). Red Dead Redemption 2 Steam US (appid 1174180) list $59.99: on sale $14.99 until InitDailyDealTimer 1796666400 = 7 Dec 18:00 UTC, i.e. back to $59.99 before this 23:00 publish ÷ main 50.5 h (Dekudeals 50.5 h, HLTB mirror 50 h; used 5c) = $1.19/h (59.99/50.5 = 1.188). vs ~$12 / 2 h = $6/h movie. Both beat the movie ~4-5x. E9 arm GTA (#4), different angle per CONTROL focus (no 4th 'GTA 6 Costs You $X' title). E10 arm A.",
+  "cards": [
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.52/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$1.19/HR",
+     "label": "RED DEAD 2"
+    },
+    "note": "main story · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.52/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "vo": "vo/d_2026_12_07/vo.wav",
+  "timelinePath": "vo/d_2026_12_07/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "noCaptions": true
+ }
+}

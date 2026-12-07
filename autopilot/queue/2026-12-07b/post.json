@@ -1,0 +1,65 @@
+{
+ "title": "Witcher 3 Costs You 38¢ an Hour. Worth It?",
+ "caption": "The Witcher 3 is $19.99 on Steam (60% off $49.99, until 10 Dec). HowLongToBeat puts the main story at about 52 hours: 38¢ an hour. Main + extras (105 h) brings it to 19¢. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did The Witcher 3 take you?\n\nSources: Steam store (US price, 7 Dec), HowLongToBeat",
+ "ig_first_line": "The Witcher 3 is $19.99 this week. 52 hours of story for 38¢ an hour, a movie is $6.",
+ "hashtags": [
+  "#Witcher3",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#thewitcher3"
+ ],
+ "title_candidates": [
+  {
+   "t": "Witcher 3 Costs You 38¢ an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Witcher 3 Worth It in 2026? 38¢ an Hour",
+   "score": 9
+  },
+  {
+   "t": "Witcher 3 Sale: $19.99 for 52 Hours",
+   "score": 8
+  },
+  {
+   "t": "Witcher 3 vs Your $6 Movie Hour",
+   "score": 6
+  },
+  {
+   "t": "How Long Is Witcher 3? 52 Hours",
+   "score": 5
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Witcher 3 te cuesta 38¢ por hora. ¿Vale la pena?"
+  },
+  "pt-BR": {
+   "title": "Witcher 3 custa 38¢ por hora. Vale a pena?"
+  },
+  "ar": {
+   "title": "Witcher 3 تكلفك 38¢ في الساعة. هل تستحق؟"
+  },
+  "hi": {
+   "title": "Witcher 3 की कीमत 38¢ प्रति घंटा. क्या लायक है?"
+  },
+  "id": {
+   "title": "Witcher 3 Cuma 38¢ per Jam. Worth It?"
+  }
+ },
+ "keywords": [
+  "witcher 3 is it worth it",
+  "witcher 3 sale",
+  "witcher 3 remastered"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B"
+ }
+}

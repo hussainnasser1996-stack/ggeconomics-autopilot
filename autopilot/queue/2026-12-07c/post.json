@@ -1,0 +1,65 @@
+{
+ "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
+ "caption": "Clair Obscur: Expedition 33 is $47.99 on Steam (20% off $59.99, until 17 Dec). HowLongToBeat players average 29.5 hours for the main story: $1.63 an hour. Main + extras (46.5 h) brings it to $1.03. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Expedition 33 take you?\n\nSources: Steam store (US price, 7 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "Last year's Game of the Year is $47.99 right now. 29.5 hours of story: $1.63 an hour.",
+ "hashtags": [
+  "#Expedition33",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#clairobscur"
+ ],
+ "title_candidates": [
+  {
+   "t": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Clair Obscur Expedition 33 Worth It? $1.63/Hour",
+   "score": 9
+  },
+  {
+   "t": "Expedition 33 Is 20% Off: $1.63 an Hour",
+   "score": 8
+  },
+  {
+   "t": "Last Year's GOTY Costs You $1.63 an Hour",
+   "score": 8
+  },
+  {
+   "t": "How Long Is Expedition 33? 29.5 Hours",
+   "score": 5
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Expedition 33 te cuesta $1.63 por hora. ¿Vale la pena?"
+  },
+  "pt-BR": {
+   "title": "Expedition 33 custa $1.63 por hora. Vale a pena?"
+  },
+  "ar": {
+   "title": "Expedition 33 تكلفك $1.63 في الساعة. هل تستحق؟"
+  },
+  "hi": {
+   "title": "Expedition 33 की कीमत $1.63 प्रति घंटा. क्या लायक है?"
+  },
+  "id": {
+   "title": "Expedition 33 Cuma $1.63 per Jam. Worth It?"
+  }
+ },
+ "keywords": [
+  "clair obscur expedition 33 is it worth it",
+  "expedition 33 worth playing",
+  "clair obscur expedition 33"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B"
+ }
+}

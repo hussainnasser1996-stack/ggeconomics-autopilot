@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_07b",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The Witcher 3 costs you 38¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$19.99 on sale ÷ 52 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}

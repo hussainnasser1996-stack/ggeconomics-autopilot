@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_07",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 costs you $1.52 an hour. Red Dead 2: $1.19"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 52.5 hours vs $59.99 ÷ 50.5"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Comment a game. We price it next."
+  }
+ ]
+}
