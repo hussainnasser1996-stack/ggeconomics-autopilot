@@ -1,15 +1,15 @@
 {
  "spec": {
   "tag": "COST PER HOUR #49",
-  "headline": "THE WITCHER 3 COSTS YOU |38¢/HR|",
-  "topic": "The Witcher 3: Wild Hunt — Remastered (CD Projekt) on Steam US (appid 292030): $19.99, 60% off $49.99 (appdetails cc=us, 7 Dec 2026 ~00:15 UTC; store 'Offer ends December 10', >48 h after publish → E8 n/a) ÷ main story 52 h (HLTB mirror 52 h; HowLongToBeat as used 22b; Dekudeals Complete Edition entry 57 h = 35¢) = 38¢/h (19.99/52 = 0.384). Full price $49.99 = 96¢/h (22b, 1,066 views). Main + Extra 105 h = 19¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B.",
+  "headline": "THE WITCHER 3 COSTS YOU |38\u00a2/HR|",
+  "topic": "The Witcher 3: Wild Hunt \u2014 Remastered (CD Projekt) on Steam US (appid 292030): $19.99, 60% off $49.99 (appdetails cc=us, 7 Dec 2026 ~00:15 UTC; store 'Offer ends December 10', >48 h after publish \u2192 E8 n/a) \u00f7 main story 52 h (HLTB mirror 52 h; HowLongToBeat as used 22b; Dekudeals Complete Edition entry 57 h = 35\u00a2) = 38\u00a2/h (19.99/52 = 0.384). Full price $49.99 = 96\u00a2/h (22b, 1,066 views). Main + Extra 105 h = 19\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "38¢/HR",
+    "value": "38\u00a2/HR",
     "label": "The Witcher 3, main story",
-    "note": "$19.99 ÷ 52 h to beat · our math",
+    "note": "$19.99 \u00f7 52 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -21,12 +21,12 @@
     },
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "38¢/HR",
+     "value": "38\u00a2/HR",
      "label": "WITCHER 3"
     }
    }
   ],
-  "credit": "GAMEPLAY: CD PROJEKT RED · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: CD PROJEKT RED \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "vo": "vo/d_2026_12_07b/vo.wav",
   "timelinePath": "vo/d_2026_12_07b/timeline.json",
@@ -36,7 +36,63 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_07b",
+    "from": 102.32,
+    "dur": 1.2,
+    "shot": 51.01
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 9.32,
+    "dur": 1.4,
+    "shot": 3.01
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 20.63,
+    "dur": 2.2,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 81.17,
+    "dur": 1.55,
+    "shot": 35
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 68.83,
+    "dur": 2.16,
+    "shot": 31
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 84.9,
+    "dur": 1.62,
+    "shot": 37
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 66.63,
+    "dur": 2.02,
+    "shot": 30,
+    "zoom": 1.162
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 17.97,
+    "dur": 1.22,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_07b",
+    "from": 95.97,
+    "dur": 1.4,
+    "shot": 47
+   }
+  ],
   "noCaptions": true
  }
 }

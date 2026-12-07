@@ -21,10 +21,18 @@
    "NOTIFICATION": 1
   },
   "videos": {
+   "rRzLAPeI_Kc": {
+    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
+    "published": "2026-12-07",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 14
+   },
    "lpJmz59riTg": {
     "title": "GTA 6 Costs You $1 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 57,
+    "views": 68,
     "likes": 4,
     "comments": 0,
     "dur": 13
@@ -48,7 +56,7 @@
    "zbzyrDM-Keg": {
     "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
     "published": "2026-12-05",
-    "views": 409,
+    "views": 421,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -80,7 +88,7 @@
    "NF_Cj_Jsf6w": {
     "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 1030,
+    "views": 1031,
     "likes": 5,
     "comments": 1,
     "dur": 12,
@@ -98,7 +106,7 @@
    "jiWRNwj0y84": {
     "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 260,
+    "views": 261,
     "likes": 1,
     "comments": 1,
     "dur": 13,
@@ -309,7 +317,7 @@
    "xvbcEXGoXuI": {
     "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 326,
+    "views": 327,
     "likes": 1,
     "comments": 1,
     "dur": 15,
@@ -817,24 +825,6 @@
     "hold_end": 32,
     "vs_similar_3s": 0.42,
     "dur_s": 14
-   },
-   "6hWXm7KaFMo": {
-    "title": "Stardew Valley Costs You 28\u00a2 an Hour. Worth It?",
-    "published": "2026-11-21",
-    "views": 1295,
-    "likes": 4,
-    "comments": 1,
-    "dur": 14,
-    "an_views": 1295,
-    "avg_view_s": 11,
-    "avg_view_pct": 84.1,
-    "subs": 1,
-    "shares": 1,
-    "hold_1s": 134,
-    "hold_3s": 122,
-    "hold_end": 43,
-    "vs_similar_3s": 0.58,
-    "dur_s": 14
    }
   }
  },
@@ -843,127 +833,127 @@
   {
    "title": "I Explored Beyond the Minecraft Nether",
    "channel": "Wemmbu",
-   "views": 8248773,
+   "views": 8273250,
    "published": "2026-12-05"
   },
   {
    "title": "YAY RAT BOAT GAME",
    "channel": "SMii7Y",
-   "views": 503268,
+   "views": 531845,
    "published": "2026-12-06"
   },
   {
    "title": "Fortnite Out of Time | Full Event",
    "channel": "Fortnite",
-   "views": 1812010,
+   "views": 1815131,
    "published": "2026-12-05"
   },
   {
    "title": "GTA 6 Without Breaking Any Laws!",
    "channel": "MrBeast Gaming",
-   "views": 31916051,
+   "views": 32031655,
    "published": "2026-12-05"
   },
   {
    "title": "My Neighbor Has A Dark Secret\u2026",
    "channel": "CaseOh",
-   "views": 1046157,
+   "views": 1053759,
    "published": "2026-12-05"
   },
   {
    "title": "\ud83d\udd34 LIVE! - FREE GOLD JONESY SKIN in FORTNITE! (Type !drops for info)",
    "channel": "Typical Gamer",
-   "views": 3631093,
+   "views": 3631469,
    "published": "2026-12-06"
   },
   {
    "title": "Minecraft, But Our BODIES Get REALISTIC!",
    "channel": "Cash",
-   "views": 601659,
+   "views": 609040,
    "published": "2026-12-06"
   },
   {
    "title": "GTA 6 Meme Olympics",
    "channel": "LazarBeam",
-   "views": 2505490,
+   "views": 2531696,
    "published": "2026-12-06"
   },
   {
    "title": "BADGER'S BEST OF 2026",
    "channel": "TheRussianBadger",
-   "views": 1073480,
+   "views": 1077474,
    "published": "2026-12-05"
   },
   {
    "title": "Evolving from POOR to MILLIONAIRE SAND CASTLE!",
    "channel": "TechyCraft",
-   "views": 155671,
+   "views": 163329,
    "published": "2026-12-06"
   },
   {
    "title": "I got ADMIN in a Roblox HORROR GAME",
    "channel": "Flamingo",
-   "views": 282709,
+   "views": 291337,
    "published": "2026-12-06"
   },
   {
    "title": "BODYCAM Zombies is Absolutely Horrifying...",
    "channel": "SMii7Yplus",
-   "views": 1724198,
+   "views": 1730116,
    "published": "2026-12-05"
   },
   {
    "title": "ROBLOX JUPITER 2011 INCIDENT...",
    "channel": "More Techy",
-   "views": 295682,
+   "views": 300880,
    "published": "2026-12-06"
   },
   {
    "title": "ROBLOX CAR CRASH SIMULATOR...",
    "channel": "Techys",
-   "views": 285236,
+   "views": 291140,
    "published": "2026-12-06"
   },
   {
    "title": "Who Are You?... | MyStreet: Faded Memories [Ep.1]",
    "channel": "Aphmau Diaries",
-   "views": 854224,
+   "views": 858632,
    "published": "2026-12-05"
   },
   {
    "title": "Making a Nuke Bust - Sky Factory Season 7 EP 13",
    "channel": "SSundeePlus",
-   "views": 144719,
+   "views": 149870,
    "published": "2026-12-06"
   },
   {
    "title": "\ud83d\udd34LIVE | ROB RUN | NEW WIPE | SLUR SATURDAY | w/ HutchMF | THE DYNASTY BEGINS | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1010162,
+   "views": 1011452,
    "published": "2026-12-06"
   },
   {
    "title": "I Played 100% of GIlla...",
    "channel": "Slat",
-   "views": 232327,
+   "views": 236828,
    "published": "2026-12-06"
   },
   {
    "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
    "channel": "PlayOverwatch",
-   "views": 1417956,
+   "views": 1421709,
    "published": "2026-12-06"
   },
   {
    "title": "A puppet man controlled my DAD!",
    "channel": "Xenost ",
-   "views": 998307,
+   "views": 1008940,
    "published": "2026-12-06"
   },
   {
    "title": "I Became a DETECTIVE in GTA 6",
    "channel": "Chadoy",
-   "views": 185756,
+   "views": 190105,
    "published": "2026-12-06"
   }
  ],
@@ -973,144 +963,144 @@
  ],
  "outliers": [
   [
-   486.9244182677426,
-   5241836,
+   487.2089463401879,
+   5244899,
    12300,
    "AXOSS",
    "GTA 6 on PC Day 1 \ud83d\udc80"
   ],
   [
-   419.94177176062516,
-   13274586,
-   19000,
+   425.3257988044429,
+   13444778,
+   19100,
    "Poke Star",
    "\u200bGTA 5 (2013) vs. GTA 6 (2026) \u2014 How Fast Time Flies \ud83e\udd7a\ud83c\udfae #shorts #gta6 #viral"
   ],
   [
-   122.94598424439691,
-   10547432,
+   156.2765739661743,
+   65875,
+   7540,
+   "The Bridge Esports",
+   "ZGOD INVOLVED \ud83e\udd14 in Sabotaging Neyoo's Kick channel! #shorts"
+  ],
+  [
+   122.9537358070069,
+   10548097,
    42300,
    "GoCrazy Uttam",
    "Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   60.876511875540295,
-   21397883,
+   60.88103254599028,
+   21399472,
    61300,
    "DPEX EDITZ",
    "\u2764 We Grew Up With GTA 5... Now lt'sTime to Move On! #gta #shorts #gta6 #gta5"
   ],
   [
-   31.560814616160258,
-   4824615,
-   228000,
+   31.68477183889443,
+   4843564,
+   229000,
    "Relishh",
    "GTA 6 Launch Flying across the Map glitch \ud83d\udc80 #gta #gta6 #relishh"
   ],
   [
-   22.02007802119691,
-   161532,
+   22.100506951888697,
+   162122,
    2690,
    "OnlyGames | Gaming",
    "Das BESTE Game f\u00fcr 2027! IRON MAN bekommt ENDLICH ein eigenes Game"
   ],
   [
-   13.05056392617304,
-   15987732,
-   7130,
+   13.052469954293079,
+   15990067,
+   7140,
    "MR KISHAN CARTOONS ",
    "Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   12.856598572169469,
-   349442,
-   6300,
-   "BGMI Esports Tracker",
-   "Kashvi\u2019s Reaction on Scout \ud83d\ude02\ud83d\udd25 | Scout Waiting for Meal in Bigg Boss!"
-  ],
-  [
-   11.092792007983652,
-   26031032,
-   28100,
+   11.10295069353551,
+   26054871,
+   28200,
    "Art Paper Frames",
    "GTA VI New Character Style \ud83d\udd25 #gta #gta6 #grandtheftauto6 #shorts"
   ],
   [
-   9.265172305301752,
-   3607418,
+   9.267468425141741,
+   3608312,
    22400,
    "Mago",
    "Minha c\u00f4moda virou uma fortaleza contra meu irm\u00e3o \ud83c\udff0"
   ],
   [
-   7.083270166263813,
-   174340,
+   7.106956907728375,
+   174923,
    3050,
    "Oba play",
    "\u0623\u063a\u0631\u0628 \u062c\u0647\u0627\u0632 \u0623\u0644\u0639\u0627\u0628 \u0642\u062f \u062a\u0631\u0627\u0647 \u0641\u064a \u062d\u064a\u0627\u062a\u0643! #shorts #trending #gaming #explore #technology"
   ],
   [
-   5.748607218452399,
-   1236078,
+   5.78483604076923,
+   1243868,
    136000,
    "Niandra",
    "HUDSON FULL KIT REVEAL - NEW OVERWATCH HERO #overwatch #overwatch2 #ow2 #overwatchclips #gaming"
   ],
   [
-   5.214611375481532,
-   287651,
+   5.240770450940404,
+   289094,
    6360,
    "\u30d3\u30eb\u30c9\u30b2\u30fc\u30df\u30f3\u30b0\u30e9\u30dc\u3010\u516c\u5f0f\u3011",
    "\u3010\u60b2\u5831\u3011\u30b2\u30fc\u30df\u30f3\u30b0PC\u5c4b\u3055\u3093\u306e\u73fe\u5b9f #shorts #\u30d3\u30eb\u30c9\u30b2\u30fc\u30df\u30f3\u30b0\u30e9\u30dc #\u81ea\u4f5cPC"
   ],
   [
-   4.908092260345546,
-   262599,
-   2850,
+   4.909680948200905,
+   262684,
+   2860,
    "DEXA ESPORTS ",
    "8Bit Thug Hits Back at Jonathan Gaming! \ud83d\ude31 | BGMI News #S8ulThug #Jonathan #BGMIcommunity #Shorts"
   ],
   [
-   4.186586571063025,
-   5723202,
-   23600,
-   "Artistic Studioo",
-   "Which one is correct in GTA 6 ? #shorts #gta6 #art"
+   4.38792410937199,
+   80631,
+   40200,
+   "Ohio State Football Report by Chat Sports",
+   "\ud83d\udea8BREAKING NEWS: Ohio State Opts OUT Of Their Bowl Game! #shorts #nfl #ohiostatefootball"
   ],
   [
-   4.100436709703087,
-   9444906,
-   2210000,
-   "FactoHQ",
-   "#gta6"
+   3.9511634740345145,
+   69178,
+   44100,
+   "PixelViet",
+   "Game-Key-Card bei neuem Kirby Game?"
   ],
   [
-   2.983756024624669,
-   120926,
-   1120,
-   "TopNotch BGMI",
-   "Neyoo Brutal Reply on Hades vs Jonathan Controversy! \ud83d\ude21\ud83d\udd25 #bgmi #jonathan #neyoo"
+   3.631612441069916,
+   2543359,
+   34300,
+   "HRK HASAN",
+   "GTA 6 Ne Papa Ko Bhi Deewana Bana dDiya\ud83e\udd23"
   ],
   [
-   2.7630811858505093,
-   20963,
+   2.7977465654182567,
+   21226,
    1780,
    "MY YouTube channel ",
    "HYD: DEC 7- 13 \u0c2a\u0c41\u0c30\u0c41\u0c37\u0c41\u0c32\u0c15\u0c42 \u2018\u0c2b\u0c4d\u0c30\u0c40 \u0c2c\u0c38\u0c4d\u2019"
   ],
   [
-   2.5203271170867856,
-   8844,
-   28200,
-   "Astrologer Vijay Goel",
-   "\u092e\u093f\u0925\u0941\u0928 \u0930\u093e\u0936\u093f \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 2026 | Mithun Rashi #weeklyrashifal #saptahikrashifal"
-  ],
-  [
-   2.33520899412746,
-   243829,
+   2.335390961698538,
+   243848,
    17000000,
    "Star Jalsha",
    "7 - 13 \u09a1\u09bf\u09b8\u09c7\u09ae\u09cd\u09ac\u09b0 6:30 PM \u0964 \u09a4\u09bf\u09b2\u09cb\u09a4\u09cd\u09a4\u09ae\u09be - \u09ae\u09b9\u09be\u09b8\u09aa\u09cd\u09a4\u09be\u09b9"
+  ],
+  [
+   1.6817912462981754,
+   126733,
+   28500,
+   "LoreZone",
+   "\u0646\u0632\u0648\u0644 GTA 6 \u0639\u0644\u064a \u0627\u0644\u0641\u062a\u0627\u0629 \u0627\u0644\u0631\u0634\u064a\u0642\u0629 \u061f  #gaming #gamingnews #gta6"
   ]
  ],
  "ig_graph": {
@@ -1122,11 +1112,11 @@
    "likes": 0,
    "comments": 0,
    "views": 109,
-   "reach": 100,
+   "reach": 101,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4904
+   "ig_reels_avg_watch_time": 4937
   },
   "17876890398640531": {
    "sent": "2026-12-06",
@@ -1819,6 +1809,13 @@
   "media_count": 54
  },
  "per_post": {
+  "2026-12-07b": {
+   "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-07": {
    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
    "youtube_short": null,
@@ -1842,7 +1839,7 @@
   },
   "2026-12-06": {
    "title": "GTA 6 Costs You $1 an Hour. Worth It?",
-   "youtube_short": 57,
+   "youtube_short": 68,
    "instagram_reel": 109,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1863,7 +1860,7 @@
   },
   "2026-12-05": {
    "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
-   "youtube_short": 409,
+   "youtube_short": 421,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1877,14 +1874,14 @@
   },
   "2026-12-04b": {
    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
-   "youtube_short": 260,
+   "youtube_short": 261,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-04": {
    "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
-   "youtube_short": 1030,
+   "youtube_short": 1031,
    "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1961,7 +1958,7 @@
   },
   "2026-11-30b": {
    "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
-   "youtube_short": 326,
+   "youtube_short": 327,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2143,7 +2140,7 @@
   },
   "2026-11-21c": {
    "title": "Stardew Valley Costs You 28\u00a2 an Hour. Worth It?",
-   "youtube_short": 1295,
+   "youtube_short": null,
    "instagram_reel": 173,
    "instagram_carousel": null,
    "tiktok_video": null
