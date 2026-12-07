@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-07 09:09 UTC · took 8 s
+# Delivery check · 2026-12-07 15:09 UTC · took 12 s
 
 ## Problems
 - none
@@ -10,19 +10,16 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-05b: 11 views 43 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- none
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1037 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1047 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-06 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-07 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-07 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-07b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-07b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-07c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-07c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |
@@ -59,4 +56,6 @@ GitHub Actions minutes used this month: ~1037 (public repo: free, no cap)
 | 2026-12-06c | instagram_reel | direct (own API) | 2026-12-06T12:00:00.000Z | 17902472091397332 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-07 | youtube_short | direct (own API) | 2026-12-07T23:00:00.000Z | https://www.youtube.com/shorts/rRzLAPeI_Kc | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-07b | youtube_short | direct (own API) | 2026-12-07T14:00:00.000Z | https://www.youtube.com/shorts/o14BkxLQY-8 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07b | instagram_reel | direct (own API) | 2026-12-07T14:00:00.000Z | 17955177843055897 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07c | youtube_short | direct (own API) | 2026-12-07T12:00:00.000Z | https://www.youtube.com/shorts/wZXRcYGhMU0 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-07c | instagram_reel | direct (own API) | 2026-12-07T12:00:00.000Z | 18141451273644463 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
