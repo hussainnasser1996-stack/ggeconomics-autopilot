@@ -2,23 +2,23 @@
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 625.6x | 28,327,457 | 22,200 | Poke Star | ​GTA 5 (2013) vs. GTA 6 (2026) — How Fast Time Flies 🥺🎮 #shorts #gta6 #viral |
-| 86.2x | 181,967 | 1,590 | INDIAN TRAINDING GAMER  | GTA 6 Physical Education 💀 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts |
-| 85.5x | 9,543,000 | 296,000 | GoPro Uttam | Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
-| 36.6x | 5,617,389 | 229,000 | Relishh | GTA 6 Launch Flying across the Map glitch 💀 #gta #gta6 #relishh |
-| 29.0x | 3,730,471 | 19,000 | AISE  | Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
-| 22.2x | 163,775 | 2,690 | OnlyGames | Gaming | Das BESTE Game für 2027! IRON MAN bekommt ENDLICH ein eigenes Game |
-| 16.1x | 123,259 | 1,860 | MY YouTube channel  | HYD: DEC 7- 13 పురుషులకూ ‘ఫ్రీ బస్’ |
-| 10.3x | 12,771,933 | 13,700 | 𝐕𝐞𝐧𝐮  | Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 #shorts#viral#trending |
-| 10.0x | 3,078,986 | 4,630 | Mr Magic Star 2 | Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts​​​#viral​​​ |
-| 8.6x | 3,727,224 | 22,800 | Mago | Minha cômoda virou uma fortaleza contra meu irmão 🏰 |
-| 8.4x | 214,281 | 3,110 | Oba play | أغرب جهاز ألعاب قد تراه في حياتك! #shorts #trending #gaming #explore #technology |
-| 6.5x | 2,835,074 | 243,000 | AmarOnly | Hidden Secrets Found On GTA 6 Part 7 |
-| 5.0x | 12,833 | 2,720 | Arcanoria Reading | Scorpio Weekly Horoscope 🔮 | December 7-13, 2026 | Less Worry, More Positive Energy! ✨  #arcanoriahf |
-| 4.4x | 80,855 | 40,200 | Ohio State Football Report by Chat Sports | 🚨BREAKING NEWS: Ohio State Opts OUT Of Their Bowl Game! #shorts #nfl #ohiostatefootball |
-| 4.2x | 2,114,554 | 34,000 | Tio Bit | Never Take What This GTA 6 Woman Offers You |
-| 3.7x | 166,127 | 20,200 | Mega | WE GOT SOME REALLY BAD DOORS NEWS :(  #doors #update #news |
-| 3.3x | 80,601 | 32,600 | GeneDaOx | This Car Is BETTER Than The BUGATTI #gta6 |
-| 2.7x | 12,245 | 862 | PoGoUpdatesHQ  | Every 2026 Community Day Move Returns + 8 Legendary Raids 🔥 This Week in Pokémon GO (7–13 Dec) |
-| 1.9x | 175,859 | 129,000 | James Flux | THIS MIGHT BE THE FASTEST CAR IN GTA 6..? |
-| 1.6x | 305,037 | 2,400,000 | FOX Sports | Tom Brady’s LFG Player of the Game: 49ers’ Brock Purdy | Week 13 DIGITAL EXCLUSIVE |
+| 588.2x | 35,546,766 | 23,900 | Poke Star | ​GTA 5 (2013) vs. GTA 6 (2026) — How Fast Time Flies 🥺🎮 #shorts #gta6 #viral |
+| 87.2x | 216,351 | 1,600 | INDIAN TRAINDING GAMER  | GTA 6 Physical Education 💀 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts |
+| 38.9x | 5,994,462 | 229,000 | Relishh | GTA 6 Launch Flying across the Map glitch 💀 #gta #gta6 #relishh |
+| 27.1x | 4,525,126 | 132,000 | Sr Magic 07 | Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
+| 18.9x | 145,044 | 1,880 | MY YouTube channel  | HYD: DEC 7- 13 పురుషులకూ ‘ఫ్రీ బస్’ |
+| 14.1x | 6,232,739 | 2,970 | Kith Crafts | Grand Theft Auto VI - GTA6: Cardboard Crafts Puzzle Game #gta6 #grandtheftauto6 #papercraft |
+| 10.3x | 13,237,309 | 14,200 | 𝐕𝐞𝐧𝐮  | Wife Destroyed His GTA 6 Gaming Setup! 😂🎮 #shorts#viral#trending |
+| 9.0x | 7,057,683 | 2,640,000 | Mu Mu Life Diary | Having the family together is peace of mind #gta #gta6 #shorts #kpop |
+| 9.0x | 232,598 | 3,140 | Oba play | أغرب جهاز ألعاب قد تراه في حياتك! #shorts #trending #gaming #explore #technology |
+| 7.1x | 410,521 | 6,390 | ビルドゲーミングラボ【公式】 | 【悲報】ゲーミングPC屋さんの現実 #shorts #ビルドゲーミングラボ #自作PC |
+| 6.9x | 4,967,361 | 15,000 | Cayo | GTA 6 Lucia Hates Getting Typecast! |
+| 6.7x | 2,925,423 | 244,000 | AmarOnly | Hidden Secrets Found On GTA 6 Part 7 |
+| 5.6x | 14,821 | 2,720 | Arcanoria Reading | Scorpio Weekly Horoscope 🔮 | December 7-13, 2026 | Less Worry, More Positive Energy! ✨  #arcanoriahf |
+| 4.5x | 15,197,341 | 52,600 | GTA6-猎魔都市 | 吵吵闹闹，也是最珍贵的陪伴 #gta  #gta6  #shorts |
+| 4.3x | 2,163,144 | 34,100 | Tio Bit | Never Take What This GTA 6 Woman Offers You |
+| 3.9x | 174,484 | 20,300 | Mega | WE GOT SOME REALLY BAD DOORS NEWS :(  #doors #update #news |
+| 3.3x | 304,681 | 129,000 | James Flux | THIS MIGHT BE THE FASTEST CAR IN GTA 6..? |
+| 1.8x | 328,533 | 2,400,000 | FOX Sports | Tom Brady’s LFG Player of the Game: 49ers’ Brock Purdy | Week 13 DIGITAL EXCLUSIVE |
+| 1.2x | 2,794,685 | 2,250,000 | Sev7n Games OFICIAL | 3 acidentes absurdos que só acontecem no GTA 6 |
+| 1.1x | 4,246,442 | 572,000 | ORIZOD | “Bro’s Too Addicted To Video Games..😆” | GTA 6 | Song - Love me not #shorts #gta #gta6 |
