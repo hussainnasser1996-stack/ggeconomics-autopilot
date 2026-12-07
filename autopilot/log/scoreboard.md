@@ -8,17 +8,18 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-07c | — | — | — | — | 0 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-07b | — | — | — | — | 0 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07 | — | — | — | — | 0 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-06c | 174 | 128 | — | — | 302 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-06b | 19 | 121 | — | — | 140 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06 | 68 | 109 | — | — | 177 | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-06 | 104 | 109 | — | — | 213 | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-05c | 978 | 118 | — | — | 1096 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05b | 10 | 121 | — | — | 131 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
-| 2026-12-05 | 421 | 126 | — | — | 547 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-05 | 409 | 126 | — | — | 535 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-04c | 384 | 134 | — | — | 518 | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-04b | 261 | 119 | — | — | 380 | Pragmata Costs You $3.30 an Hour. Worth It? |
-| 2026-12-04 | 1031 | 111 | — | — | 1142 | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-04b | 260 | 119 | — | — | 379 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04 | 1030 | 111 | — | — | 1141 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | 179 | 98 | — | — | 277 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | 686 | 151 | — | — | 837 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 121 | 120 | — | — | 241 | Dead Space Costs You 50¢ an Hour. Worth It? |
@@ -35,7 +36,7 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 | 2026-11-29b | 173 | 141 | — | — | 314 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 160 | 131 | — | — | 291 | Black Friday: 4 Steam Games Under 25¢ an Hour |
 | 2026-11-28c | 659 | 125 | — | — | 784 | Celeste Costs You 59¢ an Hour. Worth It? |
-| 2026-11-28b | 453 | 215 | — | — | 668 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28b | 454 | 215 | — | — | 669 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 217 | 123 | — | — | 340 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-27c | 181 | — | — | — | 181 | Death Stranding Costs You 25¢ an Hour. Worth It? |
 | 2026-11-27b | 351 | — | — | — | 351 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
@@ -56,7 +57,7 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 | 2026-11-22b | 1066 | 121 | — | — | 1187 | Witcher 3 Worth It in 2026? 96¢ an Hour |
 | 2026-11-22 | 1014 | 128 | — | — | 1142 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
 | 2026-11-21c | — | 173 | — | — | 173 | Stardew Valley Costs You 28¢ an Hour. Worth It? |
-| 2026-11-21b | 1405 | 130 | — | — | 1535 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
+| 2026-11-21b | — | 130 | — | — | 130 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-21 | 1019 | 122 | — | — | 1141 | GTA 6 Sales: 32.5M Copies. Are You One? |
 | 2026-11-20c | — | 151 | — | — | 151 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
 | 2026-11-20b | — | 128 | — | — | 128 | GTA 6 Got 8 Game Awards Nominations Before Launch |
@@ -77,16 +78,17 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | 0 | — | — | — | — | — | 0 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-06 | 68 | — | — | — | — | — | 4 | — | — | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-06 | 104 | — | — | — | — | — | 3 | — | — | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-06 | 19 | — | — | — | — | — | 0 | — | — | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | 174 | — | — | — | — | — | 0 | — | — | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-05 | 421 | — | — | — | — | — | 1 | — | — | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-05 | 409 | — | — | — | — | — | 1 | — | — | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05 | 978 | — | — | — | — | — | 4 | — | — | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05 | 10 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 10 | — | — | — | — | — | 0 | — | — | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
-| 2026-12-04 | 1031 | 85.2 | 10 | 122 | 114 | 0.5 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-04 | 261 | 64.3 | 8 | 100 | 95 | 0.12 | 1 | 0 | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04 | 1030 | 85.2 | 10 | 122 | 114 | 0.5 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-04 | 260 | 64.3 | 8 | 100 | 95 | 0.12 | 1 | 0 | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 384 | 69.8 | 9 | 112 | 109 | 0.32 | 0 | 0 | 0 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-03 | 121 | 57.4 | 9 | 104 | 100 | 0.12 | 0 | 0 | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03 | 686 | 73.9 | 10 | 125 | 116 | 0.38 | 1 | 0 | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
@@ -104,7 +106,7 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 | 2026-11-29 | 173 | 73.3 | 10 | 129 | 112 | 0.47 | 0 | 0 | 0 | It Takes Two Costs You 61¢ an Hour. Worth It? |
 | 2026-11-29 | 92 | 55.2 | 8 | 109 | 100 | 0.24 | 0 | 0 | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-28 | 217 | 58.6 | 9 | 111 | 100 | 0.2 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
-| 2026-11-28 | 453 | 71.8 | 10 | 115 | 110 | 0.38 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
+| 2026-11-28 | 454 | 71.8 | 10 | 115 | 110 | 0.38 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
 | 2026-11-28 | 10 | 13.6 | 60 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-28 | 659 | 86.2 | 9 | 128 | 117 | 0.51 | 1 | 0 | 0 | Celeste Costs You 59¢ an Hour. Worth It? |
 | 2026-11-27 | 634 | 77.2 | 10 | 122 | 116 | 0.45 | 1 | 0 | 0 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
@@ -126,7 +128,6 @@ Followers: YouTube 17 subscribers · Instagram 0 followers
 | 2026-11-23 | 1014 | 80.2 | 10 | 121 | 117 | 0.49 | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
 | 2026-11-22 | 17 | 33.5 | 162 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 | 2026-11-21 | 1019 | 91.8 | 12 | 139 | 128 | 0.48 | 4 | 0 | 0 | GTA 6 Sales: 32.5M Copies. Are You One? |
-| 2026-11-21 | 1405 | 73.7 | 10 | 120 | 112 | 0.42 | 7 | 0 | 1 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |

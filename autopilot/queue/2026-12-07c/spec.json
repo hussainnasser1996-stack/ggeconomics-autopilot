@@ -2,14 +2,14 @@
  "spec": {
   "tag": "COST PER HOUR #48",
   "headline": "EXPEDITION 33 COSTS YOU |$1.63/HR|",
-  "topic": "Clair Obscur: Expedition 33 (Sandfall / Kepler) on Steam US (appid 1903340): $47.99, 20% off $59.99 (appdetails cc=us, 7 Dec 2026 ~00:15 UTC; store 'Offer ends December 17', no 48 h countdown → E8 n/a) ÷ main story 29.5 h (HowLongToBeat via Dekudeals 29.5 h; developer ~30 h per OpenCritic/Push Square; PCGamesN/Sportskeeda 30-35 h) = $1.63/h (47.99/29.5 = 1.627). Main + Extra 46.5 h = $1.03 (caption). TGA 2025 Game of the Year (caption only). vs ~$12 / 2 h = $6/h movie. E10 arm B.",
+  "topic": "Clair Obscur: Expedition 33 (Sandfall / Kepler) on Steam US (appid 1903340): $47.99, 20% off $59.99 (appdetails cc=us, 7 Dec 2026 ~00:15 UTC; store 'Offer ends December 17', no 48 h countdown \u2192 E8 n/a) \u00f7 main story 29.5 h (HowLongToBeat via Dekudeals 29.5 h; developer ~30 h per OpenCritic/Push Square; PCGamesN/Sportskeeda 30-35 h) = $1.63/h (47.99/29.5 = 1.627). Main + Extra 46.5 h = $1.03 (caption). TGA 2025 Game of the Year (caption only). vs ~$12 / 2 h = $6/h movie. E10 arm B.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1.63/HR",
     "label": "Expedition 33, main story",
-    "note": "$47.99 ÷ 29.5 h to beat · our math",
+    "note": "$47.99 \u00f7 29.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +26,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: KEPLER INTERACTIVE · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: KEPLER INTERACTIVE \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "vo": "vo/d_2026_12_07c/vo.wav",
   "timelinePath": "vo/d_2026_12_07c/timeline.json",
@@ -36,7 +36,59 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_07c",
+    "from": 81.3,
+    "dur": 1.55,
+    "shot": 27
+   },
+   {
+    "src": "d_2026_12_07c",
+    "from": 52.23,
+    "dur": 1.82,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_07c",
+    "from": 94.23,
+    "dur": 1.89,
+    "shot": 33
+   },
+   {
+    "src": "d_2026_12_07c",
+    "from": 74.77,
+    "dur": 2.2,
+    "shot": 26.0
+   },
+   {
+    "src": "d_2026_12_07c",
+    "from": 43.83,
+    "dur": 2.2,
+    "shot": 10,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_07c",
+    "from": 32.1,
+    "dur": 2.2,
+    "shot": 6,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_07c",
+    "from": 40.9,
+    "dur": 1.42,
+    "shot": 8,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_07c",
+    "from": 50.23,
+    "dur": 1.2,
+    "shot": 12
+   }
+  ],
   "noCaptions": true
  }
 }

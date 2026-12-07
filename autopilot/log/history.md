@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-07c · Expedition 33 Costs You $1.63 an Hour. Worth It? · footage: Clair Obscur: Expedition 33 — Reveal Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-07b · Witcher 3 Costs You 38¢ an Hour. Worth It? · footage: The Witcher 3: Wild Hunt — Remastered — The Witcher 3: Wild Hunt — Remastered | Official Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-07 · GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-06c · Resident Evil 4 Costs You 59¢ an Hour. Worth It? · footage: Resident Evil 4 — 07【RE4】_PV3_Multi_US_FullHD_ESRB_AfterRelease · VO similarity 1.00 ·  · due 23:00 UTC
