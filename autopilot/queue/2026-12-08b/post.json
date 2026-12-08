@@ -1,0 +1,65 @@
+{
+ "title": "Hollow Knight Costs You 28¢ an Hour. Worth It?",
+ "caption": "Hollow Knight is $7.49 on Steam (50% off $14.99, until 14 Dec). HowLongToBeat players average 27 hours for the main story: 28 cents an hour. Go 100% (65.5 h) and it's 11 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Hollow Knight take you?\n\nSources: Steam store (US price, 8 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "Half price this week: 27 hours of Hollow Knight for $7.49. That's 28 cents an hour.",
+ "hashtags": [
+  "#HollowKnight",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#hollowknightsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Hollow Knight Costs You 28¢ an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Hollow Knight Is It Worth It? 28¢ an Hour",
+   "score": 9
+  },
+  {
+   "t": "Hollow Knight Sale: $7.49 for 27 Hours",
+   "score": 8
+  },
+  {
+   "t": "Hollow Knight vs Silksong: 28¢ vs 54¢ an Hour",
+   "score": 6
+  },
+  {
+   "t": "Why You Should Play Hollow Knight at 28¢/Hour",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Hollow Knight te cuesta 28¢ por hora. ¿Vale la pena?"
+  },
+  "pt-BR": {
+   "title": "Hollow Knight custa 28¢ por hora. Vale a pena?"
+  },
+  "ar": {
+   "title": "Hollow Knight تكلفك 28¢ في الساعة. هل تستحق؟"
+  },
+  "hi": {
+   "title": "Hollow Knight की कीमत 28¢ प्रति घंटा. क्या लायक है?"
+  },
+  "id": {
+   "title": "Hollow Knight Cuma 28¢ per Jam. Worth It?"
+  }
+ },
+ "keywords": [
+  "hollow knight is it worth it",
+  "hollow knight sale",
+  "hollow knight why you should play"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "A"
+ }
+}

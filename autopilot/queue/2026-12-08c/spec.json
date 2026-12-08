@@ -1,0 +1,41 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #51",
+  "headline": "PHANTOM BLADE ZERO COSTS YOU |$1.94/HR|",
+  "topic": "Phantom Blade Zero (S-GAME), TGA 2026 Game of the Year nominee (Gematsu / Game Informer / Invenglobal, 17 Nov). Steam US appid 4115450: $59.99, no discount (storesearch + IStoreBrowseService cc=US, 8 Dec ~00:30 UTC; no countdown → E8 n/a) ÷ main story 31 h (HowLongToBeat via Dekudeals 8 Dec: main 31, +extra 42.5, completionist 47.5; Insider Gaming ~30 h full playthrough; developer 20-30 h) = $1.94/h (59.99/31 = 1.935). Main + Extra 42.5 h = $1.41 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A.",
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.94/HR",
+    "label": "Phantom Blade Zero, main story",
+    "note": "$59.99 ÷ 31 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.94/HR",
+     "label": "PHANTOM BLADE"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: S-GAME · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "vo": "vo/d_2026_12_08c/vo.wav",
+  "timelinePath": "vo/d_2026_12_08c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": []
+ }
+}

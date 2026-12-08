@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_08",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 costs you $1.52 an hour. RE Requiem: $3.63"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 52.5 hours vs $39.89 ÷ 11"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}
