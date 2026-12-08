@@ -1,22 +1,22 @@
 {
  "spec": {
   "tag": "COST PER HOUR #52",
-  "headline": "HOLLOW KNIGHT COSTS YOU |28¢/HR|",
-  "topic": "Hollow Knight (Team Cherry) on Steam US (appid 367520): $7.49, 50% off $14.99 (featured specials + IStoreBrowseService cc=US, 8 Dec ~00:30 UTC; discount ends 14 Dec 18:00 UTC, > 48 h after publish → E8 n/a) ÷ main story 27 h (HowLongToBeat as read 20 Nov for 20c; Dekudeals HLTB 8 Dec: main 27, +extra 41.5, completionist 65.5) = 28¢/h (7.49/27 = 0.277). 20c priced it at full $14.99 = 56¢ (18 days ago; new price, new verdict). Completionist 65.5 h = 11¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A.",
+  "headline": "HOLLOW KNIGHT COSTS YOU |28\u00a2/HR|",
+  "topic": "Hollow Knight (Team Cherry) on Steam US (appid 367520): $7.49, 50% off $14.99 (featured specials + IStoreBrowseService cc=US, 8 Dec ~00:30 UTC; discount ends 14 Dec 18:00 UTC, > 48 h after publish \u2192 E8 n/a) \u00f7 main story 27 h (HowLongToBeat as read 20 Nov for 20c; Dekudeals HLTB 8 Dec: main 27, +extra 41.5, completionist 65.5) = 28\u00a2/h (7.49/27 = 0.277). 20c priced it at full $14.99 = 56\u00a2 (18 days ago; new price, new verdict). Completionist 65.5 h = 11\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "28¢/HR",
+    "value": "28\u00a2/HR",
     "label": "Hollow Knight, main story",
-    "note": "$7.49 ÷ 27 h to beat · our math",
+    "note": "$7.49 \u00f7 27 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "28¢/HR",
+     "value": "28\u00a2/HR",
      "label": "HOLLOW KNIGHT"
     },
     "b": {
@@ -26,7 +26,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: TEAM CHERRY · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: TEAM CHERRY \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "vo": "vo/d_2026_12_08b/vo.wav",
   "timelinePath": "vo/d_2026_12_08b/timeline.json",
@@ -36,6 +36,60 @@
    "words": []
   },
   "noBed": true,
-  "clips": []
+  "clips": [
+   {
+    "src": "d_2026_12_08b",
+    "from": 40.83,
+    "dur": 2.2,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_08b",
+    "from": 25.37,
+    "dur": 2.2,
+    "shot": 8,
+    "zoom": 1.108
+   },
+   {
+    "src": "d_2026_12_08b",
+    "from": 43.97,
+    "dur": 1.28,
+    "shot": 16
+   },
+   {
+    "src": "d_2026_12_08b",
+    "from": 15.9,
+    "dur": 2.2,
+    "shot": 4
+   },
+   {
+    "src": "d_2026_12_08b",
+    "from": 59.43,
+    "dur": 1.42,
+    "shot": 25,
+    "zoom": 1.065
+   },
+   {
+    "src": "d_2026_12_08b",
+    "from": 67.77,
+    "dur": 2.2,
+    "shot": 31,
+    "zoom": 1.067
+   },
+   {
+    "src": "d_2026_12_08b",
+    "from": 36.5,
+    "dur": 1.55,
+    "shot": 12,
+    "zoom": 1.235
+   },
+   {
+    "src": "d_2026_12_08b",
+    "from": 23.17,
+    "dur": 1.72,
+    "shot": 7
+   }
+  ],
+  "noCaptions": true
  }
 }

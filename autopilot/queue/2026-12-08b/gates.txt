@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 12.6s
+music: game (footage)
+PASS

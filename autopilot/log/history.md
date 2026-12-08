@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-08b · Hollow Knight Costs You 28¢ an Hour. Worth It? · footage: Hollow Knight — Ferocious Foes · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-08 · GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour · footage: gta6_official_launch.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-07c · Expedition 33 Costs You $1.63 an Hour. Worth It? · footage: Clair Obscur: Expedition 33 — Reveal Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-07b · Witcher 3 Costs You 38¢ an Hour. Worth It? · footage: The Witcher 3: Wild Hunt — Remastered — The Witcher 3: Wild Hunt — Remastered | Official Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC

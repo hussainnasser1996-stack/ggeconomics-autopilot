@@ -8,18 +8,19 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-08b | — | — | — | — | 0 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | — | — | — | — | 0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-07c | 643 | 140 | — | — | 783 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-07b | 117 | 132 | — | — | 249 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07 | 185 | 121 | — | — | 306 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-07b | 68 | 132 | — | — | 200 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07 | 205 | 121 | — | — | 326 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-06c | 190 | 128 | — | — | 318 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-06b | 45 | 121 | — | — | 166 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06b | 46 | 121 | — | — | 167 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | 418 | 109 | — | — | 527 | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-05c | 1015 | 118 | — | — | 1133 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05b | 16 | 121 | — | — | 137 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05 | 440 | 126 | — | — | 566 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-04c | 394 | 134 | — | — | 528 | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-04b | 266 | 119 | — | — | 385 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04b | 265 | 119 | — | — | 384 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 1036 | 111 | — | — | 1147 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | 184 | 98 | — | — | 282 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | 691 | 151 | — | — | 842 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
@@ -51,7 +52,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-24c | 1110 | — | — | — | 1110 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-24b | 216 | — | — | — | 216 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | 384 | — | — | — | 384 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
-| 2026-11-23c | 1126 | 126 | — | — | 1252 | Terraria Costs You 19¢ an Hour. Worth It? |
+| 2026-11-23c | 1125 | 126 | — | — | 1251 | Terraria Costs You 19¢ an Hour. Worth It? |
 | 2026-11-23b | — | 173 | — | — | 173 | Hades Costs You $1.06 an Hour. Worth It? |
 | 2026-11-23 | — | 347 | — | — | 347 | Elden Ring vs Dark Souls 3: $1 vs $1.92 an Hour |
 | 2026-11-22c | — | 127 | — | — | 127 | Is Skyrim Worth It in 2026? $1.14 an Hour |
@@ -79,18 +80,19 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | 185 | — | — | — | — | — | 1 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-07 | 117 | — | — | — | — | — | 1 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-08 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
+| 2026-12-07 | 205 | — | — | — | — | — | 1 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-07 | 68 | — | — | — | — | — | 1 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07 | 643 | — | — | — | — | — | 2 | — | — | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-06 | 418 | — | — | — | — | — | 2 | — | — | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-06 | 45 | — | — | — | — | — | 1 | — | — | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06 | 46 | — | — | — | — | — | 1 | — | — | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | 190 | — | — | — | — | — | 0 | — | — | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-05 | 440 | 68.7 | 8 | 115 | 111 | 0.3 | 1 | 0 | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05 | 1015 | 66.8 | 9 | 118 | 112 | 0.3 | 4 | 0 | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05 | 12 | 19.5 | 87 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 16 | 97.7 | 12 | — | — | — | 0 | 0 | 0 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-04 | 1036 | 84 | 10 | 122 | 114 | 0.49 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-04 | 266 | 65.7 | 8 | 103 | 98 | 0.14 | 2 | 0 | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04 | 265 | 65.7 | 8 | 103 | 98 | 0.14 | 2 | 0 | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 394 | 69.8 | 9 | 113 | 108 | 0.32 | 1 | 0 | 0 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-03 | 123 | 59.7 | 9 | 106 | 100 | 0.12 | 0 | 0 | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03 | 691 | 73.1 | 10 | 124 | 116 | 0.37 | 1 | 0 | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
@@ -125,19 +127,17 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-24 | 1110 | 77.2 | 10 | 115 | 111 | 0.36 | 7 | 0 | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-23 | 516 | 74.7 | 9 | 119 | 115 | 0.38 | 2 | 0 | 0 | Hades Costs You $1.06 an Hour. Worth It? |
 | 2026-11-23 | 1393 | 86.3 | 11 | 128 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
-| 2026-11-23 | 1126 | 103.4 | 14 | 150 | 144 | 0.56 | 3 | 0 | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
-| 2026-11-23 | 1066 | 79.9 | 11 | 121 | 115 | 0.43 | 6 | 1 | 2 | Witcher 3 Worth It in 2026? 96¢ an Hour |
-| 2026-11-23 | 1014 | 80.2 | 10 | 121 | 117 | 0.49 | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
-| 2026-11-22 | 19 | 29.3 | 142 | 90 | 90 | 0.3 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
+| 2026-11-23 | 1125 | 103.4 | 14 | 150 | 144 | 0.56 | 3 | 0 | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
+| 2026-11-23 | 1066 | 87.8 | 12 | 129 | 122 | 0.54 | 6 | 1 | 2 | Witcher 3 Worth It in 2026? 96¢ an Hour |
+| 2026-11-23 | 1014 | 76.1 | 9 | 117 | 114 | 0.43 | 3 | 0 | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-05 | 7:28 | 12 | 19.5 | 87 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-11-28 | 7:23 | 11 | 12.8 | 56 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
-| 2026-11-22 | 8:06 | 19 | 29.3 | 142 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
-Traffic sources (all time): SHORTS 16816, YT_SEARCH 3200, YT_OTHER_PAGE 719, YT_CHANNEL 137, SUBSCRIBER 17, RELATED_VIDEO 8, HASHTAGS 5, NO_LINK_OTHER 2, EXT_URL 2, PLAYLIST 1, NOTIFICATION 1
+Traffic sources (all time): SHORTS 15355, YT_SEARCH 3031, YT_OTHER_PAGE 661, YT_CHANNEL 131, SUBSCRIBER 17, RELATED_VIDEO 8, HASHTAGS 5, NO_LINK_OTHER 2, EXT_URL 2, PLAYLIST 1, NOTIFICATION 1
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
@@ -197,4 +197,4 @@ Traffic sources (all time): SHORTS 16816, YT_SEARCH 3200, YT_OTHER_PAGE 719, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 45 views after 24h: Dark Souls 3 Costs You 97¢ an Hour. Wort | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 19 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 46 views after 24h: Dark Souls 3 Costs You 97¢ an Hour. Wort | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t
