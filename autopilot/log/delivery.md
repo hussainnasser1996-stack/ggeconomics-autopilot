@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-08 09:09 UTC · took 13 s
+# Delivery check · 2026-12-08 15:09 UTC · took 12 s
 
 ## Problems
 - none
@@ -14,15 +14,12 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1110 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1119 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-07 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-08 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-08 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-08b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-08b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-08c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-08c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |
@@ -59,4 +56,6 @@ GitHub Actions minutes used this month: ~1110 (public repo: free, no cap)
 | 2026-12-07c | instagram_reel | direct (own API) | 2026-12-07T12:00:00.000Z | 18141451273644463 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-08 | youtube_short | direct (own API) | 2026-12-08T23:00:00.000Z | https://www.youtube.com/shorts/WNHIcpawJd0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-08b | youtube_short | direct (own API) | 2026-12-08T14:00:00.000Z | https://www.youtube.com/shorts/BzCTm0cowPU | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08b | instagram_reel | direct (own API) | 2026-12-08T14:00:00.000Z | 17924990610464888 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08c | youtube_short | direct (own API) | 2026-12-08T12:00:00.000Z | https://www.youtube.com/shorts/zMRSff-H6Q0 | Phantom Blade Zero Costs You $1.94 an Hour. Worth  |
+| 2026-12-08c | instagram_reel | direct (own API) | 2026-12-08T12:00:00.000Z | 18126213170011935 | Phantom Blade Zero Costs You $1.94 an Hour. Worth  |

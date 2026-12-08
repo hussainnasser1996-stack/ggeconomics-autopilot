@@ -2,23 +2,23 @@
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 559.0x | 43,110,422 | 25,500 | Poke Star | ​GTA 5 (2013) vs. GTA 6 (2026) — How Fast Time Flies 🥺🎮 #shorts #gta6 #viral |
-| 78.5x | 252,018 | 1,660 | INDIAN TRAINDING GAMER  | GTA 6 Physical Education 💀 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts |
-| 72.5x | 12,899,453 | 297,000 | GoPro Uttam | Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
-| 30.9x | 5,241,022 | 132,000 | Sr Magic 07 | Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
-| 19.0x | 154,406 | 1,890 | MY YouTube channel  | HYD: DEC 7- 13 పురుషులకూ ‘ఫ్రీ బస్’ |
-| 16.7x | 7,891,663 | 67,700 | Dilara Glow Lab | GTA 6 as Lipsticks?! Which Color Would You Dare to Wear? 💚💄 #GTA6 #Shorts |
-| 14.9x | 1,065,814 | 1,960,000 | Sky Sports News | Protesters block Manchester United team bus at Carrington departing for Coventry game |
-| 9.2x | 7,206,446 | 2,640,000 | Mu Mu Life Diary | Having the family together is peace of mind #gta #gta6 #shorts #kpop |
-| 9.1x | 243,560 | 3,160 | Oba play | أغرب جهاز ألعاب قد تراه في حياتك! #shorts #trending #gaming #explore #technology |
-| 8.1x | 3,603,575 | 244,000 | AmarOnly | Hidden Secrets Found On GTA 6 Part 8 |
-| 7.7x | 450,340 | 6,400 | ビルドゲーミングラボ【公式】 | 【悲報】ゲーミングPC屋さんの現実 #shorts #ビルドゲーミングラボ #自作PC |
-| 7.6x | 1,658,576 | 136,000 | Niandra | HUDSON FULL KIT REVEAL - NEW OVERWATCH HERO #overwatch #overwatch2 #ow2 #overwatchclips #gaming |
-| 7.6x | 5,552,868 | 15,100 | Cayo | GTA 6 Lucia Hates Getting Typecast! |
-| 4.9x | 449,099 | 130,000 | James Flux | THIS MIGHT BE THE FASTEST CAR IN GTA 6..? |
-| 4.8x | 5,141,213 | 218,000 | 𝐁𝐈𝐊𝐑𝐀𝐌乂𝐗 | #gta6 |
-| 4.3x | 20,715 | 884 | PoGoUpdatesHQ  | Every 2026 Community Day Move Returns + 8 Legendary Raids 🔥 This Week in Pokémon GO (7–13 Dec) |
-| 4.1x | 184,326 | 20,300 | Mega | WE GOT SOME REALLY BAD DOORS NEWS :(  #doors #update #news |
-| 2.3x | 5,107,691 | 644,000 | Rossi | Cuando Juegas Demasiado GTA 6🤣⚠️#comedia |
-| 1.9x | 342,841 | 74,000 | دكتور ابو جنه  | ابو جنه مصداقبه #اهميه #الحشداوي #اكسبلور #محركات #ضحك #news #gaming #gta #ريال_مدريد #كامري |
-| 1.9x | 53,149 | 7,670 | FOCUS TOK | Прогноз погоды с 7 по 13 декабря #новости #беларусь #погода |
+| 141.8x | 455,123 | 1,790 | INDIAN TRAINDING GAMER  | GTA 6 Physical Education 💀 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts |
+| 33.6x | 4,836,603 | 8,080 | Arif Magic Reveal 2 | Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral |
+| 31.1x | 5,268,092 | 133,000 | Sr Magic 07 | Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
+| 20.1x | 162,722 | 1,900 | MY YouTube channel  | HYD: DEC 7- 13 పురుషులకూ ‘ఫ్రీ బస్’ |
+| 17.7x | 8,316,398 | 67,800 | Dilara Glow Lab | GTA 6 as Lipsticks?! Which Color Would You Dare to Wear? 💚💄 #GTA6 #Shorts |
+| 12.1x | 7,562,554 | 4,160 | Kith Crafts | Grand Theft Auto VI - GTA6: Cardboard Crafts Puzzle Game #gta6 #grandtheftauto6 #papercraft |
+| 9.5x | 252,980 | 3,180 | Oba play | أغرب جهاز ألعاب قد تراه في حياتك! #shorts #trending #gaming #explore #technology |
+| 9.3x | 7,267,459 | 2,640,000 | Mu Mu Life Diary | Having the family together is peace of mind #gta #gta6 #shorts #kpop |
+| 8.4x | 3,720,081 | 245,000 | AmarOnly | Hidden Secrets Found On GTA 6 Part 8 |
+| 8.0x | 5,837,821 | 15,200 | Cayo | GTA 6 Lucia Hates Getting Typecast! |
+| 4.9x | 5,284,968 | 221,000 | 𝐁𝐈𝐊𝐑𝐀𝐌乂𝐗 | #gta6 |
+| 4.6x | 21,791 | 890 | PoGoUpdatesHQ  | Every 2026 Community Day Move Returns + 8 Legendary Raids 🔥 This Week in Pokémon GO (7–13 Dec) |
+| 4.4x | 5,003,586 | 858,000 | Wholesomezei | The GTA 6 Surprise 😭 #gta6 #gta #shorts |
+| 4.2x | 187,826 | 20,300 | Mega | WE GOT SOME REALLY BAD DOORS NEWS :(  #doors #update #news |
+| 3.5x | 619,607 | 74,200 | دكتور ابو جنه  | ابو جنه مصداقبه #اهميه #الحشداوي #اكسبلور #محركات #ضحك #news #gaming #gta #ريال_مدريد #كامري |
+| 2.5x | 717,395 | 109,000 | Teardropp NBA | Dwayne Wade breaks down Kobe's game winner vs heat ️‍😱🥶 |
+| 2.4x | 5,175,231 | 644,000 | Rossi | Cuando Juegas Demasiado GTA 6🤣⚠️#comedia |
+| 2.0x | 3,443,146 | 80,000 | GTA6-直驱赛道 | #gta#gta6#shorts |
+| 1.5x | 3,394,388 | 4,920,000 | gta2025 | a pesar de todo Rockstar se esforzó mucho en #gta6 |
+| 1.2x | 1,189,235 | 660,000 | JtheSlopFrog | the GTA 6 ports stories are getting crazy!!! #gaming #news |
