@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GOTY NOMINEES · COST PER HOUR #53",
+  "tag": "GOTY NOMINEES \u00b7 COST PER HOUR #53",
   "headline": "GTA 6 |$1.52/HR| VS RE REQUIEM $3.63",
-  "topic": "Two TGA 2026 Game of the Year nominees per hour of main story (nominees: Gematsu / Game Informer / Invenglobal, 17 Nov; show 10 Dec). GTA VI Standard $79.99 (Dekudeals 8 Dec: PS Store / Microsoft Store $79.99) ÷ HLTB main 52.5 h (Dekudeals 8 Dec; Beebom 50-65 h) = $1.52/h (79.99/52.5 = 1.524). Resident Evil Requiem Steam US appid 3764200: $39.89, 43% off $69.99, ends 17 Dec 18:00 UTC (IStoreBrowseService cc=US, 8 Dec ~00:30 UTC; E8 n/a) ÷ HLTB main 11 h (Dekudeals 8 Dec; PCGamesN 8-12 h, Nintendo Life ~10 h, used 2 Dec) = $3.63/h (39.89/11 = 3.626). Full price $69.99 = $6.36 (2 Dec main; caption only). vs ~$12 / 2 h = $6/h movie. E9 arm GTA (#5), new angle (TGA race); E10 arm B.",
+  "topic": "Two TGA 2026 Game of the Year nominees per hour of main story (nominees: Gematsu / Game Informer / Invenglobal, 17 Nov; show 10 Dec). GTA VI Standard $79.99 (Dekudeals 8 Dec: PS Store / Microsoft Store $79.99) \u00f7 HLTB main 52.5 h (Dekudeals 8 Dec; Beebom 50-65 h) = $1.52/h (79.99/52.5 = 1.524). Resident Evil Requiem Steam US appid 3764200: $39.89, 43% off $69.99, ends 17 Dec 18:00 UTC (IStoreBrowseService cc=US, 8 Dec ~00:30 UTC; E8 n/a) \u00f7 HLTB main 11 h (Dekudeals 8 Dec; PCGamesN 8-12 h, Nintendo Life ~10 h, used 2 Dec) = $3.63/h (39.89/11 = 3.626). Full price $69.99 = $6.36 (2 Dec main; caption only). vs ~$12 / 2 h = $6/h movie. E9 arm GTA (#5), new angle (TGA race); E10 arm B.",
   "cards": [
    {
     "kind": "pair",
@@ -15,7 +15,7 @@
      "value": "$3.63/HR",
      "label": "RE REQUIEM"
     },
-    "note": "both up for Game of the Year · our math"
+    "note": "both up for Game of the Year \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -31,7 +31,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "vo": "vo/d_2026_12_08/vo.wav",
   "timelinePath": "vo/d_2026_12_08/timeline.json",
@@ -41,6 +41,85 @@
    "words": []
   },
   "noBed": true,
-  "clips": []
+  "clips": [
+   {
+    "src": "d_2026_12_08",
+    "from": 27.3,
+    "dur": 1.35,
+    "shot": 10,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 46.55,
+    "dur": 2.2,
+    "shot": 21.01,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 9.43,
+    "dur": 1.76,
+    "shot": 3,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 67.97,
+    "dur": 1.22,
+    "shot": 34,
+    "zoom": 1.152
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 20.63,
+    "dur": 1.39,
+    "shot": 8.0,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 38.43,
+    "dur": 1.29,
+    "shot": 17,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 66.5,
+    "dur": 1.29,
+    "shot": 33,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 25.83,
+    "dur": 1.29,
+    "shot": 9,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 35.9,
+    "dur": 1.35,
+    "shot": 15,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 57.97,
+    "dur": 1.22,
+    "shot": 26,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_08",
+    "from": 18.43,
+    "dur": 1.2,
+    "shot": 7,
+    "zoom": 1.147
+   }
+  ],
+  "noCaptions": true
  }
 }
