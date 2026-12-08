@@ -2,14 +2,14 @@
  "spec": {
   "tag": "COST PER HOUR #51",
   "headline": "PHANTOM BLADE ZERO COSTS YOU |$1.94/HR|",
-  "topic": "Phantom Blade Zero (S-GAME), TGA 2026 Game of the Year nominee (Gematsu / Game Informer / Invenglobal, 17 Nov). Steam US appid 4115450: $59.99, no discount (storesearch + IStoreBrowseService cc=US, 8 Dec ~00:30 UTC; no countdown → E8 n/a) ÷ main story 31 h (HowLongToBeat via Dekudeals 8 Dec: main 31, +extra 42.5, completionist 47.5; Insider Gaming ~30 h full playthrough; developer 20-30 h) = $1.94/h (59.99/31 = 1.935). Main + Extra 42.5 h = $1.41 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A.",
+  "topic": "Phantom Blade Zero (S-GAME), TGA 2026 Game of the Year nominee (Gematsu / Game Informer / Invenglobal, 17 Nov). Steam US appid 4115450: $59.99, no discount (storesearch + IStoreBrowseService cc=US, 8 Dec ~00:30 UTC; no countdown \u2192 E8 n/a) \u00f7 main story 31 h (HowLongToBeat via Dekudeals 8 Dec: main 31, +extra 42.5, completionist 47.5; Insider Gaming ~30 h full playthrough; developer 20-30 h) = $1.94/h (59.99/31 = 1.935). Main + Extra 42.5 h = $1.41 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1.94/HR",
     "label": "Phantom Blade Zero, main story",
-    "note": "$59.99 ÷ 31 h to beat · our math",
+    "note": "$59.99 \u00f7 31 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +26,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: S-GAME · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: S-GAME \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "vo": "vo/d_2026_12_08c/vo.wav",
   "timelinePath": "vo/d_2026_12_08c/timeline.json",
@@ -36,6 +36,50 @@
    "words": []
   },
   "noBed": true,
-  "clips": []
+  "clips": [
+   {
+    "src": "d_2026_12_08c",
+    "from": 75.95,
+    "dur": 2.16,
+    "shot": 23.03
+   },
+   {
+    "src": "d_2026_12_08c",
+    "from": 103.9,
+    "dur": 2.2,
+    "shot": 29.0
+   },
+   {
+    "src": "d_2026_12_08c",
+    "from": 46.03,
+    "dur": 2.2,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_08c",
+    "from": 127.83,
+    "dur": 1.29,
+    "shot": 33.0
+   },
+   {
+    "src": "d_2026_12_08c",
+    "from": 156.3,
+    "dur": 2.2,
+    "shot": 40
+   },
+   {
+    "src": "d_2026_12_08c",
+    "from": 73.45,
+    "dur": 2.14,
+    "shot": 23.02
+   },
+   {
+    "src": "d_2026_12_08c",
+    "from": 61.1,
+    "dur": 2.2,
+    "shot": 22.0
+   }
+  ],
+  "noCaptions": true
  }
 }

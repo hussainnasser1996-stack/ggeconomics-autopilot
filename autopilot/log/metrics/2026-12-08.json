@@ -21,6 +21,14 @@
    "NOTIFICATION": 1
   },
   "videos": {
+   "BzCTm0cowPU": {
+    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
+    "published": "2026-12-08",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "WNHIcpawJd0": {
     "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
     "published": "2026-12-08",
@@ -32,7 +40,7 @@
    "rRzLAPeI_Kc": {
     "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
     "published": "2026-12-07",
-    "views": 205,
+    "views": 241,
     "likes": 1,
     "comments": 0,
     "dur": 14
@@ -40,7 +48,7 @@
    "o14BkxLQY-8": {
     "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 68,
+    "views": 117,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -56,7 +64,7 @@
    "lpJmz59riTg": {
     "title": "GTA 6 Costs You $1 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 418,
+    "views": 416,
     "likes": 2,
     "comments": 1,
     "dur": 13
@@ -64,7 +72,7 @@
    "4OP-ZecVf8g": {
     "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 46,
+    "views": 45,
     "likes": 1,
     "comments": 1,
     "dur": 12
@@ -780,7 +788,7 @@
    "h3Kf9DKZOiY": {
     "title": "Terraria Costs You 19\u00a2 an Hour. Worth It?",
     "published": "2026-11-23",
-    "views": 1125,
+    "views": 1126,
     "likes": 3,
     "comments": 1,
     "dur": 14,
@@ -812,24 +820,6 @@
     "hold_end": 41,
     "vs_similar_3s": 0.54,
     "dur_s": 14
-   },
-   "89SF-Xex84A": {
-    "title": "GTA 6 Sales Numbers: Week 1 in 4 Numbers",
-    "published": "2026-11-23",
-    "views": 1014,
-    "likes": 3,
-    "comments": 1,
-    "dur": 13,
-    "an_views": 330,
-    "avg_view_s": 9,
-    "avg_view_pct": 76.1,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 117,
-    "hold_3s": 114,
-    "hold_end": 32,
-    "vs_similar_3s": 0.43,
-    "dur_s": 13
    }
   }
  },
@@ -838,283 +828,283 @@
   {
    "title": "Protecting the Tomb of the Minecraft Mafia",
    "channel": "FlameFrags",
-   "views": 2422425,
+   "views": 2490534,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "PLAYROOMS",
+   "channel": "Markiplier",
+   "views": 230745,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "Grand Theft Auto VI 2",
+   "channel": "videogamedunkey",
+   "views": 620436,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "HE WON! HE WON! HE WON! UNBELIEVABLE!!!!!!!!!",
+   "channel": "GothamChess",
+   "views": 778298,
    "published": "2026-12-07"
   },
   {
    "title": "YAY RAT BOAT GAME",
    "channel": "SMii7Y",
-   "views": 1975616,
+   "views": 1988142,
    "published": "2026-12-06"
   },
   {
    "title": "We Built a SECRET BASE Inside a TOILET in Minecraft!",
    "channel": "Cash",
-   "views": 437277,
+   "views": 451675,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "Season 6: Chasing Shadows Launch Trailer | Overwatch",
+   "channel": "PlayOverwatch",
+   "views": 422879,
    "published": "2026-12-07"
   },
   {
    "title": "The Vanishing of Kane204",
    "channel": "Wifies",
-   "views": 2085569,
+   "views": 2109806,
    "published": "2026-12-07"
   },
   {
    "title": "Wheel of MUT Season Three Opener! Ep. #21",
    "channel": "MMG",
-   "views": 485740,
+   "views": 490526,
    "published": "2026-12-06"
+  },
+  {
+   "title": "If Legendary Trios were Starter Trios",
+   "channel": "MandJTV",
+   "views": 172340,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "\u265f Chess | Salesforce FIDE World Championship 2026 | Game 11 | \ud83c\uddfa\ud83c\uddff Javokhir Sindarov \ud83c\udd9a  Gukesh D \ud83c\uddee\ud83c\uddf3",
+   "channel": "FIDE chess",
+   "views": 1501674,
+   "published": "2026-12-07"
   },
   {
    "title": "GTA 6 - Review",
    "channel": "Jeremy Jahns",
-   "views": 325218,
+   "views": 329130,
    "published": "2026-12-07"
   },
   {
    "title": "It Won\u2019t Leave\u2026",
    "channel": "CaseOh",
-   "views": 708925,
+   "views": 715510,
    "published": "2026-12-06"
   },
   {
    "title": "I Breached The Prison UNDETECTED in GTA 6...",
    "channel": "HJDoogan",
-   "views": 366780,
+   "views": 398174,
    "published": "2026-12-07"
   },
   {
    "title": "ROBLOX THROW FRIENDS FOR MONSTERS...",
    "channel": "Techys",
-   "views": 216648,
+   "views": 229283,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "Finally Returning to Super Smash Bros. Ultimate",
+   "channel": "Jacob Alpharad",
+   "views": 78207,
    "published": "2026-12-07"
   },
   {
    "title": "I Explored Beyond the Minecraft Nether",
    "channel": "Wemmbu",
-   "views": 9945637,
+   "views": 9963473,
    "published": "2026-12-05"
   },
   {
    "title": "The Death of Fortnite",
    "channel": "Dolan Darkest",
-   "views": 559367,
+   "views": 575974,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "20 LEAKED Games That Excite US",
+   "channel": "gameranx",
+   "views": 174929,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "HORNET VS THE ROARING KNIGHT (Boss Battle)",
+   "channel": "MOR\u00d8",
+   "views": 176368,
    "published": "2026-12-07"
   },
   {
    "title": "Playing as a BABY BLOOP in Minecraft!",
    "channel": "TechyCraft",
-   "views": 232014,
+   "views": 238855,
    "published": "2026-12-07"
   },
   {
-   "title": "El Primo wants to SMASH! (Gift Shop TV)",
-   "channel": "Brawl Stars",
-   "views": 1134969,
+   "title": "GTA 6 is a dumb game",
+   "channel": "JEV",
+   "views": 153245,
    "published": "2026-12-07"
   },
   {
-   "title": "GTA 6 Without Breaking Any Laws!",
-   "channel": "MrBeast Gaming",
-   "views": 43248770,
-   "published": "2026-12-05"
-  },
-  {
-   "title": "Every Time I Crash, My Batmobile EVOLVES in GTA 5...",
-   "channel": "TechyCrew",
-   "views": 200589,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "I got ADMIN in a Roblox HORROR GAME",
-   "channel": "Flamingo",
-   "views": 759347,
-   "published": "2026-12-06"
-  },
-  {
-   "title": "SURVIVE The DISASTERS! (Roblox)",
-   "channel": "Cutie The Bunny",
-   "views": 65068,
-   "published": "2026-11-28"
-  },
-  {
-   "title": "I Regret Killing Him..",
-   "channel": "fiveuy",
-   "views": 315615,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "barbarian king bullying",
-   "channel": "Ken",
-   "views": 439787,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "Becoming ANYTHING I DRAW to HIDE..",
-   "channel": "Tyler & Snowi",
-   "views": 617930,
-   "published": "2026-12-06"
-  },
-  {
-   "title": "ROBLOX BOBBY\u2019S DAYCARE IS A NIGHTMARE",
-   "channel": "Clooless Gaming",
-   "views": 310999,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "I Spent $965,854 on the 0.1% Christmas Summoner Class In Roblox BreakDoor...",
-   "channel": "More Techy",
-   "views": 131943,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "the classic bait and switch | The Joy of Putting",
-   "channel": "GameGrumps",
-   "views": 82965,
+   "title": "GUKESH GUKESH GUKESH GUKESH GUKESH GUKESH!!!!",
+   "channel": "GMHikaru",
+   "views": 282010,
    "published": "2026-12-07"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 46 views after 24h: Dark Souls 3 Costs You 97\u00a2 an Hour. Wort | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 45 views after 24h: Dark Souls 3 Costs You 97\u00a2 an Hour. Wort | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   632.3528007526758,
-   38168615,
-   24400,
+   634.8727278105499,
+   38320717,
+   24500,
    "Poke Star",
    "\u200bGTA 5 (2013) vs. GTA 6 (2026) \u2014 How Fast Time Flies \ud83e\udd7a\ud83c\udfae #shorts #gta6 #viral"
   ],
   [
-   109.83578191043537,
-   18145350,
+   110.06586663771799,
+   18183361,
    113000,
    "Magic by Ommi",
    "Gangnam styleTrend |VICE CITY | GTA 6 GAMEPLAY #shorts #viral #fyp"
   ],
   [
-   87.67716733135194,
-   217616,
+   87.76822239999066,
+   217842,
    1610,
    "INDIAN TRAINDING GAMER ",
    "GTA 6 Physical Education \ud83d\udc80 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts"
   ],
   [
-   40.13321012297995,
-   6176874,
+   40.234867402306705,
+   6192520,
    229000,
    "Relishh",
    "GTA 6 Launch Flying across the Map glitch \ud83d\udc80 #gta #gta6 #relishh"
   ],
   [
-   18.213648187764296,
-   146054,
+   28.311046529586257,
+   4728373,
+   132000,
+   "Sr Magic 07",
+   "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
+  ],
+  [
+   18.23409978993057,
+   146218,
    1880,
    "MY YouTube channel ",
    "HYD: DEC 7- 13 \u0c2a\u0c41\u0c30\u0c41\u0c37\u0c41\u0c32\u0c15\u0c42 \u2018\u0c2b\u0c4d\u0c30\u0c40 \u0c2c\u0c38\u0c4d\u2019"
   ],
   [
-   15.606232677543087,
-   7216686,
+   15.653883820609263,
+   7238721,
    67500,
    "Dilara Glow Lab",
    "GTA 6 as Lipsticks?! Which Color Would You Dare to Wear? \ud83d\udc9a\ud83d\udc84 #GTA6 #Shorts"
   ],
   [
-   14.908073164614075,
-   1064323,
+   14.908801533543958,
+   1064375,
    1960000,
    "Sky Sports News",
    "Protesters block Manchester United team bus at Carrington departing for Coventry game"
   ],
   [
-   10.466996344637083,
-   13407879,
+   10.485190409247013,
+   13431185,
    14400,
    "\ud835\udc15\ud835\udc1e\ud835\udc27\ud835\udc2e \uf8ff",
    "Wife Destroyed His GTA 6 Gaming Setup! \ud83d\ude02\ud83c\udfae #shorts#viral#trending"
   ],
   [
-   9.224131997992846,
-   239247,
+   9.239939486150178,
+   239657,
    3140,
    "Oba play",
    "\u0623\u063a\u0631\u0628 \u062c\u0647\u0627\u0632 \u0623\u0644\u0639\u0627\u0628 \u0642\u062f \u062a\u0631\u0627\u0647 \u0641\u064a \u062d\u064a\u0627\u062a\u0643! #shorts #trending #gaming #explore #technology"
   ],
   [
-   9.074408217301828,
-   7101375,
+   9.078347792459308,
+   7104458,
    2640000,
    "Mu Mu Life Diary",
    "Having the family together is peace of mind #gta #gta6 #shorts #kpop"
   ],
   [
-   7.406181812317727,
-   426458,
+   7.4581430745814306,
+   429450,
    6400,
    "\u30d3\u30eb\u30c9\u30b2\u30fc\u30df\u30f3\u30b0\u30e9\u30dc\u3010\u516c\u5f0f\u3011",
    "\u3010\u60b2\u5831\u3011\u30b2\u30fc\u30df\u30f3\u30b0PC\u5c4b\u3055\u3093\u306e\u73fe\u5b9f #shorts #\u30d3\u30eb\u30c9\u30b2\u30fc\u30df\u30f3\u30b0\u30e9\u30dc #\u81ea\u4f5cPC"
   ],
   [
-   7.271509797083206,
-   5200353,
+   7.296839500657975,
+   5218468,
    15000,
    "Cayo",
    "GTA 6 Lucia Hates Getting Typecast!"
   ],
   [
-   6.755190420868416,
-   2949262,
+   6.75733658944359,
+   2950199,
    244000,
    "AmarOnly",
    "Hidden Secrets Found On GTA 6 Part 7"
   ],
   [
-   6.093758215463573,
-   2660486,
-   244000,
-   "AmarOnly",
-   "Hidden Secrets Found On GTA 6 Part 8"
-  ],
-  [
-   4.501145621110461,
-   15268688,
+   4.505909227000602,
+   15284847,
    53200,
    "GTA6-\u730e\u9b54\u90fd\u5e02",
    "\u5435\u5435\u95f9\u95f9\uff0c\u4e5f\u662f\u6700\u73cd\u8d35\u7684\u966a\u4f34 #gta  #gta6  #shorts"
   ],
   [
-   4.209854297493285,
-   386378,
+   4.248218016394139,
+   389899,
    130000,
    "James Flux",
    "THIS MIGHT BE THE FASTEST CAR IN GTA 6..?"
   ],
   [
-   3.958934228083159,
-   177929,
+   3.965831752436726,
+   178239,
    20300,
    "Mega",
    "WE GOT SOME REALLY BAD DOORS NEWS :(  #doors #update #news"
   ],
   [
-   3.947860504078845,
-   18479,
+   3.964951734141419,
+   18559,
    878,
    "PoGoUpdatesHQ ",
    "Every 2026 Community Day Move Returns + 8 Legendary Raids \ud83d\udd25 This Week in Pok\u00e9mon GO (7\u201313 Dec)"
   ],
   [
-   2.102422959275992,
-   4584076,
+   2.125569867034873,
+   4634545,
    643000,
    "Rossi",
    "Cuando Juegas Demasiado GTA 6\ud83e\udd23\u26a0\ufe0f#comedia"
   ],
   [
-   1.8143298556750564,
-   49533,
+   1.8201904491563317,
+   49693,
    7660,
    "FOCUS TOK",
    "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u043f\u043e\u0433\u043e\u0434\u044b \u0441 7 \u043f\u043e 13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f #\u043d\u043e\u0432\u043e\u0441\u0442\u0438 #\u0431\u0435\u043b\u0430\u0440\u0443\u0441\u044c #\u043f\u043e\u0433\u043e\u0434\u0430"
@@ -1826,6 +1816,13 @@
   "media_count": 57
  },
  "per_post": {
+  "2026-12-08c": {
+   "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-08b": {
    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
    "youtube_short": null,
@@ -1849,14 +1846,14 @@
   },
   "2026-12-07b": {
    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
-   "youtube_short": 68,
+   "youtube_short": 117,
    "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07": {
    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
-   "youtube_short": 205,
+   "youtube_short": 241,
    "instagram_reel": 121,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1870,14 +1867,14 @@
   },
   "2026-12-06b": {
    "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
-   "youtube_short": 46,
+   "youtube_short": 45,
    "instagram_reel": 121,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-06": {
    "title": "GTA 6 Costs You $1 an Hour. Worth It?",
-   "youtube_short": 418,
+   "youtube_short": 416,
    "instagram_reel": 109,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2136,7 +2133,7 @@
   },
   "2026-11-23c": {
    "title": "Terraria Costs You 19\u00a2 an Hour. Worth It?",
-   "youtube_short": 1125,
+   "youtube_short": 1126,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2171,7 +2168,7 @@
   },
   "2026-11-22": {
    "title": "GTA 6 Sales Numbers: Week 1 in 4 Numbers",
-   "youtube_short": 1014,
+   "youtube_short": null,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": null
