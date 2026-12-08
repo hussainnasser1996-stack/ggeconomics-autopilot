@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-07 21:09 UTC · took 10 s
+# Delivery check · 2026-12-08 02:34 UTC · took 13 s
 
 ## Problems
 - none
@@ -14,22 +14,22 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1052 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1101 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-07 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-07 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-07b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-07c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-08 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-08 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-08b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-08b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-08c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-08c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-08: {'video': 'WNHIcpawJd0', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-08b: {'video': 'BzCTm0cowPU', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-08c: {'video': 'zMRSff-H6Q0', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-02 | youtube_short | direct (own API) | 2026-12-02T23:00:00.000Z | https://www.youtube.com/shorts/mmis1ibZliU | RE Requiem Costs You $6.36 an Hour. Worth It? |
-| 2026-12-02 | instagram_reel | direct (own API) | 2026-12-02T23:00:00.000Z | 18091007906303916 | RE Requiem Costs You $6.36 an Hour. Worth It? |
-| 2026-12-02b | youtube_short | direct (own API) | 2026-12-02T14:00:00.000Z | https://www.youtube.com/shorts/g4nPtbJdiT8 | Control Resonant Costs You $2.29 an Hour. Worth It |
-| 2026-12-02b | instagram_reel | direct (own API) | 2026-12-02T14:00:00.000Z | 17946803709388087 | Control Resonant Costs You $2.29 an Hour. Worth It |
-| 2026-12-02c | youtube_short | direct (own API) | 2026-12-02T12:00:00.000Z | https://www.youtube.com/shorts/z-XRfKPrSNY | Silksong Costs You 71¢ an Hour. Worth It? |
-| 2026-12-02c | instagram_reel | direct (own API) | 2026-12-02T12:00:00.000Z | 17900362644417805 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-03 | youtube_short | direct (own API) | 2026-12-03T23:00:00.000Z | https://www.youtube.com/shorts/cCgiBddirV4 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03 | instagram_reel | direct (own API) | 2026-12-03T23:00:00.000Z | 17881449993636798 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-03b | youtube_short | direct (own API) | 2026-12-03T14:00:00.000Z | https://www.youtube.com/shorts/NpAYnp_3k80 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
@@ -55,7 +55,11 @@ GitHub Actions minutes used this month: ~1052 (public repo: free, no cap)
 | 2026-12-06c | youtube_short | direct (own API) | 2026-12-06T12:00:00.000Z | https://www.youtube.com/shorts/bhxXBiYONGs | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-06c | instagram_reel | direct (own API) | 2026-12-06T12:00:00.000Z | 17902472091397332 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-07 | youtube_short | direct (own API) | 2026-12-07T23:00:00.000Z | https://www.youtube.com/shorts/rRzLAPeI_Kc | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-07 | instagram_reel | direct (own API) | 2026-12-07T23:00:00.000Z | 18021530600744752 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-07b | youtube_short | direct (own API) | 2026-12-07T14:00:00.000Z | https://www.youtube.com/shorts/o14BkxLQY-8 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07b | instagram_reel | direct (own API) | 2026-12-07T14:00:00.000Z | 17955177843055897 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07c | youtube_short | direct (own API) | 2026-12-07T12:00:00.000Z | https://www.youtube.com/shorts/wZXRcYGhMU0 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-07c | instagram_reel | direct (own API) | 2026-12-07T12:00:00.000Z | 18141451273644463 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-08 | youtube_short | direct (own API) | 2026-12-08T23:00:00.000Z | https://www.youtube.com/shorts/WNHIcpawJd0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
+| 2026-12-08b | youtube_short | direct (own API) | 2026-12-08T14:00:00.000Z | https://www.youtube.com/shorts/BzCTm0cowPU | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08c | youtube_short | direct (own API) | 2026-12-08T12:00:00.000Z | https://www.youtube.com/shorts/zMRSff-H6Q0 | Phantom Blade Zero Costs You $1.94 an Hour. Worth  |
