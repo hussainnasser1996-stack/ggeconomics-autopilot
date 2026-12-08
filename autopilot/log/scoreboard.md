@@ -8,25 +8,25 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-08c | 26 | 116 | — | — | 142 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
-| 2026-12-08b | 7 | 116 | — | — | 123 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08c | 46 | 117 | — | — | 163 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
+| 2026-12-08b | 73 | 129 | — | — | 202 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 0 | — | — | — | 0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
-| 2026-12-07c | 681 | 140 | — | — | 821 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-07b | 152 | 139 | — | — | 291 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07 | 773 | 121 | — | — | 894 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-06c | 191 | 128 | — | — | 319 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-06b | 51 | 121 | — | — | 172 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06 | 431 | 109 | — | — | 540 | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-05c | 1016 | 118 | — | — | 1134 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
-| 2026-12-05b | 16 | 121 | — | — | 137 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
-| 2026-12-05 | 441 | 126 | — | — | 567 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
-| 2026-12-04c | 394 | 134 | — | — | 528 | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-04b | 265 | 119 | — | — | 384 | Pragmata Costs You $3.30 an Hour. Worth It? |
-| 2026-12-04 | 1033 | 111 | — | — | 1144 | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-07c | 688 | 141 | — | — | 829 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-07b | 159 | 140 | — | — | 299 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07 | 823 | 122 | — | — | 945 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-06c | 193 | 129 | — | — | 322 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
+| 2026-12-06b | 52 | 122 | — | — | 174 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06 | 442 | 110 | — | — | 552 | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-05c | 1018 | 119 | — | — | 1137 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-05b | 16 | 122 | — | — | 138 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
+| 2026-12-05 | 442 | 127 | — | — | 569 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-04c | 394 | 135 | — | — | 529 | Split Fiction Costs You $2.22 an Hour. Worth It? |
+| 2026-12-04b | 265 | 120 | — | — | 385 | Pragmata Costs You $3.30 an Hour. Worth It? |
+| 2026-12-04 | 1033 | 112 | — | — | 1145 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | 183 | 98 | — | — | 281 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
-| 2026-12-03b | 692 | 151 | — | — | 843 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 123 | 120 | — | — | 243 | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-02c | 583 | 152 | — | — | 735 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-03b | 692 | 152 | — | — | 844 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | 123 | 122 | — | — | 245 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-02c | 584 | 152 | — | — | 736 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 165 | 118 | — | — | 283 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 59 | 51 | — | — | 110 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | 123 | 112 | — | — | 235 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -81,17 +81,17 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | 7 | — | — | — | — | — | 0 | — | — | Hollow Knight Costs You 28¢ an Hour. Worth It? |
-| 2026-12-08 | 26 | — | — | — | — | — | 1 | — | — | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
+| 2026-12-08 | 73 | — | — | — | — | — | 2 | — | — | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08 | 46 | — | — | — | — | — | 1 | — | — | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
 | 2026-12-08 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
-| 2026-12-07 | 773 | — | — | — | — | — | 6 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-07 | 152 | — | — | — | — | — | 1 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07 | 681 | — | — | — | — | — | 2 | — | — | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-06 | 431 | — | — | — | — | — | 2 | — | — | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-06 | 51 | — | — | — | — | — | 1 | — | — | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06 | 191 | — | — | — | — | — | 0 | — | — | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-05 | 441 | 68.7 | 8 | 115 | 111 | 0.3 | 1 | 0 | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
-| 2026-12-05 | 1016 | 66.8 | 9 | 118 | 112 | 0.3 | 4 | 0 | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-07 | 823 | — | — | — | — | — | 6 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-07 | 159 | — | — | — | — | — | 1 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07 | 688 | — | — | — | — | — | 2 | — | — | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-06 | 442 | — | — | — | — | — | 2 | — | — | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-06 | 52 | — | — | — | — | — | 1 | — | — | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06 | 193 | — | — | — | — | — | 0 | — | — | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
+| 2026-12-05 | 442 | 68.7 | 8 | 115 | 111 | 0.3 | 1 | 0 | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-05 | 1018 | 66.8 | 9 | 118 | 112 | 0.3 | 4 | 0 | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05 | 12 | 19.5 | 87 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 16 | 97.7 | 12 | — | — | — | 0 | 0 | 0 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-04 | 1033 | 84 | 10 | 122 | 114 | 0.49 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
@@ -102,7 +102,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-12-03 | 183 | 88.2 | 13 | 125 | 118 | 0.53 | 1 | 0 | 0 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-02 | 59 | 98.4 | 13 | — | — | — | 0 | 0 | 0 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02 | 165 | 55.6 | 8 | 107 | 105 | 0.16 | 1 | 0 | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 583 | 77.4 | 10 | 122 | 113 | 0.44 | 2 | 0 | 1 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02 | 584 | 77.4 | 10 | 122 | 113 | 0.44 | 2 | 0 | 1 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-01 | 347 | 78.7 | 11 | 119 | 117 | 0.46 | 1 | 0 | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-12-01 | 138 | 73.8 | 10 | 123 | 110 | 0.36 | 0 | 0 | 0 | 007 First Light Costs You $2.19 an Hour. Worth It? |
 | 2026-12-01 | 123 | 53.7 | 8 | 104 | 100 | 0.11 | 0 | 0 | 0 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -129,7 +129,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-24 | 216 | 98.9 | 13 | 145 | 138 | 0.52 | 1 | 0 | 0 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | 1110 | 77.2 | 10 | 115 | 111 | 0.36 | 7 | 0 | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-23 | 516 | 74.7 | 9 | 119 | 115 | 0.38 | 2 | 0 | 0 | Hades Costs You $1.06 an Hour. Worth It? |
-| 2026-11-23 | 1393 | 86.3 | 11 | 128 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
+| 2026-11-23 | 1395 | 86.3 | 11 | 128 | 121 | 0.52 | 12 | 0 | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
 | 2026-11-23 | 1126 | 103.4 | 14 | 150 | 144 | 0.56 | 3 | 0 | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
@@ -143,22 +143,22 @@ Traffic sources (all time): SHORTS 15343, YT_SEARCH 3032, YT_OTHER_PAGE 660, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | reel | 116 | 89 | 0 | 0 | 1 | 0 | 5.9 | Half price this week: 27 hours of Hollow Knight for $7.49. T |
-| 2026-12-08 | reel | 116 | 105 | 0 | 0 | 0 | 0 | 5.4 | A Game of the Year nominee for $1.94 an hour: Phantom Blade  |
-| 2026-12-07 | reel | 121 | 107 | 0 | 0 | 0 | 0 | 6.0 | Rockstar vs Rockstar: GTA 6 costs you $1.52 an hour, Red Dea |
-| 2026-12-07 | reel | 139 | 105 | 0 | 0 | 0 | 0 | 4.8 | The Witcher 3 is $19.99 this week. 52 hours of story for 38¢ |
-| 2026-12-07 | reel | 140 | 122 | 0 | 0 | 0 | 0 | 6.4 | Last year's Game of the Year is $47.99 right now. 29.5 hours |
-| 2026-12-06 | reel | 109 | 101 | 0 | 0 | 0 | 0 | 4.9 | 80 hours of GTA 6 for $79.99. A dollar an hour, and Rockstar |
-| 2026-12-06 | reel | 121 | 107 | 0 | 0 | 0 | 0 | 4.8 | Dark Souls 3 is half price until tomorrow: 97¢ an hour of dy |
-| 2026-12-06 | reel | 128 | 102 | 1 | 0 | 0 | 0 | 6.4 | Resident Evil 4 for $9.99: that's 17 hours of Leon for less  |
-| 2026-12-05 | reel | 126 | 110 | 0 | 0 | 0 | 0 | 4.5 | GTA 6 Ultimate is $99.99. Per story hour that's $1.90, still |
-| 2026-12-05 | reel | 118 | 100 | 0 | 0 | 0 | 1 | 4.8 | Red Dead 2 for 30¢ an hour. That's 20 hours of Arthur Morgan |
-| 2026-12-05 | reel | 121 | 104 | 0 | 0 | 0 | 0 | 5.8 | Cyberpunk 2077 just dropped to 69¢ an hour on Steam. Two wee |
-| 2026-12-04 | reel | 111 | 107 | 0 | 0 | 0 | 0 | 5.6 | $79.99 sounded expensive. GTA 6 works out to $1.52 an hour,  |
-| 2026-12-04 | reel | 119 | 106 | 0 | 0 | 0 | 0 | 5.0 | Capcom's Pragmata costs you $3.30 an hour on sale. Still abo |
-| 2026-12-04 | reel | 134 | 119 | 0 | 0 | 0 | 0 | 5.3 | Split Fiction for $2.22 an hour, and your co-op partner play |
-| 2026-12-03 | reel | 120 | 104 | 0 | 0 | 0 | 0 | 5.9 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
-| 2026-12-03 | reel | 151 | 124 | 0 | 0 | 0 | 0 | 5.0 | A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 cos |
+| 2026-12-08 | reel | 129 | 109 | 0 | 0 | 1 | 0 | 6.1 | Half price this week: 27 hours of Hollow Knight for $7.49. T |
+| 2026-12-08 | reel | 117 | 106 | 0 | 0 | 0 | 0 | 5.4 | A Game of the Year nominee for $1.94 an hour: Phantom Blade  |
+| 2026-12-07 | reel | 122 | 108 | 0 | 0 | 0 | 0 | 6.0 | Rockstar vs Rockstar: GTA 6 costs you $1.52 an hour, Red Dea |
+| 2026-12-07 | reel | 140 | 106 | 0 | 0 | 0 | 0 | 4.8 | The Witcher 3 is $19.99 this week. 52 hours of story for 38¢ |
+| 2026-12-07 | reel | 141 | 123 | 0 | 0 | 0 | 0 | 6.3 | Last year's Game of the Year is $47.99 right now. 29.5 hours |
+| 2026-12-06 | reel | 110 | 102 | 0 | 0 | 0 | 0 | 4.9 | 80 hours of GTA 6 for $79.99. A dollar an hour, and Rockstar |
+| 2026-12-06 | reel | 122 | 108 | 0 | 0 | 0 | 0 | 4.7 | Dark Souls 3 is half price until tomorrow: 97¢ an hour of dy |
+| 2026-12-06 | reel | 129 | 103 | 1 | 0 | 0 | 0 | 6.4 | Resident Evil 4 for $9.99: that's 17 hours of Leon for less  |
+| 2026-12-05 | reel | 127 | 111 | 0 | 0 | 0 | 0 | 4.5 | GTA 6 Ultimate is $99.99. Per story hour that's $1.90, still |
+| 2026-12-05 | reel | 119 | 101 | 0 | 0 | 0 | 1 | 4.8 | Red Dead 2 for 30¢ an hour. That's 20 hours of Arthur Morgan |
+| 2026-12-05 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 5.7 | Cyberpunk 2077 just dropped to 69¢ an hour on Steam. Two wee |
+| 2026-12-04 | reel | 112 | 108 | 0 | 0 | 0 | 0 | 5.6 | $79.99 sounded expensive. GTA 6 works out to $1.52 an hour,  |
+| 2026-12-04 | reel | 120 | 107 | 0 | 0 | 0 | 0 | 5.0 | Capcom's Pragmata costs you $3.30 an hour on sale. Still abo |
+| 2026-12-04 | reel | 135 | 120 | 0 | 0 | 0 | 0 | 5.2 | Split Fiction for $2.22 an hour, and your co-op partner play |
+| 2026-12-03 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 5.9 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
+| 2026-12-03 | reel | 152 | 125 | 0 | 0 | 0 | 0 | 5.0 | A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 cos |
 | 2026-12-03 | reel | 98 | 84 | 1 | 0 | 0 | 0 | 3.7 | 16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour,  |
 | 2026-12-02 | reel | 51 | 45 | 0 | 0 | 0 | 0 | 3.8 | An hour of Resident Evil Requiem costs more than an hour at  |
 | 2026-12-02 | reel | 118 | 105 | 0 | 0 | 0 | 0 | 4.6 | Right now Control Resonant's Deluxe Edition is $4 cheaper th |
