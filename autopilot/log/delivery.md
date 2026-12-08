@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-08 02:34 UTC · took 13 s
+# Delivery check · 2026-12-08 03:09 UTC · took 7 s
 
 ## Problems
 - none
@@ -14,7 +14,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1101 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1105 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-07 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
@@ -24,9 +24,6 @@ GitHub Actions minutes used this month: ~1101 (public repo: free, no cap)
 - 2026-12-08b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-08c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-08c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-08: {'video': 'WNHIcpawJd0', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-08b: {'video': 'BzCTm0cowPU', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-08c: {'video': 'zMRSff-H6Q0', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
