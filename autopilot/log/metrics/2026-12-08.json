@@ -3,19 +3,19 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 38073,
+   "viewCount": 39045,
    "subscriberCount": 18,
    "videoCount": 70
   },
   "traffic_sources": {
-   "SHORTS": 15343,
-   "YT_SEARCH": 3032,
-   "YT_OTHER_PAGE": 660,
-   "YT_CHANNEL": 131,
-   "SUBSCRIBER": 17,
-   "RELATED_VIDEO": 8,
-   "HASHTAGS": 5,
-   "NO_LINK_OTHER": 2,
+   "SHORTS": 15950,
+   "YT_SEARCH": 3244,
+   "YT_OTHER_PAGE": 667,
+   "YT_CHANNEL": 132,
+   "SUBSCRIBER": 19,
+   "RELATED_VIDEO": 10,
+   "HASHTAGS": 6,
+   "NO_LINK_OTHER": 3,
    "EXT_URL": 2,
    "PLAYLIST": 1,
    "NOTIFICATION": 1
@@ -32,7 +32,7 @@
    "zMRSff-H6Q0": {
     "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
     "published": "2026-12-08",
-    "views": 46,
+    "views": 53,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -48,7 +48,7 @@
    "rRzLAPeI_Kc": {
     "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
     "published": "2026-12-07",
-    "views": 823,
+    "views": 832,
     "likes": 6,
     "comments": 1,
     "dur": 14
@@ -56,7 +56,7 @@
    "o14BkxLQY-8": {
     "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 159,
+    "views": 160,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -64,7 +64,7 @@
    "wZXRcYGhMU0": {
     "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 688,
+    "views": 696,
     "likes": 2,
     "comments": 10,
     "dur": 13
@@ -72,18 +72,38 @@
    "lpJmz59riTg": {
     "title": "GTA 6 Costs You $1 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 442,
+    "views": 439,
     "likes": 2,
     "comments": 1,
-    "dur": 13
+    "dur": 13,
+    "an_views": 395,
+    "avg_view_s": 9,
+    "avg_view_pct": 71.1,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 117,
+    "hold_3s": 114,
+    "hold_end": 19,
+    "vs_similar_3s": 0.32,
+    "dur_s": 13
    },
    "4OP-ZecVf8g": {
     "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 52,
+    "views": 55,
     "likes": 1,
     "comments": 1,
-    "dur": 12
+    "dur": 12,
+    "an_views": 35,
+    "avg_view_s": 8,
+    "avg_view_pct": 69.8,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 110,
+    "hold_3s": 110,
+    "hold_end": 30,
+    "vs_similar_3s": 0.5,
+    "dur_s": 12
    },
    "bhxXBiYONGs": {
     "title": "Resident Evil 4 Costs You 59\u00a2 an Hour. Worth It?",
@@ -91,7 +111,17 @@
     "views": 193,
     "likes": 0,
     "comments": 1,
-    "dur": 14
+    "dur": 14,
+    "an_views": 181,
+    "avg_view_s": 9,
+    "avg_view_pct": 69.3,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 118,
+    "hold_3s": 111,
+    "hold_end": 21,
+    "vs_similar_3s": 0.34,
+    "dur_s": 14
    },
    "zbzyrDM-Keg": {
     "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
@@ -100,15 +130,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 368,
-    "avg_view_s": 8,
-    "avg_view_pct": 68.7,
+    "an_views": 447,
+    "avg_view_s": 9,
+    "avg_view_pct": 71.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 115,
-    "hold_3s": 111,
-    "hold_end": 18,
-    "vs_similar_3s": 0.3,
+    "hold_1s": 118,
+    "hold_3s": 113,
+    "hold_end": 21,
+    "vs_similar_3s": 0.34,
     "dur_s": 13
    },
    "cj_QGnRzGGo": {
@@ -118,15 +148,15 @@
     "likes": 4,
     "comments": 1,
     "dur": 14,
-    "an_views": 945,
+    "an_views": 1005,
     "avg_view_s": 9,
-    "avg_view_pct": 66.8,
+    "avg_view_pct": 67.5,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 118,
-    "hold_3s": 112,
-    "hold_end": 12,
-    "vs_similar_3s": 0.3,
+    "hold_1s": 119,
+    "hold_3s": 113,
+    "hold_end": 14,
+    "vs_similar_3s": 0.32,
     "dur_s": 14
    },
    "tbH0KAveHfA": {
@@ -136,10 +166,10 @@
     "likes": 0,
     "comments": 0,
     "dur": 448,
-    "an_views": 8,
-    "avg_view_s": 87,
-    "avg_view_pct": 19.5,
-    "subs": 0,
+    "an_views": 11,
+    "avg_view_s": 68,
+    "avg_view_pct": 15.3,
+    "subs": 1,
     "shares": 0
    },
    "vBBgdi5ugtI": {
@@ -149,7 +179,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 13,
-    "an_views": 8,
+    "an_views": 11,
     "avg_view_s": 12,
     "avg_view_pct": 97.7,
     "subs": 0,
@@ -162,15 +192,15 @@
     "likes": 5,
     "comments": 1,
     "dur": 12,
-    "an_views": 1020,
+    "an_views": 1030,
     "avg_view_s": 10,
-    "avg_view_pct": 84,
+    "avg_view_pct": 84.7,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 122,
-    "hold_3s": 114,
-    "hold_end": 41,
-    "vs_similar_3s": 0.49,
+    "hold_1s": 123,
+    "hold_3s": 115,
+    "hold_end": 42,
+    "vs_similar_3s": 0.5,
     "dur_s": 12
    },
    "jiWRNwj0y84": {
@@ -180,15 +210,15 @@
     "likes": 2,
     "comments": 1,
     "dur": 13,
-    "an_views": 242,
+    "an_views": 263,
     "avg_view_s": 8,
-    "avg_view_pct": 65.7,
+    "avg_view_pct": 68.1,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 103,
-    "hold_3s": 98,
-    "hold_end": 12,
-    "vs_similar_3s": 0.14,
+    "hold_1s": 105,
+    "hold_3s": 100,
+    "hold_end": 14,
+    "vs_similar_3s": 0.17,
     "dur_s": 13
    },
    "B5mETBaNEo8": {
@@ -198,15 +228,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 376,
+    "an_views": 386,
     "avg_view_s": 9,
-    "avg_view_pct": 70.2,
+    "avg_view_pct": 72.3,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 114,
-    "hold_3s": 108,
-    "hold_end": 26,
-    "vs_similar_3s": 0.32,
+    "hold_1s": 116,
+    "hold_3s": 110,
+    "hold_end": 29,
+    "vs_similar_3s": 0.37,
     "dur_s": 13
    },
    "cCgiBddirV4": {
@@ -234,14 +264,14 @@
     "likes": 1,
     "comments": 3,
     "dur": 14,
-    "an_views": 687,
+    "an_views": 689,
     "avg_view_s": 10,
-    "avg_view_pct": 73.1,
+    "avg_view_pct": 72.8,
     "subs": 0,
     "shares": 0,
     "hold_1s": 124,
     "hold_3s": 116,
-    "hold_end": 15,
+    "hold_end": 14,
     "vs_similar_3s": 0.37,
     "dur_s": 14
    },
@@ -252,7 +282,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 15,
-    "an_views": 177,
+    "an_views": 179,
     "avg_view_s": 13,
     "avg_view_pct": 88.2,
     "subs": 0,
@@ -301,14 +331,14 @@
     "likes": 2,
     "comments": 4,
     "dur": 13,
-    "an_views": 577,
+    "an_views": 583,
     "avg_view_s": 10,
-    "avg_view_pct": 77.4,
+    "avg_view_pct": 76.9,
     "subs": 1,
     "shares": 0,
-    "hold_1s": 122,
-    "hold_3s": 113,
-    "hold_end": 31,
+    "hold_1s": 121,
+    "hold_3s": 112,
+    "hold_end": 30,
     "vs_similar_3s": 0.44,
     "dur_s": 13
    },
@@ -319,15 +349,15 @@
     "likes": 1,
     "comments": 5,
     "dur": 15,
-    "an_views": 341,
+    "an_views": 344,
     "avg_view_s": 11,
-    "avg_view_pct": 78.7,
+    "avg_view_pct": 78.4,
     "subs": 0,
     "shares": 0,
     "hold_1s": 119,
-    "hold_3s": 117,
+    "hold_3s": 116,
     "hold_end": 33,
-    "vs_similar_3s": 0.46,
+    "vs_similar_3s": 0.45,
     "dur_s": 15
    },
    "oKOIpiBGXS8": {
@@ -337,15 +367,15 @@
     "likes": 0,
     "comments": 1,
     "dur": 14,
-    "an_views": 136,
+    "an_views": 138,
     "avg_view_s": 10,
-    "avg_view_pct": 73.8,
+    "avg_view_pct": 72,
     "subs": 0,
     "shares": 0,
     "hold_1s": 123,
-    "hold_3s": 110,
-    "hold_end": 17,
-    "vs_similar_3s": 0.36,
+    "hold_3s": 106,
+    "hold_end": 16,
+    "vs_similar_3s": 0.34,
     "dur_s": 14
    },
    "djdQIR8n9iI": {
@@ -355,7 +385,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 15,
-    "an_views": 121,
+    "an_views": 122,
     "avg_view_s": 8,
     "avg_view_pct": 53.7,
     "subs": 0,
@@ -373,13 +403,13 @@
     "likes": 1,
     "comments": 2,
     "dur": 14,
-    "an_views": 215,
+    "an_views": 216,
     "avg_view_s": 9,
-    "avg_view_pct": 68.6,
+    "avg_view_pct": 67.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 114,
-    "hold_3s": 112,
+    "hold_1s": 112,
+    "hold_3s": 109,
     "hold_end": 19,
     "vs_similar_3s": 0.32,
     "dur_s": 14
@@ -391,7 +421,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 15,
-    "an_views": 326,
+    "an_views": 327,
     "avg_view_s": 8,
     "avg_view_pct": 56.1,
     "subs": 0,
@@ -405,11 +435,11 @@
    "WgdGedbq3G8": {
     "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 397,
+    "views": 396,
     "likes": 0,
     "comments": 5,
     "dur": 13,
-    "an_views": 395,
+    "an_views": 397,
     "avg_view_s": 9,
     "avg_view_pct": 74.2,
     "subs": 0,
@@ -445,14 +475,14 @@
     "likes": 0,
     "comments": 1,
     "dur": 14,
-    "an_views": 172,
+    "an_views": 173,
     "avg_view_s": 10,
-    "avg_view_pct": 73.3,
+    "avg_view_pct": 73.6,
     "subs": 0,
     "shares": 0,
     "hold_1s": 129,
     "hold_3s": 112,
-    "hold_end": 34,
+    "hold_end": 33,
     "vs_similar_3s": 0.47,
     "dur_s": 14
    },
@@ -499,15 +529,15 @@
     "likes": 5,
     "comments": 1,
     "dur": 15,
-    "an_views": 451,
+    "an_views": 454,
     "avg_view_s": 10,
-    "avg_view_pct": 71.8,
+    "avg_view_pct": 71.0,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 115,
-    "hold_3s": 110,
-    "hold_end": 28,
-    "vs_similar_3s": 0.38,
+    "hold_1s": 114,
+    "hold_3s": 109,
+    "hold_end": 27,
+    "vs_similar_3s": 0.37,
     "dur_s": 15
    },
    "qljWhrefkuQ": {
@@ -517,9 +547,9 @@
     "likes": 0,
     "comments": 0,
     "dur": 443,
-    "an_views": 10,
-    "avg_view_s": 56,
-    "avg_view_pct": 12.8,
+    "an_views": 11,
+    "avg_view_s": 47,
+    "avg_view_pct": 10.7,
     "subs": 0,
     "shares": 0
    },
@@ -530,7 +560,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 11,
-    "an_views": 658,
+    "an_views": 659,
     "avg_view_s": 9,
     "avg_view_pct": 86.2,
     "subs": 0,
@@ -638,7 +668,7 @@
     "likes": 3,
     "comments": 5,
     "dur": 13,
-    "an_views": 1118,
+    "an_views": 1119,
     "avg_view_s": 10,
     "avg_view_pct": 81.7,
     "subs": 1,
@@ -674,7 +704,7 @@
     "likes": 20,
     "comments": 5,
     "dur": 13,
-    "an_views": 1382,
+    "an_views": 1383,
     "avg_view_s": 11,
     "avg_view_pct": 85.0,
     "subs": 2,
@@ -692,7 +722,7 @@
     "likes": 7,
     "comments": 1,
     "dur": 15,
-    "an_views": 871,
+    "an_views": 873,
     "avg_view_s": 9,
     "avg_view_pct": 65.1,
     "subs": 0,
@@ -728,7 +758,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 14,
-    "an_views": 215,
+    "an_views": 216,
     "avg_view_s": 13,
     "avg_view_pct": 98.9,
     "subs": 0,
@@ -746,7 +776,7 @@
     "likes": 7,
     "comments": 3,
     "dur": 13,
-    "an_views": 1109,
+    "an_views": 1110,
     "avg_view_s": 10,
     "avg_view_pct": 77.2,
     "subs": 0,
@@ -816,141 +846,141 @@
  "instagram": {},
  "trending": [
   {
-   "title": "PLAYROOMS",
-   "channel": "Markiplier",
-   "views": 1668237,
-   "published": "2026-12-07"
+   "title": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
+   "channel": "Marvel Rivals",
+   "views": 504749,
+   "published": "2026-12-08"
   },
   {
-   "title": "Season 11.5: Dracula Joins the Roster // Dev Vision Vol. 24 | Marvel Rivals",
-   "channel": "Marvel Rivals",
-   "views": 186395,
-   "published": "2026-12-08"
+   "title": "PLAYROOMS",
+   "channel": "Markiplier",
+   "views": 1802017,
+   "published": "2026-12-07"
   },
   {
    "title": "Protecting the Tomb of the Minecraft Mafia",
    "channel": "FlameFrags",
-   "views": 5288274,
+   "views": 5490377,
    "published": "2026-12-07"
   },
   {
    "title": "1 HOUR OF AMAZING CLIPS...",
    "channel": "Jynxzi",
-   "views": 746534,
+   "views": 816443,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "Chess: GUKESH v. SINDAROV Game 12! ft. Hikaru & Levy! Salesforce FIDE World Chess Championship 2026",
+   "channel": "Chess.com",
+   "views": 2028338,
    "published": "2026-12-08"
   },
   {
    "title": "Grand Theft Auto VI 2",
    "channel": "videogamedunkey",
-   "views": 1751815,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "Krampus Kidnapped Me\u2026",
-   "channel": "CaseOh",
-   "views": 620116,
+   "views": 1838042,
    "published": "2026-12-07"
   },
   {
    "title": "GTA 6 Just Got a New Update - Full Patch Notes",
    "channel": "TGG",
-   "views": 560640,
+   "views": 857257,
    "published": "2026-12-08"
+  },
+  {
+   "title": "Krampus Kidnapped Me\u2026",
+   "channel": "CaseOh",
+   "views": 656455,
+   "published": "2026-12-07"
   },
   {
    "title": "\u3010DRAGON BALL LEGENDS\u3011 LEGENDS INFORMATION Special Edition | LEGENDS FESTIVAL 2026 - Vol.2",
    "channel": "[Global] Bandai Namco Entertainment - Mobile Games",
-   "views": 213449,
+   "views": 236704,
    "published": "2026-12-08"
   },
   {
    "title": "HE WON! HE WON! HE WON! UNBELIEVABLE!!!!!!!!!",
    "channel": "GothamChess",
-   "views": 1849709,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "Finally Returning to Super Smash Bros. Ultimate",
-   "channel": "Jacob Alpharad",
-   "views": 581636,
+   "views": 1901822,
    "published": "2026-12-07"
   },
   {
    "title": "Helldivers 2 x Dune Legendary Warbond | PS5 & PC Games",
    "channel": "PlayStation",
-   "views": 327476,
+   "views": 421943,
    "published": "2026-12-08"
   },
   {
-   "title": "We Built a SECRET BASE Inside a TOILET in Minecraft!",
-   "channel": "Cash",
-   "views": 920548,
+   "title": "Finally Returning to Super Smash Bros. Ultimate",
+   "channel": "Jacob Alpharad",
+   "views": 621943,
    "published": "2026-12-07"
+  },
+  {
+   "title": "The Sandwich Is Watching Me\u2026 [Serve Or Die]",
+   "channel": "Joe Bart Games",
+   "views": 92341,
+   "published": "2026-12-08"
   },
   {
    "title": "LET\u2019S PRETEND THIS TRIAL NEVER HAPPENED",
    "channel": "berleezy",
-   "views": 302075,
+   "views": 322057,
+   "published": "2026-12-07"
+  },
+  {
+   "title": "We Built a SECRET BASE Inside a TOILET in Minecraft!",
+   "channel": "Cash",
+   "views": 943721,
    "published": "2026-12-07"
   },
   {
    "title": "I Breached The Prison UNDETECTED in GTA 6...",
    "channel": "HJDoogan",
-   "views": 1596402,
+   "views": 1819745,
    "published": "2026-12-07"
+  },
+  {
+   "title": "Gukesh vs Sindarov | Game 12 | Salesforce FIDE World Championship 2026",
+   "channel": "ChessBase India",
+   "views": 3514642,
+   "published": "2026-12-08"
   },
   {
    "title": "I have to shred a BILLION dollars to beat this game (i lost my mind instead)",
    "channel": "Kubz Scouts",
-   "views": 293360,
+   "views": 308823,
    "published": "2026-12-07"
+  },
+  {
+   "title": "DEEP FREEZE | Official Trailer",
+   "channel": "Minecraft",
+   "views": 399940,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "GTA 6: EVERYTHING That Changed In The NEW SURPRISE UPDATE! (1.003.001 Update)",
+   "channel": "WhosImmortal",
+   "views": 153629,
+   "published": "2026-12-08"
   },
   {
    "title": "YAY RAT BOAT GAME",
    "channel": "SMii7Y",
-   "views": 2374253,
+   "views": 2412732,
    "published": "2026-12-06"
   },
   {
    "title": "If Legendary Trios were Starter Trios",
    "channel": "MandJTV",
-   "views": 480683,
+   "views": 501106,
    "published": "2026-12-07"
   },
   {
    "title": "Madden 27 Superstar FS - Full Season!",
    "channel": "MMG",
-   "views": 144659,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "The Vanishing of Kane204",
-   "channel": "Wifies",
-   "views": 3072133,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "GTA 6: EVERYTHING That Changed In The NEW SURPRISE UPDATE! (1.003.001 Update)",
-   "channel": "WhosImmortal",
-   "views": 128514,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "I Played the FUNNIEST Backrooms Game... FailRooms",
-   "channel": "special edd",
-   "views": 249329,
-   "published": "2026-12-07"
-  },
-  {
-   "title": "We Finally Cleaned The Moon",
-   "channel": "SMii7Yminus",
-   "views": 282774,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "Gilla Hide And Seek But I Have A HAPTIC SUIT...",
-   "channel": "Scarffy",
-   "views": 479794,
+   "views": 150792,
    "published": "2026-12-07"
   }
  ],
@@ -960,144 +990,144 @@
  ],
  "outliers": [
   [
-   153.9913433548651,
-   644860,
-   1820,
+   161.75063829277332,
+   674934,
+   1830,
    "INDIAN TRAINDING GAMER ",
    "GTA 6 Physical Education \ud83d\udc80 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts"
   ],
   [
-   106.17490578673196,
-   3452658,
-   2250,
+   108.1534664893322,
+   3516998,
+   2320,
    "GjonyBronx",
    "NOTHING I\u2019D RATHER DO\ud83e\udd2a #gta # #gaming #gta6 #gtavi"
   ],
   [
-   36.74882279275592,
-   5791334,
-   87100,
+   39.93979248048689,
+   6290147,
+   87200,
    "TIMENG",
    "13 Years of Physics Evolution in Rockstar Games - GTA 6 vs RDR 2 vs GTA 5"
   ],
   [
-   31.137450232423504,
-   5274490,
-   133000,
+   31.00633424035531,
+   5275474,
+   132000,
    "Sr Magic 07",
    "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   20.6777041276175,
-   168187,
+   20.787739654704716,
+   169082,
    1900,
    "MY YouTube channel ",
    "HYD: DEC 7- 13 \u0c2a\u0c41\u0c30\u0c41\u0c37\u0c41\u0c32\u0c15\u0c42 \u2018\u0c2b\u0c4d\u0c30\u0c40 \u0c2c\u0c38\u0c4d\u2019"
   ],
   [
-   17.975066751035655,
-   8435198,
-   67800,
-   "Dilara Glow Lab",
-   "GTA 6 as Lipsticks?! Which Color Would You Dare to Wear? \ud83d\udc9a\ud83d\udc84 #GTA6 #Shorts"
+   16.343012776665365,
+   2684822,
+   15200,
+   "JaishreeRam",
+   "Gangnam styleTrend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   14.228771303821112,
-   53374,
+   14.540677146093953,
+   54544,
    4530,
    "IAttualit\u00e0",
    "Meteo 7-13 dicembre: ponte al sole, poi aria artica \u2744\ufe0f"
   ],
   [
-   13.16912181035448,
-   7775665,
-   4400,
-   "Kith Crafts",
-   "Grand Theft Auto VI - GTA6: Cardboard Crafts Puzzle Game #gta6 #grandtheftauto6 #papercraft"
-  ],
-  [
-   12.628918012186936,
-   332375,
-   3750000,
-   "KBS News",
-   "\uc218\ubc31\uc5b5 \ub4e4\uc778 \ub300\uc791 \uac8c\uc784\uc778\ub370\u2026AI\ub85c \ubcf5\uc81c \u2018\ub69d\ub531\u2019 [9\uc2dc \ub274\uc2a4] / KBS 2026.12.06."
-  ],
-  [
-   10.207392967304633,
-   6738187,
-   467000,
-   "CraftVerse Paper",
-   "GTA VI New Character Style \ud83d\udd25#gta #gta6 #grandtheftauto6 #shorts"
-  ],
-  [
-   9.352184701006125,
-   7308061,
+   9.364212677237408,
+   7317460,
    2640000,
    "Mu Mu Life Diary",
    "Having the family together is peace of mind #gta #gta6 #shorts #kpop"
   ],
   [
-   8.505879306451169,
-   3795457,
+   8.57168828435131,
+   3824822,
    245000,
    "AmarOnly",
    "Hidden Secrets Found On GTA 6 Part 8"
   ],
   [
-   8.270985614416906,
-   6086273,
+   8.451335566326803,
+   6218985,
    15300,
    "Cayo",
    "GTA 6 Lucia Hates Getting Typecast!"
   ],
   [
-   4.665840782185043,
-   5550467,
-   863000,
+   7.794124511080774,
+   1688972,
+   136000,
+   "Niandra",
+   "HUDSON FULL KIT REVEAL - NEW OVERWATCH HERO #overwatch #overwatch2 #ow2 #overwatchclips #gaming"
+  ],
+  [
+   7.322247653289102,
+   3160780,
+   1100,
+   "Kai Inc",
+   "Beer is All You Need to Rob a Store in GTA 6"
+  ],
+  [
+   5.936883212662994,
+   182734,
+   474,
+   "Battle Zone",
+   "Neyoo Exposed Jonathan \ud83e\udd2f#jonathan #jonathangaming #neyoo #neyoocontroversy #shorts"
+  ],
+  [
+   4.839368555791281,
+   5756895,
+   865000,
    "Wholesomezei",
    "The GTA 6 Surprise \ud83d\ude2d #gta6 #gta #shorts"
   ],
   [
-   4.648639913235999,
-   22318,
-   893,
+   4.700920969702628,
+   22569,
+   894,
    "PoGoUpdatesHQ ",
    "Every 2026 Community Day Move Returns + 8 Legendary Raids \ud83d\udd25 This Week in Pok\u00e9mon GO (7\u201313 Dec)"
   ],
   [
-   3.5806210515716725,
-   631943,
+   3.9292325899290326,
+   2361436,
+   277000,
+   "Danish Gamer",
+   "I Found Franklin\u2019s Bike in GTA 6 \ud83d\ude31 #gta"
+  ],
+  [
+   3.583929272303404,
+   635074,
    74200,
    "\u062f\u0643\u062a\u0648\u0631 \u0627\u0628\u0648 \u062c\u0646\u0647 ",
    "\u0627\u0628\u0648 \u062c\u0646\u0647 \u0645\u0635\u062f\u0627\u0642\u0628\u0647 #\u0627\u0647\u0645\u064a\u0647 #\u0627\u0644\u062d\u0634\u062f\u0627\u0648\u064a #\u0627\u0643\u0633\u0628\u0644\u0648\u0631 #\u0645\u062d\u0631\u0643\u0627\u062a #\u0636\u062d\u0643 #news #gaming #gta #\u0631\u064a\u0627\u0644_\u0645\u062f\u0631\u064a\u062f #\u0643\u0627\u0645\u0631\u064a"
   ],
   [
-   2.418515928387112,
-   5333206,
+   3.395258086225169,
+   2229205,
+   332000,
+   "Cohh",
+   "Go To The Gym As A Couple In GTA 6"
+  ],
+  [
+   3.2799132909779094,
+   5711925,
+   1750000,
+   "GelNox",
+   "Best GAME in The World? GTA 6, Minecraft, Fortnite"
+  ],
+  [
+   2.4672857106753625,
+   5440751,
    645000,
    "Rossi",
    "Cuando Juegas Demasiado GTA 6\ud83e\udd23\u26a0\ufe0f#comedia"
-  ],
-  [
-   2.1406190952527338,
-   58599,
-   7680,
-   "FOCUS TOK",
-   "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u043f\u043e\u0433\u043e\u0434\u044b \u0441 7 \u043f\u043e 13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f #\u043d\u043e\u0432\u043e\u0441\u0442\u0438 #\u0431\u0435\u043b\u0430\u0440\u0443\u0441\u044c #\u043f\u043e\u0433\u043e\u0434\u0430"
-  ],
-  [
-   1.5512355285226636,
-   3413863,
-   4920000,
-   "gta2025",
-   "a pesar de todo Rockstar se esforz\u00f3 mucho en #gta6"
-  ],
-  [
-   1.2461527811581743,
-   1228582,
-   660000,
-   "JtheSlopFrog",
-   "the GTA 6 ports stories are getting crazy!!! #gaming #news"
   ]
  ],
  "ig_graph": {
@@ -1108,12 +1138,12 @@
    "link": "https://www.instagram.com/reel/DgsLHsGvpjf/",
    "likes": 0,
    "comments": 0,
-   "views": 129,
-   "reach": 109,
+   "views": 131,
+   "reach": 110,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6059
+   "ig_reels_avg_watch_time": 6142
   },
   "18126213170011935": {
    "sent": "2026-12-08",
@@ -1809,7 +1839,7 @@
  "per_post": {
   "2026-12-08c": {
    "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
-   "youtube_short": 46,
+   "youtube_short": 53,
    "instagram_reel": 117,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1817,7 +1847,7 @@
   "2026-12-08b": {
    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
    "youtube_short": 73,
-   "instagram_reel": 129,
+   "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -1830,21 +1860,21 @@
   },
   "2026-12-07c": {
    "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
-   "youtube_short": 688,
+   "youtube_short": 696,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07b": {
    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
-   "youtube_short": 159,
+   "youtube_short": 160,
    "instagram_reel": 140,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07": {
    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
-   "youtube_short": 823,
+   "youtube_short": 832,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1858,14 +1888,14 @@
   },
   "2026-12-06b": {
    "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
-   "youtube_short": 52,
+   "youtube_short": 55,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-06": {
    "title": "GTA 6 Costs You $1 an Hour. Worth It?",
-   "youtube_short": 442,
+   "youtube_short": 439,
    "instagram_reel": 110,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1977,7 +2007,7 @@
   },
   "2026-11-30c": {
    "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
-   "youtube_short": 397,
+   "youtube_short": 396,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
