@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-09 09:09 UTC · took 10 s
+# Delivery check · 2026-12-09 11:58 UTC · took 52 s
 
 ## Problems
 - none
@@ -10,19 +10,18 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-08: 9 views 10 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-08: 10 views 13 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1176 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1180 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-08 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-09 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-09 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-09b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-09b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-09c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-09c instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18147102556612296
 - 2026-12-09c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |

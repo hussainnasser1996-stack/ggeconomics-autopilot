@@ -8,15 +8,15 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-09c | 0 | — | — | — | 0 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-09c | 0 | 0 | — | — | 0 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-09b | 0 | — | — | — | 0 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09 | 0 | — | — | — | 0 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
-| 2026-12-08c | 54 | 117 | — | — | 171 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
-| 2026-12-08b | 217 | 132 | — | — | 349 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08c | 55 | 117 | — | — | 172 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
+| 2026-12-08b | 255 | 132 | — | — | 387 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 9 | 120 | — | — | 129 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
-| 2026-12-07c | 711 | 141 | — | — | 852 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-07b | 482 | 140 | — | — | 622 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07 | 851 | 122 | — | — | 973 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-07c | 716 | 141 | — | — | 857 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-07b | 560 | 140 | — | — | 700 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07 | 858 | 122 | — | — | 980 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-06c | 194 | 129 | — | — | 323 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-06b | 63 | 122 | — | — | 185 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | 460 | 110 | — | — | 570 | GTA 6 Costs You $1 an Hour. Worth It? |
@@ -52,7 +52,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-26 | 248 | — | — | — | 248 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-25c | 873 | — | — | — | 873 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-25b | 1385 | — | — | — | 1385 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
-| 2026-11-25 | 312 | — | — | — | 312 | 5 Steam Black Friday Deals Under $1 an Hour |
+| 2026-11-25 | 313 | — | — | — | 313 | 5 Steam Black Friday Deals Under $1 an Hour |
 | 2026-11-24c | 1110 | — | — | — | 1110 | Portal 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-24b | 216 | — | — | — | 216 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | 384 | — | — | — | 384 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
@@ -73,7 +73,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-19 | — | 249 | — | — | 249 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
 | 2026-11-18c | — | — | — | — | 0 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
 | 2026-11-18b | — | — | — | — | 0 | GTA 6 Beat Cyberpunk's 8M Pre-Order Record? |
-| 2026-11-18 | — | 178 | — | — | 178 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
+| 2026-11-18 | — | — | — | — | 0 | GTA 6 Unlocks Tonight: You Need 212 GB Free |
 | 2026-11-17c | — | — | — | — | 0 | Elden Ring Costs You $1 an Hour. Worth It? |
 | 2026-11-17b | — | — | — | — | 0 | GTA 6: Take-Two Bets $8 Billion on Your $80 |
 | 2026-11-17 | — | — | — | — | 0 | Your 2013 Xbox One Can Play GTA 6 on Day One |
@@ -88,11 +88,11 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-12-09 | 0 | — | — | — | — | — | 0 | — | — | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-08 | 9 | — | — | — | — | — | 0 | — | — | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
-| 2026-12-08 | 217 | — | — | — | — | — | 3 | — | — | Hollow Knight Costs You 28¢ an Hour. Worth It? |
-| 2026-12-08 | 54 | — | — | — | — | — | 1 | — | — | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
-| 2026-12-07 | 851 | — | — | — | — | — | 6 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-07 | 482 | — | — | — | — | — | 1 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07 | 711 | — | — | — | — | — | 2 | — | — | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-08 | 255 | — | — | — | — | — | 3 | — | — | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08 | 55 | — | — | — | — | — | 1 | — | — | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
+| 2026-12-07 | 858 | — | — | — | — | — | 7 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-07 | 560 | — | — | — | — | — | 2 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07 | 716 | — | — | — | — | — | 2 | — | — | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-06 | 460 | 71.1 | 9 | 117 | 114 | 0.32 | 2 | 0 | 0 | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-06 | 63 | 69.8 | 8 | 110 | 110 | 0.5 | 1 | 0 | 0 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | 194 | 69.3 | 9 | 118 | 111 | 0.34 | 0 | 0 | 0 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
@@ -128,7 +128,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-26 | 248 | 59.3 | 9 | 110 | 108 | 0.24 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-26 | 219 | 63.8 | 9 | 108 | 103 | 0.21 | 1 | 0 | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
 | 2026-11-26 | 1122 | 81.7 | 10 | 125 | 118 | 0.44 | 3 | 0 | 1 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
-| 2026-11-25 | 312 | 92.8 | 13 | 140 | 126 | 0.63 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
+| 2026-11-25 | 313 | 92.8 | 13 | 140 | 126 | 0.63 | 0 | 0 | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
 | 2026-11-25 | 1385 | 85.0 | 11 | 126 | 121 | 0.5 | 20 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25 | 873 | 65.1 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-24 | 384 | 78.9 | 11 | 121 | 113 | 0.42 | 1 | 0 | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
@@ -146,11 +146,12 @@ Traffic sources (all time): SHORTS 13126, YT_SEARCH 2988, YT_OTHER_PAGE 484, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | reel | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | Game of the Year 2023 for 80 cents an hour: 75 hours of Bald |
 | 2026-12-08 | reel | 120 | 106 | 0 | 0 | 0 | 0 | 4.9 | Game of the Year race, per hour: GTA 6 costs you $1.52, Resi |
 | 2026-12-08 | reel | 132 | 111 | 0 | 0 | 1 | 0 | 6.2 | Half price this week: 27 hours of Hollow Knight for $7.49. T |
 | 2026-12-08 | reel | 117 | 106 | 0 | 0 | 0 | 0 | 5.4 | A Game of the Year nominee for $1.94 an hour: Phantom Blade  |
 | 2026-12-07 | reel | 122 | 108 | 0 | 0 | 0 | 0 | 6.0 | Rockstar vs Rockstar: GTA 6 costs you $1.52 an hour, Red Dea |
-| 2026-12-07 | reel | 140 | 106 | 0 | 0 | 0 | 0 | 4.8 | The Witcher 3 is $19.99 this week. 52 hours of story for 38¢ |
+| 2026-12-07 | reel | 140 | 107 | 0 | 0 | 0 | 0 | 4.8 | The Witcher 3 is $19.99 this week. 52 hours of story for 38¢ |
 | 2026-12-07 | reel | 141 | 123 | 0 | 0 | 0 | 0 | 6.3 | Last year's Game of the Year is $47.99 right now. 29.5 hours |
 | 2026-12-06 | reel | 110 | 102 | 0 | 0 | 0 | 0 | 4.9 | 80 hours of GTA 6 for $79.99. A dollar an hour, and Rockstar |
 | 2026-12-06 | reel | 122 | 108 | 0 | 0 | 0 | 0 | 4.7 | Dark Souls 3 is half price until tomorrow: 97¢ an hour of dy |
@@ -195,7 +196,6 @@ Traffic sources (all time): SHORTS 13126, YT_SEARCH 2988, YT_OTHER_PAGE 484, YT_
 | 2026-11-20 | reel | 151 | 122 | 0 | 2 | 0 | 0 | 7.9 | A movie costs you $6 an hour. Hollow Knight costs 56 cents.  |
 | 2026-11-19 | reel | 249 | 223 | 1 | 0 | 0 | 0 | 9.0 | GTA 6 is out, and Rockstar targets 30 frames per second on P |
 | 2026-11-19 | reel | 113 | 105 | 2 | 0 | 0 | 0 | 5.3 | 4,811 days. That's how long you waited between GTA 5 and GTA |
-| 2026-11-19 | reel | 178 | 156 | 2 | 0 | 0 | 0 | 8.5 | GTA 6 launches November 19 and the download is up to 212 GB  |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
