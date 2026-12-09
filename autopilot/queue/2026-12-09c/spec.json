@@ -1,15 +1,15 @@
 {
  "spec": {
   "tag": "COST PER HOUR #54",
-  "headline": "BALDUR'S GATE 3 COSTS YOU |80¢/HR|",
-  "topic": "Baldur's Gate 3 (Larian), Game of the Year 2023, the day before The Game Awards 2026. Steam US appid 1086940 $59.99, no discount (storesearch cc=us 9 Dec; the 30% sale from 30 Nov has ended) ÷ HLTB main 75 h (HLTB mirror 9 Dec: main 75, completionist 146; Larian: 75-100 h for the main story, per Digital Trends / Dexerto) = 80¢/h (59.99/75 = 0.80). 18c priced it at 73 h = 82¢ (21 days ago). Completionist 146 h = 41¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B. No deal → E8 n/a.",
+  "headline": "BALDUR'S GATE 3 COSTS YOU |80\u00a2/HR|",
+  "topic": "Baldur's Gate 3 (Larian), Game of the Year 2023, the day before The Game Awards 2026. Steam US appid 1086940 $59.99, no discount (storesearch cc=us 9 Dec; the 30% sale from 30 Nov has ended) \u00f7 HLTB main 75 h (HLTB mirror 9 Dec: main 75, completionist 146; Larian: 75-100 h for the main story, per Digital Trends / Dexerto) = 80\u00a2/h (59.99/75 = 0.80). 18c priced it at 73 h = 82\u00a2 (21 days ago). Completionist 146 h = 41\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B. No deal \u2192 E8 n/a.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "80¢/HR",
+    "value": "80\u00a2/HR",
     "label": "Baldur's Gate 3, main story",
-    "note": "$59.99 ÷ 75 h to beat · our math",
+    "note": "$59.99 \u00f7 75 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -21,12 +21,12 @@
     },
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "80¢/HR",
+     "value": "80\u00a2/HR",
      "label": "BALDUR'S GATE 3"
     }
    }
   ],
-  "credit": "GAMEPLAY: LARIAN STUDIOS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: LARIAN STUDIOS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "vo": "vo/d_2026_12_09c/vo.wav",
   "timelinePath": "vo/d_2026_12_09c/timeline.json",
@@ -36,6 +36,62 @@
    "words": []
   },
   "noBed": true,
-  "clips": []
+  "clips": [
+   {
+    "src": "d_2026_12_09c",
+    "from": 61.83,
+    "dur": 2.2,
+    "shot": 30
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 21.17,
+    "dur": 1.22,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 49.08,
+    "dur": 2.2,
+    "shot": 22.03
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 39.43,
+    "dur": 2.16,
+    "shot": 18
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 68.12,
+    "dur": 1.54,
+    "shot": 33.01
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 87.85,
+    "dur": 2.2,
+    "shot": 47.02
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 75.37,
+    "dur": 1.29,
+    "shot": 37.0
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 22.57,
+    "dur": 1.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_09c",
+    "from": 32.03,
+    "dur": 1.2,
+    "shot": 13
+   }
+  ],
+  "noCaptions": true
  }
 }
