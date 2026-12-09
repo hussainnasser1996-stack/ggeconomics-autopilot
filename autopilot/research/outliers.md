@@ -2,23 +2,23 @@
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 169.8x | 708,435 | 1,880 | INDIAN TRAINDING GAMER  | GTA 6 Physical Education 💀 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts |
-| 44.9x | 7,068,096 | 87,600 | TIMENG | 13 Years of Physics Evolution in Rockstar Games - GTA 6 vs RDR 2 vs GTA 5 |
-| 30.9x | 5,265,843 | 132,000 | Sr Magic 07 | Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
-| 20.8x | 169,565 | 1,900 | MY YouTube channel  | HYD: DEC 7- 13 పురుషులకూ ‘ఫ్రీ బస్’ |
-| 14.8x | 55,600 | 4,530 | IAttualità | Meteo 7-13 dicembre: ponte al sole, poi aria artica ❄️ |
-| 12.7x | 333,774 | 3,750,000 | KBS News | 수백억 들인 대작 게임인데…AI로 복제 ‘뚝딱’ [9시 뉴스] / KBS 2026.12.06. |
-| 12.4x | 8,187,731 | 469,000 | CraftVerse Paper | GTA VI New Character Style 🔥#gta #gta6 #grandtheftauto6 #shorts |
-| 10.9x | 7,925,364 | 4,520 | Kith Crafts | Grand Theft Auto VI - GTA6: Cardboard Crafts Puzzle Game #gta6 #grandtheftauto6 #papercraft |
-| 9.4x | 7,321,388 | 2,640,000 | Mu Mu Life Diary | Having the family together is peace of mind #gta #gta6 #shorts #kpop |
-| 8.9x | 6,534,827 | 15,500 | Cayo | GTA 6 Lucia Hates Getting Typecast! |
-| 8.7x | 3,879,681 | 245,000 | AmarOnly | Hidden Secrets Found On GTA 6 Part 8 |
-| 6.0x | 185,460 | 474 | Battle Zone | Neyoo Exposed Jonathan 🤯#jonathan #jonathangaming #neyoo #neyoocontroversy #shorts |
-| 5.4x | 3,905,216 | 592,000 | gta2035 | Realmente funcionan las escaleras mecánicas en #gta6 |
-| 5.2x | 6,181,326 | 872,000 | Wholesomezei | The GTA 6 Surprise 😭 #gta6 #gta #shorts |
-| 4.8x | 22,896 | 898 | PoGoUpdatesHQ  | Every 2026 Community Day Move Returns + 8 Legendary Raids 🔥 This Week in Pokémon GO (7–13 Dec) |
-| 3.6x | 3,451,447 | 1,220,000 | Crazy Tail Show | 😂 GTA 6 vs Zombie Projector!#shortvideo |
-| 3.6x | 637,519 | 74,200 | دكتور ابو جنه  | ابو جنه مصداقبه #اهميه #الحشداوي #اكسبلور #محركات #ضحك #news #gaming #gta #ريال_مدريد #كامري |
-| 3.3x | 5,824,259 | 1,750,000 | GelNox | Best GAME in The World? GTA 6, Minecraft, Fortnite |
-| 2.6x | 5,624,647 | 646,000 | Rossi | Cuando Juegas Demasiado GTA 6🤣⚠️#comedia |
-| 2.2x | 60,722 | 7,680 | FOCUS TOK | Прогноз погоды с 7 по 13 декабря #новости #беларусь #погода |
+| 105.0x | 739,324 | 1,910 | INDIAN TRAINDING GAMER  | GTA 6 Physical Education 💀 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts |
+| 49.2x | 7,818,763 | 87,700 | TIMENG | 13 Years of Physics Evolution in Rockstar Games - GTA 6 vs RDR 2 vs GTA 5 |
+| 39.7x | 215,000 | 14,300 | Nilkul gamer official | 🥹SUBSCRIBE 100K🥺2027👍Target ❤‍🩹 |
+| 30.9x | 5,266,794 | 132,000 | Sr Magic 07 | Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
+| 20.8x | 170,177 | 1,900 | MY YouTube channel  | HYD: DEC 7- 13 పురుషులకూ ‘ఫ్రీ బస్’ |
+| 18.0x | 8,480,301 | 67,900 | Dilara Glow Lab | GTA 6 as Lipsticks?! Which Color Would You Dare to Wear? 💚💄 #GTA6 #Shorts |
+| 14.8x | 55,726 | 4,530 | IAttualità | Meteo 7-13 dicembre: ponte al sole, poi aria artica ❄️ |
+| 14.1x | 9,322,278 | 470,000 | CraftVerse Paper | GTA VI New Character Style 🔥#gta #gta6 #grandtheftauto6 #shorts |
+| 9.4x | 7,330,021 | 2,640,000 | Mu Mu Life Diary | Having the family together is peace of mind #gta #gta6 #shorts #kpop |
+| 9.0x | 6,790,195 | 15,500 | Cayo | GTA 6 Lucia Hates Getting Typecast! |
+| 8.7x | 3,910,379 | 245,000 | AmarOnly | Hidden Secrets Found On GTA 6 Part 8 |
+| 8.2x | 3,546,009 | 1,440 | Kai Inc | Beer is All You Need to Rob a Store in GTA 6 |
+| 7.9x | 1,704,398 | 137,000 | Niandra | HUDSON FULL KIT REVEAL - NEW OVERWATCH HERO #overwatch #overwatch2 #ow2 #overwatchclips #gaming |
+| 6.1x | 186,658 | 476 | Battle Zone | Neyoo Exposed Jonathan 🤯#jonathan #jonathangaming #neyoo #neyoocontroversy #shorts |
+| 5.5x | 6,511,045 | 875,000 | Wholesomezei | The GTA 6 Surprise 😭 #gta6 #gta #shorts |
+| 4.8x | 22,956 | 901 | PoGoUpdatesHQ  | Every 2026 Community Day Move Returns + 8 Legendary Raids 🔥 This Week in Pokémon GO (7–13 Dec) |
+| 4.6x | 145,635 | 388 | RutuBGMI News | 😡RakaZone EXPOSES S8UL?😳Angry Reply SHOCKS Everyone! 🔥#rakazonegaming #s8ul #bgmi #soul #gamingnews |
+| 3.6x | 3,452,742 | 1,220,000 | Crazy Tail Show | 😂 GTA 6 vs Zombie Projector!#shortvideo |
+| 3.6x | 637,823 | 74,200 | دكتور ابو جنه  | ابو جنه مصداقبه #اهميه #الحشداوي #اكسبلور #محركات #ضحك #news #gaming #gta #ريال_مدريد #كامري |
+| 3.4x | 5,876,668 | 1,750,000 | GelNox | Best GAME in The World? GTA 6, Minecraft, Fortnite |
