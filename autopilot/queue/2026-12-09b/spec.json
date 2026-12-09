@@ -2,14 +2,14 @@
  "spec": {
   "tag": "COST PER HOUR #55",
   "headline": "KINGDOM COME 2 COSTS YOU |$1.07/HR|",
-  "topic": "Kingdom Come: Deliverance II (Warhorse / Deep Silver), a GOTY 2025 nominee, the day before The Game Awards 2026. Steam US appid 1771300 $59.99, no discount (storesearch cc=us 9 Dec) ÷ HLTB main 56 h (Dekudeals 9 Dec: main 56, +extra 101.5, completionist 149) = $1.07/h (59.99/56 = 1.071). Second source: PCGamesN ~50 h 'with little to no side activities' (= $1.20); press range 40-60 h; the HLTB figure is used and named. Completionist 149 h = 40¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B. No deal → E8 n/a.",
+  "topic": "Kingdom Come: Deliverance II (Warhorse / Deep Silver), a GOTY 2025 nominee, the day before The Game Awards 2026. Steam US appid 1771300 $59.99, no discount (storesearch cc=us 9 Dec) \u00f7 HLTB main 56 h (Dekudeals 9 Dec: main 56, +extra 101.5, completionist 149) = $1.07/h (59.99/56 = 1.071). Second source: PCGamesN ~50 h 'with little to no side activities' (= $1.20); press range 40-60 h; the HLTB figure is used and named. Completionist 149 h = 40\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B. No deal \u2192 E8 n/a.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1.07/HR",
     "label": "Kingdom Come: Deliverance II, main story",
-    "note": "$59.99 ÷ 56 h to beat · our math",
+    "note": "$59.99 \u00f7 56 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +26,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: WARHORSE STUDIOS / DEEP SILVER · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: WARHORSE STUDIOS / DEEP SILVER \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "vo": "vo/d_2026_12_09b/vo.wav",
   "timelinePath": "vo/d_2026_12_09b/timeline.json",
@@ -36,6 +36,64 @@
    "words": []
   },
   "noBed": true,
-  "clips": []
+  "clips": [
+   {
+    "src": "d_2026_12_09b",
+    "from": 94.57,
+    "dur": 2.2,
+    "shot": 70,
+    "zoom": 1.357
+   },
+   {
+    "src": "d_2026_12_09b",
+    "from": 28.9,
+    "dur": 1.49,
+    "shot": 16,
+    "zoom": 1.357
+   },
+   {
+    "src": "d_2026_12_09b",
+    "from": 132.23,
+    "dur": 1.96,
+    "shot": 91,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_09b",
+    "from": 111.77,
+    "dur": 1.35,
+    "shot": 81,
+    "zoom": 1.357
+   },
+   {
+    "src": "d_2026_12_09b",
+    "from": 19.17,
+    "dur": 2.2,
+    "shot": 11,
+    "zoom": 1.357
+   },
+   {
+    "src": "d_2026_12_09b",
+    "from": 36.3,
+    "dur": 2.2,
+    "shot": 25,
+    "zoom": 1.357
+   },
+   {
+    "src": "d_2026_12_09b",
+    "from": 105.77,
+    "dur": 1.62,
+    "shot": 75,
+    "zoom": 1.357
+   },
+   {
+    "src": "d_2026_12_09b",
+    "from": 21.57,
+    "dur": 1.2,
+    "shot": 12,
+    "zoom": 1.357
+   }
+  ],
+  "noCaptions": true
  }
 }

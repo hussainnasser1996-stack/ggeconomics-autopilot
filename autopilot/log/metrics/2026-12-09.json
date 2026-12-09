@@ -21,10 +21,18 @@
    "NOTIFICATION": 1
   },
   "videos": {
+   "FQvyRJLy73w": {
+    "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
+    "published": "2026-12-09",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 14
+   },
    "WNHIcpawJd0": {
     "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
     "published": "2026-12-08",
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "dur": 13
@@ -48,7 +56,7 @@
    "rRzLAPeI_Kc": {
     "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
     "published": "2026-12-07",
-    "views": 830,
+    "views": 834,
     "likes": 6,
     "comments": 1,
     "dur": 14
@@ -56,7 +64,7 @@
    "o14BkxLQY-8": {
     "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 216,
+    "views": 322,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -64,7 +72,7 @@
    "wZXRcYGhMU0": {
     "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 699,
+    "views": 702,
     "likes": 2,
     "comments": 10,
     "dur": 13
@@ -90,7 +98,7 @@
    "4OP-ZecVf8g": {
     "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 62,
+    "views": 61,
     "likes": 1,
     "comments": 1,
     "dur": 12,
@@ -822,24 +830,6 @@
     "hold_end": 39,
     "vs_similar_3s": 0.52,
     "dur_s": 13
-   },
-   "h3Kf9DKZOiY": {
-    "title": "Terraria Costs You 19\u00a2 an Hour. Worth It?",
-    "published": "2026-11-23",
-    "views": 1126,
-    "likes": 3,
-    "comments": 1,
-    "dur": 14,
-    "an_views": 1125,
-    "avg_view_s": 14,
-    "avg_view_pct": 103.4,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 150,
-    "hold_3s": 144,
-    "hold_end": 55,
-    "vs_similar_3s": 0.56,
-    "dur_s": 14
    }
   }
  },
@@ -848,255 +838,241 @@
   {
    "title": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
    "channel": "Marvel Rivals",
-   "views": 796423,
+   "views": 804335,
    "published": "2026-12-08"
   },
   {
    "title": "PLAYROOMS",
    "channel": "Markiplier",
-   "views": 2008583,
+   "views": 2016910,
    "published": "2026-12-07"
   },
   {
    "title": "Protecting the Tomb of the Minecraft Mafia",
    "channel": "FlameFrags",
-   "views": 5770038,
+   "views": 5787157,
    "published": "2026-12-07"
   },
   {
    "title": "The Sandwich Is Watching Me\u2026 [Serve Or Die]",
    "channel": "Joe Bart Games",
-   "views": 195472,
+   "views": 200656,
    "published": "2026-12-08"
   },
   {
    "title": "BRILLIANT QUEEN SACRIFICE AT WORLD CHESS CHAMPIONSHIP!",
    "channel": "GothamChess",
-   "views": 976103,
+   "views": 987647,
    "published": "2026-12-08"
   },
   {
    "title": "GTA 6 Just Got a New Update - Full Patch Notes",
    "channel": "TGG",
-   "views": 1099625,
+   "views": 1105339,
    "published": "2026-12-08"
   },
   {
    "title": "1 HOUR OF AMAZING CLIPS...",
    "channel": "Jynxzi",
-   "views": 905780,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "Chess: GUKESH v. SINDAROV Game 12! ft. Hikaru & Levy! Salesforce FIDE World Chess Championship 2026",
-   "channel": "Chess.com",
-   "views": 2077902,
+   "views": 910680,
    "published": "2026-12-08"
   },
   {
    "title": "Grand Theft Auto VI 2",
    "channel": "videogamedunkey",
-   "views": 1950696,
+   "views": 1953825,
    "published": "2026-12-07"
+  },
+  {
+   "title": "Chess: GUKESH v. SINDAROV Game 12! ft. Hikaru & Levy! Salesforce FIDE World Chess Championship 2026",
+   "channel": "Chess.com",
+   "views": 2080084,
+   "published": "2026-12-08"
   },
   {
    "title": "Krampus Kidnapped Me\u2026",
    "channel": "CaseOh",
-   "views": 712584,
+   "views": 716446,
    "published": "2026-12-07"
   },
   {
    "title": "Playing As BABY TRANSFORMERS To Troll My Friends in Minecraft...",
    "channel": "TechyCraft",
-   "views": 307883,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "\u3010DRAGON BALL LEGENDS\u3011 LEGENDS INFORMATION Special Edition | LEGENDS FESTIVAL 2026 - Vol.2",
-   "channel": "[Global] Bandai Namco Entertainment - Mobile Games",
-   "views": 255201,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "Helldivers 2 x Dune Legendary Warbond | PS5 & PC Games",
-   "channel": "PlayStation",
-   "views": 508477,
+   "views": 314532,
    "published": "2026-12-08"
   },
   {
    "title": "Ashley Becomes a MOM in GTA 5...",
    "channel": "TechyCrew",
-   "views": 313662,
+   "views": 319939,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "\u3010DRAGON BALL LEGENDS\u3011 LEGENDS INFORMATION Special Edition | LEGENDS FESTIVAL 2026 - Vol.2",
+   "channel": "[Global] Bandai Namco Entertainment - Mobile Games",
+   "views": 255552,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "Helldivers 2 x Dune Legendary Warbond | PS5 & PC Games",
+   "channel": "PlayStation",
+   "views": 510974,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "GIRLS Kicked Us Off the ISLAND in Minecraft..",
+   "channel": "Cash",
+   "views": 347072,
    "published": "2026-12-08"
   },
   {
    "title": "Finally Returning to Super Smash Bros. Ultimate",
    "channel": "Jacob Alpharad",
-   "views": 682826,
+   "views": 687351,
    "published": "2026-12-07"
-  },
-  {
-   "title": "GIRLS Kicked Us Off the ISLAND in Minecraft..",
-   "channel": "Cash",
-   "views": 342340,
-   "published": "2026-12-08"
   },
   {
    "title": "DEEP FREEZE | Official Trailer",
    "channel": "Minecraft",
-   "views": 622348,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "WE WANT MORE WORLD CHAMPIONSHIP!!",
-   "channel": "GMHikaru",
-   "views": 344221,
+   "views": 632090,
    "published": "2026-12-08"
   },
   {
    "title": "WE WERE JOINED BY A MYSTERY CRASHOUT! (Lockdown Protocol)",
    "channel": "RDC Live",
-   "views": 75463,
+   "views": 78405,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "WE WANT MORE WORLD CHAMPIONSHIP!!",
+   "channel": "GMHikaru",
+   "views": 347348,
    "published": "2026-12-08"
   },
   {
    "title": "ROBLOX +1 HEAT A KNIFE...",
    "channel": "Techys",
-   "views": 182596,
+   "views": 186207,
    "published": "2026-12-08"
   },
   {
    "title": "\u265f Chess | Salesforce FIDE World Championship 2026 | Game 12 | \ud83c\uddee\ud83c\uddf3 Gukesh D \ud83c\udd9a Javokhir Sindarov  \ud83c\uddfa\ud83c\uddff",
    "channel": "FIDE chess",
-   "views": 1266346,
+   "views": 1266908,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "ALL NEW HIDDEN CHANGES IN GTA 6 PATCH 3.01!",
+   "channel": "MrRoflWaffles",
+   "views": 193911,
    "published": "2026-12-08"
   },
   {
    "title": "LET\u2019S PRETEND THIS TRIAL NEVER HAPPENED",
    "channel": "berleezy",
-   "views": 352582,
+   "views": 354655,
    "published": "2026-12-07"
-  },
-  {
-   "title": "Steam is taking a stand",
-   "channel": "Legendary Drops",
-   "views": 277278,
-   "published": "2026-12-08"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 2 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 4 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   168.91126040034203,
-   704813,
-   1870,
+   169.241503623483,
+   706191,
+   1880,
    "INDIAN TRAINDING GAMER ",
    "GTA 6 Physical Education \ud83d\udc80 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts"
   ],
   [
-   49.64534182761548,
-   211651,
-   13400,
-   "Nilkul gamer official",
-   "\ud83e\udd79SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \u2764\u200d\ud83e\ude79"
-  ],
-  [
-   44.427419274190036,
-   6994651,
-   87500,
+   44.670013343823875,
+   7032845,
+   87600,
    "TIMENG",
    "13 Years of Physics Evolution in Rockstar Games - GTA 6 vs RDR 2 vs GTA 5"
   ],
   [
-   30.94958746137571,
-   5265819,
+   30.949681500574435,
+   5265835,
    132000,
    "Sr Magic 07",
    "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   20.840359996149775,
-   169510,
+   20.84269594588682,
+   169529,
    1900,
    "MY YouTube channel ",
    "HYD: DEC 7- 13 \u0c2a\u0c41\u0c30\u0c41\u0c37\u0c41\u0c32\u0c15\u0c42 \u2018\u0c2b\u0c4d\u0c30\u0c40 \u0c2c\u0c38\u0c4d\u2019"
   ],
   [
-   14.83431174614813,
-   55556,
+   14.839919071129573,
+   55577,
    4530,
    "IAttualit\u00e0",
    "Meteo 7-13 dicembre: ponte al sole, poi aria artica \u2744\ufe0f"
   ],
   [
-   12.213500590783125,
-   8076396,
+   12.670812747377752,
+   333689,
+   3750000,
+   "KBS News",
+   "\uc218\ubc31\uc5b5 \ub4e4\uc778 \ub300\uc791 \uac8c\uc784\uc778\ub370\u2026AI\ub85c \ubcf5\uc81c \u2018\ub69d\ub531\u2019 [9\uc2dc \ub274\uc2a4] / KBS 2026.12.06."
+  ],
+  [
+   12.311533474423069,
+   8141222,
    469000,
    "CraftVerse Paper",
    "GTA VI New Character Style \ud83d\udd25#gta #gta6 #grandtheftauto6 #shorts"
   ],
   [
-   10.937230892059683,
-   7919547,
-   4510,
+   10.941687516168193,
+   7922774,
+   4520,
    "Kith Crafts",
    "Grand Theft Auto VI - GTA6: Cardboard Crafts Puzzle Game #gta6 #grandtheftauto6 #papercraft"
   ],
   [
-   9.368315421337577,
-   7320666,
+   9.368860576979085,
+   7321092,
    2640000,
    "Mu Mu Life Diary",
    "Having the family together is peace of mind #gta #gta6 #shorts #kpop"
   ],
   [
-   8.829559225570957,
-   6497304,
-   15400,
+   8.862884937418315,
+   6521827,
+   15500,
    "Cayo",
    "GTA 6 Lucia Hates Getting Typecast!"
   ],
   [
-   8.686271878121321,
-   3875951,
+   8.69268581630454,
+   3878813,
    245000,
    "AmarOnly",
    "Hidden Secrets Found On GTA 6 Part 8"
   ],
   [
-   7.859213542701012,
-   1697908,
-   137000,
-   "Niandra",
-   "HUDSON FULL KIT REVEAL - NEW OVERWATCH HERO #overwatch #overwatch2 #ow2 #overwatchclips #gaming"
-  ],
-  [
-   6.021615071094512,
-   185342,
+   6.022849661056322,
+   185380,
    474,
    "Battle Zone",
    "Neyoo Exposed Jonathan \ud83e\udd2f#jonathan #jonathangaming #neyoo #neyoocontroversy #shorts"
   ],
   [
-   5.411613585867701,
-   3895892,
+   5.416868386102239,
+   3899675,
    592000,
    "gta2035",
    "Realmente funcionan las escaleras mec\u00e1nicas en #gta6"
   ],
   [
-   5.289150386086333,
-   145319,
-   386,
-   "RutuBGMI News",
-   "\ud83d\ude21RakaZone EXPOSES S8UL?\ud83d\ude33Angry Reply SHOCKS Everyone! \ud83d\udd25#rakazonegaming #s8ul #bgmi #soul #gamingnews"
-  ],
-  [
-   5.163185127180009,
-   6142106,
+   5.178591193735329,
+   6160433,
    872000,
    "Wholesomezei",
    "The GTA 6 Surprise \ud83d\ude2d #gta6 #gta #shorts"
@@ -1104,30 +1080,44 @@
   [
    4.769032146852381,
    22896,
-   897,
+   898,
    "PoGoUpdatesHQ ",
    "Every 2026 Community Day Move Returns + 8 Legendary Raids \ud83d\udd25 This Week in Pok\u00e9mon GO (7\u201313 Dec)"
   ],
   [
-   3.6485166401917066,
-   3451415,
+   3.648529325481561,
+   3451427,
    1220000,
    "Crazy Tail Show",
    "\ud83d\ude02 GTA 6 vs Zombie Projector!#shortvideo"
   ],
   [
-   3.597287023663942,
-   637441,
+   3.5975409733095796,
+   637486,
    74200,
    "\u062f\u0643\u062a\u0648\u0631 \u0627\u0628\u0648 \u062c\u0646\u0647 ",
    "\u0627\u0628\u0648 \u062c\u0646\u0647 \u0645\u0635\u062f\u0627\u0642\u0628\u0647 #\u0627\u0647\u0645\u064a\u0647 #\u0627\u0644\u062d\u0634\u062f\u0627\u0648\u064a #\u0627\u0643\u0633\u0628\u0644\u0648\u0631 #\u0645\u062d\u0631\u0643\u0627\u062a #\u0636\u062d\u0643 #news #gaming #gta #\u0631\u064a\u0627\u0644_\u0645\u062f\u0631\u064a\u062f #\u0643\u0627\u0645\u0631\u064a"
   ],
   [
-   3.339736892737502,
-   5816107,
+   3.342469041258092,
+   5820865,
    1750000,
    "GelNox",
    "Best GAME in The World? GTA 6, Minecraft, Fortnite"
+  ],
+  [
+   2.547002957024977,
+   5616540,
+   645000,
+   "Rossi",
+   "Cuando Juegas Demasiado GTA 6\ud83e\udd23\u26a0\ufe0f#comedia"
+  ],
+  [
+   2.2170032405141455,
+   60690,
+   7680,
+   "FOCUS TOK",
+   "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u043f\u043e\u0433\u043e\u0434\u044b \u0441 7 \u043f\u043e 13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f #\u043d\u043e\u0432\u043e\u0441\u0442\u0438 #\u0431\u0435\u043b\u0430\u0440\u0443\u0441\u044c #\u043f\u043e\u0433\u043e\u0434\u0430"
   ]
  ],
  "ig_graph": {
@@ -1837,6 +1827,13 @@
   "media_count": 60
  },
  "per_post": {
+  "2026-12-09b": {
+   "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-09": {
    "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
    "youtube_short": null,
@@ -1860,28 +1857,28 @@
   },
   "2026-12-08": {
    "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
-   "youtube_short": 2,
+   "youtube_short": 4,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07c": {
    "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
-   "youtube_short": 699,
+   "youtube_short": 702,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07b": {
    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
-   "youtube_short": 216,
+   "youtube_short": 322,
    "instagram_reel": 140,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07": {
    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
-   "youtube_short": 830,
+   "youtube_short": 834,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1895,7 +1892,7 @@
   },
   "2026-12-06b": {
    "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
-   "youtube_short": 62,
+   "youtube_short": 61,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2161,7 +2158,7 @@
   },
   "2026-11-23c": {
    "title": "Terraria Costs You 19\u00a2 an Hour. Worth It?",
-   "youtube_short": 1126,
+   "youtube_short": null,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
