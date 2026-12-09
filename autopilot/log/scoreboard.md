@@ -1,6 +1,6 @@
 # Scoreboard (rewritten daily by analytics.py)
 
-Updated 2026-12-08. YouTube Analytics lags 1-3 days.
+Updated 2026-12-09. YouTube Analytics lags 1-3 days.
 
 Followers: YouTube 18 subscribers · Instagram 0 followers
 
@@ -8,18 +8,19 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | — | — | — | — | 0 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-08c | 53 | 117 | — | — | 170 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
-| 2026-12-08b | 73 | 131 | — | — | 204 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
-| 2026-12-08 | 0 | — | — | — | 0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
-| 2026-12-07c | 696 | 141 | — | — | 837 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-07b | 160 | 140 | — | — | 300 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07 | 832 | 122 | — | — | 954 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-06c | 193 | 129 | — | — | 322 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-06b | 55 | 122 | — | — | 177 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06 | 439 | 110 | — | — | 549 | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-05c | 1018 | 119 | — | — | 1137 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-08b | 146 | 131 | — | — | 277 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08 | 2 | 119 | — | — | 121 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
+| 2026-12-07c | 699 | 141 | — | — | 840 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-07b | 216 | 140 | — | — | 356 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07 | 830 | 122 | — | — | 952 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-06c | 194 | 129 | — | — | 323 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
+| 2026-12-06b | 62 | 122 | — | — | 184 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06 | 459 | 110 | — | — | 569 | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-05c | 1019 | 119 | — | — | 1138 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05b | 16 | 122 | — | — | 138 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
-| 2026-12-05 | 442 | 127 | — | — | 569 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-05 | 443 | 127 | — | — | 570 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-04c | 394 | 135 | — | — | 529 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04b | 265 | 120 | — | — | 385 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 1033 | 112 | — | — | 1145 | GTA 6 Costs You $1.52 an Hour. Worth It? |
@@ -65,7 +66,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-20c | — | 151 | — | — | 151 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
 | 2026-11-20b | — | 128 | — | — | 128 | GTA 6 Got 8 Game Awards Nominations Before Launch |
 | 2026-11-20 | — | 118 | — | — | 118 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
-| 2026-11-19c | — | 149 | — | — | 149 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
+| 2026-11-19c | — | — | — | — | 0 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
 | 2026-11-19b | — | 113 | — | — | 113 | GTA 6 vs GTA 5: You Waited 4,811 Days |
 | 2026-11-19 | — | 249 | — | — | 249 | GTA 6 Is Out: Your Console Runs It at 30 FPS |
 | 2026-11-18c | — | — | — | — | 0 | Baldur's Gate 3 Costs You 82¢ an Hour. Worth It? |
@@ -81,17 +82,17 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | 73 | — | — | — | — | — | 2 | — | — | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08 | 2 | — | — | — | — | — | 0 | — | — | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
+| 2026-12-08 | 146 | — | — | — | — | — | 3 | — | — | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 53 | — | — | — | — | — | 1 | — | — | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
-| 2026-12-08 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
-| 2026-12-07 | 832 | — | — | — | — | — | 6 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-07 | 160 | — | — | — | — | — | 1 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07 | 696 | — | — | — | — | — | 2 | — | — | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-06 | 439 | 71.1 | 9 | 117 | 114 | 0.32 | 2 | 0 | 0 | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-06 | 55 | 69.8 | 8 | 110 | 110 | 0.5 | 1 | 0 | 0 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06 | 193 | 69.3 | 9 | 118 | 111 | 0.34 | 0 | 0 | 0 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-05 | 442 | 71.2 | 9 | 118 | 113 | 0.34 | 1 | 0 | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
-| 2026-12-05 | 1018 | 67.5 | 9 | 119 | 113 | 0.32 | 4 | 0 | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
+| 2026-12-07 | 830 | — | — | — | — | — | 6 | — | — | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
+| 2026-12-07 | 216 | — | — | — | — | — | 1 | — | — | Witcher 3 Costs You 38¢ an Hour. Worth It? |
+| 2026-12-07 | 699 | — | — | — | — | — | 2 | — | — | Expedition 33 Costs You $1.63 an Hour. Worth It? |
+| 2026-12-06 | 459 | 71.1 | 9 | 117 | 114 | 0.32 | 2 | 0 | 0 | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-06 | 62 | 69.8 | 8 | 110 | 110 | 0.5 | 1 | 0 | 0 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06 | 194 | 69.3 | 9 | 118 | 111 | 0.34 | 0 | 0 | 0 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
+| 2026-12-05 | 443 | 71.2 | 9 | 118 | 113 | 0.34 | 1 | 0 | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
+| 2026-12-05 | 1019 | 67.5 | 9 | 119 | 113 | 0.32 | 4 | 0 | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05 | 12 | 15.3 | 68 | — | — | — | 0 | 0 | 1 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 16 | 97.7 | 12 | — | — | — | 0 | 0 | 0 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-04 | 1033 | 84.7 | 10 | 123 | 115 | 0.5 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
@@ -143,6 +144,7 @@ Traffic sources (all time): SHORTS 15950, YT_SEARCH 3244, YT_OTHER_PAGE 667, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | reel | 119 | 105 | 0 | 0 | 0 | 0 | 4.9 | Game of the Year race, per hour: GTA 6 costs you $1.52, Resi |
 | 2026-12-08 | reel | 131 | 110 | 0 | 0 | 1 | 0 | 6.1 | Half price this week: 27 hours of Hollow Knight for $7.49. T |
 | 2026-12-08 | reel | 117 | 106 | 0 | 0 | 0 | 0 | 5.4 | A Game of the Year nominee for $1.94 an hour: Phantom Blade  |
 | 2026-12-07 | reel | 122 | 108 | 0 | 0 | 0 | 0 | 6.0 | Rockstar vs Rockstar: GTA 6 costs you $1.52 an hour, Red Dea |
@@ -192,10 +194,9 @@ Traffic sources (all time): SHORTS 15950, YT_SEARCH 3244, YT_OTHER_PAGE 667, YT_
 | 2026-11-19 | reel | 249 | 223 | 1 | 0 | 0 | 0 | 9.0 | GTA 6 is out, and Rockstar targets 30 frames per second on P |
 | 2026-11-19 | reel | 113 | 105 | 2 | 0 | 0 | 0 | 5.3 | 4,811 days. That's how long you waited between GTA 5 and GTA |
 | 2026-11-19 | reel | 178 | 156 | 2 | 0 | 0 | 0 | 8.5 | GTA 6 launches November 19 and the download is up to 212 GB  |
-| 2026-11-19 | reel | 149 | 120 | 1 | 0 | 0 | 0 | 8.1 | A movie costs you $6 an hour. Cyberpunk 2077 costs $2.31. Go |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 2 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 16 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t
