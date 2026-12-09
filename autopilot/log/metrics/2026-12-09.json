@@ -5,7 +5,7 @@
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
    "viewCount": 39561,
    "subscriberCount": 18,
-   "videoCount": 71
+   "videoCount": 73
   },
   "traffic_sources": {
    "SHORTS": 13126,
@@ -21,19 +21,19 @@
    "NOTIFICATION": 1
   },
   "videos": {
-   "KUxB6wN9wcQ": {
-    "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
+   "la5fxMIBeJo": {
+    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "dur": 12
    },
-   "la5fxMIBeJo": {
-    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
+   "KUxB6wN9wcQ": {
+    "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 0,
-    "likes": 0,
+    "views": 281,
+    "likes": 1,
     "comments": 0,
     "dur": 12
    },
@@ -48,7 +48,7 @@
    "WNHIcpawJd0": {
     "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
     "published": "2026-12-08",
-    "views": 9,
+    "views": 16,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -56,7 +56,7 @@
    "BzCTm0cowPU": {
     "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
     "published": "2026-12-08",
-    "views": 255,
+    "views": 298,
     "likes": 3,
     "comments": 1,
     "dur": 13
@@ -64,7 +64,7 @@
    "zMRSff-H6Q0": {
     "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
     "published": "2026-12-08",
-    "views": 55,
+    "views": 57,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -72,7 +72,7 @@
    "rRzLAPeI_Kc": {
     "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
     "published": "2026-12-07",
-    "views": 858,
+    "views": 1006,
     "likes": 7,
     "comments": 1,
     "dur": 14
@@ -80,7 +80,7 @@
    "o14BkxLQY-8": {
     "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 560,
+    "views": 554,
     "likes": 2,
     "comments": 1,
     "dur": 13
@@ -88,7 +88,7 @@
    "wZXRcYGhMU0": {
     "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 716,
+    "views": 720,
     "likes": 2,
     "comments": 10,
     "dur": 13
@@ -114,7 +114,7 @@
    "4OP-ZecVf8g": {
     "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 63,
+    "views": 64,
     "likes": 1,
     "comments": 1,
     "dur": 12,
@@ -168,7 +168,7 @@
    "cj_QGnRzGGo": {
     "title": "Red Dead 2 Costs You 30\u00a2 an Hour. Worth It?",
     "published": "2026-12-05",
-    "views": 1020,
+    "views": 1022,
     "likes": 4,
     "comments": 1,
     "dur": 14,
@@ -351,7 +351,7 @@
    "z-XRfKPrSNY": {
     "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-02",
-    "views": 584,
+    "views": 588,
     "likes": 2,
     "comments": 4,
     "dur": 13,
@@ -369,7 +369,7 @@
    "rAP9ZTqW7bo": {
     "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 348,
+    "views": 349,
     "likes": 1,
     "comments": 5,
     "dur": 15,
@@ -387,7 +387,7 @@
    "oKOIpiBGXS8": {
     "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
     "published": "2026-12-01",
-    "views": 138,
+    "views": 139,
     "likes": 0,
     "comments": 1,
     "dur": 14,
@@ -818,283 +818,297 @@
   {
    "title": "\ud83d\udd34LIVE | NEW FORTNITE FIRST PERSON | w/ John & Kona | HALF & HALF STREAM | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1486867,
+   "views": 1516330,
    "published": "2026-12-09"
   },
   {
    "title": "The Christmas Shift\u2026",
    "channel": "CaseOh",
-   "views": 569254,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
-   "channel": "Marvel Rivals",
-   "views": 1117477,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "The Sandwich Is Watching Me\u2026 [Serve Or Die]",
-   "channel": "Joe Bart Games",
-   "views": 571561,
+   "views": 638211,
    "published": "2026-12-08"
   },
   {
    "title": "New $80 Million Game Already Shutting Down",
    "channel": "penguinz0",
-   "views": 814769,
+   "views": 953882,
    "published": "2026-12-09"
+  },
+  {
+   "title": "The Sandwich Is Watching Me\u2026 [Serve Or Die]",
+   "channel": "Joe Bart Games",
+   "views": 612908,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
+   "channel": "Marvel Rivals",
+   "views": 1164283,
+   "published": "2026-12-08"
   },
   {
    "title": "PLAYROOMS",
    "channel": "Markiplier",
-   "views": 2583619,
+   "views": 2667414,
    "published": "2026-12-07"
   },
   {
    "title": "BRILLIANT QUEEN SACRIFICE AT WORLD CHESS CHAMPIONSHIP!",
    "channel": "GothamChess",
-   "views": 1597780,
+   "views": 1689770,
    "published": "2026-12-08"
   },
   {
    "title": "SOLO Q TO DIAMOND",
    "channel": "Jynxzi",
-   "views": 821114,
-   "published": "2026-12-09"
-  },
-  {
-   "title": "WHEEL OF SIEGE RETURNS",
-   "channel": "Jynxzi Live",
-   "views": 400157,
+   "views": 830352,
    "published": "2026-12-09"
   },
   {
    "title": "Soup's BEST OF 2026",
    "channel": "Soup",
-   "views": 110770,
+   "views": 131377,
    "published": "2026-12-08"
+  },
+  {
+   "title": "WHEEL OF SIEGE RETURNS",
+   "channel": "Jynxzi Live",
+   "views": 452200,
+   "published": "2026-12-09"
   },
   {
    "title": "MY NEW BEST FRIEND!",
    "channel": "Tyler & Snowi",
-   "views": 499745,
+   "views": 578540,
    "published": "2026-12-09"
   },
   {
    "title": "Protecting the Tomb of the Minecraft Mafia",
    "channel": "FlameFrags",
-   "views": 6532704,
+   "views": 6751734,
    "published": "2026-12-07"
   },
   {
    "title": "I Robbed BANKS in GTA 6 the SMARTEST WAY",
    "channel": "Lucky Chamu",
-   "views": 109177,
+   "views": 121666,
    "published": "2026-12-08"
   },
   {
    "title": "The DAY Aphmau Got BITTEN: The MOVIE!",
    "channel": "Aphmau",
-   "views": 327905,
+   "views": 373714,
    "published": "2026-12-08"
   },
   {
    "title": "GTA 6 Just Got a New Update - Full Patch Notes",
    "channel": "TGG",
-   "views": 1361439,
+   "views": 1390264,
    "published": "2026-12-08"
   },
   {
    "title": "I Must Clean up EVERY BALL In Roblox..",
    "channel": "Foltyn",
-   "views": 357337,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "Playing As BABY TRANSFORMERS To Troll My Friends in Minecraft...",
-   "channel": "TechyCraft",
-   "views": 473156,
-   "published": "2026-12-08"
-  },
-  {
-   "title": "Ashley Becomes a MOM in GTA 5...",
-   "channel": "TechyCrew",
-   "views": 587624,
+   "views": 470149,
    "published": "2026-12-08"
   },
   {
    "title": "The Fortnite Infinite HATE Situation Explained",
    "channel": "Top5Gaming",
-   "views": 459741,
+   "views": 514152,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "Ashley Becomes a MOM in GTA 5...",
+   "channel": "TechyCrew",
+   "views": 639328,
+   "published": "2026-12-08"
+  },
+  {
+   "title": "Playing As BABY TRANSFORMERS To Troll My Friends in Minecraft...",
+   "channel": "TechyCraft",
+   "views": 498663,
    "published": "2026-12-08"
   },
   {
    "title": "I Spent $3,781,902,948 on Bouncy Balls in Roblox",
    "channel": "SSundee",
-   "views": 250332,
+   "views": 279071,
    "published": "2026-12-08"
   },
   {
    "title": "WE WERE JOINED BY A MYSTERY CRASHOUT! (Lockdown Protocol)",
    "channel": "RDC Live",
-   "views": 188429,
+   "views": 198342,
    "published": "2026-12-08"
   },
   {
-   "title": "24 HOURS In GTA 6 As A Normal Person..",
-   "channel": "FoltynGaming",
-   "views": 288147,
+   "title": "ROBLOX ADMIN at AN IMPOSSIBLE OBBY",
+   "channel": "Flamingo",
+   "views": 208915,
    "published": "2026-12-09"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 9 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 13 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 17 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 16 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 13 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 17 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   257.9011958037869,
-   5284625,
-   4720,
+   308.10823935510615,
+   6313412,
+   5000,
    "RENZI",
    "ROCKSTAR COOKED WITH GTA 6..."
   ],
   [
-   128.52466076241504,
-   898927,
-   2020,
-   "INDIAN TRAINDING GAMER ",
-   "GTA 6 Physical Education \ud83d\udc80 #gta6 #gta5 #ps5 #gtaonline #gaming #viral #shorts"
-  ],
-  [
-   64.21614317075037,
-   10213327,
-   88400,
+   69.56187004292491,
+   11063544,
+   88600,
    "TIMENG",
    "13 Years of Physics Evolution in Rockstar Games - GTA 6 vs RDR 2 vs GTA 5"
   ],
   [
-   25.892343667024136,
-   17282938,
-   476000,
-   "CraftVerse Paper",
-   "GTA VI New Character Style \ud83d\udd25#gta #gta6 #grandtheftauto6 #shorts"
-  ],
-  [
-   18.15523892815341,
-   8578380,
+   18.234947502024063,
+   8598879,
    67900,
    "Dilara Glow Lab",
    "GTA 6 as Lipsticks?! Which Color Would You Dare to Wear? \ud83d\udc9a\ud83d\udc84 #GTA6 #Shorts"
   ],
   [
-   9.932544662358072,
-   7485150,
-   15700,
+   15.033017217693148,
+   56467,
+   4550,
+   "IAttualit\u00e0",
+   "Meteo 7-13 dicembre: ponte al sole, poi aria artica \u2744\ufe0f"
+  ],
+  [
+   10.168710230681823,
+   7663124,
+   15800,
    "Cayo",
    "GTA 6 Lucia Hates Getting Typecast!"
   ],
   [
-   8.976766052985418,
-   4004894,
+   9.007801157227787,
+   4018740,
    245000,
    "AmarOnly",
    "Hidden Secrets Found On GTA 6 Part 8"
   ],
   [
-   6.375687036260379,
-   17281,
-   2760,
-   "Arcanoria Reading",
-   "Scorpio Weekly Horoscope \ud83d\udd2e | December 7-13, 2026 | Less Worry, More Positive Energy! \u2728  #arcanoriahf"
+   6.420213984559907,
+   5002960,
+   2650000,
+   "Mu Mu Life Diary",
+   "\u9732\u897f\u4e9a\u518d\u627e\u4ec0\u4e48\u4e1c\u897f\u5462#gta  #gta6  #shorts #kpop"
   ],
   [
-   5.651986015838167,
-   4085422,
+   5.669334506309558,
+   4097962,
    593000,
    "gta2035",
    "Realmente funcionan las escaleras mec\u00e1nicas en #gta6"
   ],
   [
-   4.818266620653463,
-   3497305,
+   5.553547031003679,
+   8807,
+   11,
+   "Moonhalo",
+   "Bu Hafta \u015eans\u0131 En A\u00e7\u0131k 3 Bur\u00e7 \u2728 (7\u201313 Aral\u0131k) #shorts"
+  ],
+  [
+   4.914516087786611,
+   3567167,
    853000,
    "Ivan Santonick",
    "Truco para jugar al GTA 6 \ud83d\ude02\ud83d\udc68\ud83c\udffb\u200d\u2696\ufe0f"
   ],
   [
-   4.809528421326957,
-   23546,
-   906,
+   4.844661305403583,
+   23718,
+   910,
    "PoGoUpdatesHQ ",
    "Every 2026 Community Day Move Returns + 8 Legendary Raids \ud83d\udd25 This Week in Pok\u00e9mon GO (7\u201313 Dec)"
   ],
   [
-   3.6176047607198596,
-   644438,
-   74300,
-   "\u062f\u0643\u062a\u0648\u0631 \u0627\u0628\u0648 \u062c\u0646\u0647 ",
-   "\u0627\u0628\u0648 \u062c\u0646\u0647 \u0645\u0635\u062f\u0627\u0642\u0628\u0647 #\u0627\u0647\u0645\u064a\u0647 #\u0627\u0644\u062d\u0634\u062f\u0627\u0648\u064a #\u0627\u0643\u0633\u0628\u0644\u0648\u0631 #\u0645\u062d\u0631\u0643\u0627\u062a #\u0636\u062d\u0643 #news #gaming #gta #\u0631\u064a\u0627\u0644_\u0645\u062f\u0631\u064a\u062f #\u0643\u0627\u0645\u0631\u064a"
+   3.8722707730002077,
+   4678078,
+   12600,
+   "Miss.Khrystya ",
+   "GTA 6 as Lipsticks?Which Color Would You Dare to Wear? \ud83d\udc9a\ud83d\udc84#gta6 #shorts"
   ],
   [
-   3.587961138107296,
-   9725,
+   3.653314329140428,
+   9860,
    2760,
    "Arcanoria Reading",
    "Capricorn Weekly Horoscope \ud83d\udd2e | December 7-13, 2026 | New Beginnings & Opportunities! \u2728  #arcanoriahf"
   ],
   [
-   3.4951015006006503,
-   6097409,
+   3.6287589456989426,
+   646425,
+   74300,
+   "\u062f\u0643\u062a\u0648\u0631 \u0627\u0628\u0648 \u062c\u0646\u0647 ",
+   "\u0627\u0628\u0648 \u062c\u0646\u0647 \u0645\u0635\u062f\u0627\u0642\u0628\u0647 #\u0627\u0647\u0645\u064a\u0647 #\u0627\u0644\u062d\u0634\u062f\u0627\u0648\u064a #\u0627\u0643\u0633\u0628\u0644\u0648\u0631 #\u0645\u062d\u0631\u0643\u0627\u062a #\u0636\u062d\u0643 #news #gaming #gta #\u0631\u064a\u0627\u0644_\u0645\u062f\u0631\u064a\u062f #\u0643\u0627\u0645\u0631\u064a"
+  ],
+  [
+   3.5705375924143015,
+   6217314,
    1750000,
    "GelNox",
    "Best GAME in The World? GTA 6, Minecraft, Fortnite"
   ],
   [
-   2.6934894148338224,
-   5955521,
+   3.4254610580303435,
+   5155021,
+   94700,
+   "Ryzen 4070",
+   "Don't tell him about GTA 6 Online \ud83d\ude2d\ud83d\ude4f"
+  ],
+  [
+   2.6996393501733014,
+   5969119,
    646000,
    "Rossi",
    "Cuando Juegas Demasiado GTA 6\ud83e\udd23\u26a0\ufe0f#comedia"
   ],
   [
-   2.6156944524362733,
-   18968,
+   2.6741642145531532,
+   19392,
    1210,
    "Florian Sander",
    "\u041a\u0442\u043e \u0438\u0437 \u0437\u043d\u0430\u043a\u043e\u0432 \u043f\u043e\u043b\u0443\u0447\u0438\u0442 \u043f\u043e\u0432\u044b\u0448\u0435\u043d\u0438\u0435 \u0438\u043b\u0438 \u043f\u0440\u0435\u043c\u0438\u044e 7\u201313 \u0434\u0435\u043a\u0430\u0431\u0440\u044f \ud83d\udcbc"
   ],
   [
-   2.370373397334674,
-   64914,
-   7680,
+   2.6315592148324343,
+   2908472,
+   232000,
+   "\ud835\udc01\ud835\udc08\ud835\udc0a\ud835\udc11\ud835\udc00\ud835\udc0c\u4e42\ud835\udc17",
+   "#gta6"
+  ],
+  [
+   2.4268995399090656,
+   66462,
+   7690,
    "FOCUS TOK",
    "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u043f\u043e\u0433\u043e\u0434\u044b \u0441 7 \u043f\u043e 13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f #\u043d\u043e\u0432\u043e\u0441\u0442\u0438 #\u0431\u0435\u043b\u0430\u0440\u0443\u0441\u044c #\u043f\u043e\u0433\u043e\u0434\u0430"
-  ],
-  [
-   2.0218472111386174,
-   18222,
-   86600,
-   "Silvia Suryodaya Grupp Offiziell",
-   "7.-13. Dezember 2026: Mediale Wochenbotschaft  #wochenenergie #geistigewelt #energien #schuld #orion"
-  ],
-  [
-   1.880757928837507,
-   2533560,
-   41600,
-   "DOX",
-   "\u0414\u0430\u0440\u0438\u0443\u0441 \u0418\u0433\u0440\u0430\u0435\u0442 \u0412 GTA 6 \u0420\u0430\u0434\u0438 \u041c\u0430\u043c\u044b \u2764\ufe0f\ud83d\udd25 #mrbeast #edit #\u044d\u0434\u0438\u0442"
-  ],
-  [
-   1.741381258436054,
-   3977856,
-   2510000,
-   "Studio CI",
-   "GTA 6 Acabou Com O Controle"
   ]
  ],
  "ig_graph": {
+  "18177130564460475": {
+   "sent": "2026-12-09",
+   "type": "reel",
+   "caption": "Last year's Game of the Year nominee: 56 hours of Kingdom Come 2 for $59.99. That's $1.07 an hour.\nKingdom Come: Deliverance II is $59.99 on Steam. HowLongToBeat players average 56 hours for the main story: $1.07 an hour (PCGamesN finished it in about 50, so $1.20). Go 100% (149 h) and it's 40 cents",
+   "link": "https://www.instagram.com/reel/Dguv6IgQwCL/",
+   "likes": 0,
+   "comments": 0,
+   "views": 47,
+   "reach": 18,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6977
+  },
   "18147102556612296": {
    "sent": "2026-12-09",
    "type": "reel",
@@ -1102,12 +1116,12 @@
    "link": "https://www.instagram.com/reel/DguhpPfq9yR/",
    "likes": 0,
    "comments": 0,
-   "views": 0,
-   "reach": 0,
+   "views": 128,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0
+   "ig_reels_avg_watch_time": 5277
   },
   "18022733948960843": {
    "sent": "2026-12-08",
@@ -1130,12 +1144,12 @@
    "link": "https://www.instagram.com/reel/DgsLHsGvpjf/",
    "likes": 0,
    "comments": 0,
-   "views": 132,
-   "reach": 111,
+   "views": 133,
+   "reach": 112,
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6186
+   "ig_reels_avg_watch_time": 6138
   },
   "18126213170011935": {
    "sent": "2026-12-08",
@@ -1778,40 +1792,26 @@
    "shares": 0,
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8957
-  },
-  "18129528728510354": {
-   "sent": "2026-11-19",
-   "type": "reel",
-   "caption": "4,811 days. That's how long you waited between GTA 5 and GTA 6.\nGTA 5 came out on 17 September 2013. GTA 6 launches today, 19 November 2026: 4,811 days later (our count). In that time GTA 5 sold-in more than 230 million copies (Take-Two).\nWas GTA 6 worth the 13-year wait?\n\nSources: Rockstar Games, T",
-   "link": "https://www.instagram.com/reel/Df7dowZhQrJ/",
-   "likes": 2,
-   "comments": 0,
-   "views": 113,
-   "reach": 105,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 5339
   }
  },
  "ig_account": {
   "username": "ggeconomics",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 61
+  "media_count": 62
  },
  "per_post": {
   "2026-12-09c": {
    "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": 0,
+   "youtube_short": 281,
+   "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-09b": {
    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 6,
+   "instagram_reel": 47,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -1824,42 +1824,42 @@
   },
   "2026-12-08c": {
    "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
-   "youtube_short": 55,
+   "youtube_short": 57,
    "instagram_reel": 117,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-08b": {
    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
-   "youtube_short": 255,
-   "instagram_reel": 132,
+   "youtube_short": 298,
+   "instagram_reel": 133,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-08": {
    "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
-   "youtube_short": 9,
+   "youtube_short": 16,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07c": {
    "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
-   "youtube_short": 716,
+   "youtube_short": 720,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07b": {
    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
-   "youtube_short": 560,
+   "youtube_short": 554,
    "instagram_reel": 140,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07": {
    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
-   "youtube_short": 858,
+   "youtube_short": 1006,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1873,7 +1873,7 @@
   },
   "2026-12-06b": {
    "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
-   "youtube_short": 63,
+   "youtube_short": 64,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1887,7 +1887,7 @@
   },
   "2026-12-05c": {
    "title": "Red Dead 2 Costs You 30\u00a2 an Hour. Worth It?",
-   "youtube_short": 1020,
+   "youtube_short": 1022,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1950,7 +1950,7 @@
   },
   "2026-12-02c": {
    "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 584,
+   "youtube_short": 588,
    "instagram_reel": 152,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1978,14 +1978,14 @@
   },
   "2026-12-01b": {
    "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
-   "youtube_short": 138,
+   "youtube_short": 139,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-01": {
    "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
-   "youtube_short": 348,
+   "youtube_short": 349,
    "instagram_reel": 164,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2231,7 +2231,7 @@
   "2026-11-19b": {
    "title": "GTA 6 vs GTA 5: You Waited 4,811 Days",
    "youtube_short": null,
-   "instagram_reel": 113,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
