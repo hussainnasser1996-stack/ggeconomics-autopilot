@@ -1,0 +1,41 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #54",
+  "headline": "BALDUR'S GATE 3 COSTS YOU |80¢/HR|",
+  "topic": "Baldur's Gate 3 (Larian), Game of the Year 2023, the day before The Game Awards 2026. Steam US appid 1086940 $59.99, no discount (storesearch cc=us 9 Dec; the 30% sale from 30 Nov has ended) ÷ HLTB main 75 h (HLTB mirror 9 Dec: main 75, completionist 146; Larian: 75-100 h for the main story, per Digital Trends / Dexerto) = 80¢/h (59.99/75 = 0.80). 18c priced it at 73 h = 82¢ (21 days ago). Completionist 146 h = 41¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B. No deal → E8 n/a.",
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "80¢/HR",
+    "label": "Baldur's Gate 3, main story",
+    "note": "$59.99 ÷ 75 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "80¢/HR",
+     "label": "BALDUR'S GATE 3"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: LARIAN STUDIOS · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "vo": "vo/d_2026_12_09c/vo.wav",
+  "timelinePath": "vo/d_2026_12_09c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": []
+ }
+}

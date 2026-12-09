@@ -1,0 +1,41 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #55",
+  "headline": "KINGDOM COME 2 COSTS YOU |$1.07/HR|",
+  "topic": "Kingdom Come: Deliverance II (Warhorse / Deep Silver), a GOTY 2025 nominee, the day before The Game Awards 2026. Steam US appid 1771300 $59.99, no discount (storesearch cc=us 9 Dec) ÷ HLTB main 56 h (Dekudeals 9 Dec: main 56, +extra 101.5, completionist 149) = $1.07/h (59.99/56 = 1.071). Second source: PCGamesN ~50 h 'with little to no side activities' (= $1.20); press range 40-60 h; the HLTB figure is used and named. Completionist 149 h = 40¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B. No deal → E8 n/a.",
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.07/HR",
+    "label": "Kingdom Come: Deliverance II, main story",
+    "note": "$59.99 ÷ 56 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.07/HR",
+     "label": "KINGDOM COME 2"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: WARHORSE STUDIOS / DEEP SILVER · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "vo": "vo/d_2026_12_09b/vo.wav",
+  "timelinePath": "vo/d_2026_12_09b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": []
+ }
+}

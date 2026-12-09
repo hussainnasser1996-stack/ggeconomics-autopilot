@@ -9,3 +9,5 @@
 - (29 Nov CEO, 13 test-slot mains vs 30+ cost-per-hour Shorts) The 23:00 main loses whenever it is not a single-game cost-per-hour verdict: head-to-head 379 / 210 (24, 26 main), ranked 255 (25), wallet 340 (27), against 857-1,368 for mature single-game verdicts in the same week. Keep the single-game verdict as the floor; test formats get at most 1 slot a day.
 
 - (4 Dec CEO, E6 closed, 8 posts) Cost-per-hour Shorts run 4 lines: hook "<Game> costs you $X an hour" / math "$P ÷ H hours to beat" / movie "$6 an hour" / last line. The 5th line (full price or 100%) cost viewers: avg view % 55 vs 75 and 48 h views 215 vs 282 (medians, 4 per arm). Extra numbers go in the caption.
+
+- (9 Dec CEO, E9 closed, 4 GTA mains vs 4 non-GTA mains) A GTA VI money post on the 23:00 main outdraws a non-GTA main about 2.6x at 48 h (median 442 vs 170; 7 Dec 832 at <48 h). Keep one GTA VI post on the main every day; vary the angle.

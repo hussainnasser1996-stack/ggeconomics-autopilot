@@ -14,7 +14,9 @@ different format (see the format menu). Do steps 2–6 once per post.
 
 ## Game mix (hard rule)
 - Until `launch_window_until` (CONTROL.md): at most 2 of the day's posts on GTA VI; the other is a different game or the
-  wider industry. After it, at most 1 GTA post a day (raise only if the CEO's data shows GTA still outperforms 2:1).
+  wider industry. After it, at most 1 GTA post a day (raise only if the CEO's data shows GTA still outperforms 2:1), and that
+  one GTA VI money post IS the 23:00 main every day (E9 adopted 9 Dec: GTA mains 2.6x the non-GTA mains). Change the angle
+  day to day (versus, price fact, Day-N); never 3 identical titles in a row.
 - Across any 7 days: at least 4 different games/companies. Rotate the money calendar: console prices and deals (Black Friday
   27 Nov), The Game Awards (10 Dec), Steam Winter Sale (17 Dec), earnings (Tencent, NetEase, Ubisoft, EA, Take-Two, Sony,
   Nintendo), big launches, layoffs/acquisitions, live-service economies (Fortnite, Roblox, CoD, EA FC Ultimate Team).

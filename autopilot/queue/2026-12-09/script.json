@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_09",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 costs you $1.51 an hour. Elden Ring: $1"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 53 hours vs $59.99 ÷ 60"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "Comment a game. We price it next."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "spec": {
+  "tag": "GTA 6 VS GOTY 2022 · COST PER HOUR #56",
+  "headline": "GTA 6 |$1.51/HR| VS ELDEN RING $1",
+  "topic": "The Game Awards are tomorrow (10 Dec); GTA VI is the GOTY favourite, Elden Ring won GOTY 2022. Main story per hour at full price. GTA VI Standard $79.99 (Rockstar; Windows Central/Tom's Guide, used 4-8 Dec) ÷ HLTB main 53 h (Dekudeals 9 Dec; was 52.5 h on 4 Dec; Beebom 50-65 h) = $1.51/h (79.99/53 = 1.509). Elden Ring Steam US appid 1245620 $59.99, no discount (storesearch cc=us 9 Dec) ÷ HLTB main 60 h (Dekudeals 9 Dec; HLTB mirror 58 h; 17c used 60 h) = $1.00/h. vs ~$12 / 2 h = $6/h movie. E9 adopted today (GTA main stays). E10 arm A. No deal → E8 n/a.",
+  "cards": [
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.51/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$1/HR",
+     "label": "ELDEN RING"
+    },
+    "note": "main story · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.51/HR",
+     "label": "GTA 6"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "vo": "vo/d_2026_12_09/vo.wav",
+  "timelinePath": "vo/d_2026_12_09/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": []
+ }
+}
