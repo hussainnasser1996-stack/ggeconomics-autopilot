@@ -21,10 +21,18 @@
    "NOTIFICATION": 1
   },
   "videos": {
+   "ERBIsXkgGvw": {
+    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
+    "published": "2026-12-10",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 16
+   },
    "FQvyRJLy73w": {
     "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
     "published": "2026-12-09",
-    "views": 65,
+    "views": 83,
     "likes": 2,
     "comments": 1,
     "dur": 14
@@ -32,7 +40,7 @@
    "la5fxMIBeJo": {
     "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 903,
+    "views": 907,
     "likes": 6,
     "comments": 2,
     "dur": 12
@@ -40,7 +48,7 @@
    "KUxB6wN9wcQ": {
     "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 500,
+    "views": 515,
     "likes": 1,
     "comments": 1,
     "dur": 12
@@ -64,7 +72,7 @@
    "zMRSff-H6Q0": {
     "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
     "published": "2026-12-08",
-    "views": 67,
+    "views": 68,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -72,7 +80,7 @@
    "rRzLAPeI_Kc": {
     "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
     "published": "2026-12-07",
-    "views": 1009,
+    "views": 1007,
     "likes": 7,
     "comments": 1,
     "dur": 14,
@@ -126,7 +134,7 @@
    "lpJmz59riTg": {
     "title": "GTA 6 Costs You $1 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 460,
+    "views": 457,
     "likes": 2,
     "comments": 1,
     "dur": 13,
@@ -184,7 +192,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 452,
+    "an_views": 442,
     "avg_view_s": 9,
     "avg_view_pct": 71,
     "subs": 0,
@@ -202,7 +210,7 @@
     "likes": 4,
     "comments": 1,
     "dur": 14,
-    "an_views": 1024,
+    "an_views": 1016,
     "avg_view_s": 9,
     "avg_view_pct": 67.1,
     "subs": 0,
@@ -282,7 +290,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 394,
+    "an_views": 395,
     "avg_view_s": 9,
     "avg_view_pct": 73.7,
     "subs": 0,
@@ -332,7 +340,7 @@
    "nYZAEfRctDg": {
     "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
     "published": "2026-12-03",
-    "views": 184,
+    "views": 186,
     "likes": 1,
     "comments": 1,
     "dur": 15,
@@ -822,24 +830,6 @@
     "hold_end": 50,
     "vs_similar_3s": 0.52,
     "dur_s": 14
-   },
-   "ovLHC3cAGr8": {
-    "title": "Portal 2 Costs You $1.18 an Hour. Worth It?",
-    "published": "2026-11-24",
-    "views": 1110,
-    "likes": 7,
-    "comments": 3,
-    "dur": 13,
-    "an_views": 1110,
-    "avg_view_s": 10,
-    "avg_view_pct": 77.2,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 115,
-    "hold_3s": 111,
-    "hold_end": 25,
-    "vs_similar_3s": 0.36,
-    "dur_s": 13
    }
   }
  },
@@ -848,133 +838,133 @@
   {
    "title": "What's ACTUALLY Illegal in GTA 6?",
    "channel": "Any Austin",
-   "views": 596021,
+   "views": 642043,
    "published": "2026-12-09"
   },
   {
    "title": "\ud83d\udd34LIVE | NEW FORTNITE FIRST PERSON | w/ John & Kona | HALF & HALF STREAM | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1593246,
+   "views": 1596132,
    "published": "2026-12-09"
   },
   {
    "title": "SMii7Y and Kryoz Fight To The Death",
    "channel": "SMii7Y",
-   "views": 417295,
+   "views": 447072,
    "published": "2026-12-09"
   },
   {
    "title": "The Christmas Shift\u2026",
    "channel": "CaseOh",
-   "views": 847010,
+   "views": 853268,
    "published": "2026-12-08"
   },
   {
    "title": "PARENTS vs KIDS SPEEDRUN in Minecraft!",
    "channel": "Cash",
-   "views": 462736,
+   "views": 478936,
    "published": "2026-12-09"
   },
   {
    "title": "Jynxzi Is Speedrunning Chess (It's Insane)",
    "channel": "GothamChess",
-   "views": 597962,
+   "views": 616879,
    "published": "2026-12-09"
   },
   {
    "title": "New $80 Million Game Already Shutting Down",
    "channel": "penguinz0",
-   "views": 1342580,
+   "views": 1349017,
    "published": "2026-12-09"
   },
   {
    "title": "The Sandwich Is Watching Me\u2026 [Serve Or Die]",
    "channel": "Joe Bart Games",
-   "views": 725949,
+   "views": 729066,
    "published": "2026-12-08"
   },
   {
    "title": "Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
    "channel": "Marvel Rivals",
-   "views": 2066577,
+   "views": 2072117,
    "published": "2026-12-08"
   },
   {
    "title": "This Is Just Sad",
    "channel": "Dolan Darkest",
-   "views": 865888,
+   "views": 884594,
    "published": "2026-12-09"
   },
   {
    "title": "PLAYROOMS",
    "channel": "Markiplier",
-   "views": 2993028,
+   "views": 3001887,
    "published": "2026-12-07"
   },
   {
    "title": "[TESV: SKYRIM] Sleepless in Sky-eattle-rim (First time playing + RPing!)",
    "channel": "Clio Ch. \u30af\u30ea\u30aa\u30fb\u30a2\u30a4\u30c6 [Phase Connect]",
-   "views": 126001,
+   "views": 126078,
    "published": "2026-12-09"
   },
   {
    "title": "WHEEL OF SIEGE RETURNS",
    "channel": "Jynxzi Live",
-   "views": 634459,
+   "views": 638091,
    "published": "2026-12-09"
   },
   {
    "title": "GTA 6 *NEW* MONEY BAG DUPE GLITCH Guide! (Infinite Money After Latest Patch Update)",
    "channel": "DPJ",
-   "views": 142531,
+   "views": 145161,
    "published": "2026-12-09"
   },
   {
    "title": "ROBLOX THROW AN EGG INTO SPACE!",
    "channel": "More Techy",
-   "views": 182565,
+   "views": 192101,
    "published": "2026-12-09"
   },
   {
    "title": "MY NEW BEST FRIEND!",
    "channel": "Tyler & Snowi",
-   "views": 721413,
+   "views": 728423,
    "published": "2026-12-09"
   },
   {
    "title": "GTA Online\u2019s Future Just Got Interesting\u2026",
    "channel": "TGG",
-   "views": 590886,
+   "views": 596648,
    "published": "2026-12-09"
   },
   {
    "title": "1 Hour of Robbing Banks in GTA 6! (Free Roam Money)",
    "channel": "Typical Gamer",
-   "views": 72678,
+   "views": 75707,
    "published": "2026-12-09"
   },
   {
    "title": "Soup's BEST OF 2026",
    "channel": "Soup",
-   "views": 173788,
+   "views": 174465,
    "published": "2026-12-08"
   },
   {
    "title": "We Lived In An RV For 24 HOURS...",
    "channel": "Johnny Minecraft",
-   "views": 86529,
+   "views": 93235,
    "published": "2026-12-09"
   },
   {
    "title": "Building My Mountain | Hermitcraft Season 11 | Ep.32",
    "channel": "SmallishBeans",
-   "views": 188376,
+   "views": 194160,
    "published": "2026-12-09"
   },
   {
    "title": "ROBLOX DON'T STOP DRIVING...",
    "channel": "Techy Plays",
-   "views": 240649,
+   "views": 247653,
    "published": "2026-12-09"
   }
  ],
@@ -984,141 +974,141 @@
  ],
  "outliers": [
   [
-   302.61548048590333,
-   9652414,
-   5570,
+   303.6963470240804,
+   9686890,
+   5580,
    "RENZI",
    "ROCKSTAR COOKED WITH GTA 6..."
   ],
   [
-   15.147220710558566,
-   56824,
+   15.147753838135314,
+   56826,
    4570,
    "IAttualit\u00e0",
    "Meteo 7-13 dicembre: ponte al sole, poi aria artica \u2744\ufe0f"
   ],
   [
-   9.075782557717696,
-   4055124,
+   9.077769992605322,
+   4056012,
    245000,
    "AmarOnly",
    "Hidden Secrets Found On GTA 6 Part 8"
   ],
   [
-   7.052148406258684,
-   5509088,
+   7.054841723237242,
+   5511192,
    2650000,
    "Mu Mu Life Diary",
    "\u9732\u897f\u4e9a\u518d\u627e\u4ec0\u4e48\u4e1c\u897f\u5462#gta  #gta6  #shorts #kpop"
   ],
   [
-   6.849590831813714,
-   17266370,
+   6.849914540046467,
+   17267186,
    15800,
    "GTA6\u00b7\u7f6a\u57ce\u8d85\u82f1\u72c2\u5f92",
    "#gta6#avengers#shorts"
   ],
   [
-   6.603534846354689,
-   9394,
+   6.608455513155252,
+   9401,
    12,
    "Moonhalo",
    "Bu Hafta \u015eans\u0131 En A\u00e7\u0131k 3 Bur\u00e7 \u2728 (7\u201313 Aral\u0131k) #shorts"
   ],
   [
-   5.789823006325005,
-   4188159,
+   5.8061566583563655,
+   4190942,
    593000,
    "gta2035",
    "Realmente funcionan las escaleras mec\u00e1nicas en #gta6"
   ],
   [
-   5.4427588788676715,
-   4980615,
-   5510,
+   5.4452974265923215,
+   4982938,
+   5520,
    "Kith Crafts",
    "Grand Theft Auto VI - GTA6: Find the correct Piece Game #gta6 #grandtheftauto6 #papercraft"
   ],
   [
-   5.378340585371046,
-   3928710,
+   5.389729162112445,
+   3937029,
    855000,
    "Ivan Santonick",
    "Truco para jugar al GTA 6 \ud83d\ude02\ud83d\udc68\ud83c\udffb\u200d\u2696\ufe0f"
   ],
   [
-   4.927808137209042,
-   5535190,
+   4.927959482941226,
+   5535360,
    235000,
    "\ud835\udc01\ud835\udc08\ud835\udc0a\ud835\udc11\ud835\udc00\ud835\udc0c\u4e42\ud835\udc17",
    "#gta6"
   ],
   [
-   4.208261185733161,
-   5068432,
-   12800,
+   4.215072042918691,
+   5076635,
+   12900,
    "Miss.Khrystya ",
    "GTA 6 as Lipsticks?Which Color Would You Dare to Wear? \ud83d\udc9a\ud83d\udc84#gta6 #shorts"
   ],
   [
-   3.7069848906919938,
-   6461871,
+   3.7082119719322706,
+   6464010,
    1750000,
    "GelNox",
    "Best GAME in The World? GTA 6, Minecraft, Fortnite"
   ],
   [
-   3.63856863631256,
-   648876,
+   3.638136859231891,
+   648799,
    74400,
    "\u062f\u0643\u062a\u0648\u0631 \u0627\u0628\u0648 \u062c\u0646\u0647 ",
    "\u0627\u0628\u0648 \u062c\u0646\u0647 \u0645\u0635\u062f\u0627\u0642\u0628\u0647 #\u0627\u0647\u0645\u064a\u0647 #\u0627\u0644\u062d\u0634\u062f\u0627\u0648\u064a #\u0627\u0643\u0633\u0628\u0644\u0648\u0631 #\u0645\u062d\u0631\u0643\u0627\u062a #\u0636\u062d\u0643 #news #gaming #gta #\u0631\u064a\u0627\u0644_\u0645\u062f\u0631\u064a\u062f #\u0643\u0627\u0645\u0631\u064a"
   ],
   [
-   3.42151618590679,
-   6056,
+   3.426036022347882,
+   6064,
    21200,
    "Carrot Tarot",
    "TAURUS \u2649 This Ending Is Your Breakthrough! Angel Number 555 | Dec 7\u201313 Tarot Reading"
   ],
   [
-   2.8481615338597157,
-   20574,
+   2.851899278654807,
+   20601,
    1220,
    "Florian Sander",
    "\u041a\u0442\u043e \u0438\u0437 \u0437\u043d\u0430\u043a\u043e\u0432 \u043f\u043e\u043b\u0443\u0447\u0438\u0442 \u043f\u043e\u0432\u044b\u0448\u0435\u043d\u0438\u0435 \u0438\u043b\u0438 \u043f\u0440\u0435\u043c\u0438\u044e 7\u201313 \u0434\u0435\u043a\u0430\u0431\u0440\u044f \ud83d\udcbc"
   ],
   [
-   2.635993959056456,
-   2960896,
+   2.6360304600859825,
+   2960937,
    235000,
    "\ud835\udc01\ud835\udc08\ud835\udc0a\ud835\udc11\ud835\udc00\ud835\udc0c\u4e42\ud835\udc17",
    "#gta6"
   ],
   [
-   2.264520417945247,
-   8470,
+   2.283302904324452,
+   8464,
    212,
    "AastroHealsU",
    "7\u201313 December: Which Sign Has the Best Week? \ud83d\udd2e Pause on Yours #zodiac #horoscope #shorts"
   ],
   [
-   2.1529033357726988,
-   157363,
+   2.159306103647877,
+   157831,
    20100,
    "PieShorts \ud835\udf45",
    "\ud83e\udee9 #epicgames #gaming #steam #news #fyp"
   ],
   [
-   2.1386626545375527,
-   19273,
+   2.1398832890625314,
+   19284,
    86700,
    "Silvia Suryodaya Grupp Offiziell",
    "7.-13. Dezember 2026: Mediale Wochenbotschaft  #wochenenergie #geistigewelt #energien #schuld #orion"
   ],
   [
-   2.103489512454189,
-   19908,
+   2.111202729975244,
+   19981,
    17600,
    "Nakshtranama",
    "\u0935\u0943\u0937\u092d \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0936\u0928\u093f \u0939\u0941\u090f \u092e\u093e\u0930\u094d\u0917\u0940 \u091c\u093c\u093f\u0926 \u0906\u092a\u0915\u0940 \u0924\u094b \u091c\u0940\u0924 \u092a\u0915\u094d\u0915\u0940 #viral #astrology"
@@ -1831,6 +1821,13 @@
   "media_count": 63
  },
  "per_post": {
+  "2026-12-10b": {
+   "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-10": {
    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
    "youtube_short": null,
@@ -1840,28 +1837,28 @@
   },
   "2026-12-09c": {
    "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
-   "youtube_short": 500,
+   "youtube_short": 515,
    "instagram_reel": 129,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-09b": {
    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
-   "youtube_short": 903,
+   "youtube_short": 907,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-09": {
    "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
-   "youtube_short": 65,
+   "youtube_short": 83,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-08c": {
    "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
-   "youtube_short": 67,
+   "youtube_short": 68,
    "instagram_reel": 117,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1896,7 +1893,7 @@
   },
   "2026-12-07": {
    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
-   "youtube_short": 1009,
+   "youtube_short": 1007,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1917,7 +1914,7 @@
   },
   "2026-12-06": {
    "title": "GTA 6 Costs You $1 an Hour. Worth It?",
-   "youtube_short": 460,
+   "youtube_short": 457,
    "instagram_reel": 110,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1966,7 +1963,7 @@
   },
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
-   "youtube_short": 184,
+   "youtube_short": 186,
    "instagram_reel": 98,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2155,7 +2152,7 @@
   },
   "2026-11-24c": {
    "title": "Portal 2 Costs You $1.18 an Hour. Worth It?",
-   "youtube_short": 1110,
+   "youtube_short": null,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null

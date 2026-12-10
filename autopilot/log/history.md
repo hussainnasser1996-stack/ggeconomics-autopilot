@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-10b · The Last of Us 2 Costs You $2.17 an Hour. Worth It? · footage: The Last of Us™ Part II Remastered — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-10 · GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-09c · Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? · footage: Baldur's Gate 3 — Baldur's Gate 3 - Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-09b · Kingdom Come 2 Costs You $1.07 an Hour. Worth It? · footage: Kingdom Come: Deliverance II — Kingdom Come: Deliverance II - Royal Edition Launch Trailer ESRB · VO similarity 1.00 ·  · due 23:00 UTC

@@ -1,15 +1,15 @@
 {
  "spec": {
-  "tag": "GOTY 2020 · COST PER HOUR #58",
+  "tag": "GOTY 2020 \u00b7 COST PER HOUR #58",
   "headline": "THE LAST OF US PART 2 COSTS YOU |$2.17/HR|",
-  "topic": "The Last of Us Part II Remastered (Naughty Dog / PlayStation), Game of the Year 2020, on The Game Awards 2026 day. Steam US appid 2531310 $49.99, no discount (storesearch cc=us 10 Dec ~00:30 UTC; Dekudeals 10 Dec Steam $49.99; no countdown → E8 n/a) ÷ HLTB main 23 h (Dekudeals 10 Dec: main 23, +extra 28.5, completionist 45; GameSpot critical path 23-27 h) = $2.17/h (49.99/23 = 2.173). Completionist 45 h = $1.11 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A.",
+  "topic": "The Last of Us Part II Remastered (Naughty Dog / PlayStation), Game of the Year 2020, on The Game Awards 2026 day. Steam US appid 2531310 $49.99, no discount (storesearch cc=us 10 Dec ~00:30 UTC; Dekudeals 10 Dec Steam $49.99; no countdown \u2192 E8 n/a) \u00f7 HLTB main 23 h (Dekudeals 10 Dec: main 23, +extra 28.5, completionist 45; GameSpot critical path 23-27 h) = $2.17/h (49.99/23 = 2.173). Completionist 45 h = $1.11 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$2.17/HR",
     "label": "The Last of Us Part II Remastered, main story",
-    "note": "$49.99 ÷ 23 h to beat · our math",
+    "note": "$49.99 \u00f7 23 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +26,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: NAUGHTY DOG / PLAYSTATION · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: NAUGHTY DOG / PLAYSTATION \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "vo": "vo/d_2026_12_10b/vo.wav",
   "timelinePath": "vo/d_2026_12_10b/timeline.json",
@@ -36,7 +36,59 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_10b",
+    "from": 29.5,
+    "dur": 2.2,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_12_10b",
+    "from": 37.9,
+    "dur": 2.2,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_10b",
+    "from": 12.7,
+    "dur": 2.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_10b",
+    "from": 54.7,
+    "dur": 2.2,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_10b",
+    "from": 33.7,
+    "dur": 2.2,
+    "shot": 8,
+    "zoom": 1.505
+   },
+   {
+    "src": "d_2026_12_10b",
+    "from": 46.3,
+    "dur": 2.2,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_10b",
+    "from": 21.1,
+    "dur": 1.35,
+    "shot": 5,
+    "zoom": 1.83
+   },
+   {
+    "src": "d_2026_12_10b",
+    "from": 0.1,
+    "dur": 1.2,
+    "shot": 0,
+    "zoom": 1.089
+   }
+  ],
   "noCaptions": true
  }
 }
