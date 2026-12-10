@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #57",
+  "headline": "FALLOUT 4 COSTS YOU |71¢/HR|",
+  "topic": "Fallout 4 (Bethesda). Steam US appid 377160 $19.99, no discount (storesearch + appdetails cc=us, 10 Dec ~00:30 UTC; no countdown → E8 n/a) ÷ HLTB main 28 h (Dekudeals 10 Dec: main 28, +extra 83, completionist 160; HLTB mirror howlongto.gametimes 27 h / 74 h / 156 h) = 71¢/h (19.99/28 = 0.714). Completionist 160 h = 12¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A. Fallout 3 (25b) reached 1,385, the channel's best Short.",
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "71¢/HR",
+    "label": "Fallout 4, main story",
+    "note": "$19.99 ÷ 28 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "71¢/HR",
+     "label": "FALLOUT 4"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: BETHESDA SOFTWORKS · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
+  "vo": "vo/d_2026_12_10c/vo.wav",
+  "timelinePath": "vo/d_2026_12_10c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "noCaptions": true
+ }
+}

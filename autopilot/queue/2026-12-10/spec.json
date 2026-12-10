@@ -1,0 +1,49 @@
+{
+ "spec": {
+  "tag": "GTA 6 · GAME AWARDS NIGHT",
+  "headline": "GTA 6 GOES FOR |8 AWARDS| TONIGHT",
+  "topic": "The Game Awards 2026, Thu 10 Dec, Peacock Theater LA; opening act 4:30 PM PT (00:30 UTC 11 Dec), main show 5 PM PT per Wccftech/Dot Esports; post goes out 23:00 UTC, before the show. GTA VI leads with 8 nominations: GOTY, Narrative, Performance, Art Direction, Game Direction, Audio Design, Score and Music, Action/Adventure (Dekudeals awards list 10 Dec; Gematsu / toy-people.com 'GTA VI dominates with 8 nods', 17 Nov). GTA VI Standard $79.99 (Dekudeals 10 Dec: PS5/Xbox retailers $79.99) ÷ HLTB main 53 h (Dekudeals 10 Dec; Beebom 50-65 h) = $1.51/h (79.99/53 = 1.509). Main + Extra 82 h = 98¢, completionist 114 h = 70¢ (caption). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm A (single-game, TGA angle), E10 arm B.",
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "8",
+    "label": "GTA VI nominations at The Game Awards 2026",
+    "note": "the most of any game",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "big",
+    "line": "math",
+    "value": "53 H",
+    "label": "GTA VI main story, $79.99",
+    "note": "HowLongToBeat"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.51/HR",
+     "label": "GTA 6"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: THE GAME AWARDS, HOWLONGTOBEAT, DEKUDEALS",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "vo": "vo/d_2026_12_10/vo.wav",
+  "timelinePath": "vo/d_2026_12_10/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "noCaptions": true
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_10",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 is up for 8 awards tonight"
+  },
+  {
+   "id": "goty",
+   "text": "Game of the Year is one of them"
+  },
+  {
+   "id": "math",
+   "text": "You paid $79.99 for 53 hours"
+  },
+  {
+   "id": "movie",
+   "text": "That's $1.51 an hour. A movie: $6"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}
