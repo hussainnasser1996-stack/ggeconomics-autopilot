@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-09 21:09 UTC · took 11 s
+# Delivery check · 2026-12-10 03:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -14,22 +14,22 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1194 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1243 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-09 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-09 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-09b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-09c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-10 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-10 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-10b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-10b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-10c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-10c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-10: {'video': 'ERBIsXkgGvw', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-10b: {'video': 'LNX-iHJW9bQ', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-10c: {'video': 'nqLHaJU8eAo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-04 | youtube_short | direct (own API) | 2026-12-04T23:00:00.000Z | https://www.youtube.com/shorts/NF_Cj_Jsf6w | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-04 | instagram_reel | direct (own API) | 2026-12-04T23:00:00.000Z | 18084378527750108 | GTA 6 Costs You $1.52 an Hour. Worth It? |
-| 2026-12-04b | youtube_short | direct (own API) | 2026-12-04T14:00:00.000Z | https://www.youtube.com/shorts/jiWRNwj0y84 | Pragmata Costs You $3.30 an Hour. Worth It? |
-| 2026-12-04b | instagram_reel | direct (own API) | 2026-12-04T14:00:00.000Z | 17897471850685992 | Pragmata Costs You $3.30 an Hour. Worth It? |
-| 2026-12-04c | youtube_short | direct (own API) | 2026-12-04T12:00:00.000Z | https://www.youtube.com/shorts/B5mETBaNEo8 | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-04c | instagram_reel | direct (own API) | 2026-12-04T12:00:00.000Z | 18120795953120083 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-05 | youtube_short | direct (own API) | 2026-12-05T23:00:00.000Z | https://www.youtube.com/shorts/zbzyrDM-Keg | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05 | instagram_reel | direct (own API) | 2026-12-05T23:00:00.000Z | 18652861786031488 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05b | youtube_short | direct (own API) | 2026-12-05T14:00:00.000Z | https://www.youtube.com/shorts/vBBgdi5ugtI | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
@@ -55,7 +55,11 @@ GitHub Actions minutes used this month: ~1194 (public repo: free, no cap)
 | 2026-12-08c | youtube_short | direct (own API) | 2026-12-08T12:00:00.000Z | https://www.youtube.com/shorts/zMRSff-H6Q0 | Phantom Blade Zero Costs You $1.94 an Hour. Worth  |
 | 2026-12-08c | instagram_reel | direct (own API) | 2026-12-08T12:00:00.000Z | 18126213170011935 | Phantom Blade Zero Costs You $1.94 an Hour. Worth  |
 | 2026-12-09 | youtube_short | direct (own API) | 2026-12-09T23:00:00.000Z | https://www.youtube.com/shorts/FQvyRJLy73w | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-09 | instagram_reel | direct (own API) | 2026-12-09T23:00:00.000Z | 18134557369772455 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-09b | youtube_short | direct (own API) | 2026-12-09T14:00:00.000Z | https://www.youtube.com/shorts/la5fxMIBeJo | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09b | instagram_reel | direct (own API) | 2026-12-09T14:00:00.000Z | 18177130564460475 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09c | youtube_short | direct (own API) | 2026-12-09T12:00:00.000Z | https://www.youtube.com/shorts/KUxB6wN9wcQ | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-09c | instagram_reel | direct (own API) | 2026-12-09T12:00:00.000Z | 18147102556612296 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-10 | youtube_short | direct (own API) | 2026-12-10T23:00:00.000Z | https://www.youtube.com/shorts/ERBIsXkgGvw | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-10b | youtube_short | direct (own API) | 2026-12-10T14:00:00.000Z | https://www.youtube.com/shorts/LNX-iHJW9bQ | The Last of Us 2 Costs You $2.17 an Hour. Worth It |
+| 2026-12-10c | youtube_short | direct (own API) | 2026-12-10T12:00:00.000Z | https://www.youtube.com/shorts/nqLHaJU8eAo | Fallout 4 Costs You 71¢ an Hour. Worth It? |
