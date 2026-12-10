@@ -1,15 +1,15 @@
 {
  "spec": {
   "tag": "COST PER HOUR #57",
-  "headline": "FALLOUT 4 COSTS YOU |71¢/HR|",
-  "topic": "Fallout 4 (Bethesda). Steam US appid 377160 $19.99, no discount (storesearch + appdetails cc=us, 10 Dec ~00:30 UTC; no countdown → E8 n/a) ÷ HLTB main 28 h (Dekudeals 10 Dec: main 28, +extra 83, completionist 160; HLTB mirror howlongto.gametimes 27 h / 74 h / 156 h) = 71¢/h (19.99/28 = 0.714). Completionist 160 h = 12¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A. Fallout 3 (25b) reached 1,385, the channel's best Short.",
+  "headline": "FALLOUT 4 COSTS YOU |71\u00a2/HR|",
+  "topic": "Fallout 4 (Bethesda). Steam US appid 377160 $19.99, no discount (storesearch + appdetails cc=us, 10 Dec ~00:30 UTC; no countdown \u2192 E8 n/a) \u00f7 HLTB main 28 h (Dekudeals 10 Dec: main 28, +extra 83, completionist 160; HLTB mirror howlongto.gametimes 27 h / 74 h / 156 h) = 71\u00a2/h (19.99/28 = 0.714). Completionist 160 h = 12\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E10 arm A. Fallout 3 (25b) reached 1,385, the channel's best Short.",
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "71¢/HR",
+    "value": "71\u00a2/HR",
     "label": "Fallout 4, main story",
-    "note": "$19.99 ÷ 28 h to beat · our math",
+    "note": "$19.99 \u00f7 28 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -21,12 +21,12 @@
     },
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "71¢/HR",
+     "value": "71\u00a2/HR",
      "label": "FALLOUT 4"
     }
    }
   ],
-  "credit": "GAMEPLAY: BETHESDA SOFTWORKS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: BETHESDA SOFTWORKS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "vo": "vo/d_2026_12_10c/vo.wav",
   "timelinePath": "vo/d_2026_12_10c/timeline.json",
@@ -36,7 +36,56 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_10c",
+    "from": 124.72,
+    "dur": 1.94,
+    "shot": 74.01
+   },
+   {
+    "src": "d_2026_12_10c",
+    "from": 140.97,
+    "dur": 2.2,
+    "shot": 82
+   },
+   {
+    "src": "d_2026_12_10c",
+    "from": 104.17,
+    "dur": 1.39,
+    "shot": 63.0
+   },
+   {
+    "src": "d_2026_12_10c",
+    "from": 32.37,
+    "dur": 2.2,
+    "shot": 18.0
+   },
+   {
+    "src": "d_2026_12_10c",
+    "from": 12.43,
+    "dur": 2.2,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_10c",
+    "from": 54.77,
+    "dur": 1.29,
+    "shot": 34.0
+   },
+   {
+    "src": "d_2026_12_10c",
+    "from": 79.37,
+    "dur": 2.2,
+    "shot": 46
+   },
+   {
+    "src": "d_2026_12_10c",
+    "from": 22.03,
+    "dur": 1.2,
+    "shot": 9
+   }
+  ],
   "noCaptions": true
  }
 }

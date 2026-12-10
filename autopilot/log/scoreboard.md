@@ -8,11 +8,12 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-10c | — | — | — | — | 0 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10b | — | — | — | — | 0 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
 | 2026-12-10 | — | — | — | — | 0 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-09c | 515 | 129 | — | — | 644 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-09b | 907 | 141 | — | — | 1048 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09 | 83 | 122 | — | — | 205 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-09 | 90 | 122 | — | — | 212 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-08c | 68 | 117 | — | — | 185 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
 | 2026-12-08b | 406 | 133 | — | — | 539 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 26 | 120 | — | — | 146 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
@@ -56,7 +57,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-25b | 1385 | — | — | — | 1385 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25 | 313 | — | — | — | 313 | 5 Steam Black Friday Deals Under $1 an Hour |
 | 2026-11-24c | — | — | — | — | 0 | Portal 2 Costs You $1.18 an Hour. Worth It? |
-| 2026-11-24b | 216 | — | — | — | 216 | Sekiro Costs You $2 an Hour. Worth It? |
+| 2026-11-24b | — | — | — | — | 0 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | 384 | — | — | — | 384 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
 | 2026-11-23c | — | 126 | — | — | 126 | Terraria Costs You 19¢ an Hour. Worth It? |
 | 2026-11-23b | — | 173 | — | — | 173 | Hades Costs You $1.06 an Hour. Worth It? |
@@ -86,8 +87,9 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | 0 | — | — | — | — | — | 0 | — | — | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
 | 2026-12-10 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-09 | 83 | — | — | — | — | — | 2 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-09 | 90 | — | — | — | — | — | 2 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-09 | 907 | — | — | — | — | — | 6 | — | — | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09 | 515 | — | — | — | — | — | 1 | — | — | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-08 | 26 | — | — | — | — | — | 0 | — | — | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
@@ -135,7 +137,6 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-25 | 1385 | 84.9 | 11 | 126 | 121 | 0.5 | 20 | 0 | 2 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25 | 873 | 65.1 | 9 | 114 | 108 | 0.29 | 7 | 0 | 0 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-24 | 384 | 78.9 | 11 | 121 | 113 | 0.42 | 1 | 0 | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
-| 2026-11-24 | 216 | 98.9 | 13 | 145 | 138 | 0.52 | 1 | 0 | 0 | Sekiro Costs You $2 an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
@@ -148,7 +149,7 @@ Traffic sources (all time): SHORTS 14571, YT_SEARCH 3180, YT_OTHER_PAGE 519, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | reel | 122 | 104 | 0 | 0 | 0 | 0 | 5.6 | Tomorrow's Game of the Year favourite vs the 2022 winner: GT |
+| 2026-12-09 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 5.6 | Tomorrow's Game of the Year favourite vs the 2022 winner: GT |
 | 2026-12-09 | reel | 141 | 114 | 0 | 0 | 0 | 0 | 6.4 | Last year's Game of the Year nominee: 56 hours of Kingdom Co |
 | 2026-12-09 | reel | 129 | 110 | 0 | 0 | 0 | 0 | 5.3 | Game of the Year 2023 for 80 cents an hour: 75 hours of Bald |
 | 2026-12-08 | reel | 120 | 106 | 0 | 0 | 0 | 0 | 4.9 | Game of the Year race, per hour: GTA 6 costs you $1.52, Resi |
