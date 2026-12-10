@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-10 21:09 UTC · took 10 s
+# Delivery check · 2026-12-10 23:31 UTC · took 12 s
 
 ## Problems
 - none
@@ -14,10 +14,9 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1265 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1271 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-10 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-10 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-10b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-10c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
@@ -55,6 +54,7 @@ GitHub Actions minutes used this month: ~1265 (public repo: free, no cap)
 | 2026-12-09c | youtube_short | direct (own API) | 2026-12-09T12:00:00.000Z | https://www.youtube.com/shorts/KUxB6wN9wcQ | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-09c | instagram_reel | direct (own API) | 2026-12-09T12:00:00.000Z | 18147102556612296 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-10 | youtube_short | direct (own API) | 2026-12-10T23:00:00.000Z | https://www.youtube.com/shorts/ERBIsXkgGvw | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-10 | instagram_reel | direct (own API) | 2026-12-10T23:00:00.000Z | 18003375494822903 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-10b | youtube_short | direct (own API) | 2026-12-10T14:00:00.000Z | https://www.youtube.com/shorts/LNX-iHJW9bQ | The Last of Us 2 Costs You $2.17 an Hour. Worth It |
 | 2026-12-10b | instagram_reel | direct (own API) | 2026-12-10T14:00:00.000Z | 18029222903928416 | The Last of Us 2 Costs You $2.17 an Hour. Worth It |
 | 2026-12-10c | youtube_short | direct (own API) | 2026-12-10T12:00:00.000Z | https://www.youtube.com/shorts/nqLHaJU8eAo | Fallout 4 Costs You 71¢ an Hour. Worth It? |

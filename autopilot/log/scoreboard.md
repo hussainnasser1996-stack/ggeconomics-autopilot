@@ -8,12 +8,12 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-10c | 636 | 119 | — | — | 755 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
-| 2026-12-10b | 30 | 3 | — | — | 33 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
-| 2026-12-10 | 0 | — | — | — | 0 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-09c | 548 | 129 | — | — | 677 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-10c | 673 | 119 | — | — | 792 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-10b | 33 | 3 | — | — | 36 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
+| 2026-12-10 | 46 | 7 | — | — | 53 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-09c | 552 | 129 | — | — | 681 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-09b | 974 | 141 | — | — | 1115 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09 | 285 | 124 | — | — | 409 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-09 | 289 | 124 | — | — | 413 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-08c | 71 | 117 | — | — | 188 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
 | 2026-12-08b | 472 | 133 | — | — | 605 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 43 | 120 | — | — | 163 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
@@ -69,7 +69,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-11-21b | — | 130 | — | — | 130 | Red Dead 2 Costs You $1.18 an Hour. Worth It? |
 | 2026-11-21 | — | 122 | — | — | 122 | GTA 6 Sales: 32.5M Copies. Are You One? |
 | 2026-11-20c | — | — | — | — | 0 | Hollow Knight Costs You 56¢ an Hour. Worth It? |
-| 2026-11-20b | — | 128 | — | — | 128 | GTA 6 Got 8 Game Awards Nominations Before Launch |
+| 2026-11-20b | — | — | — | — | 0 | GTA 6 Got 8 Game Awards Nominations Before Launch |
 | 2026-11-20 | — | 118 | — | — | 118 | GTA 6 Sales: Est. 19M Copies. Did You Buy It? |
 | 2026-11-19c | — | — | — | — | 0 | Cyberpunk 2077 Costs You $2.31 an Hour. Worth It? |
 | 2026-11-19b | — | — | — | — | 0 | GTA 6 vs GTA 5: You Waited 4,811 Days |
@@ -87,12 +87,12 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | 30 | — | — | — | — | — | 0 | — | — | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
-| 2026-12-10 | 636 | — | — | — | — | — | 0 | — | — | Fallout 4 Costs You 71¢ an Hour. Worth It? |
-| 2026-12-10 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-09 | 285 | — | — | — | — | — | 3 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-10 | 46 | — | — | — | — | — | 0 | — | — | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-10 | 33 | — | — | — | — | — | 0 | — | — | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
+| 2026-12-10 | 673 | — | — | — | — | — | 0 | — | — | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-09 | 289 | — | — | — | — | — | 3 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-09 | 974 | — | — | — | — | — | 6 | — | — | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09 | 548 | — | — | — | — | — | 1 | — | — | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-09 | 552 | — | — | — | — | — | 1 | — | — | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-08 | 43 | 101.2 | 13 | — | — | — | 0 | 0 | 0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-08 | 472 | 79.5 | 10 | 125 | 119 | 0.46 | 5 | 0 | 0 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 71 | 67.3 | 8 | 118 | 118 | 0.33 | 1 | 0 | 0 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
@@ -149,6 +149,7 @@ Traffic sources (all time): SHORTS 13567, YT_SEARCH 3068, YT_OTHER_PAGE 472, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | reel | 7 | 0 | 0 | 0 | 0 | 0 | 0.0 | Game of the Year favourite tonight, and you paid $1.51 an ho |
 | 2026-12-10 | reel | 3 | 3 | 0 | 0 | 0 | 0 | 1.7 | Game of the Year 2020, 23 hours for $49.99: The Last of Us P |
 | 2026-12-10 | reel | 119 | 103 | 0 | 0 | 0 | 0 | 5.1 | 28 hours of Fallout 4 for $19.99. That's 71 cents an hour, l |
 | 2026-12-09 | reel | 124 | 107 | 0 | 0 | 0 | 0 | 5.5 | Tomorrow's Game of the Year favourite vs the 2022 winner: GT |
@@ -198,7 +199,6 @@ Traffic sources (all time): SHORTS 13567, YT_SEARCH 3068, YT_OTHER_PAGE 472, YT_
 | 2026-11-21 | reel | 130 | 109 | 1 | 0 | 0 | 0 | 5.6 | A movie costs you $6 an hour. Red Dead 2 costs $1.18. Go 100 |
 | 2026-11-21 | reel | 173 | 129 | 0 | 0 | 0 | 0 | 8.1 | A movie costs you $6 an hour. Stardew Valley costs 28 cents. |
 | 2026-11-20 | reel | 118 | 106 | 0 | 0 | 0 | 0 | 4.9 | 19 million copies before most people even got home from work |
-| 2026-11-20 | reel | 128 | 119 | 2 | 0 | 0 | 0 | 5.4 | 8 nominations for a game nobody could buy yet. GTA 6 leads T |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
