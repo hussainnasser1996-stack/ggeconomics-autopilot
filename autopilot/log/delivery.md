@@ -1,7 +1,11 @@
-# Delivery check · 2026-12-11 15:09 UTC · took 12 s
+# Delivery check · 2026-12-11 15:45 UTC · took 11 s
 
 ## Problems
-- none
+- 2026-12-11: NOT BOOKED after a retry (gates failed: VO similarity 1.00
+duration 13.2s
+music: library pump.m4a (fallback: footage: speech in 52% of the best window)
+FAIL
+overlay safe zones FAIL)
 
 ## Known pause (no alert)
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
@@ -14,10 +18,9 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1299 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1308 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-11: not booked yet, a build is running/queued → checked again next run
 - 2026-12-11b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-11c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
