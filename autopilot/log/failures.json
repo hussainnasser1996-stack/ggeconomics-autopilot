@@ -118,7 +118,7 @@
   "target": "",
   "job": "2026-12-11: NOT BOOKED after a retry (gates failed: VO simil",
   "opened": "2026-12-11T15:45Z",
-  "status": "fixing",
+  "status": "resolved",
   "kind": "delivery",
   "runs": [
    {
@@ -127,6 +127,8 @@
     "error": "2026-12-11: NOT BOOKED after a retry (gates failed: VO similarity 1.00\nduration 13.2s\nmusic: library pump.m4a (fallback: footage: speech in 52% of the best window)\nFAIL\noverlay safe zones FAIL)"
    }
   ],
-  "fix": "root cause: overlay safe FAIL was the top bar, not a card: the 43-char tag 'GOTY 2026 VS GOTY 2025 · COST PER HOUR #61' shrank its font but not its letter-spacing, so the brand+tag row ran to x=953 (right UI zone starts 939), 0.24% ink > 0.20% on every frame. NewsShort TopBar now sizes the tag to the room between padL/padR and scales spacing with it (re-run locally: right/bottom/left 0.00%; short tags unchanged). branch eng/2026-12-11-fix-tag @8119933; gates_failed is cleared and 2026-12-11 is rebuilt once the gate merges (slot 23:00 UTC)"
+  "fix": "root cause: overlay safe FAIL was the top bar, not a card: the 43-char tag 'GOTY 2026 VS GOTY 2025 \u00b7 COST PER HOUR #61' shrank its font but not its letter-spacing, so the brand+tag row ran to x=953 (right UI zone starts 939), 0.24% ink > 0.20% on every frame. NewsShort TopBar now sizes the tag to the room between padL/padR and scales spacing with it (re-run locally: right/bottom/left 0.00%; short tags unchanged). branch eng/2026-12-11-fix-tag @8119933; gates_failed is cleared and 2026-12-11 is rebuilt once the gate merges (slot 23:00 UTC)",
+  "resolved": "2026-12-11T21:09Z",
+  "resolved_by": "monitor: no longer reported"
  }
 ]

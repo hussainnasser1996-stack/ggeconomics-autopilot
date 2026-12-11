@@ -8,11 +8,11 @@
    "videoCount": 79
   },
   "traffic_sources": {
-   "SHORTS": 13557,
-   "YT_SEARCH": 3067,
-   "YT_OTHER_PAGE": 473,
+   "SHORTS": 13878,
+   "YT_SEARCH": 2947,
+   "YT_OTHER_PAGE": 545,
    "YT_CHANNEL": 116,
-   "SUBSCRIBER": 17,
+   "SUBSCRIBER": 19,
    "RELATED_VIDEO": 10,
    "HASHTAGS": 4,
    "NO_LINK_OTHER": 3,
@@ -21,18 +21,26 @@
    "NOTIFICATION": 1
   },
   "videos": {
+   "pckYdS6bzno": {
+    "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
+    "published": "2026-12-11",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 14
+   },
    "C6wzZKSTQEw": {
     "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 20,
+    "views": 61,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "dur": 12
    },
    "Aq5_tQTPXrY": {
     "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 332,
+    "views": 385,
     "likes": 2,
     "comments": 2,
     "dur": 12
@@ -40,7 +48,7 @@
    "ERBIsXkgGvw": {
     "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
     "published": "2026-12-10",
-    "views": 238,
+    "views": 244,
     "likes": 0,
     "comments": 1,
     "dur": 16
@@ -56,7 +64,7 @@
    "nqLHaJU8eAo": {
     "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-10",
-    "views": 737,
+    "views": 753,
     "likes": 0,
     "comments": 1,
     "dur": 12
@@ -64,18 +72,38 @@
    "FQvyRJLy73w": {
     "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
     "published": "2026-12-09",
-    "views": 312,
+    "views": 319,
     "likes": 5,
     "comments": 4,
-    "dur": 14
+    "dur": 14,
+    "an_views": 200,
+    "avg_view_s": 9,
+    "avg_view_pct": 68.9,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 115,
+    "hold_3s": 112,
+    "hold_end": 16,
+    "vs_similar_3s": 0.3,
+    "dur_s": 14
    },
    "la5fxMIBeJo": {
     "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 1039,
+    "views": 1043,
     "likes": 7,
     "comments": 3,
-    "dur": 12
+    "dur": 12,
+    "an_views": 964,
+    "avg_view_s": 10,
+    "avg_view_pct": 84.1,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 121,
+    "hold_3s": 113,
+    "hold_end": 40,
+    "vs_similar_3s": 0.47,
+    "dur_s": 12
    },
    "KUxB6wN9wcQ": {
     "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
@@ -83,7 +111,17 @@
     "views": 567,
     "likes": 1,
     "comments": 1,
-    "dur": 12
+    "dur": 12,
+    "an_views": 530,
+    "avg_view_s": 9,
+    "avg_view_pct": 77.4,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 117,
+    "hold_3s": 113,
+    "hold_end": 33,
+    "vs_similar_3s": 0.39,
+    "dur_s": 12
    },
    "WNHIcpawJd0": {
     "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
@@ -92,28 +130,33 @@
     "likes": 0,
     "comments": 1,
     "dur": 13,
-    "an_views": 10,
-    "avg_view_s": 13,
-    "avg_view_pct": 101.2,
+    "an_views": 36,
+    "avg_view_s": 9,
+    "avg_view_pct": 74.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 117,
+    "hold_3s": 117,
+    "hold_end": 33,
+    "vs_similar_3s": 0.45,
+    "dur_s": 13
    },
    "BzCTm0cowPU": {
     "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
     "published": "2026-12-08",
-    "views": 475,
+    "views": 476,
     "likes": 5,
     "comments": 1,
     "dur": 13,
-    "an_views": 256,
+    "an_views": 444,
     "avg_view_s": 10,
-    "avg_view_pct": 79.5,
+    "avg_view_pct": 77.5,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 125,
-    "hold_3s": 119,
-    "hold_end": 30,
-    "vs_similar_3s": 0.46,
+    "hold_1s": 123,
+    "hold_3s": 118,
+    "hold_end": 31,
+    "vs_similar_3s": 0.45,
     "dur_s": 13
    },
    "zMRSff-H6Q0": {
@@ -123,15 +166,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 55,
+    "an_views": 71,
     "avg_view_s": 8,
-    "avg_view_pct": 67.3,
+    "avg_view_pct": 63.7,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 118,
-    "hold_3s": 118,
-    "hold_end": 18,
-    "vs_similar_3s": 0.33,
+    "hold_1s": 116,
+    "hold_3s": 112,
+    "hold_end": 16,
+    "vs_similar_3s": 0.27,
     "dur_s": 13
    },
    "rRzLAPeI_Kc": {
@@ -141,45 +184,45 @@
     "likes": 7,
     "comments": 1,
     "dur": 14,
-    "an_views": 858,
-    "avg_view_s": 8,
-    "avg_view_pct": 64.0,
+    "an_views": 1019,
+    "avg_view_s": 9,
+    "avg_view_pct": 64.3,
     "subs": 0,
     "shares": 0,
     "hold_1s": 112,
-    "hold_3s": 106,
-    "hold_end": 15,
-    "vs_similar_3s": 0.22,
+    "hold_3s": 107,
+    "hold_end": 16,
+    "vs_similar_3s": 0.23,
     "dur_s": 14
    },
    "o14BkxLQY-8": {
     "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 697,
+    "views": 698,
     "likes": 2,
     "comments": 1,
     "dur": 13,
-    "an_views": 528,
+    "an_views": 700,
     "avg_view_s": 9,
-    "avg_view_pct": 75.3,
+    "avg_view_pct": 74.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 118,
-    "hold_3s": 113,
-    "hold_end": 29,
-    "vs_similar_3s": 0.41,
+    "hold_1s": 116,
+    "hold_3s": 112,
+    "hold_end": 28,
+    "vs_similar_3s": 0.39,
     "dur_s": 13
    },
    "wZXRcYGhMU0": {
     "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 729,
+    "views": 730,
     "likes": 2,
     "comments": 10,
     "dur": 13,
-    "an_views": 719,
+    "an_views": 730,
     "avg_view_s": 10,
-    "avg_view_pct": 77.5,
+    "avg_view_pct": 77.3,
     "subs": 0,
     "shares": 0,
     "hold_1s": 120,
@@ -195,9 +238,9 @@
     "likes": 2,
     "comments": 1,
     "dur": 13,
-    "an_views": 457,
-    "avg_view_s": 9,
-    "avg_view_pct": 69.4,
+    "an_views": 458,
+    "avg_view_s": 8,
+    "avg_view_pct": 69.1,
     "subs": 0,
     "shares": 0,
     "hold_1s": 117,
@@ -213,15 +256,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 12,
-    "an_views": 63,
+    "an_views": 65,
     "avg_view_s": 9,
-    "avg_view_pct": 80.3,
+    "avg_view_pct": 81.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 118,
-    "hold_3s": 114,
-    "hold_end": 32,
-    "vs_similar_3s": 0.5,
+    "hold_1s": 117,
+    "hold_3s": 113,
+    "hold_end": 35,
+    "vs_similar_3s": 0.51,
     "dur_s": 12
    },
    "bhxXBiYONGs": {
@@ -231,15 +274,15 @@
     "likes": 0,
     "comments": 1,
     "dur": 14,
-    "an_views": 194,
+    "an_views": 195,
     "avg_view_s": 9,
-    "avg_view_pct": 67.9,
+    "avg_view_pct": 68.0,
     "subs": 0,
     "shares": 0,
     "hold_1s": 116,
-    "hold_3s": 110,
+    "hold_3s": 109,
     "hold_end": 19,
-    "vs_similar_3s": 0.32,
+    "vs_similar_3s": 0.31,
     "dur_s": 14
    },
    "zbzyrDM-Keg": {
@@ -249,12 +292,12 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 443,
+    "an_views": 444,
     "avg_view_s": 9,
-    "avg_view_pct": 71,
+    "avg_view_pct": 70.9,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 118,
+    "hold_1s": 117,
     "hold_3s": 113,
     "hold_end": 20,
     "vs_similar_3s": 0.34,
@@ -267,9 +310,9 @@
     "likes": 4,
     "comments": 1,
     "dur": 14,
-    "an_views": 1020,
+    "an_views": 1025,
     "avg_view_s": 9,
-    "avg_view_pct": 67.2,
+    "avg_view_pct": 67.0,
     "subs": 0,
     "shares": 0,
     "hold_1s": 118,
@@ -281,13 +324,13 @@
    "tbH0KAveHfA": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Dec 2026)",
     "published": "2026-12-05",
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "dur": 448,
-    "an_views": 13,
-    "avg_view_s": 68,
-    "avg_view_pct": 15.3,
+    "an_views": 14,
+    "avg_view_s": 56,
+    "avg_view_pct": 12.5,
     "subs": 1,
     "shares": 0
    },
@@ -298,7 +341,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 13,
-    "an_views": 17,
+    "an_views": 20,
     "avg_view_s": 11,
     "avg_view_pct": 91.3,
     "subs": 0,
@@ -311,7 +354,7 @@
     "likes": 5,
     "comments": 1,
     "dur": 12,
-    "an_views": 1033,
+    "an_views": 1034,
     "avg_view_s": 10,
     "avg_view_pct": 84.7,
     "subs": 0,
@@ -329,7 +372,7 @@
     "likes": 2,
     "comments": 1,
     "dur": 13,
-    "an_views": 265,
+    "an_views": 266,
     "avg_view_s": 8,
     "avg_view_pct": 67.4,
     "subs": 0,
@@ -347,7 +390,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 397,
+    "an_views": 401,
     "avg_view_s": 9,
     "avg_view_pct": 73.0,
     "subs": 0,
@@ -365,7 +408,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 16,
-    "an_views": 123,
+    "an_views": 124,
     "avg_view_s": 9,
     "avg_view_pct": 59.7,
     "subs": 0,
@@ -383,9 +426,9 @@
     "likes": 1,
     "comments": 3,
     "dur": 14,
-    "an_views": 692,
+    "an_views": 695,
     "avg_view_s": 10,
-    "avg_view_pct": 72.8,
+    "avg_view_pct": 73.0,
     "subs": 0,
     "shares": 0,
     "hold_1s": 124,
@@ -401,15 +444,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 15,
-    "an_views": 183,
+    "an_views": 186,
     "avg_view_s": 13,
-    "avg_view_pct": 91.5,
+    "avg_view_pct": 91.6,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 127,
-    "hold_3s": 120,
-    "hold_end": 40,
-    "vs_similar_3s": 0.55,
+    "hold_1s": 126,
+    "hold_3s": 119,
+    "hold_end": 39,
+    "vs_similar_3s": 0.54,
     "dur_s": 15
    },
    "mmis1ibZliU": {
@@ -432,7 +475,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 16,
-    "an_views": 165,
+    "an_views": 166,
     "avg_view_s": 8,
     "avg_view_pct": 55.6,
     "subs": 0,
@@ -450,15 +493,15 @@
     "likes": 2,
     "comments": 4,
     "dur": 13,
-    "an_views": 584,
-    "avg_view_s": 10,
-    "avg_view_pct": 76.9,
+    "an_views": 590,
+    "avg_view_s": 9,
+    "avg_view_pct": 76.7,
     "subs": 1,
     "shares": 0,
     "hold_1s": 121,
     "hold_3s": 112,
     "hold_end": 30,
-    "vs_similar_3s": 0.44,
+    "vs_similar_3s": 0.43,
     "dur_s": 13
    },
    "rAP9ZTqW7bo": {
@@ -468,7 +511,7 @@
     "likes": 1,
     "comments": 5,
     "dur": 15,
-    "an_views": 348,
+    "an_views": 350,
     "avg_view_s": 11,
     "avg_view_pct": 77.9,
     "subs": 0,
@@ -486,7 +529,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 14,
-    "an_views": 138,
+    "an_views": 139,
     "avg_view_s": 10,
     "avg_view_pct": 72,
     "subs": 0,
@@ -662,7 +705,7 @@
    "qljWhrefkuQ": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Nov 2026)",
     "published": "2026-11-28",
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "dur": 443,
@@ -733,7 +776,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 15,
-    "an_views": 181,
+    "an_views": 182,
     "avg_view_s": 11,
     "avg_view_pct": 76.7,
     "subs": 0,
@@ -797,24 +840,6 @@
     "hold_end": 33,
     "vs_similar_3s": 0.44,
     "dur_s": 13
-   },
-   "pqPrl4AgZwo": {
-    "title": "5 Steam Black Friday Deals Under $1 an Hour",
-    "published": "2026-11-25",
-    "views": 313,
-    "likes": 0,
-    "comments": 0,
-    "dur": 15,
-    "an_views": 312,
-    "avg_view_s": 13,
-    "avg_view_pct": 92.8,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 140,
-    "hold_3s": 126,
-    "hold_end": 57,
-    "vs_similar_3s": 0.63,
-    "dur_s": 15
    }
   }
  },
@@ -823,298 +848,298 @@
   {
    "title": "Official ASL Feed: The Game Awards 2026",
    "channel": "thegameawards",
-   "views": 5392596,
+   "views": 5386364,
    "published": "2026-12-11"
   },
   {
    "title": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
    "channel": "IGN",
-   "views": 2216640,
+   "views": 2523266,
    "published": "2026-12-11"
   },
   {
    "title": "Knights of the Old Republic Remake\u2122 | Announcement Trailer",
    "channel": "Star Wars",
-   "views": 1154495,
+   "views": 1346255,
    "published": "2026-12-11"
   },
   {
-   "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
-   "channel": "KINGDOM HEARTS",
-   "views": 709545,
+   "title": "The Best Game Awards 2026 Trailers",
+   "channel": "GameSpot",
+   "views": 1460131,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "BioShock Memento Mori - Official Reveal Teaser",
+   "channel": "BioShock",
+   "views": 1083547,
    "published": "2026-12-11"
   },
   {
    "title": "We Played Hide and Seek\u2026 in Ghillie Suits",
    "channel": "SMii7Yplus",
-   "views": 1688931,
+   "views": 1898268,
    "published": "2026-12-10"
   },
   {
    "title": "The Scariest Game I\u2019ve Played In A While\u2026",
    "channel": "CaseOh",
-   "views": 764256,
+   "views": 849719,
    "published": "2026-12-10"
+  },
+  {
+   "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
+   "channel": "KINGDOM HEARTS",
+   "views": 747655,
+   "published": "2026-12-11"
   },
   {
    "title": "THE GAME AWARDS 2026 LIVE!\ud83d\udd34Full Stream\ud83d\udd34 (12-10)",
    "channel": "Maximilian Dood",
-   "views": 918441,
+   "views": 944366,
    "published": "2026-12-11"
   },
   {
-   "title": "The Game Awards 2026 Livestream",
-   "channel": "GameSpot",
-   "views": 1006773,
+   "title": "Final Life: Episode 7 - THE SIEGE!",
+   "channel": "Grian",
+   "views": 226336,
    "published": "2026-12-11"
   },
   {
    "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | JOHN/DRAC | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1035482,
+   "views": 1060016,
    "published": "2026-12-11"
   },
   {
    "title": "Help Hay Day Complete This Holiday Delivery!",
    "channel": "Hay Day",
-   "views": 480039,
+   "views": 553253,
    "published": "2026-12-11"
   },
   {
    "title": "ARMORED CORE PRISONER'S VIGIL | Announcement Trailer",
    "channel": "Bandai Namco Entertainment America",
-   "views": 573693,
+   "views": 632829,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "I Watched the Game Awards 2026",
+   "channel": "Asmongold TV  ",
+   "views": 1060255,
    "published": "2026-12-11"
   },
   {
    "title": "Our Season Could End ALREADY? Wheel of MUT! Ep. #22",
    "channel": "MMG",
-   "views": 404257,
+   "views": 448500,
    "published": "2026-12-10"
   },
   {
-   "title": "I Watched the Game Awards 2026",
-   "channel": "Asmongold TV  ",
-   "views": 871305,
+   "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
+   "channel": "Resident Evil",
+   "views": 781274,
    "published": "2026-12-11"
   },
   {
    "title": "PERFECT GUESSING RANKS",
    "channel": "Jynxzi",
-   "views": 617154,
+   "views": 721776,
    "published": "2026-12-10"
   },
   {
    "title": "Doctor Doom Joins Marvel Rivals | Season 12 Trailer",
    "channel": "Marvel Rivals",
-   "views": 1142443,
+   "views": 1655351,
    "published": "2026-12-11"
+  },
+  {
+   "title": "PGL Major Singapore 2026 - Playoffs - Day 2",
+   "channel": "PGL",
+   "views": 4209789,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "FINAL LIFE: Episode 7 - i tried",
+   "channel": "Mumbo Jumbo",
+   "views": 214377,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+   "channel": "Justice - Topic",
+   "views": 536775,
+   "published": "2026-12-10"
   },
   {
    "title": "Street Fighter 6 - Tifa Gameplay Trailer",
    "channel": "Street Fighter",
-   "views": 706449,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)",
-   "channel": "Punish",
-   "views": 1343117,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "DO NOT SLIP IN THE BATHROOM..",
-   "channel": "Tyler & Snowi",
-   "views": 844360,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer",
-   "channel": "FINAL FANTASY",
-   "views": 281062,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "The Game Awards 2026 - All Winners",
-   "channel": "BrosClanYt",
-   "views": 605987,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Gilla VR Is TOO Funny",
-   "channel": "Wackawackamunv2",
-   "views": 313933,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "Ace Attorney: Next Chapter Reveal Trailer | The Game Awards 2026",
-   "channel": "GamersPrey",
-   "views": 278259,
+   "views": 756724,
    "published": "2026-12-11"
   },
   {
    "title": "JEV REACTS TO THE GAME AWARDS",
    "channel": "JEV",
-   "views": 208060,
+   "views": 310464,
    "published": "2026-12-11"
   },
   {
-   "title": "Rockstar Just Said Something VERY Interesting...",
-   "channel": "TGG",
-   "views": 546492,
+   "title": "DO NOT SLIP IN THE BATHROOM..",
+   "channel": "Tyler & Snowi",
+   "views": 940272,
    "published": "2026-12-11"
   },
   {
-   "title": "I Found & Restored an Abandoned Corvette in GTA 6!",
-   "channel": "Camodo Gaming",
-   "views": 181108,
+   "title": "Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)",
+   "channel": "Punish",
+   "views": 1447822,
    "published": "2026-12-10"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 47 views after 24h: The Last of Us 2 Costs You $2.17 an Hour | youtube 45 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 14 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 26 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 47 views after 24h: The Last of Us 2 Costs You $2.17 an Hour | youtube 45 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 26 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   86.29289041870632,
-   12610737,
-   34500,
+   96.06963677240938,
+   14018291,
+   35100,
    "Maawithme ",
    "\ud83d\ude31Gangnam style\ud83e\uddb6\ud83c\udffb Trend \ud83e\udd2a | VICE CITY | GTA 6 GAMEPLAY#shorts#viral"
   ],
   [
-   73.7942360197126,
-   10784199,
-   34500,
+   74.45288210091235,
+   10864017,
+   35100,
    "Maawithme ",
    "\ud83d\ude1b\ud83d\ude1bGangnam style\ud83d\ude18 Trend \ud83e\udd2a | VICE CITY | GTA 6 GAMEPLAY#shorts#viral"
   ],
   [
-   39.94218953506233,
-   9379172,
-   1430,
+   41.56586789430697,
+   9760442,
+   1450,
    "GTAInsider",
    "Jason Forgot How to Eat in GTA 6 \ud83d\udc80"
   ],
   [
-   16.332648473798184,
-   2577590,
-   3420,
+   18.13146451693641,
+   2861476,
+   3550,
    "Vice City Dispatch",
    "I Called In SICK For GTA 6 \ud83e\udd12"
   ],
   [
-   15.022400712346116,
-   7453475,
-   88800,
+   16.639778645355783,
+   8255949,
+   89100,
    "PrajaGamer",
    "Jason Is Merciless \u2705 GTA 6"
   ],
   [
-   12.465717464633112,
-   3414313,
+   13.916646533911488,
+   3811717,
    157000,
    "FLAME_EDITZ",
    "One Of The Most Emotional Scene Of GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA 6 Edit || Love Me Not (Slowed) || #edit #gta6"
   ],
   [
-   8.835282110918303,
-   16864,
-   698,
+   10.63528659638754,
+   8299091,
+   2650000,
+   "Mu Mu Life Diary",
+   "\u9c81\u7c73\u597d\u5bb3\u6015#gta  #gta6  #shorts #kpop"
+  ],
+  [
+   8.859906058926674,
+   16911,
+   705,
    "Divine Rekha Healing",
    "\u0938\u093f\u0902\u0939 \u0930\u093e\u0936\u093f: \u0906\u092a\u0915\u0940 \u0939\u0940 \u0930\u093e\u0936\u093f \u092e\u0947\u0902 \u0917\u0941\u0930\u0941 \u0909\u0932\u094d\u091f\u0947! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u0938\u093f\u0902\u0939\u0930\u093e\u0936\u093f #WeeklyRashifal #Shorts"
   ],
   [
-   6.351331997558061,
-   967070,
+   7.93809119382929,
+   1208674,
    13600,
    "Lone Wastelander",
    "Why This Crazy YouTuber Is Being Put Into Metro 2039"
   ],
   [
-   6.131391171572721,
-   60527,
+   6.304715643206222,
+   62238,
    18500,
    "Nakshtranama",
    "\u0924\u0941\u0932\u093e \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0930\u0941\u0915\u0947 \u0915\u093e\u092e \u0939\u094b\u0902\u0917\u0947 \u092a\u0942\u0930\u0947! \u0927\u0928, \u0915\u0930\u093f\u092f\u0930 \u0914\u0930 \u0930\u093f\u0936\u094d\u0924\u094b\u0902  #viral #astro"
   ],
   [
-   6.0407574545417395,
-   29861821,
-   12000,
-   "Pixel 3D",
-   "GTA 6-Hulk Vs Spiderman Challenge\ud83d\ude31 29 #hulk #spiderman #gta"
-  ],
-  [
-   5.7843314949206395,
-   131137,
-   4540,
+   6.005759040956478,
+   136157,
+   4550,
    "Peak Clips Gaming",
    "This $5 Indie Game Just Hit Steam's Top Sellers!"
   ],
   [
-   5.781456660304795,
-   9741532,
+   5.985050033805758,
+   10084579,
    116000,
    "3oey Gaming",
    "Special gift for the police station \ud83d\ude2d - GTA 6"
   ],
   [
-   5.201642013752597,
-   159938,
+   5.641587267761303,
+   173170,
    18300,
    "whistrey",
    "Big PS5 news about physical discs dropped today #ps5 #sony #playstation"
   ],
   [
-   3.7020059882428793,
-   6761,
-   21400,
+   3.776473199365647,
+   6897,
+   21500,
    "Carrot Tarot",
    "LIBRA \u264e This Tower Moment Could Change Everything! | Dec 7\u201313 Tarot Reading"
   ],
   [
-   3.5125526422981914,
-   6415,
-   21400,
-   "Carrot Tarot",
-   "CANCER \u264b A Bittersweet Victory Opens a New Door! | Dec 7\u201313 Tarot Reading"
-  ],
-  [
-   3.1435019048221227,
-   5741,
-   21400,
+   3.1998998661871596,
+   5844,
+   21500,
    "Carrot Tarot",
    "VIRGO \u264d Important Messages & a Hidden Warning! | Dec 7\u201313 Tarot Reading"
   ],
   [
-   3.0814477513848466,
-   30419,
+   3.1393914087632,
+   30991,
    18500,
    "Nakshtranama",
    "\u0935\u0943\u0937\u092d \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0936\u0928\u093f \u0939\u0941\u090f \u092e\u093e\u0930\u094d\u0917\u0940 \u091c\u093c\u093f\u0926 \u0906\u092a\u0915\u0940 \u0924\u094b \u091c\u0940\u0924 \u092a\u0915\u094d\u0915\u0940 #viral #astrology"
   ],
   [
-   1.990850871427936,
-   19653,
+   2.863781032236227,
+   1202,
+   2610,
+   "\u0410\u0441\u0442\u0440\u043e\u043b\u043e\u0433 \u041d\u0430\u0442\u0430\u0448\u0430 \u0427\u0430\u043f\u0430\u043b\u0430",
+   "\u0422\u0443\u0440\u0431\u0443\u043b\u0435\u043d\u0442\u043d\u0430\u044f \u043d\u0435\u0434\u0435\u043b\u044f 7-13 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026\u0433. \u041d\u0430 \u043a\u043e\u0433\u043e \u0431\u043e\u043b\u044c\u0448\u0435 \u0432\u0441\u0435\u0433\u043e \u043f\u043e\u0432\u043b\u0438\u044f\u044e\u0442 \u044d\u0442\u0438 \u044d\u043d\u0435\u0440\u0433\u0438\u0438 #\u0430\u0441\u0442\u0440\u043e\u043b\u043e\u0433 \ufffc"
+  ],
+  [
+   2.486594081786499,
+   3880978,
+   3620,
+   "Kai Inc",
+   "Beer is All You Need to Rob a Store in GTA 6"
+  ],
+  [
+   2.170152048979834,
+   21423,
    18500,
    "Nakshtranama",
    "\u0915\u0930\u094d\u0915 \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0907\u0938 \u0938\u092a\u094d\u0924\u093e\u0939 \u0916\u0941\u0932\u0947\u0917\u0940 \u0915\u093f\u0938\u094d\u092e\u0924? \u0927\u0928, \u0915\u0930\u093f\u092f\u0930  #viral #astrology"
   ],
   [
-   1.8704079907495477,
-   2547427,
-   328000,
-   "Leonida Stunts",
-   "Finally got my forklift certification in GTA 6 \ud83d\udd25"
-  ],
-  [
-   1.8558882351818846,
-   2223413,
-   243000,
-   "\ud835\udc01\ud835\udc08\ud835\udc0a\ud835\udc11\ud835\udc00\ud835\udc0c\u4e42\ud835\udc17",
-   "#gta6"
+   1.94977805088883,
+   2502675,
+   346000,
+   "EpicVerseX7r",
+   "The End of an Era Is Not For Forget,We Don't Forget This Journey\ud83d\udc9d! #gta\u200b #shorts\u200b #gta5\u200b #gta6\u200b"
   ]
  ],
  "ig_graph": {
@@ -1125,12 +1150,12 @@
    "link": "https://www.instagram.com/reel/Dgz5jtyxVsG/",
    "likes": 1,
    "comments": 0,
-   "views": 162,
-   "reach": 131,
+   "views": 164,
+   "reach": 133,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6263
+   "ig_reels_avg_watch_time": 6206
   },
   "18086094836443776": {
    "sent": "2026-12-11",
@@ -1827,28 +1852,28 @@
  "per_post": {
   "2026-12-11c": {
    "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
-   "youtube_short": 332,
+   "youtube_short": 385,
    "instagram_reel": 144,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-11b": {
    "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
-   "youtube_short": 20,
-   "instagram_reel": 162,
+   "youtube_short": 61,
+   "instagram_reel": 164,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-11": {
    "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-10c": {
    "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 737,
+   "youtube_short": 753,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1862,7 +1887,7 @@
   },
   "2026-12-10": {
    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
-   "youtube_short": 238,
+   "youtube_short": 244,
    "instagram_reel": 139,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1876,14 +1901,14 @@
   },
   "2026-12-09b": {
    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
-   "youtube_short": 1039,
+   "youtube_short": 1043,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-09": {
    "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
-   "youtube_short": 312,
+   "youtube_short": 319,
    "instagram_reel": 125,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1897,7 +1922,7 @@
   },
   "2026-12-08b": {
    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
-   "youtube_short": 475,
+   "youtube_short": 476,
    "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1911,14 +1936,14 @@
   },
   "2026-12-07c": {
    "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
-   "youtube_short": 729,
+   "youtube_short": 730,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07b": {
    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
-   "youtube_short": 697,
+   "youtube_short": 698,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2177,7 +2202,7 @@
   },
   "2026-11-25": {
    "title": "5 Steam Black Friday Deals Under $1 an Hour",
-   "youtube_short": 313,
+   "youtube_short": null,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
