@@ -91,5 +91,21 @@
   "fix": "root cause: Red Dead 2 has 2 Steam trailers (Launch 3, 60 FPS 5 clean shots), only 5 store screenshots and no DLC to pad the stills reel (3 clean), so no single source reached the 6 gate (runs 47455667439, 47471623591, 47502724281). resolve_footage now pools a game's own trailers (each trimmed 7%/12%) into one steammix source when none reaches 6; autopick skips its global trim for it. branch eng/2026-12-05-fix-mix @3026dbf; gates_failed cleared; rebuild 2026-12-05c after the gate merges",
   "resolved": "2026-12-05T20:53Z",
   "resolved_by": "monitor: no longer reported"
+ },
+ {
+  "id": "delivery--2026-12-11: the brain wrote nothing for today (routine did n",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "",
+  "job": "2026-12-11: the brain wrote nothing for today (routine did n",
+  "opened": "2026-12-11T03:09Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-11T03:09Z",
+    "error": "2026-12-11: the brain wrote nothing for today (routine did not run or stopped)"
+   }
+  ]
  }
 ]

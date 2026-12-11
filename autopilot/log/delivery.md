@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-10 23:31 UTC · took 12 s
+# Delivery check · 2026-12-11 03:09 UTC · took 12 s
 
 ## Problems
-- none
+- 2026-12-11: the brain wrote nothing for today (routine did not run or stopped)
 
 ## Known pause (no alert)
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
@@ -14,21 +14,16 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1271 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1301 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-10 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-10b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-10c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-11b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-11b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-11b: {'video': 'C6wzZKSTQEw', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-05 | youtube_short | direct (own API) | 2026-12-05T23:00:00.000Z | https://www.youtube.com/shorts/zbzyrDM-Keg | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
-| 2026-12-05 | instagram_reel | direct (own API) | 2026-12-05T23:00:00.000Z | 18652861786031488 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
-| 2026-12-05b | youtube_short | direct (own API) | 2026-12-05T14:00:00.000Z | https://www.youtube.com/shorts/vBBgdi5ugtI | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
-| 2026-12-05b | instagram_reel | direct (own API) | 2026-12-05T14:00:00.000Z | 18127370812939809 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
-| 2026-12-05c | youtube_short | direct (own API) | 2026-12-05T17:19:00.000Z | https://www.youtube.com/shorts/cj_QGnRzGGo | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
-| 2026-12-05c | instagram_reel | direct (own API) | 2026-12-05T17:19:00.000Z | 17921317725516021 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-06 | youtube_short | direct (own API) | 2026-12-06T23:00:00.000Z | https://www.youtube.com/shorts/lpJmz59riTg | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-06 | instagram_reel | direct (own API) | 2026-12-06T23:00:00.000Z | 18082129952431239 | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-06b | youtube_short | direct (own API) | 2026-12-06T14:00:00.000Z | https://www.youtube.com/shorts/4OP-ZecVf8g | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
@@ -59,3 +54,4 @@ GitHub Actions minutes used this month: ~1271 (public repo: free, no cap)
 | 2026-12-10b | instagram_reel | direct (own API) | 2026-12-10T14:00:00.000Z | 18029222903928416 | The Last of Us 2 Costs You $2.17 an Hour. Worth It |
 | 2026-12-10c | youtube_short | direct (own API) | 2026-12-10T12:00:00.000Z | https://www.youtube.com/shorts/nqLHaJU8eAo | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10c | instagram_reel | direct (own API) | 2026-12-10T12:00:00.000Z | 18118073881871075 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-11b | youtube_short | direct (own API) | 2026-12-11T14:00:00.000Z | https://www.youtube.com/shorts/C6wzZKSTQEw | Days Gone Costs You $1.10 an Hour. Worth It? |
