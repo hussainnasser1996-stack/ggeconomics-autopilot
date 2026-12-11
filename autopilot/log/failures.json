@@ -98,7 +98,7 @@
   "target": "",
   "job": "2026-12-11: the brain wrote nothing for today (routine did n",
   "opened": "2026-12-11T03:09Z",
-  "status": "open",
+  "status": "owner",
   "kind": "delivery",
   "runs": [
    {
@@ -106,6 +106,8 @@
     "at": "2026-12-11T03:09Z",
     "error": "2026-12-11: the brain wrote nothing for today (routine did not run or stopped)"
    }
-  ]
+  ],
+  "notified": "2026-12-11T04:40Z",
+  "fix": "root cause: the 00:15 UTC brain routine (session_01QgVRyCQrumzohubBHKbUHM) committed only 2026-12-11b (83c2733, 00:17Z) and stopped: no queue/2026-12-11 (main 23:00) or 2026-12-11c (12:00), no review.md entry for 11 Dec, no brain branch on origin. Not a code fault the fixer can repair, and the fixer does not write posts. Owner action: re-run the brain routine for D=2026-12-11 (it writes only the missing slots, BRAIN.md step 0.2); c needs to land before ~11:00 UTC to make its 12:00 slot, main before ~22:00 UTC."
  }
 ]
