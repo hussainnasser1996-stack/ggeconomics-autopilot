@@ -32,3 +32,4 @@
 - 2026-12-03: merged eng/2026-12-03-fix-stills after a passing dry build
 - 2026-12-05: merged eng/2026-12-05-fix-mix after a passing dry build
 - 2026-12-06: merged eng/2026-12-06 after a passing dry build
+- 2026-12-11: merged eng/2026-12-11-fix-tag after a passing dry build
