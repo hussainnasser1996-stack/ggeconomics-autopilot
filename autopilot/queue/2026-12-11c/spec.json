@@ -1,0 +1,18 @@
+{
+ "spec": {
+  "tag": "TGA WINNER · COST PER HOUR #59",
+  "headline": "CRIMSON DESERT COSTS YOU |99¢/HR|",
+  "topic": "Crimson Desert (Pearl Abyss, out 19 Mar 2026) won Best Community Support at The Game Awards 2026 (ScreenRant winners list, ComicBook, 11 Dec). Steam US appid 3321460 'Crimson Desert Enhanced' $69.99, no discount (storesearch + appdetails cc=us, 11 Dec ~04:40 UTC; no countdown → E8 n/a) ÷ HLTB main 71 h (Dekudeals 11 Dec: main 71, +extra 140.5, completionist 254; Pearl Abyss 50-80 h, Beebom 60-80 h) = 99¢/h (69.99/71 = 0.986). Completionist 254 h = 28¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B.",
+  "cards": [
+   {"kind": "big", "line": "hook", "value": "99¢/HR", "label": "Crimson Desert, main story", "note": "$69.99 ÷ 71 h to beat · our math", "color": "#D4FF3A"},
+   {"kind": "pair", "line": "movie", "a": {"value": "99¢/HR", "label": "CRIMSON DESERT"}, "b": {"value": "$6/HR", "label": "MOVIE TICKET"}, "note": "~$12 ticket for a 2-hour film"}
+  ],
+  "credit": "GAMEPLAY: PEARL ABYSS · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "vo": "vo/d_2026_12_11c/vo.wav",
+  "timelinePath": "vo/d_2026_12_11c/timeline.json",
+  "timeline": {"duration": 1, "lines": [], "words": []},
+  "noBed": true,
+  "clips": []
+ }
+}

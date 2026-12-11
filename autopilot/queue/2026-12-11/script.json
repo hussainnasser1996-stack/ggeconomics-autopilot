@@ -1,0 +1,13 @@
+{
+ "id": "d_2026_12_11",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {"id": "hook", "text": "GTA 6 won GOTY at $1.48 an hour. Expedition 33: $1.63"},
+  {"id": "math", "text": "$79.99 ÷ 54 hours vs $47.99 ÷ 29.5"},
+  {"id": "movie", "text": "A movie ticket costs $6 an hour"},
+  {"id": "out", "text": "Comment a game. We price it next."}
+ ]
+}

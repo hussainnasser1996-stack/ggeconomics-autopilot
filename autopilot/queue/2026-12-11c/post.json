@@ -1,0 +1,27 @@
+{
+ "title": "Crimson Desert Costs You 99¢ an Hour. Worth It?",
+ "caption": "Crimson Desert just won Best Community Support at The Game Awards. It's $69.99 on Steam, and HowLongToBeat players average 71 hours for the main story: 99 cents an hour (Pearl Abyss said 50-80 h). Go 100% (254 h) and it's 28 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Crimson Desert take you?\n\nSources: Steam store (US price, 11 Dec), HowLongToBeat via Dekudeals, The Game Awards winners (ScreenRant)",
+ "ig_first_line": "71 hours of story for $69.99: Crimson Desert costs you 99 cents an hour, a movie costs $6.",
+ "hashtags": ["#CrimsonDesert", "#gaming", "#shorts", "#gamingnews", "#crimsondesertworthit"],
+ "title_candidates": [
+  {"t": "Crimson Desert Costs You 99¢ an Hour. Worth It?", "score": 10},
+  {"t": "Crimson Desert Worth It? 99¢ an Hour", "score": 9},
+  {"t": "Crimson Desert: 71 Hours for $69.99", "score": 6},
+  {"t": "Crimson Desert vs a Movie: 99¢ vs $6 an Hour", "score": 8},
+  {"t": "Is Crimson Desert Worth $69.99?", "score": 7}
+ ],
+ "localized": {
+  "es": {"title": "Crimson Desert te cuesta 99¢ por hora. ¿Vale la pena?"},
+  "pt-BR": {"title": "Crimson Desert custa 99¢ por hora. Vale a pena?"},
+  "ar": {"title": "Crimson Desert يكلفك 99¢ في الساعة. هل يستحق؟"},
+  "hi": {"title": "Crimson Desert की कीमत 99¢ प्रति घंटा। क्या यह इसके लायक है?"},
+  "id": {"title": "Crimson Desert Cuma 99¢ per Jam. Worth It?"}
+ },
+ "keywords": ["crimson desert is it worth it", "crimson desert ps5 review", "crimson desert how many chapters"],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {"E9": "control", "E10": "B"}
+}

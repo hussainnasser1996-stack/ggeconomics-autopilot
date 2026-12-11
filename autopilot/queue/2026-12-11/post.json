@@ -1,0 +1,27 @@
+{
+ "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
+ "caption": "GTA 6 just won Game of the Year at The Game Awards. At $79.99 for about 54 hours of main story (HowLongToBeat) it costs you $1.48 an hour. Last year's winner, Clair Obscur: Expedition 33, is $47.99 on Steam this week for about 29.5 hours: $1.63 ($2.03 at full price). A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nWhich Game of the Year gave you more hours?\n\nSources: The Game Awards winners (ScreenRant, Beebom), Rockstar (GTA 6 price), Steam store (US price, 11 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "The new Game of the Year costs you less per hour than last year's: GTA 6 $1.48, Expedition 33 $1.63.",
+ "hashtags": ["#GTA6", "#gaming", "#shorts", "#gamingnews", "#gameawards"],
+ "title_candidates": [
+  {"t": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour", "score": 10},
+  {"t": "GTA 6 Won GOTY. It Costs You $1.48 an Hour", "score": 9},
+  {"t": "Game of the Year GTA 6 vs Last Year's: $1.48 vs $1.63", "score": 7},
+  {"t": "GTA 6 Is Worth It? GOTY at $1.48 an Hour", "score": 8},
+  {"t": "The New GOTY Is Cheaper per Hour Than the Last", "score": 6}
+ ],
+ "localized": {
+  "es": {"title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 por hora"},
+  "pt-BR": {"title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 por hora"},
+  "ar": {"title": "GTA 6 ضد Expedition 33: $1.48 مقابل $1.63 في الساعة"},
+  "hi": {"title": "GTA 6 vs Expedition 33: $1.48 बनाम $1.63 प्रति घंटा"},
+  "id": {"title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 per Jam"}
+ },
+ "keywords": ["gta 6 is it worth it", "gta 6 game of the year", "expedition 33 is it worth it"],
+ "hook_style": "versus",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "23:00",
+ "experiment": {"E9": "gta", "E11": "B", "E10": "A"}
+}
