@@ -5,7 +5,7 @@
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
    "viewCount": 43139,
    "subscriberCount": 18,
-   "videoCount": 77
+   "videoCount": 79
   },
   "traffic_sources": {
    "SHORTS": 13557,
@@ -21,26 +21,26 @@
    "NOTIFICATION": 1
   },
   "videos": {
-   "Aq5_tQTPXrY": {
-    "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
+   "C6wzZKSTQEw": {
+    "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 0,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "dur": 12
    },
-   "C6wzZKSTQEw": {
-    "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
+   "Aq5_tQTPXrY": {
+    "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
+    "views": 291,
+    "likes": 2,
+    "comments": 1,
     "dur": 12
    },
    "ERBIsXkgGvw": {
     "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
     "published": "2026-12-10",
-    "views": 214,
+    "views": 225,
     "likes": 0,
     "comments": 1,
     "dur": 16
@@ -48,7 +48,7 @@
    "LNX-iHJW9bQ": {
     "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
     "published": "2026-12-10",
-    "views": 44,
+    "views": 45,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -56,7 +56,7 @@
    "nqLHaJU8eAo": {
     "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-10",
-    "views": 711,
+    "views": 737,
     "likes": 0,
     "comments": 1,
     "dur": 12
@@ -64,15 +64,15 @@
    "FQvyRJLy73w": {
     "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
     "published": "2026-12-09",
-    "views": 297,
-    "likes": 4,
+    "views": 314,
+    "likes": 5,
     "comments": 4,
     "dur": 14
    },
    "la5fxMIBeJo": {
     "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 1015,
+    "views": 1025,
     "likes": 7,
     "comments": 3,
     "dur": 12
@@ -80,7 +80,7 @@
    "KUxB6wN9wcQ": {
     "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 558,
+    "views": 567,
     "likes": 1,
     "comments": 1,
     "dur": 12
@@ -101,7 +101,7 @@
    "BzCTm0cowPU": {
     "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
     "published": "2026-12-08",
-    "views": 474,
+    "views": 476,
     "likes": 5,
     "comments": 1,
     "dur": 13,
@@ -149,7 +149,7 @@
     "hold_1s": 112,
     "hold_3s": 106,
     "hold_end": 15,
-    "vs_similar_3s": 0.21,
+    "vs_similar_3s": 0.22,
     "dur_s": 14
    },
    "o14BkxLQY-8": {
@@ -675,7 +675,7 @@
    "OzXgC13eM6c": {
     "title": "Celeste Costs You 59\u00a2 an Hour. Worth It?",
     "published": "2026-11-28",
-    "views": 659,
+    "views": 661,
     "likes": 1,
     "comments": 1,
     "dur": 11,
@@ -773,7 +773,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 63.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 108,
+    "hold_3s": 103,
+    "hold_end": 21,
+    "vs_similar_3s": 0.21,
+    "dur_s": 15
    },
    "gPYM6InNBmw": {
     "title": "Hogwarts Legacy Costs You 22\u00a2 an Hour. Worth It?",
@@ -786,7 +791,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 81.7,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 118,
+    "hold_end": 33,
+    "vs_similar_3s": 0.44,
+    "dur_s": 13
    },
    "pqPrl4AgZwo": {
     "title": "5 Steam Black Friday Deals Under $1 an Hour",
@@ -813,320 +823,329 @@
   {
    "title": "Official ASL Feed: The Game Awards 2026",
    "channel": "thegameawards",
-   "views": 5233683,
+   "views": 5367026,
    "published": "2026-12-11"
   },
   {
    "title": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
    "channel": "IGN",
-   "views": 1193573,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "The Game Awards 2026 Livestream",
-   "channel": "GameSpot",
-   "views": 980485,
+   "views": 1930197,
    "published": "2026-12-11"
   },
   {
    "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
    "channel": "KINGDOM HEARTS",
-   "views": 547686,
+   "views": 667971,
    "published": "2026-12-11"
   },
   {
    "title": "We Played Hide and Seek\u2026 in Ghillie Suits",
    "channel": "SMii7Yplus",
-   "views": 1250129,
+   "views": 1564523,
    "published": "2026-12-10"
+  },
+  {
+   "title": "The Game Awards 2026 Livestream",
+   "channel": "GameSpot",
+   "views": 1000672,
+   "published": "2026-12-11"
   },
   {
    "title": "The Scariest Game I\u2019ve Played In A While\u2026",
    "channel": "CaseOh",
-   "views": 531121,
+   "views": 704532,
    "published": "2026-12-10"
+  },
+  {
+   "title": "THE GAME AWARDS 2026 LIVE!\ud83d\udd34Full Stream\ud83d\udd34 (12-10)",
+   "channel": "Maximilian Dood",
+   "views": 911023,
+   "published": "2026-12-11"
   },
   {
    "title": "Knights of the Old Republic Remake\u2122 | Announcement Trailer",
    "channel": "Star Wars",
-   "views": 584170,
+   "views": 1000518,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | JOHN/DRAC | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1027538,
    "published": "2026-12-11"
   },
   {
    "title": "ARMORED CORE PRISONER'S VIGIL | Announcement Trailer",
    "channel": "Bandai Namco Entertainment America",
-   "views": 345362,
+   "views": 517618,
    "published": "2026-12-11"
   },
   {
    "title": "Our Season Could End ALREADY? Wheel of MUT! Ep. #22",
    "channel": "MMG",
-   "views": 319854,
+   "views": 380388,
    "published": "2026-12-10"
-  },
-  {
-   "title": "Knights of the Old Republic Remake\u2122 | Announcement Trailer",
-   "channel": "Star Wars",
-   "views": 603537,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Our Season Could End ALREADY? Wheel of MUT! Ep. #22",
-   "channel": "MMG",
-   "views": 323515,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "ARMORED CORE PRISONER'S VIGIL | Announcement Trailer",
-   "channel": "Bandai Namco Entertainment America",
-   "views": 358487,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)",
-   "channel": "Punish",
-   "views": 1242671,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "Street Fighter 6 - Tifa Gameplay Trailer",
-   "channel": "Street Fighter",
-   "views": 540690,
-   "published": "2026-12-11"
   },
   {
    "title": "Doctor Doom Joins Marvel Rivals | Season 12 Trailer",
    "channel": "Marvel Rivals",
-   "views": 634311,
+   "views": 1069440,
    "published": "2026-12-11"
   },
   {
    "title": "PERFECT GUESSING RANKS",
    "channel": "Jynxzi",
-   "views": 422987,
+   "views": 560125,
    "published": "2026-12-10"
+  },
+  {
+   "title": "Street Fighter 6 - Tifa Gameplay Trailer",
+   "channel": "Street Fighter",
+   "views": 671229,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)",
+   "channel": "Punish",
+   "views": 1314358,
+   "published": "2026-12-10"
+  },
+  {
+   "title": "Help Hay Day Complete This Holiday Delivery!",
+   "channel": "Hay Day",
+   "views": 391706,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "I Watched the Game Awards 2026",
+   "channel": "Asmongold TV  ",
+   "views": 678029,
+   "published": "2026-12-11"
   },
   {
    "title": "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer",
    "channel": "FINAL FANTASY",
-   "views": 205667,
+   "views": 261124,
    "published": "2026-12-11"
   },
   {
    "title": "DO NOT SLIP IN THE BATHROOM..",
    "channel": "Tyler & Snowi",
-   "views": 487243,
+   "views": 755005,
    "published": "2026-12-11"
   },
   {
    "title": "Gilla VR Is TOO Funny",
    "channel": "Wackawackamunv2",
-   "views": 238773,
+   "views": 292717,
    "published": "2026-12-10"
-  },
-  {
-   "title": "The Game Awards 2026 LIVE \u2013 Game Reveals & Game of the Year",
-   "channel": "Destin",
-   "views": 213843,
-   "published": "2026-12-11"
   },
   {
    "title": "Ace Attorney: Next Chapter Reveal Trailer | The Game Awards 2026",
    "channel": "GamersPrey",
-   "views": 206576,
+   "views": 255111,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "The Game Awards 2026 - All Winners",
+   "channel": "BrosClanYt",
+   "views": 536437,
    "published": "2026-12-11"
   },
   {
    "title": "I Found & Restored an Abandoned Corvette in GTA 6!",
    "channel": "Camodo Gaming",
-   "views": 144930,
+   "views": 171247,
    "published": "2026-12-10"
+  },
+  {
+   "title": "The Game Awards 2026 LIVE \u2013 Game Reveals & Game of the Year",
+   "channel": "Destin",
+   "views": 221106,
+   "published": "2026-12-11"
   },
   {
    "title": "\ud83d\udd34GOD GAMER GAUNTLET IRL \ud83d\udd34THE GAME AWARDS WATCH PARTY AT 4 PT\ud83d\udd34",
    "channel": "Ludwig",
-   "views": 478526,
+   "views": 503786,
    "published": "2026-12-11"
-  },
-  {
-   "title": "\ud83d\udd34 LIVE\u2757\ufe0f The Game Awards! [Watch Party]",
-   "channel": "Luke Stephens LIVE",
-   "views": 267232,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Minecraft But You PAINT The World!",
-   "channel": "PrestonPlayz",
-   "views": 244626,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "GUILTY GEAR -STRIVE- Season Pass 5 Playable Character #3 [Ragna the Bloodedge] Trailer",
-   "channel": "arcsystemworks",
-   "views": 229266,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "I Built a SECRET Underground Base to Escape Village..",
-   "channel": "Cash",
-   "views": 631076,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "ROBLOX PEPPA'S HOUSE ANOMALY..",
-   "channel": "Foltyn",
-   "views": 988073,
-   "published": "2026-12-10"
   }
  ],
  "notes": [
-  "retention lJlqZTl47Pw: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM",
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 44 views after 24h: The Last of Us 2 Costs You $2.17 an Hour | youtube 45 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 14 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 26 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 45 views after 24h: The Last of Us 2 Costs You $2.17 an Hour | youtube 45 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 14 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 26 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   70.21979900333966,
-   9305751,
-   7080,
-   " Mr Mandal Magic ",
-   "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   58.24528761557957,
-   8100042,
-   31000,
+   81.32005974775214,
+   11308999,
+   33600,
    "Maawithme ",
    "\ud83d\ude31Gangnam style\ud83e\uddb6\ud83c\udffb Trend \ud83e\udd2a | VICE CITY | GTA 6 GAMEPLAY#shorts#viral"
   ],
   [
-   39.27652717611595,
-   8333330,
-   1320,
+   76.88573956037693,
+   10692328,
+   33600,
+   "Maawithme ",
+   "\ud83d\ude1b\ud83d\ude1bGangnam style\ud83d\ude18 Trend \ud83e\udd2a | VICE CITY | GTA 6 GAMEPLAY#shorts#viral"
+  ],
+  [
+   42.99558845870296,
+   9122406,
+   1400,
    "GTAInsider",
    "Jason Forgot How to Eat in GTA 6 \ud83d\udc80"
   ],
   [
-   19.512317351374445,
-   7072748,
-   24800,
-   "GameCompare",
-   "GTA 6 vs The Last of Us Part 2 \u2013 Sand Physics Comparison \ud83d\udc80 #gta6 #thelastofus2 #gaming #comparison"
+   41.99018419729922,
+   2755171,
+   5080,
+   "GjonyBronx",
+   "\u201eHey papi\u201d was all I needed\ud83e\udd2a #gta #gaming #gta6 #gtavi"
   ],
   [
-   16.83646860646998,
-   3500970,
-   35100,
-   "RMaxxEdits",
-   "13 Years Of Unforgettable Memories \ud83d\udc94\ud83e\udd40#shorts #gta5 #gta #gta6 #grandtheftauto"
+   19.617582155424344,
+   2425844,
+   3310,
+   "Vice City Dispatch",
+   "I Called In SICK For GTA 6 \ud83e\udd12"
   ],
   [
-   13.6759958114749,
-   3930393,
-   73900,
-   "DominoFlix",
-   "I Played Draw Bridge Gamein GTA 6 Gameplay|DrawBridgeChallenge #crazygameplay#gta6#shorts"
-  ],
-  [
-   12.956329042851038,
-   24853214,
-   97600,
-   "GTA6-\u76f4\u9a71\u8d5b\u9053",
-   "#gta#gta6#shorts"
-  ],
-  [
-   11.841759746310835,
-   5844730,
-   88100,
+   13.787592921614241,
+   6840816,
+   88600,
    "PrajaGamer",
    "Jason Is Merciless \u2705 GTA 6"
   ],
   [
-   11.581808403340078,
-   58366487,
-   91800,
-   "GTA6-\u730e\u9b54\u90fd\u5e02",
-   "\u4e00\u8d77\u6765\u8df3\u821e\u5427#gta  #gta6  #shorts"
+   10.48236902460924,
+   8179764,
+   2650000,
+   "Mu Mu Life Diary",
+   "\u9c81\u7c73\u597d\u5bb3\u6015#gta  #gta6  #shorts #kpop"
   ],
   [
-   8.739631750753597,
-   16671,
-   685,
+   8.889516082330314,
+   16762,
+   696,
    "Divine Rekha Healing",
    "\u0938\u093f\u0902\u0939 \u0930\u093e\u0936\u093f: \u0906\u092a\u0915\u0940 \u0939\u0940 \u0930\u093e\u0936\u093f \u092e\u0947\u0902 \u0917\u0941\u0930\u0941 \u0909\u0932\u094d\u091f\u0947! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u0938\u093f\u0902\u0939\u0930\u093e\u0936\u093f #WeeklyRashifal #Shorts"
   ],
   [
-   8.444874102922936,
-   7964948,
-   146000,
-   "LOLIK",
-   "They Kept This 18 Year Old Meme ALIVE in GTA 6?! #shorts #gaming #gta6 #gtavi"
+   6.018062907638182,
+   29749633,
+   11900,
+   "Pixel 3D",
+   "GTA 6-Hulk Vs Spiderman Challenge\ud83d\ude31 29 #hulk #spiderman #gta"
   ],
   [
-   7.326816101742223,
-   5724382,
-   2650000,
-   "Mu Mu Life Diary",
-   "\u9732\u897f\u4e9a\u518d\u627e\u4ec0\u4e48\u4e1c\u897f\u5462#gta  #gta6  #shorts #kpop"
-  ],
-  [
-   5.8449741695458455,
-   6992924,
-   241000,
-   "\ud835\udc01\ud835\udc08\ud835\udc0a\ud835\udc11\ud835\udc00\ud835\udc0c\u4e42\ud835\udc17",
-   "#gta6"
-  ],
-  [
-   5.425784851123444,
-   4531305,
-   16400,
-   "PatchedOut",
-   "China Wants Rockstar to Fix GTA 6 Because Of This"
-  ],
-  [
-   5.35427993595854,
-   52252,
-   18300,
+   5.987649075592616,
+   58433,
+   18400,
    "Nakshtranama",
    "\u0924\u0941\u0932\u093e \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0930\u0941\u0915\u0947 \u0915\u093e\u092e \u0939\u094b\u0902\u0917\u0947 \u092a\u0942\u0930\u0947! \u0927\u0928, \u0915\u0930\u093f\u092f\u0930 \u0914\u0930 \u0930\u093f\u0936\u094d\u0924\u094b\u0902  #viral #astro"
   ],
   [
-   5.139448525766518,
-   116199,
-   4530,
+   5.621573421055843,
+   9443096,
+   116000,
+   "3oey Gaming",
+   "Special gift for the police station \ud83d\ude2d - GTA 6"
+  ],
+  [
+   5.592898118467346,
+   126797,
+   4540,
    "Peak Clips Gaming",
    "This $5 Indie Game Just Hit Steam's Top Sellers!"
   ],
   [
-   4.657177971142633,
-   143155,
-   18200,
+   5.235332724526753,
+   793732,
+   13500,
+   "Lone Wastelander",
+   "Why This Crazy YouTuber Is Being Put Into Metro 2039"
+  ],
+  [
+   4.998048445000665,
+   152978,
+   18300,
    "whistrey",
    "Big PS5 news about physical discs dropped today #ps5 #sony #playstation"
   ],
   [
-   3.523766754030382,
-   6395,
+   4.630101799192775,
+   2791360,
+   102000,
+   "Rank All 67",
+   "Ranking GTA 6 Aura Farming Moments\ud83d\ude31"
+  ],
+  [
+   3.670888837427741,
+   6662,
    21400,
    "Carrot Tarot",
    "LIBRA \u264e This Tower Moment Could Change Everything! | Dec 7\u201313 Tarot Reading"
   ],
   [
-   3.487399497460248,
-   6329,
+   3.5221136969135576,
+   6392,
    21400,
    "Carrot Tarot",
    "CANCER \u264b A Bittersweet Victory Opens a New Door! | Dec 7\u201313 Tarot Reading"
   ],
   [
-   3.3849939142681085,
-   513201,
-   13400,
-   "Lone Wastelander",
-   "Why This Crazy YouTuber Is Being Put Into Metro 2039"
+   3.1275840650315008,
+   5676,
+   21400,
+   "Carrot Tarot",
+   "VIRGO \u264d Important Messages & a Hidden Warning! | Dec 7\u201313 Tarot Reading"
+  ],
+  [
+   3.0740075748070934,
+   29999,
+   18400,
+   "Nakshtranama",
+   "\u0935\u0943\u0937\u092d \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0936\u0928\u093f \u0939\u0941\u090f \u092e\u093e\u0930\u094d\u0917\u0940 \u091c\u093c\u093f\u0926 \u0906\u092a\u0915\u0940 \u0924\u094b \u091c\u0940\u0924 \u092a\u0915\u094d\u0915\u0940 #viral #astrology"
+  ],
+  [
+   2.967145626331316,
+   2226256,
+   2560000,
+   "Makeshift Project",
+   "What Made More Money GTA VI In One Day Or These Franchsies? #shorts #money #gta6 #movie #marvel"
   ]
  ],
  "ig_graph": {
+  "17983374687132093": {
+   "sent": "2026-12-11",
+   "type": "reel",
+   "caption": "36.5 hours of Deacon and the Freakers for $39.99. That's $1.10 an hour, a movie is $6.\nDays Gone is $39.99 on Steam. HowLongToBeat players average 36.5 hours for the main story: $1.10 an hour (Bend's own estimate is 30-35 h). Go 100% (65.5 h) and it's 61 cents. A $12 movie ticket for 2 hours is $6 a",
+   "link": "https://www.instagram.com/reel/Dgz5jtyxVsG/",
+   "likes": 0,
+   "comments": 0,
+   "views": 24,
+   "reach": 15,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5211
+  },
+  "18086094836443776": {
+   "sent": "2026-12-11",
+   "type": "reel",
+   "caption": "71 hours of story for $69.99: Crimson Desert costs you 99 cents an hour, a movie costs $6.\nCrimson Desert just won Best Community Support at The Game Awards. It's $69.99 on Steam, and HowLongToBeat players average 71 hours for the main story: 99 cents an hour (Pearl Abyss said 50-80 h). Go 100% (254",
+   "link": "https://www.instagram.com/reel/Dgzryq4h5eI/",
+   "likes": 1,
+   "comments": 0,
+   "views": 143,
+   "reach": 113,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5813
+  },
   "18003375494822903": {
    "sent": "2026-12-10",
    "type": "reel",
@@ -1135,7 +1154,7 @@
    "likes": 1,
    "comments": 0,
    "views": 138,
-   "reach": 110,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
@@ -1148,12 +1167,12 @@
    "link": "https://www.instagram.com/reel/DgxUyAfqVkx/",
    "likes": 0,
    "comments": 0,
-   "views": 11,
-   "reach": 9,
+   "views": 15,
+   "reach": 11,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2841
+   "ig_reels_avg_watch_time": 2826
   },
   "18118073881871075": {
    "sent": "2026-12-10",
@@ -1797,95 +1816,67 @@
    "shares": 0,
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5615
-  },
-  "18107023265374837": {
-   "sent": "2026-11-21",
-   "type": "reel",
-   "caption": "A movie costs you $6 an hour. Stardew Valley costs 28 cents. Go 100% and it's 9 cents.\nStardew Valley is $14.99 on Steam and takes about 53 hours to beat (HowLongToBeat main story): 28 cents an hour. A $12 movie ticket for 2 hours is $6 an hour. Go 100% (about 173 hours) and it drops to 9 cents an h",
-   "link": "https://www.instagram.com/reel/DgALrLtwx3U/",
-   "likes": 0,
-   "comments": 0,
-   "views": 173,
-   "reach": 129,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8087
-  },
-  "17927512206442512": {
-   "sent": "2026-11-20",
-   "type": "reel",
-   "caption": "19 million copies before most people even got home from work. That's the GTA 6 estimate. GTA 5 did 11M.\nSensor Tower estimates GTA 6 sold about 19 million copies and $1.84 billion by launch-day morning (digital, pre-orders included). GTA 5 sold 11.21 million in its first 24 hours in 2013. Take-Two h",
-   "link": "https://www.instagram.com/reel/Df-ya8mtDZW/",
-   "likes": 0,
-   "comments": 0,
-   "views": 118,
-   "reach": 106,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4924
   }
  },
  "ig_account": {
   "username": "ggeconomics",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 66
+  "media_count": 68
  },
  "per_post": {
   "2026-12-11c": {
    "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 291,
+   "instagram_reel": 143,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-11b": {
    "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 18,
+   "instagram_reel": 24,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-10c": {
    "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 711,
+   "youtube_short": 737,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-10b": {
    "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
-   "youtube_short": 44,
-   "instagram_reel": 11,
+   "youtube_short": 45,
+   "instagram_reel": 15,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-10": {
    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
-   "youtube_short": 214,
+   "youtube_short": 225,
    "instagram_reel": 138,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-09c": {
    "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
-   "youtube_short": 558,
+   "youtube_short": 567,
    "instagram_reel": 129,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-09b": {
    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
-   "youtube_short": 1015,
+   "youtube_short": 1025,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-09": {
    "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
-   "youtube_short": 297,
+   "youtube_short": 314,
    "instagram_reel": 124,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1899,7 +1890,7 @@
   },
   "2026-12-08b": {
    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
-   "youtube_short": 474,
+   "youtube_short": 476,
    "instagram_reel": 133,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2102,7 +2093,7 @@
   },
   "2026-11-28c": {
    "title": "Celeste Costs You 59\u00a2 an Hour. Worth It?",
-   "youtube_short": 659,
+   "youtube_short": 661,
    "instagram_reel": 125,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2250,7 +2241,7 @@
   "2026-11-21c": {
    "title": "Stardew Valley Costs You 28\u00a2 an Hour. Worth It?",
    "youtube_short": null,
-   "instagram_reel": 173,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2285,7 +2276,7 @@
   "2026-11-20": {
    "title": "GTA 6 Sales: Est. 19M Copies. Did You Buy It?",
    "youtube_short": null,
-   "instagram_reel": 118,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
