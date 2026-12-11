@@ -1,5 +1,1 @@
-OVERLAY SAFE: FAIL
-  frame 65: right zone 0.24% overlay ink
-  frame 162: right zone 0.25% overlay ink
-  frame 251: right zone 0.25% overlay ink
-  frame 335: right zone 0.24% overlay ink
+OVERLAY SAFE: PASS

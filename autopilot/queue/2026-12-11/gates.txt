@@ -1,5 +1,4 @@
 VO similarity 1.00
 duration 13.2s
 music: library pump.m4a (fallback: footage: speech in 52% of the best window)
-FAIL
-overlay safe zones FAIL
+PASS
