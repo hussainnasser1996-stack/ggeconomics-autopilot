@@ -221,3 +221,4 @@
 - 2026-12-11 12:25 UTC no open failures
 - 2026-12-11 14:25 UTC no open failures
 - 2026-12-11 16:25 UTC entry 'delivery--2026-12-11: NOT BOOKED (gates failed)': cause = top-bar tag chip (43 chars) overflowed into the right UI zone (x 939-953, 0.24% ink, limit 0.20%) because only the font shrank, not the letter-spacing; the 13.2s duration line was info, the only FAIL was overlay safe. Fix = tag font sized to the available row width + spacing scaled (branch eng/2026-12-11-fix-tag @8119933; local overlay_safe re-run 0.00%). Result: pending gate merge, then clear gates_failed + build.yml -f date=2026-12-11 (slot 23:00 UTC).
+- 2026-12-11 16:56 UTC gate merged eng/2026-12-11-fix-tag (631298d); cleared queue/2026-12-11/gates_failed and dispatched build.yml -f date=2026-12-11.
