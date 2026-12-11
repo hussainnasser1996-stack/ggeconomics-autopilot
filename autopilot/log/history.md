@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-11c · Crimson Desert Costs You 99¢ an Hour. Worth It? · footage: Crimson Desert Enhanced — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-11b · Days Gone Costs You $1.10 an Hour. Worth It? · footage: Days Gone — Fight Survive US EN · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-10c · Fallout 4 Costs You 71¢ an Hour. Worth It? · footage: Fallout 4 — Fallout 4 Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-10b · The Last of Us 2 Costs You $2.17 an Hour. Worth It? · footage: The Last of Us™ Part II Remastered — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC

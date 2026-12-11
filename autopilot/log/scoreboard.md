@@ -8,12 +8,13 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-11c | — | — | — | — | 0 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-11b | 0 | — | — | — | 0 | Days Gone Costs You $1.10 an Hour. Worth It? |
 | 2026-12-10c | 694 | 119 | — | — | 813 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10b | 40 | 5 | — | — | 45 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
-| 2026-12-10 | 167 | 138 | — | — | 305 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-10 | 190 | 138 | — | — | 328 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-09c | 557 | 129 | — | — | 686 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
-| 2026-12-09b | 987 | 141 | — | — | 1128 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
+| 2026-12-09b | 993 | 141 | — | — | 1134 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09 | 294 | 124 | — | — | 418 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-08c | 71 | 117 | — | — | 188 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
 | 2026-12-08b | 474 | 133 | — | — | 607 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
@@ -89,11 +90,11 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-11 | 0 | — | — | — | — | — | 0 | — | — | Days Gone Costs You $1.10 an Hour. Worth It? |
-| 2026-12-10 | 167 | — | — | — | — | — | 1 | — | — | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-10 | 190 | — | — | — | — | — | 0 | — | — | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-10 | 40 | — | — | — | — | — | 0 | — | — | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
 | 2026-12-10 | 694 | — | — | — | — | — | 0 | — | — | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-09 | 294 | — | — | — | — | — | 3 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
-| 2026-12-09 | 987 | — | — | — | — | — | 6 | — | — | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
+| 2026-12-09 | 993 | — | — | — | — | — | 7 | — | — | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09 | 557 | — | — | — | — | — | 1 | — | — | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-08 | 45 | 101.2 | 13 | — | — | — | 0 | 0 | 0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-08 | 474 | 79.5 | 10 | 125 | 119 | 0.46 | 5 | 0 | 0 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
