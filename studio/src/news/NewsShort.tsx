@@ -102,6 +102,12 @@ const TopBar: React.FC<{ spec: ShortSpec; total: number; padL?: number; padR?: n
   const { u } = useScale();
   const p = f / total;
   const blink = Math.floor(f / 15) % 2 === 0;
+  const { width } = useVideoConfig();
+  // 11 Dec: a 43-char tag ("GOTY 2026 VS GOTY 2025 · COST PER HOUR #61") shrank its font but not its letter-spacing,
+  // and the row (brand chip ~360u + tag chip) ran 14 px into the right UI zone (overlay safe FAIL). Size the tag to the
+  // room actually left between padL/padR: mono glyph ~0.6em + spacing 2/26 em ≈ 0.68em per char.
+  const tagRoom = width - padL - padR - 360 * u - 14 * u - 58 * u - 24 * u;
+  const tagFs = Math.min(26 * u, tagRoom / (0.68 * Math.max(1, spec.tag.length)));
   return (
     <>
       <div style={{ position: "absolute", top: 0, left: 0, height: 8 * u, width: `${p * 100}%`, background: C.lime, boxShadow: `0 0 ${16 * u}px ${C.lime}` }} />
@@ -112,7 +118,7 @@ const TopBar: React.FC<{ spec: ShortSpec; total: number; padL?: number; padR?: n
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 10 * u, background: C.lime, padding: `${10 * u}px ${18 * u}px`, borderRadius: 12 * u }}>
           <div style={{ width: 12 * u, height: 12 * u, borderRadius: 99, background: C.coral, opacity: blink ? 1 : 0.25 }} />
-          <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26 * u * Math.min(1, 26 / Math.max(1, spec.tag.length)), color: C.ink, letterSpacing: 2 * u, whiteSpace: "nowrap" }}>{spec.tag}</span>
+          <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: tagFs, color: C.ink, letterSpacing: tagFs * 2 / 26, whiteSpace: "nowrap" }}>{spec.tag}</span>
         </div>
       </div>
     </>
