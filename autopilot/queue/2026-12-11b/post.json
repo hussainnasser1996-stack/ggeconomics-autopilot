@@ -1,0 +1,27 @@
+{
+ "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
+ "caption": "Days Gone is $39.99 on Steam. HowLongToBeat players average 36.5 hours for the main story: $1.10 an hour (Bend's own estimate is 30-35 h). Go 100% (65.5 h) and it's 61 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Days Gone take you?\n\nSources: Steam store (US price, 11 Dec), HowLongToBeat via Dekudeals, Shacknews",
+ "ig_first_line": "36.5 hours of Deacon and the Freakers for $39.99. That's $1.10 an hour, a movie is $6.",
+ "hashtags": ["#DaysGone", "#gaming", "#shorts", "#gamingnews", "#daysgoneworthit"],
+ "title_candidates": [
+  {"t": "Days Gone Costs You $1.10 an Hour. Worth It?", "score": 10},
+  {"t": "Days Gone Worth It in 2026? $1.10 an Hour", "score": 9},
+  {"t": "Days Gone: 36.5 Hours for $39.99", "score": 6},
+  {"t": "Days Gone vs a Movie: $1.10 vs $6 an Hour", "score": 8},
+  {"t": "Is Days Gone Worth $39.99 in 2026?", "score": 7}
+ ],
+ "localized": {
+  "es": {"title": "Days Gone te cuesta $1.10 por hora. ¿Vale la pena?"},
+  "pt-BR": {"title": "Days Gone custa $1.10 por hora. Vale a pena?"},
+  "ar": {"title": "Days Gone يكلفك $1.10 في الساعة. هل يستحق؟"},
+  "hi": {"title": "Days Gone की कीमत $1.10 प्रति घंटा। क्या यह इसके लायक है?"},
+  "id": {"title": "Days Gone Cuma $1.10 per Jam. Worth It?"}
+ },
+ "keywords": ["days gone worth it 2026", "days gone is it worth it", "days gone ps5 worth it"],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "experiment": {"E9": "control", "E10": "B"}
+}

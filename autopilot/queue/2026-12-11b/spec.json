@@ -1,0 +1,18 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #60",
+  "headline": "DAYS GONE COSTS YOU |$1.10/HR|",
+  "topic": "Days Gone (Bend Studio / PlayStation Publishing). Steam US appid 1259420 $39.99, no discount (storesearch + appdetails cc=us, 11 Dec ~00:20 UTC; no countdown → E8 n/a) ÷ HLTB main 36.5 h (Dekudeals 11 Dec: main 36.5, +extra 50.5, completionist 65.5; Bend's John Garvin / Chris Reese ~30-35 h golden path via Shacknews / Screen Rant, GameRevolution ~30 h) = $1.10/h (39.99/36.5 = 1.096). Completionist 65.5 h = 61¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 arm B.",
+  "cards": [
+   {"kind": "big", "line": "hook", "value": "$1.10/HR", "label": "Days Gone, main story", "note": "$39.99 ÷ 36.5 h to beat · our math", "color": "#D4FF3A"},
+   {"kind": "pair", "line": "movie", "a": {"value": "$1.10/HR", "label": "DAYS GONE"}, "b": {"value": "$6/HR", "label": "MOVIE TICKET"}, "note": "~$12 ticket for a 2-hour film"}
+  ],
+  "credit": "GAMEPLAY: PLAYSTATION PUBLISHING · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "vo": "vo/d_2026_12_11b/vo.wav",
+  "timelinePath": "vo/d_2026_12_11b/timeline.json",
+  "timeline": {"duration": 1, "lines": [], "words": []},
+  "noBed": true,
+  "clips": []
+ }
+}
