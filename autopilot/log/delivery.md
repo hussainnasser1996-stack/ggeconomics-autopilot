@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-11 03:09 UTC · took 12 s
+# Delivery check · 2026-12-11 09:09 UTC · took 12 s
 
 ## Problems
-- 2026-12-11: the brain wrote nothing for today (routine did not run or stopped)
+- none
 
 ## Known pause (no alert)
 - Buffer not used this run: Buffer API allowance used up until 15 Dec 18:24 UTC (log/buffer_block.json). TikTok is paused until then (it has no other route); Instagram Reels go direct via the Graph API (slot.yml, hourly); YouTube is direct already. Buffer calls today: 0 reads (cap 40).
@@ -14,13 +14,16 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1301 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1320 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-10 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-11: not booked → build re-dispatched (retry 1)
 - 2026-12-11b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-11b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-11b: {'video': 'C6wzZKSTQEw', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-11c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-11c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-11c: {'video': 'Aq5_tQTPXrY', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -55,3 +58,4 @@ GitHub Actions minutes used this month: ~1301 (public repo: free, no cap)
 | 2026-12-10c | youtube_short | direct (own API) | 2026-12-10T12:00:00.000Z | https://www.youtube.com/shorts/nqLHaJU8eAo | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10c | instagram_reel | direct (own API) | 2026-12-10T12:00:00.000Z | 18118073881871075 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-11b | youtube_short | direct (own API) | 2026-12-11T14:00:00.000Z | https://www.youtube.com/shorts/C6wzZKSTQEw | Days Gone Costs You $1.10 an Hour. Worth It? |
+| 2026-12-11c | youtube_short | direct (own API) | 2026-12-11T12:00:00.000Z | https://www.youtube.com/shorts/Aq5_tQTPXrY | Crimson Desert Costs You 99¢ an Hour. Worth It? |
