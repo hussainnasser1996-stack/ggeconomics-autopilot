@@ -224,3 +224,4 @@
 - 2026-12-11 16:56 UTC gate merged eng/2026-12-11-fix-tag (631298d); cleared queue/2026-12-11/gates_failed and dispatched build.yml -f date=2026-12-11.
 - 2026-12-11 17:34 UTC rebuild 48830646756 green: 2026-12-11 gates PASS (overlay safe PASS), YouTube booked pckYdS6bzno for 23:00 UTC; IG goes direct at slot time via slot.yml as for 11b (Buffer allowance pause until 15 Dec = known, TikTok waits). Entry stays 'fixing' until triage/monitor closes it; check next run.
 - 2026-12-11 18:25 UTC no open failures (2026-12-11 entry 'fixing': rebuilt + booked pckYdS6bzno for 23:00 UTC, awaiting monitor close)
+- 2026-12-11 20:25 UTC no open failures (2026-12-11 entry 'fixing': booked pckYdS6bzno for 23:00 UTC, awaiting monitor close)
