@@ -1,18 +1,125 @@
 {
  "spec": {
-  "tag": "GOTY 2026 VS GOTY 2025 · COST PER HOUR #61",
+  "tag": "GOTY 2026 VS GOTY 2025 \u00b7 COST PER HOUR #61",
   "headline": "GOTY GTA 6 |$1.48/HR| VS EXPEDITION 33 $1.63",
-  "topic": "The Game Awards 2026 (10 Dec, Peacock Theater; ended ~04:00 UTC 11 Dec): Grand Theft Auto VI won Game of the Year (ScreenRant winners list bolds it; Beebom 'Grand Theft Auto 6 (WINNER)', both read ~04:35 UTC 11 Dec). Clair Obscur: Expedition 33 was GOTY 2025 (Wikipedia GOTY list). GTA VI Standard $79.99 (Rockstar; used 4-10 Dec) ÷ HLTB main 54 h (Dekudeals 11 Dec, up from 53 h; Beebom 50-65 h) = $1.48/h (79.99/54 = 1.481). Expedition 33 Steam US appid 1903340 $47.99 (20% off $59.99; appdetails cc=us 11 Dec; sale ends 17 Dec per review 7 Dec, so > 48 h → E8 n/a) ÷ HLTB main 29.5 h (Dekudeals 11 Dec; developer ~30 h) = $1.63/h (47.99/29.5 = 1.627); full price $2.03 (caption). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm B (versus), E10 arm A.",
+  "topic": "The Game Awards 2026 (10 Dec, Peacock Theater; ended ~04:00 UTC 11 Dec): Grand Theft Auto VI won Game of the Year (ScreenRant winners list bolds it; Beebom 'Grand Theft Auto 6 (WINNER)', both read ~04:35 UTC 11 Dec). Clair Obscur: Expedition 33 was GOTY 2025 (Wikipedia GOTY list). GTA VI Standard $79.99 (Rockstar; used 4-10 Dec) \u00f7 HLTB main 54 h (Dekudeals 11 Dec, up from 53 h; Beebom 50-65 h) = $1.48/h (79.99/54 = 1.481). Expedition 33 Steam US appid 1903340 $47.99 (20% off $59.99; appdetails cc=us 11 Dec; sale ends 17 Dec per review 7 Dec, so > 48 h \u2192 E8 n/a) \u00f7 HLTB main 29.5 h (Dekudeals 11 Dec; developer ~30 h) = $1.63/h (47.99/29.5 = 1.627); full price $2.03 (caption). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm B (versus), E10 arm A.",
   "cards": [
-   {"kind": "pair", "line": "hook", "a": {"value": "$1.48/HR", "label": "GTA 6 (GOTY)"}, "b": {"value": "$1.63/HR", "label": "EXPEDITION 33"}, "note": "main story · our math"},
-   {"kind": "pair", "line": "movie", "a": {"value": "$1.48/HR", "label": "GTA 6"}, "b": {"value": "$6/HR", "label": "MOVIE TICKET"}, "note": "~$12 ticket for a 2-hour film"}
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.48/HR",
+     "label": "GTA 6 (GOTY)"
+    },
+    "b": {
+     "value": "$1.63/HR",
+     "label": "EXPEDITION 33"
+    },
+    "note": "main story \u00b7 our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.48/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: THE GAME AWARDS, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: THE GAME AWARDS, STEAM, HOWLONGTOBEAT",
   "endLine": "COMMENT A GAME. WE PRICE IT NEXT.",
   "vo": "vo/d_2026_12_11/vo.wav",
   "timelinePath": "vo/d_2026_12_11/timeline.json",
-  "timeline": {"duration": 1, "lines": [], "words": []},
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
   "noBed": true,
-  "clips": []
+  "clips": [
+   {
+    "src": "d_2026_12_11",
+    "from": 27.3,
+    "dur": 1.35,
+    "shot": 10,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 66.5,
+    "dur": 1.29,
+    "shot": 33,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 9.43,
+    "dur": 1.76,
+    "shot": 3,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 46.55,
+    "dur": 2.2,
+    "shot": 21.01,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 67.97,
+    "dur": 1.22,
+    "shot": 34,
+    "zoom": 1.152
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 20.63,
+    "dur": 1.39,
+    "shot": 8.0,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 38.43,
+    "dur": 1.29,
+    "shot": 17,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 35.9,
+    "dur": 1.35,
+    "shot": 15,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 57.97,
+    "dur": 1.22,
+    "shot": 26,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 25.83,
+    "dur": 1.29,
+    "shot": 9,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_11",
+    "from": 6.43,
+    "dur": 1.2,
+    "shot": 2,
+    "zoom": 1.147
+   }
+  ],
+  "noCaptions": true
  }
 }

@@ -9,14 +9,14 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
 | 2026-12-11b | 0 | — | — | — | 0 | Days Gone Costs You $1.10 an Hour. Worth It? |
-| 2026-12-10c | 692 | 119 | — | — | 811 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
-| 2026-12-10b | 37 | 5 | — | — | 42 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
-| 2026-12-10 | 166 | 138 | — | — | 304 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-09c | 555 | 129 | — | — | 684 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
-| 2026-12-09b | 986 | 141 | — | — | 1127 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09 | 292 | 124 | — | — | 416 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-10c | 694 | 119 | — | — | 813 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-10b | 40 | 5 | — | — | 45 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
+| 2026-12-10 | 167 | 138 | — | — | 305 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-09c | 557 | 129 | — | — | 686 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-09b | 987 | 141 | — | — | 1128 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
+| 2026-12-09 | 294 | 124 | — | — | 418 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-08c | 71 | 117 | — | — | 188 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
-| 2026-12-08b | 472 | 133 | — | — | 605 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08b | 474 | 133 | — | — | 607 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 45 | 120 | — | — | 165 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-07c | 729 | 141 | — | — | 870 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-07b | 697 | 140 | — | — | 837 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
@@ -29,7 +29,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-12-05 | 444 | 127 | — | — | 571 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-04c | 402 | 135 | — | — | 537 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-04b | 266 | 120 | — | — | 386 | Pragmata Costs You $3.30 an Hour. Worth It? |
-| 2026-12-04 | 1034 | 112 | — | — | 1146 | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-04 | 1035 | 112 | — | — | 1147 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | 186 | 98 | — | — | 284 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | 695 | 152 | — | — | 847 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 124 | 122 | — | — | 246 | Dead Space Costs You 50¢ an Hour. Worth It? |
@@ -89,14 +89,14 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-11 | 0 | — | — | — | — | — | 0 | — | — | Days Gone Costs You $1.10 an Hour. Worth It? |
-| 2026-12-10 | 166 | — | — | — | — | — | 1 | — | — | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-10 | 37 | — | — | — | — | — | 0 | — | — | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
-| 2026-12-10 | 692 | — | — | — | — | — | 0 | — | — | Fallout 4 Costs You 71¢ an Hour. Worth It? |
-| 2026-12-09 | 292 | — | — | — | — | — | 3 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
-| 2026-12-09 | 986 | — | — | — | — | — | 6 | — | — | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09 | 555 | — | — | — | — | — | 1 | — | — | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-10 | 167 | — | — | — | — | — | 1 | — | — | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
+| 2026-12-10 | 40 | — | — | — | — | — | 0 | — | — | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
+| 2026-12-10 | 694 | — | — | — | — | — | 0 | — | — | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-09 | 294 | — | — | — | — | — | 3 | — | — | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-09 | 987 | — | — | — | — | — | 6 | — | — | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
+| 2026-12-09 | 557 | — | — | — | — | — | 1 | — | — | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-08 | 45 | 101.2 | 13 | — | — | — | 0 | 0 | 0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
-| 2026-12-08 | 472 | 79.5 | 10 | 125 | 119 | 0.46 | 5 | 0 | 0 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
+| 2026-12-08 | 474 | 79.5 | 10 | 125 | 119 | 0.46 | 5 | 0 | 0 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 71 | 67.3 | 8 | 118 | 118 | 0.33 | 1 | 0 | 0 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
 | 2026-12-07 | 1013 | 64.0 | 8 | 112 | 106 | 0.21 | 7 | 0 | 0 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-07 | 697 | 75.3 | 9 | 118 | 113 | 0.41 | 2 | 0 | 0 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
@@ -108,7 +108,7 @@ Followers: YouTube 18 subscribers · Instagram 0 followers
 | 2026-12-05 | 1026 | 67.2 | 9 | 118 | 112 | 0.31 | 4 | 0 | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05 | 14 | 15.3 | 68 | — | — | — | 0 | 0 | 1 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 26 | 91.3 | 11 | — | — | — | 0 | 0 | 0 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
-| 2026-12-04 | 1034 | 84.7 | 10 | 123 | 115 | 0.5 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
+| 2026-12-04 | 1035 | 84.7 | 10 | 123 | 115 | 0.5 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-04 | 266 | 67.4 | 8 | 104 | 100 | 0.17 | 2 | 0 | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 402 | 73.0 | 9 | 117 | 109 | 0.39 | 1 | 0 | 0 | Split Fiction Costs You $2.22 an Hour. Worth It? |
 | 2026-12-03 | 124 | 59.7 | 9 | 106 | 100 | 0.12 | 0 | 0 | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
@@ -205,4 +205,4 @@ Traffic sources (all time): SHORTS 13567, YT_SEARCH 3068, YT_OTHER_PAGE 472, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 37 views after 24h: The Last of Us 2 Costs You $2.17 an Hour | youtube 45 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 14 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 26 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 40 views after 24h: The Last of Us 2 Costs You $2.17 an Hour | youtube 45 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 14 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 26 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo | youtube 11 views after 24h: Top 10 Games on Steam This Week: Worth t
