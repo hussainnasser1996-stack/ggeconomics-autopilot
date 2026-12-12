@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-12 09:09 UTC · took 9 s
+# Delivery check · 2026-12-12 09:54 UTC · took 9 s
 
 ## Problems
 - none
@@ -14,7 +14,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1513 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1490 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-11 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
