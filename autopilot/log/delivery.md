@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-11 21:09 UTC · took 13 s
+# Delivery check · 2026-12-12 03:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -14,23 +14,22 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1354 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1532 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-11 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-11 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-11b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-11c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-11: {'video': 'pckYdS6bzno', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-12 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-12 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-12b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-12b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-12c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-12c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-12: {'video': '-YQBgfr4vyk', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-12b: {'video': 'xR7FbaZwCgM', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-12c: {'video': 'el1-0CNqSU0', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-06 | youtube_short | direct (own API) | 2026-12-06T23:00:00.000Z | https://www.youtube.com/shorts/lpJmz59riTg | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-06 | instagram_reel | direct (own API) | 2026-12-06T23:00:00.000Z | 18082129952431239 | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-06b | youtube_short | direct (own API) | 2026-12-06T14:00:00.000Z | https://www.youtube.com/shorts/4OP-ZecVf8g | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06b | instagram_reel | direct (own API) | 2026-12-06T14:00:00.000Z | 17876890398640531 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06c | youtube_short | direct (own API) | 2026-12-06T12:00:00.000Z | https://www.youtube.com/shorts/bhxXBiYONGs | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-06c | instagram_reel | direct (own API) | 2026-12-06T12:00:00.000Z | 17902472091397332 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-07 | youtube_short | direct (own API) | 2026-12-07T23:00:00.000Z | https://www.youtube.com/shorts/rRzLAPeI_Kc | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-07 | instagram_reel | direct (own API) | 2026-12-07T23:00:00.000Z | 18021530600744752 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-07b | youtube_short | direct (own API) | 2026-12-07T14:00:00.000Z | https://www.youtube.com/shorts/o14BkxLQY-8 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
@@ -56,7 +55,11 @@ GitHub Actions minutes used this month: ~1354 (public repo: free, no cap)
 | 2026-12-10c | youtube_short | direct (own API) | 2026-12-10T12:00:00.000Z | https://www.youtube.com/shorts/nqLHaJU8eAo | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10c | instagram_reel | direct (own API) | 2026-12-10T12:00:00.000Z | 18118073881871075 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-11 | youtube_short | direct (own API) | 2026-12-11T23:00:00.000Z | https://www.youtube.com/shorts/pckYdS6bzno | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
+| 2026-12-11 | instagram_reel | direct (own API) | 2026-12-11T23:00:00.000Z | 18134915332830263 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
 | 2026-12-11b | youtube_short | direct (own API) | 2026-12-11T14:00:00.000Z | https://www.youtube.com/shorts/C6wzZKSTQEw | Days Gone Costs You $1.10 an Hour. Worth It? |
 | 2026-12-11b | instagram_reel | direct (own API) | 2026-12-11T14:00:00.000Z | 17983374687132093 | Days Gone Costs You $1.10 an Hour. Worth It? |
 | 2026-12-11c | youtube_short | direct (own API) | 2026-12-11T12:00:00.000Z | https://www.youtube.com/shorts/Aq5_tQTPXrY | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-11c | instagram_reel | direct (own API) | 2026-12-11T12:00:00.000Z | 18086094836443776 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
+| 2026-12-12 | youtube_short | direct (own API) | 2026-12-12T23:00:00.000Z | https://www.youtube.com/shorts/-YQBgfr4vyk | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
+| 2026-12-12b | youtube_short | direct (own API) | 2026-12-12T14:00:00.000Z | https://www.youtube.com/shorts/xR7FbaZwCgM | Is Dying Light Worth It in 2026? 14¢ an Hour |
+| 2026-12-12c | youtube_short | direct (own API) | 2026-12-12T12:00:00.000Z | https://www.youtube.com/shorts/el1-0CNqSU0 | Monster Hunter World Costs You 17¢ an Hour. Worth  |
