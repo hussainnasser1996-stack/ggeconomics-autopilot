@@ -3,38 +3,46 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 44090,
+   "viewCount": 45194,
    "subscriberCount": 19,
-   "videoCount": 82
+   "videoCount": 83
   },
   "traffic_sources": {
-   "SHORTS": 12404,
-   "YT_SEARCH": 2543,
-   "YT_OTHER_PAGE": 497,
-   "YT_CHANNEL": 108,
-   "SUBSCRIBER": 16,
+   "SHORTS": 13493,
+   "YT_SEARCH": 2657,
+   "YT_OTHER_PAGE": 519,
+   "YT_CHANNEL": 110,
+   "SUBSCRIBER": 17,
    "RELATED_VIDEO": 10,
-   "HASHTAGS": 4,
+   "HASHTAGS": 5,
    "NO_LINK_OTHER": 3,
    "PLAYLIST": 2,
    "EXT_URL": 1,
    "NOTIFICATION": 1
   },
   "videos": {
+   "J5cm2ecxA2E": {
+    "title": "Top 10 Games on Steam This Week: Worth the Money? (Dec 2026)",
+    "published": "2026-12-12",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 444
+   },
    "xR7FbaZwCgM": {
     "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
     "published": "2026-12-12",
-    "views": 47,
-    "likes": 0,
-    "comments": 0,
+    "views": 236,
+    "likes": 1,
+    "comments": 1,
     "dur": 12
    },
    "el1-0CNqSU0": {
     "title": "Monster Hunter World Costs You 17\u00a2 an Hour. Worth It?",
     "published": "2026-12-12",
-    "views": 391,
+    "views": 494,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "dur": 12
    },
    "-YQBgfr4vyk": {
@@ -45,18 +53,10 @@
     "comments": 0,
     "dur": 13
    },
-   "J5cm2ecxA2E": {
-    "title": "Top 10 Games on Steam This Week: Worth the Money? (Dec 2026)",
-    "published": "2026-12-12",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "dur": 444
-   },
    "pckYdS6bzno": {
     "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
     "published": "2026-12-11",
-    "views": 1019,
+    "views": 1026,
     "likes": 6,
     "comments": 1,
     "dur": 14
@@ -64,7 +64,7 @@
    "C6wzZKSTQEw": {
     "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 79,
+    "views": 84,
     "likes": 1,
     "comments": 1,
     "dur": 12
@@ -72,7 +72,7 @@
    "Aq5_tQTPXrY": {
     "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 424,
+    "views": 425,
     "likes": 2,
     "comments": 3,
     "dur": 12
@@ -80,26 +80,51 @@
    "ERBIsXkgGvw": {
     "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
     "published": "2026-12-10",
-    "views": 248,
+    "views": 249,
     "likes": 0,
     "comments": 1,
-    "dur": 16
+    "dur": 16,
+    "an_views": 217,
+    "avg_view_s": 9,
+    "avg_view_pct": 62.0,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 115,
+    "hold_3s": 115,
+    "hold_end": 10,
+    "vs_similar_3s": 0.31,
+    "dur_s": 16
    },
    "LNX-iHJW9bQ": {
     "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
     "published": "2026-12-10",
-    "views": 56,
+    "views": 57,
     "likes": 0,
     "comments": 1,
-    "dur": 13
+    "dur": 13,
+    "an_views": 44,
+    "avg_view_s": 8,
+    "avg_view_pct": 66.4,
+    "subs": 0,
+    "shares": 0
    },
    "nqLHaJU8eAo": {
     "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-10",
-    "views": 773,
+    "views": 772,
     "likes": 0,
     "comments": 1,
-    "dur": 12
+    "dur": 12,
+    "an_views": 718,
+    "avg_view_s": 10,
+    "avg_view_pct": 83.6,
+    "subs": 1,
+    "shares": 0,
+    "hold_1s": 121,
+    "hold_3s": 115,
+    "hold_end": 34,
+    "vs_similar_3s": 0.45,
+    "dur_s": 12
    },
    "FQvyRJLy73w": {
     "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
@@ -108,32 +133,32 @@
     "likes": 5,
     "comments": 4,
     "dur": 14,
-    "an_views": 200,
+    "an_views": 301,
     "avg_view_s": 9,
-    "avg_view_pct": 68.9,
+    "avg_view_pct": 69.1,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 115,
-    "hold_3s": 112,
+    "hold_1s": 114,
+    "hold_3s": 111,
     "hold_end": 16,
-    "vs_similar_3s": 0.3,
+    "vs_similar_3s": 0.29,
     "dur_s": 14
    },
    "la5fxMIBeJo": {
     "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 1068,
+    "views": 1070,
     "likes": 7,
     "comments": 3,
     "dur": 12,
-    "an_views": 964,
+    "an_views": 1017,
     "avg_view_s": 10,
-    "avg_view_pct": 84.1,
+    "avg_view_pct": 84.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 121,
+    "hold_1s": 120,
     "hold_3s": 113,
-    "hold_end": 40,
+    "hold_end": 41,
     "vs_similar_3s": 0.47,
     "dur_s": 12
    },
@@ -144,15 +169,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 12,
-    "an_views": 530,
+    "an_views": 567,
     "avg_view_s": 9,
-    "avg_view_pct": 77.4,
+    "avg_view_pct": 77.5,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 117,
+    "hold_1s": 118,
     "hold_3s": 113,
-    "hold_end": 33,
-    "vs_similar_3s": 0.39,
+    "hold_end": 32,
+    "vs_similar_3s": 0.4,
     "dur_s": 12
    },
    "WNHIcpawJd0": {
@@ -162,15 +187,15 @@
     "likes": 0,
     "comments": 1,
     "dur": 13,
-    "an_views": 36,
+    "an_views": 45,
     "avg_view_s": 9,
-    "avg_view_pct": 74.2,
+    "avg_view_pct": 76.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 117,
-    "hold_3s": 117,
-    "hold_end": 33,
-    "vs_similar_3s": 0.45,
+    "hold_1s": 121,
+    "hold_3s": 121,
+    "hold_end": 36,
+    "vs_similar_3s": 0.51,
     "dur_s": 13
    },
    "BzCTm0cowPU": {
@@ -180,15 +205,15 @@
     "likes": 5,
     "comments": 1,
     "dur": 13,
-    "an_views": 444,
-    "avg_view_s": 10,
-    "avg_view_pct": 77.5,
+    "an_views": 476,
+    "avg_view_s": 9,
+    "avg_view_pct": 76.8,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 123,
-    "hold_3s": 118,
-    "hold_end": 31,
-    "vs_similar_3s": 0.45,
+    "hold_1s": 122,
+    "hold_3s": 116,
+    "hold_end": 29,
+    "vs_similar_3s": 0.44,
     "dur_s": 13
    },
    "zMRSff-H6Q0": {
@@ -216,7 +241,7 @@
     "likes": 7,
     "comments": 1,
     "dur": 14,
-    "an_views": 1012,
+    "an_views": 1013,
     "avg_view_s": 9,
     "avg_view_pct": 64.6,
     "subs": 0,
@@ -230,7 +255,7 @@
    "o14BkxLQY-8": {
     "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 703,
+    "views": 704,
     "likes": 2,
     "comments": 1,
     "dur": 13,
@@ -248,11 +273,11 @@
    "wZXRcYGhMU0": {
     "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 734,
+    "views": 736,
     "likes": 2,
     "comments": 10,
     "dur": 13,
-    "an_views": 728,
+    "an_views": 730,
     "avg_view_s": 10,
     "avg_view_pct": 77.3,
     "subs": 0,
@@ -324,7 +349,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 444,
+    "an_views": 445,
     "avg_view_s": 9,
     "avg_view_pct": 70.9,
     "subs": 0,
@@ -342,7 +367,7 @@
     "likes": 4,
     "comments": 1,
     "dur": 14,
-    "an_views": 1025,
+    "an_views": 1026,
     "avg_view_s": 9,
     "avg_view_pct": 67.0,
     "subs": 0,
@@ -369,13 +394,13 @@
    "vBBgdi5ugtI": {
     "title": "Cyberpunk 2077 Costs You 69\u00a2 an Hour. Worth It?",
     "published": "2026-12-05",
-    "views": 26,
+    "views": 27,
     "likes": 0,
     "comments": 1,
     "dur": 13,
-    "an_views": 20,
-    "avg_view_s": 11,
-    "avg_view_pct": 91.3,
+    "an_views": 26,
+    "avg_view_s": 9,
+    "avg_view_pct": 76.1,
     "subs": 0,
     "shares": 0
    },
@@ -386,7 +411,7 @@
     "likes": 5,
     "comments": 1,
     "dur": 12,
-    "an_views": 1034,
+    "an_views": 1035,
     "avg_view_s": 10,
     "avg_view_pct": 84.7,
     "subs": 0,
@@ -418,19 +443,19 @@
    "B5mETBaNEo8": {
     "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
     "published": "2026-12-04",
-    "views": 402,
+    "views": 404,
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 401,
+    "an_views": 402,
     "avg_view_s": 9,
-    "avg_view_pct": 73.0,
+    "avg_view_pct": 72.3,
     "subs": 0,
     "shares": 0,
     "hold_1s": 117,
-    "hold_3s": 109,
-    "hold_end": 31,
-    "vs_similar_3s": 0.39,
+    "hold_3s": 108,
+    "hold_end": 30,
+    "vs_similar_3s": 0.38,
     "dur_s": 13
    },
    "cCgiBddirV4": {
@@ -525,7 +550,7 @@
     "likes": 2,
     "comments": 4,
     "dur": 13,
-    "an_views": 590,
+    "an_views": 592,
     "avg_view_s": 9,
     "avg_view_pct": 76.7,
     "subs": 1,
@@ -615,9 +640,9 @@
     "likes": 1,
     "comments": 1,
     "dur": 15,
-    "an_views": 334,
+    "an_views": 335,
     "avg_view_s": 8,
-    "avg_view_pct": 55.5,
+    "avg_view_pct": 55.7,
     "subs": 0,
     "shares": 0,
     "hold_1s": 106,
@@ -629,7 +654,7 @@
    "WgdGedbq3G8": {
     "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
     "published": "2026-11-30",
-    "views": 396,
+    "views": 401,
     "likes": 0,
     "comments": 5,
     "dur": 13,
@@ -808,292 +833,286 @@
   {
    "title": "Ruby and Rey Love Story! (Brawl Stars Animation)",
    "channel": "Brawl Stars",
-   "views": 7793569,
+   "views": 12419874,
    "published": "2026-12-12"
   },
   {
    "title": "10,000 Minecraft Player War: END vs NETHER",
    "channel": "Spoke",
-   "views": 4072660,
+   "views": 4912796,
    "published": "2026-12-11"
   },
   {
    "title": "Official ASL Feed: The Game Awards 2026",
    "channel": "thegameawards",
-   "views": 5428601,
+   "views": 5438879,
    "published": "2026-12-11"
   },
   {
    "title": "New Gotham Chess Bot (It's Terrifying)",
    "channel": "GothamChess",
-   "views": 4288417,
+   "views": 5332839,
    "published": "2026-12-11"
   },
   {
-   "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1298792,
+   "title": "I Opened Another School in Gilla...",
+   "channel": "Slat",
+   "views": 206122,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Animation vs. Sonic",
+   "channel": "Alan Becker",
+   "views": 1935336,
    "published": "2026-12-12"
   },
   {
    "title": "Final Life: Episode 7 - THE SIEGE!",
    "channel": "Grian",
-   "views": 1269603,
+   "views": 1463968,
    "published": "2026-12-11"
   },
   {
    "title": "Escaping A Kidnappers House\u2026",
    "channel": "CaseOh",
-   "views": 588267,
+   "views": 732380,
    "published": "2026-12-11"
   },
   {
-   "title": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
-   "channel": "IGN",
-   "views": 2987277,
+   "title": "From POOR to MILLIONAIRE Chunk In Minecraft!",
+   "channel": "PrestonPlayz",
+   "views": 194846,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1326779,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Do What Suzy Says Or Die?!",
+   "channel": "Joe Bart Games",
+   "views": 143668,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
+   "channel": "Fortnite",
+   "views": 519872,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Unlocking Everything In Rivals Christmas Update...",
+   "channel": "Techy Plays",
+   "views": 178330,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "I Flooded My ENTIRE House in Roblox...",
+   "channel": "More Techy",
+   "views": 160841,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Eating 837,729 Cookies In Roblox\u2026",
+   "channel": "Techys",
+   "views": 206007,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "MONSTERS vs Most Secure Minecraft House!",
+   "channel": "TechyCraft",
+   "views": 293059,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "I Hosted the Ultimate Pokemon Tournament",
+   "channel": "WolfeyVGC",
+   "views": 191904,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "We made a game in 30 days",
+   "channel": "Jacob Alpharad",
+   "views": 180438,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "I Became a REALISTIC PUPPY to Troll My Friends!",
+   "channel": "Cash",
+   "views": 1010207,
    "published": "2026-12-11"
   },
   {
    "title": "Knights of the Old Republic Remake\u2122 | Announcement Trailer",
    "channel": "Star Wars",
-   "views": 1923199,
+   "views": 2127552,
    "published": "2026-12-11"
   },
   {
-   "title": "I Became a REALISTIC PUPPY to Troll My Friends!",
-   "channel": "Cash",
-   "views": 858194,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "BioShock Memento Mori - Official Reveal Teaser",
-   "channel": "BioShock",
-   "views": 1622171,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "The Best Game Awards 2026 Trailers",
-   "channel": "GameSpot",
-   "views": 1748616,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Grand Theft Auto 6 IS A PERFECTLY BALANCED GAME WITH NO EXPLOITS",
-   "channel": "The Spiffing Brit",
-   "views": 1251884,
+   "title": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
+   "channel": "IGN",
+   "views": 3096402,
    "published": "2026-12-11"
   },
   {
    "title": "WE FILLED OUR HOUSE WITH WATER..",
    "channel": "Tyler & Snowi",
-   "views": 579736,
+   "views": 732792,
    "published": "2026-12-12"
   },
   {
-   "title": "Krillion Punishment Wheel, Fortnite First Person, & Drunken Goddess Reflux | Joe Bartolozzi",
-   "channel": "Joe Bart VODs",
-   "views": 326386,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "FINAL LIFE: Episode 7 - i tried",
-   "channel": "Mumbo Jumbo",
-   "views": 551543,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "We Played Hide and Seek\u2026 in Ghillie Suits",
-   "channel": "SMii7Yplus",
-   "views": 2499852,
-   "published": "2026-12-10"
-  },
-  {
-   "title": "Dandy's World Christmas 2026 Devlog \ud83c\udf81",
-   "channel": "BlushCrunch Studio",
-   "views": 743867,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "every click makes my sword longer",
-   "channel": "GrayStillPlays",
-   "views": 209673,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "SCARIEST GAME OF HIDE AND SEEK\u2026",
-   "channel": "Aimin",
-   "views": 557388,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "GothamChess Helps Me Destroy My Viewers",
-   "channel": "Jynxzi Live",
-   "views": 535248,
+   "title": "The fog came for my FAMILY! ",
+   "channel": "Xenost ",
+   "views": 1818523,
    "published": "2026-12-12"
-  },
-  {
-   "title": "Escaping a Dead Earth in my Minecraft Space Mod",
-   "channel": "doctor4t",
-   "views": 455624,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "God of War Laufey - Story Trailer | PS5 Games",
-   "channel": "PlayStation",
-   "views": 1267822,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Adopted by the ROYAL FAMILY in Minecraft!",
-   "channel": "Aphmau",
-   "views": 415077,
-   "published": "2026-12-11"
   }
  ],
  "notes": [
   "Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "REACH ALARM: youtube 46 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 26 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t"
+  "REACH ALARM: youtube 46 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t"
  ],
  "outliers": [
   [
-   22.62315259121812,
-   4303854,
-   4470,
-   "Vice City Dispatch",
-   "I Called In SICK For GTA 6 \ud83e\udd12"
+   95.32530080031559,
+   22714208,
+   164000,
+   "STH",
+   "What color are Lucia gloves? | GTA 6 Jeson & Lucia #gta6 #grandtheftauto6 #papercraft"
   ],
   [
-   15.330511704602268,
-   4367552,
+   49.077088168245986,
+   4357513,
+   25500,
+   "Mad Jason",
+   "What If Jason & Lucia Got the Perfect Ending? | GTA 6"
+  ],
+  [
+   21.626728939769194,
+   4031809,
+   120000,
+   "Craigo Games",
+   "How To Launch Your Car in GTA 6 \ud83d\ude97"
+  ],
+  [
+   15.927833818112537,
+   4591657,
    158000,
    "FLAME_EDITZ",
    "One Of The Most Emotional Scene Of GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA 6 Edit || Love Me Not (Slowed) || #edit #gta6"
   ],
   [
-   15.148532612319018,
-   33775279,
-   132000,
+   15.171083597895276,
+   37599785,
+   137000,
    "Creative art Zone ",
    "Choose correct! in GTA 6 Jason Duval x Lucia x giant rock #gta6 #shorts"
   ],
   [
-   12.405484980433235,
-   1951772,
-   13800,
-   "Lone Wastelander",
-   "Why This Crazy YouTuber Is Being Put Into Metro 2039"
-  ],
-  [
-   10.719469083376303,
-   8380607,
+   10.746205698307634,
+   8401510,
    2660000,
    "Mu Mu Life Diary",
    "\u9c81\u7c73\u597d\u5bb3\u6015#gta  #gta6  #shorts #kpop"
   ],
   [
-   7.0451313508174085,
-   11890564,
-   117000,
-   "3oey Gaming",
-   "Special gift for the police station \ud83d\ude2d - GTA 6"
-  ],
-  [
-   6.466030652058273,
-   64391,
-   18700,
-   "Nakshtranama",
-   "\u0924\u0941\u0932\u093e \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0930\u0941\u0915\u0947 \u0915\u093e\u092e \u0939\u094b\u0902\u0917\u0947 \u092a\u0942\u0930\u0947! \u0927\u0928, \u0915\u0930\u093f\u092f\u0930 \u0914\u0930 \u0930\u093f\u0936\u094d\u0924\u094b\u0902  #viral #astro"
-  ],
-  [
-   6.038539188597909,
-   5061596,
-   227000,
+   7.649225670105994,
+   6524184,
+   228000,
    "ObbersGTA",
    "Lucia's Perfect Revenge on Mandy in GTA 6 #gta #gta6 #gtavi"
   ],
   [
-   5.7472392607313525,
-   3240383,
-   72600,
+   6.653411080949589,
+   66257,
+   18800,
+   "Nakshtranama",
+   "\u0924\u0941\u0932\u093e \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0930\u0941\u0915\u0947 \u0915\u093e\u092e \u0939\u094b\u0902\u0917\u0947 \u092a\u0942\u0930\u0947! \u0927\u0928, \u0915\u0930\u093f\u092f\u0930 \u0914\u0930 \u0930\u093f\u0936\u094d\u0924\u094b\u0902  #viral #astro"
+  ],
+  [
+   6.151532811143736,
+   3468330,
+   72800,
    "W Razexss",
    "Coolest ending in gta 6!\u2764\ufe0f\u200d\ud83e\ude79\ud83d\ude2d|#shorts #gta5 #gta #gta6"
   ],
   [
-   5.145720265681034,
-   3321056,
+   5.996589668570136,
+   4279386,
+   82100,
+   "NonchalantMP4 ",
+   "ahh them \ud83d\ude2d\ud83e\udd40 #gta6 #gtavi #grandtheftauto6 #fyp\u30b7 #explore"
+  ],
+  [
+   5.674045814834615,
+   11159,
+   725,
+   "Divine Rekha Healing",
+   "\u092e\u0940\u0928 \u0930\u093e\u0936\u093f: \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u092e\u094b\u0921\u093c \u0906\u092a\u0915\u093e! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u092e\u0940\u0928\u0930\u093e\u0936\u093f #WeeklyRashifal #Shorts"
+  ],
+  [
+   5.416714265196828,
+   3488978,
    277000,
    "CJJBR",
    "Plane VS Plane \u2708\ufe0f\ud83d\udca5 (GTA 3 \u27a1\ufe0f GTA 6) #gta #gta6 #gta5 #gtav #gtavi"
   ],
   [
-   4.730109111831472,
-   9166,
-   722,
-   "Divine Rekha Healing",
-   "\u092e\u0940\u0928 \u0930\u093e\u0936\u093f: \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u092e\u094b\u0921\u093c \u0906\u092a\u0915\u093e! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u092e\u0940\u0928\u0930\u093e\u0936\u093f #WeeklyRashifal #Shorts"
+   3.2722966809894034,
+   431873,
+   34200,
+   "Creepy Gamer",
+   "Every Major Winner at The Game Awards 2026! #shorts #shortvideo #goty #gameoftheyear #shortsfeed"
   ],
   [
-   3.9043999244721,
-   7217,
-   21600,
-   "Carrot Tarot",
-   "LIBRA \u264e This Tower Moment Could Change Everything! | Dec 7\u201313 Tarot Reading"
-  ],
-  [
-   3.648645668795447,
-   1962794,
-   2770000,
-   "Snax Gaming",
-   "PMGC 2026 | GRAND FINALS DAY 2 - WATCHPARTY WITH SNAX"
-  ],
-  [
-   3.3331034965598736,
-   6161,
-   21600,
-   "Carrot Tarot",
-   "VIRGO \u264d Important Messages & a Hidden Warning! | Dec 7\u201313 Tarot Reading"
-  ],
-  [
-   2.9563208567315606,
-   5323597,
-   4140,
+   3.187711014419958,
+   5740273,
+   4410,
    "Kai Inc",
    "Beer is All You Need to Rob a Store in GTA 6"
   ],
   [
-   2.894172056157802,
-   285430,
+   2.9361265742978646,
+   289443,
    222000,
    "MrDino",
    "Los ganadores m\u00e1s relevantes de The Game Awards 2026. #noticias #ultimahora"
   ],
   [
-   2.8894618206855256,
-   14324234,
-   106000,
-   "GTA6-\u730e\u9b54\u90fd\u5e02",
-   "\u53d8\u8eab\u7f8e\u4eba\u9c7c#gta  #gta6  #shorts"
-  ],
-  [
-   2.3841887858041493,
-   4407,
+   2.5412677230671963,
+   4679,
    21600,
    "Carrot Tarot",
    "AQUARIUS \u2652 This Decision Could Change Everything! | Dec 7\u201313 Tarot Reading"
   ],
   [
-   2.2994801788410526,
-   2273597,
-   668000,
+   2.4218001714000414,
+   287151,
+   32300,
+   "Gamexboi",
+   "What Happens When Helicopter Blades Hit a Train in GTA 6? \ud83e\udd14"
+  ],
+  [
+   2.371436998263359,
+   2353154,
+   669000,
    "JtheSlopFrog",
    "game of the year awards 2026 #gaming #news"
   ],
   [
-   2.0536375382147836,
-   3796,
+   2.2642755155946017,
+   4169,
    21600,
    "Carrot Tarot",
    "CAPRICORN \u2651 This Reading Gave Me CHILLS! Divine Timing | Dec 7\u201313 Tarot"
+  ],
+  [
+   2.0893139397038656,
+   4109,
+   725,
+   "Divine Rekha Healing",
+   "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f: \u0905\u092c \u0917\u093e\u0921\u093c\u0940 \u0938\u094d\u091f\u093e\u0930\u094d\u091f! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u092e\u0915\u0930\u0930\u093e\u0936\u093f #Rashifal #Shorts"
   ]
  ],
  "ig_graph": {
@@ -1104,12 +1123,12 @@
    "link": "https://www.instagram.com/reel/Dg2eVfzygVf/",
    "likes": 0,
    "comments": 0,
-   "views": 82,
-   "reach": 38,
+   "views": 137,
+   "reach": 110,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5870
+   "ig_reels_avg_watch_time": 6350
   },
   "18122157029584740": {
    "sent": "2026-12-12",
@@ -1137,7 +1156,7 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8223
+   "ig_reels_avg_watch_time": 8156
   },
   "17983374687132093": {
    "sent": "2026-12-11",
@@ -1806,15 +1825,15 @@
  "per_post": {
   "2026-12-12c": {
    "title": "Monster Hunter World Costs You 17\u00a2 an Hour. Worth It?",
-   "youtube_short": 391,
+   "youtube_short": 494,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-12b": {
    "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
-   "youtube_short": 47,
-   "instagram_reel": 82,
+   "youtube_short": 236,
+   "instagram_reel": 137,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -1827,42 +1846,42 @@
   },
   "2026-12-11c": {
    "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
-   "youtube_short": 424,
+   "youtube_short": 425,
    "instagram_reel": 144,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-11b": {
    "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
-   "youtube_short": 79,
+   "youtube_short": 84,
    "instagram_reel": 166,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-11": {
    "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
-   "youtube_short": 1019,
+   "youtube_short": 1026,
    "instagram_reel": 148,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-10c": {
    "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 773,
+   "youtube_short": 772,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-10b": {
    "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
-   "youtube_short": 56,
+   "youtube_short": 57,
    "instagram_reel": 16,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-10": {
    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
-   "youtube_short": 248,
+   "youtube_short": 249,
    "instagram_reel": 139,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1876,7 +1895,7 @@
   },
   "2026-12-09b": {
    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
-   "youtube_short": 1068,
+   "youtube_short": 1070,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1911,14 +1930,14 @@
   },
   "2026-12-07c": {
    "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
-   "youtube_short": 734,
+   "youtube_short": 736,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-07b": {
    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
-   "youtube_short": 703,
+   "youtube_short": 704,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1960,7 +1979,7 @@
   },
   "2026-12-05b": {
    "title": "Cyberpunk 2077 Costs You 69\u00a2 an Hour. Worth It?",
-   "youtube_short": 26,
+   "youtube_short": 27,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1974,7 +1993,7 @@
   },
   "2026-12-04c": {
    "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
-   "youtube_short": 402,
+   "youtube_short": 404,
    "instagram_reel": 135,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2058,7 +2077,7 @@
   },
   "2026-11-30c": {
    "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
-   "youtube_short": 396,
+   "youtube_short": 401,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
