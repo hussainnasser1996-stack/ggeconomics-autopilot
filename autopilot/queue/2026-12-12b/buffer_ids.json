@@ -6,10 +6,15 @@
   "images": []
  },
  "direct": {
-  "youtube_short": "xR7FbaZwCgM"
+  "youtube_short": "xR7FbaZwCgM",
+  "instagram_reel": "17982508626171633"
  },
  "failed": {
-  "instagram_reel": "Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
   "tiktok_video": "Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
- }
+ },
+ "replaced": [
+  {
+   "instagram_reel": null
+  }
+ ]
 }
