@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-12b · Is Dying Light Worth It in 2026? 14¢ an Hour · footage: Dying Light — DL SE Rework · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-12 · GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour · footage: gta6_official_launch.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-11 · GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour · footage: gta6_trailer_VQRLujxTm3c.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-11c · Crimson Desert Costs You 99¢ an Hour. Worth It? · footage: Crimson Desert Enhanced — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
