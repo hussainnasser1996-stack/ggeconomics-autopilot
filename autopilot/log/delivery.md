@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-12 09:54 UTC · took 9 s
+# Delivery check · 2026-12-12 15:09 UTC · took 11 s
 
 ## Problems
 - none
@@ -17,12 +17,9 @@ Buffer scheduled per channel: 0
 GitHub Actions minutes used this month: ~1490 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-11 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 - 2026-12-12 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-12 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-12b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-12b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-12c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-12c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
 
 | post | channel | status | sent/due | link | title |
@@ -59,4 +56,6 @@ GitHub Actions minutes used this month: ~1490 (public repo: free, no cap)
 | 2026-12-11c | instagram_reel | direct (own API) | 2026-12-11T12:00:00.000Z | 18086094836443776 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-12 | youtube_short | direct (own API) | 2026-12-12T23:00:00.000Z | https://www.youtube.com/shorts/-YQBgfr4vyk | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-12b | youtube_short | direct (own API) | 2026-12-12T14:00:00.000Z | https://www.youtube.com/shorts/xR7FbaZwCgM | Is Dying Light Worth It in 2026? 14¢ an Hour |
+| 2026-12-12b | instagram_reel | direct (own API) | 2026-12-12T14:00:00.000Z | 17982508626171633 | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12c | youtube_short | direct (own API) | 2026-12-12T12:00:00.000Z | https://www.youtube.com/shorts/el1-0CNqSU0 | Monster Hunter World Costs You 17¢ an Hour. Worth  |
+| 2026-12-12c | instagram_reel | direct (own API) | 2026-12-12T12:00:00.000Z | 18122157029584740 | Monster Hunter World Costs You 17¢ an Hour. Worth  |
