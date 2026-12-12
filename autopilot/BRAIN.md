@@ -26,7 +26,7 @@ different format (see the format menu). Do steps 2–6 once per post.
 1. **Daily series with a number:** "GTA VI: Day N after launch" / "N days to <big launch>": one money fact a day; the last
    line teases tomorrow ("Day N+1 tomorrow"). Series give people a reason to subscribe. Tag `<GAME> · DAY N`.
 2. **Cost per hour verdict:** price ÷ hours to beat (HowLongToBeat main story) = $/hour, vs a movie ticket (~$12 for 2 h = $6/h).
-   Our own calculation = original content. Tag `COST PER HOUR #N`. 4 lines since E6 (adopted 4 Dec): hook / math / movie / last line; the full-price or 100% number goes in the caption. Last line: the E10 arm (GROWTH.md; A "Comment a game. We price it next." / B "How many hours did yours take?"; E7 send line killed 6 Dec). E8 adopted 6 Dec: if the Steam countdown (cc=us store page `InitDailyDealTimer`) ends within 48 h after publish, the last line is "The sale ends tomorrow" (or "tonight") with a `date` card instead (still 4 lines; that post sits out E10).
+   Our own calculation = original content. Tag `COST PER HOUR #N`. 4 lines since E6 (adopted 4 Dec): hook / math / movie / last line; the full-price or 100% number goes in the caption. Last line: "How many hours did yours take?" (E10 adopted 12 Dec; endLine the same in caps; the request CTA and E7 send line are retired). E8 adopted 6 Dec: if the Steam countdown (cc=us store page `InitDailyDealTimer`) ends within 48 h after publish, the last line is "The sale ends tomorrow" (or "tonight") with a `date` card instead (still 4 lines).
 3. **Ranked 5 → 1:** "Top 5 most expensive games ever made" etc. Hook line names the list and promises #1; one card per
    rank, short lines; #1 last.
 4. **Real or rumour?** A claim → "Real or rumour? Comment before the answer." → the answer with its source. Only verified
@@ -137,7 +137,7 @@ First candidate = best fit. For GTA VI use the library files (alternate them day
    from BENCHMARK.md or trending.md (+1). Never clickbait the video doesn't pay off.
    **Cost-per-hour title lock (CEO 22 Nov, judged 29 Nov):** cost-per-hour Shorts use the YouTube title "<Game> Costs You $X an Hour. Worth It?"
    (or "...¢ an Hour..."), whatever the E1 arm. 5 mature posts on it got 855-1,534 views; changing the title during E1 confounds the hook test.
-   Keep a search phrase in `keywords`/description instead (e.g. "witcher 3 worth it 2026"). Applies to the YouTube title only; on-screen headline follows E1.
+   Keep a search phrase in `keywords`/description instead (e.g. "witcher 3 worth it 2026"). Applies to the YouTube title only; on-screen headline follows E1. Exception while E12 runs (GROWTH.md): the b/c post on the B arm uses "Is <Game> Worth It in 2026? $X an Hour".
 3. **YouTube:** title = winner. The first 3 hashtags in the description show above the title: `#<game>`, `#gaming`, `#shorts`.
 4. **Instagram caption:** first line ≤ 125 characters (what shows before "more") = a DIFFERENT hook from the title, with the
    number; then 1–2 lines of facts; then the question; then sources. Hashtags (Instagram caps at 5): 1 broad (#gaming),

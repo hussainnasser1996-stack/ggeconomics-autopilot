@@ -37,11 +37,11 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 - Metric: YouTube views at 48 h (primary), "3s vs similar". Sample: 3 new mains per arm with 48 h data (from 9 Dec).
 - Rule: ADOPT B (versus becomes the default GTA main) if its median 48 h views are >= 1.3x A's. KILL B if below A. Otherwise keep alternating.
 
-### E10 · Last on-screen line: hours question vs request CTA. Started 6 Dec. Decide 12 Dec.
-- Why: E7's send line got 0 shares on all 4 mains, so it is gone. The only thing our viewers reliably do is argue about their hours in the comments (19c, 2c, 3b), and the caption question "How many hours did <game> take you?" is the only one that has drawn answers. Test putting it on screen.
-- B: last line "How many hours did yours take?" (endLine the same, caps). A: "Comment a game. We price it next." Alternate by slot day to day (6 Dec: main B, c A; 7 Dec: main A, c B, b B; then keep alternating so each slot sees both). A post with an E8 deadline line sits out.
-- Metric: YouTube comments per 1,000 views at 48 h (monitor / comments_state.json), plus 48 h views and avg view % as guards. Sample: 4 posts per arm with 48 h data.
-- Rule: ADOPT B if its comments per 1,000 beat A and 48 h views are not more than 15% below A's median. KILL B (keep A) if B draws no more comments than A.
+### E12 · b/c YouTube title: locked template vs "worth it in 2026" search title. Started 12 Dec. Decide 18 Dec.
+- Why: every cost-per-hour Short since 22 Nov uses "<Game> Costs You $X an Hour. Worth It?", and the 1 Oct Shorts originality note names template repetition. YT_SEARCH is our 2nd traffic source (2,947 views all time), and keywords.py shows "<game> worth it 2026" as a top live phrase (e.g. "dying light worth it 2026", 12 Dec). Both Next-up items are still blocked (opening-frame motion needs autopick.py; the negative-verdict test has RE Requiem 59 against it), so this starts instead.
+- B: YouTube title "Is <Game> Worth It in 2026? $X an Hour" (search phrase first). A: the locked "<Game> Costs You $X an Hour. Worth It?". On-screen video, hook, cards and caption identical across arms. Alternate b/c: 12 Dec b B, c A; 13 Dec b A, c B; and so on. Mains (GTA) sit out.
+- Metric: YouTube views at 48 h (primary), "3s vs similar" as a guard. Sample: 4 posts per arm with 48 h data.
+- Rule: ADOPT B (lift the title lock for b/c) if its median 48 h views are >= 1.2x A's and 3s vs similar is not lower by > 0.05. KILL B if its median is below A's. Otherwise extend once with 3 more per arm.
 
 ### E5 · Weekly long video (8-min "Top 10 games on Steam", voice intro). Started 22 Nov (owner approved). Decide 13 Dec (4 episodes).
 - Automatic: `longform-build.yml` builds every Friday 05:00 UTC from Steam's most-played chart (paid games, ranked by weekly
@@ -52,6 +52,7 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
   style, thumbnail, length via `T`) and run 4 more.
 
 ## Adopted
+- (12 Dec) E10: the last on-screen line is "How many hours did yours take?" (endLine the same) on every cost-per-hour post. Comments per 1,000 YouTube views at 48 h (commentCount minus our pinned comment): B 11 on 3,541 views = 3.1 (6 main 0/458, 7b 0/698, 7c 9/730, 8 main 0/45, 9b 2/1,043, 9c 0/567) vs A 3 on 2,074 = 1.4 (6c 0/195, 7 main 0/1,013, 8b 0/476, 8c 0/71, 9 main 3/319). 48 h views median B 632 vs A 319, so the guard holds. Caveat: most of B's lead is one thread on 7c; without 7c B is 0.7 per 1,000. The "Comment a game. We price it next." CTA is retired. In BRAIN format menu and learned.md.
 - (9 Dec) E9: GTA VI on the 23:00 main, one a day. GTA mains with 48 h data 4 Dec 1,033 / 5 Dec 442 / 6 Dec 439 (median 442), plus 7 Dec 832 at <48 h, vs control non-GTA mains 30 Nov 216 / 1 Dec 347 / 2 Dec 59 / 3 Dec 123 (median 170): 2.6x, ADOPT line 2x. In BRAIN.md game mix. Caveat: the channel-wide drop was partly over by 5 Dec (5c Red Dead 2 1,018), so part of the gap is timing. Next: E11 tests the angle.
 - (6 Dec) E8: the sale-deadline line. Mains with 48 h data: B 30 Nov Spider-Man 214, 1 Dec FF7 Rebirth 341 (median 278) vs A 2 Dec RE Requiem 58, 3 Dec Dead Space 109 (median 84): +230%, needed +20%. Caveat: small sample, and RE Requiem was also the only above-movie verdict. Now any deal whose Steam countdown ends within 48 h after publish gets "The sale ends tomorrow/tonight" + a `date` card as its last line, on every slot (BRAIN format menu); 4 lines stay.
 - (4 Dec) E6: 4-line cost-per-hour posts (hook / math / movie / last line, ~10-11 s) replace the 5-line version. 48 h YouTube views, 4 pairs: B 653 / 171 / 392 / 131 (median 282) vs A 446 / 91 / 316 / 113 (median 215), +31%; avg view % B 86.3 / 73.3 / 74.7 / 75.7 (median 75.2) vs A 71.5 / 55.2 / 54.7 / 50.5 (median 55.0); "3s vs similar" B 0.51 / 0.47 / 0.42 / 0.36 vs A 0.37 / 0.24 / 0.16 / 0.11. B led every pair. The full-price / 100% line moves to the caption.

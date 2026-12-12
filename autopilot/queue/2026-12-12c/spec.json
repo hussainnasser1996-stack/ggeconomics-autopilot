@@ -1,0 +1,41 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #62",
+  "headline": "MONSTER HUNTER WORLD COSTS YOU |17¢/HR|",
+  "topic": "Monster Hunter: World (Capcom). Steam US appid 582010 $7.79 (74% off $29.99; appdetails cc=us 12 Dec ~00:15 UTC; store page 'Offer ends December 17' → > 48 h after the 12:00 slot, E8 n/a) ÷ HLTB main 46.5 h (Dekudeals 12 Dec: main 46.5, +extra 116, completionist 430; HLTB mirror howlongto.gametimes 48 h) = 17¢/h (7.79/46.5 = 0.1675; 48 h → 16¢). Full price $29.99 ÷ 46.5 = 64¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 B (adopted 12 Dec), E12 arm A (locked title).",
+  "vo": "vo/d_2026_12_12c/vo.wav",
+  "timelinePath": "vo/d_2026_12_12c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "17¢/HR",
+    "label": "Monster Hunter: World, main story",
+    "note": "$7.79 ÷ 46.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "17¢/HR",
+     "label": "MH WORLD"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?"
+ }
+}

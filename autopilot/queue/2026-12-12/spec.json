@@ -1,0 +1,49 @@
+{
+ "spec": {
+  "tag": "GTA 6 · GOTY · COST PER HOUR #64",
+  "headline": "GTA 6 WON 8 AWARDS AT |$1.48/HR|",
+  "topic": "The Game Awards 2026 (10 Dec): Grand Theft Auto VI won Game of the Year and 8 awards in all (Push Square and GamesBeat winners lists, read 12 Dec ~00:20 UTC, both itemise: GOTY, Players' Voice, Game Direction, Narrative, Score and Music, Audio Design, Action/Adventure, Best Performance for Manni L. Perez as Lucia). Variety's headline says 10 wins; lists disagree, so the caption names the 8 itemised and notes Variety's count. GTA VI Standard $79.99 (Rockstar; used 4-11 Dec) ÷ HLTB main 54 h (Dekudeals 12 Dec: main 54, +extra 83.5, completionist 119) = $1.48/h (79.99/54 = 1.481). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm A (single-game), E10 B adopted.",
+  "vo": "vo/d_2026_12_12/vo.wav",
+  "timelinePath": "vo/d_2026_12_12/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "8 WINS",
+    "label": "GTA 6 at The Game Awards",
+    "note": "incl. Game of the Year",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "big",
+    "line": "math",
+    "value": "$1.48/HR",
+    "label": "GTA 6, main story",
+    "note": "$79.99 ÷ 54 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.48/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: THE GAME AWARDS, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?"
+ }
+}

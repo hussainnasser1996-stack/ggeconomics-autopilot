@@ -1,0 +1,66 @@
+{
+ "title": "Is Dying Light Worth It in 2026? 14¢ an Hour",
+ "caption": "Dying Light is $2.49 on Steam until 17 Dec (90% off). HowLongToBeat players average 18 hours for the main story: 14 cents an hour. At the full $24.99 it's $1.39. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Dying Light take you?\n\nSources: Steam store (US price, 12 Dec), HowLongToBeat via Dekudeals, Gamepressure",
+ "ig_first_line": "18 hours of zombie parkour for $2.49. Dying Light costs you 14 cents an hour this week.",
+ "hashtags": [
+  "#DyingLight",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#dyinglightworthit"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Dying Light Worth It in 2026? 14¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Dying Light Costs You 14¢ an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Dying Light Is $2.49: 18 Hours for 14¢ Each",
+   "score": 6
+  },
+  {
+   "t": "Dying Light vs a Movie: 14¢ vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "Dying Light for $2.49. Worth It?",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Dying Light en 2026? 14¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Dying Light vale a pena em 2026? 14¢ por hora"
+  },
+  "ar": {
+   "title": "هل يستحق Dying Light في 2026؟ 14¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या 2026 में Dying Light लायक है? 14¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Dying Light Masih Worth It di 2026? 14¢ per Jam"
+  }
+ },
+ "keywords": [
+  "dying light worth it 2026",
+  "dying light is it worth it",
+  "dying light vs dying light 2"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B"
+ }
+}

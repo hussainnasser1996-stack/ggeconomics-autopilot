@@ -1,0 +1,41 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #63",
+  "headline": "DYING LIGHT COSTS YOU |14¢/HR|",
+  "topic": "Dying Light (Techland). Steam US appid 239140 $2.49 (90% off $24.99; appdetails cc=us 12 Dec ~00:15 UTC; store page 'Offer ends December 17' → E8 n/a) ÷ HLTB main 18 h (Dekudeals 12 Dec: main 18, +extra 36.5, completionist 64.5; Gamepressure ~18 h; HLTB ~17 h per web summary) = 14¢/h (2.49/18 = 0.138). Full price $24.99 ÷ 18 = $1.39 (caption). vs ~$12 / 2 h = $6/h movie. E10 B (adopted), E12 arm B (title 'Is <Game> Worth It in 2026?', 'dying light worth it 2026' is the top search phrase in keywords.py 12 Dec).",
+  "vo": "vo/d_2026_12_12b/vo.wav",
+  "timelinePath": "vo/d_2026_12_12b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "14¢/HR",
+    "label": "Dying Light, main story",
+    "note": "$2.49 ÷ 18 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "14¢/HR",
+     "label": "DYING LIGHT"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: TECHLAND · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?"
+ }
+}

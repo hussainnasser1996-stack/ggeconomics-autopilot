@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_12c",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Monster Hunter World costs you 17¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$7.79 ÷ 46.5 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}

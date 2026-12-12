@@ -1,0 +1,15 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "Dying Light",
+   "prefer": "Launch"
+  },
+  {
+   "source": "steam",
+   "game": "Dying Light",
+   "prefer": "Accolades"
+  }
+ ],
+ "credit": "GAMEPLAY: TECHLAND"
+}
