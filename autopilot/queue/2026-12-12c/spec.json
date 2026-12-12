@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #62",
-  "headline": "MONSTER HUNTER WORLD COSTS YOU |17¢/HR|",
-  "topic": "Monster Hunter: World (Capcom). Steam US appid 582010 $7.79 (74% off $29.99; appdetails cc=us 12 Dec ~00:15 UTC; store page 'Offer ends December 17' → > 48 h after the 12:00 slot, E8 n/a) ÷ HLTB main 46.5 h (Dekudeals 12 Dec: main 46.5, +extra 116, completionist 430; HLTB mirror howlongto.gametimes 48 h) = 17¢/h (7.79/46.5 = 0.1675; 48 h → 16¢). Full price $29.99 ÷ 46.5 = 64¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 B (adopted 12 Dec), E12 arm A (locked title).",
+  "headline": "MONSTER HUNTER WORLD COSTS YOU |17\u00a2/HR|",
+  "topic": "Monster Hunter: World (Capcom). Steam US appid 582010 $7.79 (74% off $29.99; appdetails cc=us 12 Dec ~00:15 UTC; store page 'Offer ends December 17' \u2192 > 48 h after the 12:00 slot, E8 n/a) \u00f7 HLTB main 46.5 h (Dekudeals 12 Dec: main 46.5, +extra 116, completionist 430; HLTB mirror howlongto.gametimes 48 h) = 17\u00a2/h (7.79/46.5 = 0.1675; 48 h \u2192 16\u00a2). Full price $29.99 \u00f7 46.5 = 64\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E10 B (adopted 12 Dec), E12 arm A (locked title).",
   "vo": "vo/d_2026_12_12c/vo.wav",
   "timelinePath": "vo/d_2026_12_12c/timeline.json",
   "timeline": {
@@ -11,21 +11,76 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_12c",
+    "from": 50.63,
+    "dur": 1.29,
+    "shot": 27
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 27.7,
+    "dur": 2.2,
+    "shot": 18
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 31.7,
+    "dur": 2.2,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 11.9,
+    "dur": 1.55,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 53.63,
+    "dur": 1.36,
+    "shot": 29
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 43.25,
+    "dur": 1.87,
+    "shot": 23.02
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 52.1,
+    "dur": 1.35,
+    "shot": 28
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 41.3,
+    "dur": 1.39,
+    "shot": 23.0
+   },
+   {
+    "src": "d_2026_12_12c",
+    "from": 36.83,
+    "dur": 1.2,
+    "shot": 22.0
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "17¢/HR",
+    "value": "17\u00a2/HR",
     "label": "Monster Hunter: World, main story",
-    "note": "$7.79 ÷ 46.5 h to beat · our math",
+    "note": "$7.79 \u00f7 46.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "17¢/HR",
+     "value": "17\u00a2/HR",
      "label": "MH WORLD"
     },
     "b": {
@@ -35,7 +90,8 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
-  "endLine": "HOW MANY HOURS DID YOURS TAKE?"
+  "credit": "GAMEPLAY: CAPCOM \u00b7 DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
  }
 }

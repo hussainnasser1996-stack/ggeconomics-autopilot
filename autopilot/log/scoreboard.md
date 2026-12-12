@@ -8,6 +8,7 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-12c | — | — | — | — | 0 | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
 | 2026-12-12b | — | — | — | — | 0 | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12 | — | — | — | — | 0 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-11c | 405 | 144 | — | — | 549 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
@@ -57,7 +58,7 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 | 2026-11-27 | 634 | — | — | — | 634 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
 | 2026-11-26c | — | — | — | — | 0 | Hogwarts Legacy Costs You 22¢ an Hour. Worth It? |
 | 2026-11-26b | — | — | — | — | 0 | Detroit Costs You 33¢ an Hour. Worth It? |
-| 2026-11-26 | 248 | — | — | — | 248 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
+| 2026-11-26 | — | — | — | — | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 | 2026-11-25c | — | — | — | — | 0 | God of War Costs You 97¢ an Hour. Worth It? |
 | 2026-11-25b | — | — | — | — | 0 | Fallout 3 Costs You 19¢ an Hour. Worth It? |
 | 2026-11-25 | — | — | — | — | 0 | 5 Steam Black Friday Deals Under $1 an Hour |
@@ -92,6 +93,7 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-12 | 0 | — | — | — | — | — | 0 | — | — | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-12 | 0 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-11 | 748 | — | — | — | — | — | 6 | — | — | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
@@ -141,7 +143,6 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 | 2026-11-27 | 634 | 77.2 | 10 | 122 | 116 | 0.45 | 1 | 0 | 0 | Black Friday: Your $80 Buys 1 GTA 6 or 3 Games |
 | 2026-11-27 | 351 | 70.3 | 9 | 117 | 112 | 0.33 | 2 | 0 | 0 | Silent Hill f Costs You $1.78 an Hour. Worth It? |
 | 2026-11-27 | 182 | 76.7 | 11 | 127 | 125 | 0.49 | 0 | 0 | 0 | Death Stranding Costs You 25¢ an Hour. Worth It? |
-| 2026-11-26 | 248 | 59.3 | 9 | 110 | 108 | 0.24 | 1 | 0 | 0 | GTA 5 vs GTA 6: 62¢ an Hour vs $79.99 |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
@@ -150,12 +151,12 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 | 2026-12-05 | 7:28 | 15 | 12.5 | 56 | 1 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-11-28 | 7:23 | 12 | 10.7 | 47 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
-Traffic sources (all time): SHORTS 13878, YT_SEARCH 2947, YT_OTHER_PAGE 545, YT_CHANNEL 116, SUBSCRIBER 19, RELATED_VIDEO 10, HASHTAGS 4, NO_LINK_OTHER 3, PLAYLIST 2, EXT_URL 1, NOTIFICATION 1
+Traffic sources (all time): SHORTS 12411, YT_SEARCH 2540, YT_OTHER_PAGE 498, YT_CHANNEL 108, SUBSCRIBER 16, RELATED_VIDEO 10, HASHTAGS 4, NO_LINK_OTHER 3, PLAYLIST 2, EXT_URL 1, NOTIFICATION 1
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-11 | reel | 145 | 115 | 0 | 0 | 0 | 0 | 8.4 | The new Game of the Year costs you less per hour than last y |
+| 2026-12-11 | reel | 145 | 116 | 0 | 0 | 0 | 0 | 8.4 | The new Game of the Year costs you less per hour than last y |
 | 2026-12-11 | reel | 165 | 134 | 1 | 0 | 0 | 0 | 6.2 | 36.5 hours of Deacon and the Freakers for $39.99. That's $1. |
 | 2026-12-11 | reel | 144 | 114 | 1 | 0 | 0 | 0 | 5.8 | 71 hours of story for $69.99: Crimson Desert costs you 99 ce |
 | 2026-12-10 | reel | 139 | 112 | 1 | 0 | 0 | 0 | 7.6 | Game of the Year favourite tonight, and you paid $1.51 an ho |
