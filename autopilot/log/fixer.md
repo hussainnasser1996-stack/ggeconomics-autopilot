@@ -242,3 +242,4 @@
 - 2026-12-13T02:25Z no open failures
 - 2026-12-13T04:25Z no open failures
 - 2026-12-13T06:25Z no open failures
+- 2026-12-13T08:25Z entry 49075379037 (gate, eng/2026-12-13): cause = dry 2099-12-31 Carousel step 404 on footage/d_2026_12_31.mp4; the 2099 move (631e788, already on main) left carousel.json bg.src + script ids on the old d_2026_12_3x tag while footage is tagged d_2099_12_31. Fix = renamed tags/ids in queue/2099-12-* (branch eng/2026-12-13-fix-drytag @6278eee). Result: pending eng-test; no post to rebuild (dry only).
