@@ -11,7 +11,7 @@ each open entry green WITHOUT Husain having to report it. Hard rule: verify, nev
    as an entry fixed before (`autopilot/log/fixer.md`)? Then the earlier fix was incomplete: fix it properly this time.
 3. Fix by kind:
    - `code` / `loop`: change code on a branch `eng/<UTC date>-fix-<short>` and push it (never to main). `eng-test.yml` dry-builds
-     12-31 + 12-31c and merges only if green. Then re-run the affected post: delete `queue/<target>/gates_failed`, commit
+     2099-12-31 + 2099-12-31c and merges only if green. Then re-run the affected post: delete `queue/<target>/gates_failed`, commit
      to main, and `gh workflow run build.yml -f date=<target>` (or `rebuild.yml` if it was booked). If the post's slot has
      already passed by more than 12 h, don't rebuild: mark `status: "stale"` with a reason.
    - `transient` that failed twice: re-run once more; if it fails again treat it as `code`.

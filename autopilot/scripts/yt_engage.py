@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """yt_engage.py — after a Short goes live on YouTube (runs in monitor.yml every 6 h):
   1. posts the video's question as a comment from the channel (gets the comment section going), once per video;
+     post.json "comment" (optional) replaces it word for word (E13). The Data API cannot pin a comment, so it stays unpinned;
   2. uploads exact English captions (SRT from our own script + VO timing) for NARRATED Shorts only.
      Music-only "edit" Shorts get no captions: nobody speaks (Husain, 17 Nov).
 Matches YouTube videos to queue folders by title. State: autopilot/log/yt_engaged.json. Never edits or deletes a video.
@@ -34,6 +35,8 @@ items = yt.playlistItems().list(part="snippet,contentDetails", playlistId=upload
 cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).isoformat()
 
 def question(q):
+    c = str(json.load(open(q / "post.json")).get("comment") or "").strip()   # 13 Dec (E13): post.json "comment" = exact text
+    if c: return c[:10000]
     lines = json.load(open(q / "script.json"))["lines"]
     for l in lines:
         if l["id"] == "q" and l["text"].strip().endswith("?"): return l["text"].strip()

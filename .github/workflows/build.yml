@@ -39,6 +39,7 @@ jobs:
             T=$(date -u +%F); T2=$(date -u -d "+3 days" +%F)
             for q in autopilot/queue/*/; do q=${q%/}; d=${q##*/}
               [[ "${d:0:10}" < "$T" || "${d:0:10}" > "$T2" ]] && continue      # only today..+3 days are ever auto-built
+              [ -f "$q/dry" ] && continue                                         # test posts are only built by date (eng-test.yml)
               [ -f "$q/script.json" ] && [ -f "$q/post.json" ] && [ ! -f "$q/buffer_ids.json" ] && [ ! -f "$q/gates_failed" ] && { D=$d; break; }
             done
           fi
