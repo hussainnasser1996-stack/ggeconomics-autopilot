@@ -13,3 +13,5 @@
 - (9 Dec CEO, E9 closed, 4 GTA mains vs 4 non-GTA mains) A GTA VI money post on the 23:00 main outdraws a non-GTA main about 2.6x at 48 h (median 442 vs 170; 7 Dec 832 at <48 h). Keep one GTA VI post on the main every day; vary the angle.
 
 - (12 Dec CEO, E10 closed, 11 posts) The last on-screen line "How many hours did yours take?" draws more comments than the request CTA: 3.1 vs 1.4 comments per 1,000 YouTube views at 48 h, with no view cost (median 632 vs 319). Every comment we have ever had is a viewer posting their own hours. Use it as the last line of every cost-per-hour post (unless an E8 sale deadline line takes the slot).
+
+- (13 Dec CEO, 29 posts 30 Nov-12 Dec) Verdicts over ~$1.90 an hour are not shown: median 105 YouTube views on 8 posts (RE Requiem $6.36 59, Control $2.29 166, 007 $2.19 139, Pragmata $3.30 268, Split Fiction $2.22 404, Phantom Blade Zero $1.94 71, TLOU2 $2.17 57, GTA 6 vs RE Requiem $3.63 46) vs 401 on 21 non-GTA verdicts at or under $1.63/h. Ceiling $1.60/h for b, c and the versus partner (BRAIN format 2); GTA VI itself exempt.
