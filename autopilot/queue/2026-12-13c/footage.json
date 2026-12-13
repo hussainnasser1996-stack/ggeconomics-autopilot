@@ -1,0 +1,15 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "Assassin's Creed Valhalla",
+   "prefer": "Accolade"
+  },
+  {
+   "source": "steam",
+   "game": "Assassin's Creed Valhalla",
+   "prefer": "Arise"
+  }
+ ],
+ "credit": "GAMEPLAY: UBISOFT"
+}

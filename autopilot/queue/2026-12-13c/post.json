@@ -1,0 +1,66 @@
+{
+ "title": "Is AC Valhalla Worth It in 2026? 10¢ an Hour",
+ "caption": "Assassin's Creed Valhalla is $5.99 on Steam until 17 Dec (90% off). HowLongToBeat players average 61.5 hours for the main story: 10 cents an hour. Even at the full $59.99 it's 98 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Valhalla take you?\n\nSources: Steam store (US price, 13 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "61.5 hours of Viking raids for $5.99. Assassin's Creed Valhalla costs you 10 cents an hour this week.",
+ "hashtags": [
+  "#ACValhalla",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#valhallaworthit"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is AC Valhalla Worth It in 2026? 10¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "AC Valhalla Costs You 10¢ an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Assassin's Creed Valhalla Is $5.99: 61 Hours",
+   "score": 6
+  },
+  {
+   "t": "AC Valhalla vs a Movie: 10¢ vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "Valhalla for $5.99. Worth It?",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena AC Valhalla en 2026? 10¢ por hora"
+  },
+  "pt-BR": {
+   "title": "AC Valhalla vale a pena em 2026? 10¢ por hora"
+  },
+  "ar": {
+   "title": "هل يستحق AC Valhalla في 2026؟ 10¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या 2026 में AC Valhalla लायक है? 10¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "AC Valhalla Masih Worth It di 2026? 10¢ per Jam"
+  }
+ },
+ "keywords": [
+  "assassin's creed valhalla worth it in 2026",
+  "assassin's creed valhalla is it worth it",
+  "assassin's creed valhalla vs odyssey"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B"
+ }
+}

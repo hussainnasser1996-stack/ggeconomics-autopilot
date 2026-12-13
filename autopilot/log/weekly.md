@@ -1,5 +1,14 @@
 # Weekly report (newest week on top)
 
+## Week of 7-13 Dec 2026
+- Totals (scoreboard 12 Dec): 18 YouTube Shorts published 7-12 Dec, 8,369 views so far (11-12 Dec posts still young); the week before had 5,370 from 18. Subscribers 17 → 19. Avg view % on mature Shorts: median ~76% (range 62-84). Instagram: 18 Reels, 2,178 views (16-166 each), 1 share, 0 saves. TikTok paused (Buffer allowance to 15 Dec). Long video ep 4 went public 12 Dec (eps 2-3: 12 and 15 views).
+- Best: 9b Kingdom Come 2 $1.07/h 1,070 (84.2%, 0.47 vs similar), then the GTA versus mains 11 Dec Expedition 33 1,026 (~25 h) and 7 Dec Red Dead 2 1,014. A famous game under ~$1.60/h, or GTA against a famous game.
+- Worst: 8 Dec main GTA 6 vs RE Requiem 46 and 10b The Last of Us 2 ($2.17/h) 57: both put a $2+/h game in the frame. 8c Phantom Blade Zero $1.94/h 71.
+- Pillar ranking (YouTube views, 48 h+): GTA versus main median 340 (1,014 / 46 / 340; 11 Dec 1,026 young) ≈ GTA single main 249-458 < single-game cost per hour under $1.60/h median ~720 (Witcher 3 704, Expedition 33 736, Hollow Knight 476, KCD2 1,070, BG3 569, Fallout 4 772) >> $1.90+/h 57-71.
+- Experiments: E9 adopted (9 Dec), E10 adopted (12 Dec), E11 (GTA angle) and E12 (b/c search title) live to 18 Dec, E5 extended to 10 Jan with a new title.
+- 3 changes for next week: (1) b/c stay famous games under $1 an hour; nothing at $1.90+/h. (2) Winter Sale (17 Dec 18:00 UTC): 16 Dec preview, 17-18 Dec the first sub-10¢ deals with the deadline line where a countdown fits. (3) Close E11 and E12 on 18 Dec and start the next test (opening-frame motion still needs autopick.py engineering).
+- BENCHMARK check: outliers.md (12 Dec) is GTA 6 character edits (Jason & Lucia 95x, 49x) and TGA winners lists (3.3x, 2.9x, 2.4x). GTA demand supports E9; the winners-list wave was 11-12 Dec and is gone. No BENCHMARK change.
+
 ## Week of 30 Nov-6 Dec 2026
 - Totals (scoreboard 5 Dec 21:10): 18 YouTube Shorts published 30 Nov-5 Dec, 5,370 views so far (5 Dec posts barely read); the week before had 11,339 from 20 Shorts. Subscribers 13 → 17. Avg view % on mature Shorts: median ~74% (range 54-95). Instagram: 17 Reels delivered through the Graph fallback, 2,057 views (51-164 each), 4 saves, 0 shares. TikTok paused (Buffer allowance to 15 Dec). Long video ep 3: 2 views (eps 1-2: 12 and 8).
 - Best: 4 Dec main GTA 6 $1.52 an hour, 899 at ~22 h, the first GTA post since 27 Nov (E9). Best non-GTA: 3b Space Marine 2 687 (0.42 vs similar, 80.5%).

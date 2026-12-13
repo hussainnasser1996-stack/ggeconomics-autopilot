@@ -82,7 +82,7 @@ The intro is narrated with an AI voice.
     pub = dt.date.fromisoformat(P)
     tags = ["top 10 steam games", "most played steam games", "steam top 10", "pc gaming", "steam charts"] + \
            [e["name"].lower() for e in sorted(E, key=lambda e: e["rank"])[:7]] + ["is it worth it", "gg economics"]
-    meta = {"title": f"Top 10 Games on Steam This Week: Worth the Money? ({pub.strftime('%b %Y')})", "description": desc, "tags": tags[:15],
+    meta = {"title": f"{one['players']:,} Playing at Once: Steam's Top 10, Worth the Money? ({pub.strftime('%-d %b %Y')})",   # E5 ext. (CEO 13 Dec): number-first, unique dated title "description": desc, "tags": tags[:15],
             "publish_at": f"{P}T16:00:00Z", "video_url": f"https://github.com/hussainnasser1996-stack/ggeconomics-autopilot/releases/download/longform-{P}/top10-{P}.mp4",
             "thumb": "thumb.png", "playlist_title": "Top 10 on Steam (weekly)",
             "playlist_description": "Every week: the 10 most played games on Steam, with price, reviews and whether each is worth the money."}

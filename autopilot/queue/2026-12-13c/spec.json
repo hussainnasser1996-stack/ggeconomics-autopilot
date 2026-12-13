@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #65",
+  "headline": "AC VALHALLA COSTS YOU |10¢/HR|",
+  "topic": "Assassin's Creed Valhalla (Ubisoft). Steam US appid 2208920 $5.99 (90% off $59.99; appdetails cc=us 13 Dec ~00:30 UTC; store page 'Offer ends December 17' → > 48 h after the 12:00 slot, E8 n/a) ÷ HLTB main 61.5 h (Dekudeals 13 Dec: main 61.5, +extra 99.5, completionist 153.5; HLTB mirror howlongto.gametimes 61 h) = 10¢/h (5.99/61.5 = 0.097; 61 h → 9.8¢, rounds to 10¢ either way). Full price $59.99 ÷ 61.5 = 98¢ (caption). vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm B (title 'Is <Game> Worth It in 2026?'; 'assassin's creed valhalla worth it in 2026' is a live phrase in keywords.py 13 Dec).",
+  "vo": "vo/d_2026_12_13c/vo.wav",
+  "timelinePath": "vo/d_2026_12_13c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "10¢/HR",
+    "label": "AC Valhalla, main story",
+    "note": "$5.99 ÷ 61.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "10¢/HR",
+     "label": "AC VALHALLA"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: UBISOFT · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

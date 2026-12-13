@@ -43,7 +43,8 @@ post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 - Metric: YouTube views at 48 h (primary), "3s vs similar" as a guard. Sample: 4 posts per arm with 48 h data.
 - Rule: ADOPT B (lift the title lock for b/c) if its median 48 h views are >= 1.2x A's and 3s vs similar is not lower by > 0.05. KILL B if its median is below A's. Otherwise extend once with 3 more per arm.
 
-### E5 · Weekly long video (8-min "Top 10 games on Steam", voice intro). Started 22 Nov (owner approved). Decide 13 Dec (4 episodes).
+### E5 · Weekly long video (8-min "Top 10 games on Steam", voice intro). Started 22 Nov (owner approved). Decide 13 Dec (4 episodes). EXTENDED once 13 Dec: decide 10 Jan (4 more episodes).
+- 13 Dec decision: EXTEND once. 4 episodes: 21 Nov ~7-17 views (31.5% avg view), 28 Nov 12 (10.7%), 5 Dec 15 (12.5%, 1 sub), 12 Dec 0 at the 12 Dec read (went public 16:00 UTC that day). Average ~11 views, far under 300, but 1 sub on ~44 views is not "< 1 per 1,000", so the KILL rule is not met; avg view % 11-31 fails ADOPT. Per the rule, ONE thing changes: the title (the bottleneck is clicks, ~15 views each, and the 5 and 12 Dec episodes carried the identical title "...(Dec 2026)"). New title in `scripts/longform/lf_post.py`: number first + exact date, "<#1 peak players> Playing at Once: Steam's Top 10, Worth the Money? (<d Mon YYYY>)". Length (`T`) and thumbnail unchanged. Next decision 10 Jan on episodes 19 Dec-9 Jan: KILL (disable the cron) if they average < 50 views; ADOPT only if avg view % >= 30 and subs per 1,000 beat the Shorts'.
 - Automatic: `longform-build.yml` builds every Friday 05:00 UTC from Steam's most-played chart (paid games, ranked by weekly
   peak players), gates it (7-10 min, no black, -14 LUFS, voice QA) and schedules it for Saturday 16:00 UTC.
 - Metric: subscribers gained per 1,000 views and avg view % (scoreboard "YouTube long videos"), against the Shorts' subs per 1,000.

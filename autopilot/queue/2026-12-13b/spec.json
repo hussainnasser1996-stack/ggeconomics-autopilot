@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #66",
+  "headline": "BIOSHOCK INFINITE COSTS YOU |61¢/HR|",
+  "topic": "BioShock Infinite (Irrational Games / 2K). Steam US appid 8870 BioShock Infinite: Legacy Edition $7.00 (65% off $19.99; appdetails cc=us 13 Dec ~00:30 UTC; store page 'Offer ends December 18' → > 48 h after the 14:00 slot, E8 n/a) ÷ HLTB main 11.5 h (Dekudeals 13 Dec, Complete Edition: main 11.5, +extra 16, completionist 28.5; GOG time-to-beat 11.5 h; ScreenRant ~11.5 h) = 61¢/h (7/11.5 = 0.609). Full price $19.99 ÷ 11.5 = $1.74 (caption). vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm A (locked title).",
+  "vo": "vo/d_2026_12_13b/vo.wav",
+  "timelinePath": "vo/d_2026_12_13b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "61¢/HR",
+    "label": "BioShock Infinite, main story",
+    "note": "$7 ÷ 11.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "61¢/HR",
+     "label": "BIOSHOCK INFINITE"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: 2K · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

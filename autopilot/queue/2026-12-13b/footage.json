@@ -1,0 +1,15 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "BioShock Infinite",
+   "prefer": "Icarus"
+  },
+  {
+   "source": "steam",
+   "game": "BioShock Infinite",
+   "prefer": "False Shepherd"
+  }
+ ],
+ "credit": "GAMEPLAY: 2K"
+}
