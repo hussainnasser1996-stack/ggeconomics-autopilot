@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-13b · BioShock Infinite Costs You 61¢ an Hour. Worth It? · footage: BioShock Infinite: Legacy Edition — BioShock Infinite - False Shepherd · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-13 · GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour · footage: Cyberpunk 2077 — Cyberpunk 2077: Ultimate Edition — City of Dreams · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-12c · Monster Hunter World Costs You 17¢ an Hour. Worth It? · footage: Monster Hunter: World — MH–WORLD_PCPV1_US_Multi_1080p_2997.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-12b · Is Dying Light Worth It in 2026? 14¢ an Hour · footage: Dying Light — DL SE Rework · VO similarity 1.00 ·  · due 23:00 UTC

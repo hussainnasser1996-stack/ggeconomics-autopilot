@@ -21,10 +21,18 @@
    "NOTIFICATION": 1
   },
   "videos": {
+   "G77OYE4kFmk": {
+    "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
+    "published": "2026-12-13",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "-YQBgfr4vyk": {
     "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
     "published": "2026-12-12",
-    "views": 84,
+    "views": 114,
     "likes": 2,
     "comments": 0,
     "dur": 13
@@ -40,7 +48,7 @@
    "xR7FbaZwCgM": {
     "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
     "published": "2026-12-12",
-    "views": 324,
+    "views": 325,
     "likes": 3,
     "comments": 1,
     "dur": 12
@@ -80,7 +88,7 @@
    "ERBIsXkgGvw": {
     "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
     "published": "2026-12-10",
-    "views": 249,
+    "views": 250,
     "likes": 0,
     "comments": 1,
     "dur": 16,
@@ -147,7 +155,7 @@
    "la5fxMIBeJo": {
     "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
     "published": "2026-12-09",
-    "views": 1070,
+    "views": 1019,
     "likes": 7,
     "comments": 3,
     "dur": 12,
@@ -807,24 +815,6 @@
     "hold_end": 32,
     "vs_similar_3s": 0.45,
     "dur_s": 14
-   },
-   "oDHd6xEtz-w": {
-    "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
-    "published": "2026-11-27",
-    "views": 351,
-    "likes": 2,
-    "comments": 3,
-    "dur": 14,
-    "an_views": 351,
-    "avg_view_s": 9,
-    "avg_view_pct": 70.3,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 117,
-    "hold_3s": 112,
-    "hold_end": 19,
-    "vs_similar_3s": 0.33,
-    "dur_s": 14
    }
   }
  },
@@ -833,145 +823,145 @@
   {
    "title": "Ruby and Rey Love Story! (Brawl Stars Animation)",
    "channel": "Brawl Stars",
-   "views": 13600608,
+   "views": 13668721,
    "published": "2026-12-12"
   },
   {
    "title": "Is GTA6's Airport Realistic?",
    "channel": "Any Austin",
-   "views": 643995,
+   "views": 676945,
    "published": "2026-12-12"
   },
   {
    "title": "10,000 Minecraft Player War: END vs NETHER",
    "channel": "Spoke",
-   "views": 5211259,
+   "views": 5229321,
    "published": "2026-12-11"
   },
   {
    "title": "I Opened Another School in Gilla...",
    "channel": "Slat",
-   "views": 416472,
+   "views": 428375,
    "published": "2026-12-12"
   },
   {
    "title": "Do What Suzy Says Or Die?!",
    "channel": "Joe Bart Games",
-   "views": 286319,
+   "views": 297358,
    "published": "2026-12-12"
   },
   {
    "title": "Official ASL Feed: The Game Awards 2026",
    "channel": "thegameawards",
-   "views": 5442775,
+   "views": 5443061,
    "published": "2026-12-11"
   },
   {
    "title": "New Gotham Chess Bot (It's Terrifying)",
    "channel": "GothamChess",
-   "views": 5733753,
+   "views": 5754737,
    "published": "2026-12-11"
   },
   {
    "title": "From POOR to MILLIONAIRE Chunk In Minecraft!",
    "channel": "PrestonPlayz",
-   "views": 284177,
+   "views": 289405,
    "published": "2026-12-12"
   },
   {
    "title": "Animation vs. Sonic",
    "channel": "Alan Becker",
-   "views": 2307194,
+   "views": 2347413,
    "published": "2026-12-12"
   },
   {
    "title": "Final Life: Episode 7 - THE SIEGE!",
    "channel": "Grian",
-   "views": 1550997,
+   "views": 1557765,
    "published": "2026-12-11"
   },
   {
    "title": "Escaping A Kidnappers House\u2026",
    "channel": "CaseOh",
-   "views": 809992,
+   "views": 815269,
    "published": "2026-12-11"
   },
   {
    "title": "Unlocking Everything In Rivals Christmas Update...",
    "channel": "Techy Plays",
-   "views": 269140,
+   "views": 274506,
    "published": "2026-12-12"
   },
   {
    "title": "I Flooded My ENTIRE House in Roblox...",
    "channel": "More Techy",
-   "views": 267250,
+   "views": 272764,
    "published": "2026-12-12"
   },
   {
    "title": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
    "channel": "Fortnite",
-   "views": 595840,
+   "views": 599378,
    "published": "2026-12-12"
   },
   {
    "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1348116,
+   "views": 1349959,
    "published": "2026-12-12"
   },
   {
    "title": "I Hosted the Ultimate Pokemon Tournament",
    "channel": "WolfeyVGC",
-   "views": 299078,
+   "views": 306057,
    "published": "2026-12-12"
   },
   {
    "title": "Eating 837,729 Cookies In Roblox\u2026",
    "channel": "Techys",
-   "views": 281063,
+   "views": 285432,
    "published": "2026-12-12"
   },
   {
    "title": "We made a game in 30 days",
    "channel": "Jacob Alpharad",
-   "views": 262761,
+   "views": 268743,
    "published": "2026-12-12"
   },
   {
    "title": "MONSTERS vs Most Secure Minecraft House!",
    "channel": "TechyCraft",
-   "views": 340013,
+   "views": 342876,
    "published": "2026-12-12"
   },
   {
    "title": "SIDEMEN AMONG US CHAOS VOTING",
    "channel": "MoreSidemen",
-   "views": 337512,
+   "views": 370970,
    "published": "2026-12-12"
   },
   {
    "title": "My EVIL TEACHER Found Me in Roblox!",
    "channel": "ItsFunneh",
-   "views": 123480,
+   "views": 129328,
    "published": "2026-12-12"
   },
   {
    "title": "JJ and Mikey escape MAZE WITH KEYS O ALGO & HELP THE KEYS ARE CHASING ME in Minecraft! (Maizen)",
    "channel": "Cody Toon",
-   "views": 382216,
+   "views": 386052,
    "published": "2026-12-12"
   },
   {
    "title": "I Need To Clean The Backrooms While Im Being Watched By This Ugly Dude",
    "channel": "Kubz Scouts",
-   "views": 63946,
+   "views": 68774,
    "published": "2026-12-12"
   },
   {
    "title": "I Became a REALISTIC PUPPY to Troll My Friends!",
    "channel": "Cash",
-   "views": 1058496,
+   "views": 1061859,
    "published": "2026-12-11"
   }
  ],
@@ -981,102 +971,109 @@
  ],
  "outliers": [
   [
-   109.1183602553288,
-   26000832,
-   183000,
+   110.07109673033099,
+   26227851,
+   184000,
    "STH",
    "What color are Lucia gloves? | GTA 6 Jeson & Lucia #gta6 #grandtheftauto6 #papercraft"
   ],
   [
-   50.21625887407415,
-   4458659,
+   50.28145828103082,
+   4464448,
    25600,
    "Mad Jason",
    "What If Jason & Lucia Got the Perfect Ending? | GTA 6"
   ],
   [
-   35.62280145415056,
-   20354174,
+   35.62949926763909,
+   20358001,
    3050000,
    "Affry Jultendra",
    "\ud83d\ude31Gangnam style\ud83d\udc45 Trend \ud83e\udd2a | VICE CITY | GTA 6 GAMEPLAY#shorts#viral"
   ],
   [
-   16.315632003791926,
-   4703451,
+   16.336608224598084,
+   4709498,
    159000,
    "FLAME_EDITZ",
    "One Of The Most Emotional Scene Of GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA 6 Edit || Love Me Not (Slowed) || #edit #gta6"
   ],
   [
-   15.472584381803303,
-   38347020,
+   15.480529878784463,
+   38366712,
    138000,
    "Creative art Zone ",
    "Choose correct! in GTA 6 Jason Duval x Lucia x giant rock #gta6 #shorts"
   ],
   [
-   10.750870504060615,
-   8405157,
+   10.751350159162717,
+   8405532,
    2660000,
    "Mu Mu Life Diary",
    "\u9c81\u7c73\u597d\u5bb3\u6015#gta  #gta6  #shorts #kpop"
   ],
   [
-   8.544327492351977,
-   7287635,
+   8.611896482526669,
+   7345266,
    228000,
    "ObbersGTA",
    "Lucia's Perfect Revenge on Mandy in GTA 6 #gta #gta6 #gtavi"
   ],
   [
-   6.669779253462604,
-   66420,
+   6.670783435825365,
+   66430,
    18800,
    "Nakshtranama",
    "\u0924\u0941\u0932\u093e \u0930\u093e\u0936\u093f 7 \u0938\u0947 13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 | \u0930\u0941\u0915\u0947 \u0915\u093e\u092e \u0939\u094b\u0902\u0917\u0947 \u092a\u0942\u0930\u0947! \u0927\u0928, \u0915\u0930\u093f\u092f\u0930 \u0914\u0930 \u0930\u093f\u0936\u094d\u0924\u094b\u0902  #viral #astro"
   ],
   [
-   6.278077405045763,
-   3307023,
+   6.283442304759693,
+   3309849,
    97800,
    "Easy Crafts",
    "Choose correct! in GTA 6 Lucia x Jason Duval gym #gta6 #shorts"
   ],
   [
-   6.248812848402477,
-   3523178,
+   6.254529256659568,
+   3526401,
    73000,
    "W Razexss",
    "Coolest ending in gta 6!\u2764\ufe0f\u200d\ud83e\ude79\ud83d\ude2d|#shorts #gta5 #gta #gta6"
   ],
   [
-   5.680147486111434,
-   11171,
+   5.674045814834615,
+   11159,
    725,
    "Divine Rekha Healing",
    "\u092e\u0940\u0928 \u0930\u093e\u0936\u093f: \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u092e\u094b\u0921\u093c \u0906\u092a\u0915\u093e! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u092e\u0940\u0928\u0930\u093e\u0936\u093f #WeeklyRashifal #Shorts"
   ],
   [
-   3.3009073889230227,
-   435649,
+   3.30171054968599,
+   435755,
    34200,
    "Creepy Gamer",
    "Every Major Winner at The Game Awards 2026! #shorts #shortvideo #goty #gameoftheyear #shortsfeed"
   ],
   [
-   3.27300210759318,
-   5893861,
-   4620,
+   3.2776140729082024,
+   5902166,
+   4630,
    "Kai Inc",
    "Beer is All You Need to Rob a Store in GTA 6"
   ],
   [
-   2.948563189383008,
-   290669,
+   2.94925298532574,
+   290737,
    222000,
    "MrDino",
    "Los ganadores m\u00e1s relevantes de The Game Awards 2026. #noticias #ultimahora"
+  ],
+  [
+   2.8724623424053175,
+   2449983,
+   228000,
+   "ObbersGTA",
+   "Never Revive the Furry in GTA 6 #gta #gta6 #gtavi"
   ],
   [
    2.593950554684533,
@@ -1093,32 +1090,25 @@
    "What Happens When Helicopter Blades Hit a Train in GTA 6? \ud83e\udd14"
   ],
   [
-   2.3899063912003164,
-   2371481,
+   2.3910381164291157,
+   2372604,
    669000,
    "JtheSlopFrog",
    "game of the year awards 2026 #gaming #news"
   ],
   [
-   2.355520007467927,
-   4337,
+   2.3609512272222917,
+   4347,
    21600,
    "Carrot Tarot",
    "CAPRICORN \u2651 This Reading Gave Me CHILLS! Divine Timing | Dec 7\u201313 Tarot"
   ],
   [
-   2.0999918644382976,
-   4130,
+   2.103551172683108,
+   4137,
    725,
    "Divine Rekha Healing",
    "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f: \u0905\u092c \u0917\u093e\u0921\u093c\u0940 \u0938\u094d\u091f\u093e\u0930\u094d\u091f! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u092e\u0915\u0930\u0930\u093e\u0936\u093f #Rashifal #Shorts"
-  ],
-  [
-   2.0682424682893243,
-   2052297,
-   669000,
-   "JtheSlopFrog",
-   "how to ruin your own reputation #gaming #news"
   ]
  ],
  "ig_graph": {
@@ -1829,6 +1819,13 @@
   "media_count": 72
  },
  "per_post": {
+  "2026-12-13b": {
+   "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-13": {
    "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
    "youtube_short": null,
@@ -1845,14 +1842,14 @@
   },
   "2026-12-12b": {
    "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
-   "youtube_short": 324,
+   "youtube_short": 325,
    "instagram_reel": 137,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-12": {
    "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
-   "youtube_short": 84,
+   "youtube_short": 114,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1894,7 +1891,7 @@
   },
   "2026-12-10": {
    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
-   "youtube_short": 249,
+   "youtube_short": 250,
    "instagram_reel": 139,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1908,7 +1905,7 @@
   },
   "2026-12-09b": {
    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
-   "youtube_short": 1070,
+   "youtube_short": 1019,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2160,7 +2157,7 @@
   },
   "2026-11-27b": {
    "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
-   "youtube_short": 351,
+   "youtube_short": null,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
