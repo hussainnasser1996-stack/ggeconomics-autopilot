@@ -33,3 +33,4 @@
 - 2026-12-05: merged eng/2026-12-05-fix-mix after a passing dry build
 - 2026-12-06: merged eng/2026-12-06 after a passing dry build
 - 2026-12-11: merged eng/2026-12-11-fix-tag after a passing dry build
+- 2026-12-13: eng/2026-12-13 NOT merged: dry build failed (run 49075379037)
