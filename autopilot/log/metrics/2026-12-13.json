@@ -3,14 +3,14 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 45194,
+   "viewCount": 46135,
    "subscriberCount": 19,
    "videoCount": 84
   },
   "traffic_sources": {
-   "SHORTS": 12477,
-   "YT_SEARCH": 2336,
-   "YT_OTHER_PAGE": 475,
+   "SHORTS": 12464,
+   "YT_SEARCH": 2334,
+   "YT_OTHER_PAGE": 431,
    "YT_CHANNEL": 104,
    "SUBSCRIBER": 16,
    "RELATED_VIDEO": 10,
@@ -48,9 +48,9 @@
    "-YQBgfr4vyk": {
     "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
     "published": "2026-12-12",
-    "views": 114,
+    "views": 128,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "dur": 13
    },
    "J5cm2ecxA2E": {
@@ -64,7 +64,7 @@
    "xR7FbaZwCgM": {
     "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
     "published": "2026-12-12",
-    "views": 331,
+    "views": 335,
     "likes": 2,
     "comments": 1,
     "dur": 12
@@ -88,7 +88,7 @@
    "C6wzZKSTQEw": {
     "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 89,
+    "views": 90,
     "likes": 1,
     "comments": 1,
     "dur": 12
@@ -96,7 +96,7 @@
    "Aq5_tQTPXrY": {
     "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
     "published": "2026-12-11",
-    "views": 437,
+    "views": 440,
     "likes": 2,
     "comments": 3,
     "dur": 12
@@ -135,7 +135,7 @@
    "nqLHaJU8eAo": {
     "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
     "published": "2026-12-10",
-    "views": 780,
+    "views": 779,
     "likes": 0,
     "comments": 1,
     "dur": 12,
@@ -180,10 +180,10 @@
     "avg_view_pct": 84.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 120,
-    "hold_3s": 113,
-    "hold_end": 41,
-    "vs_similar_3s": 0.47,
+    "hold_1s": 121,
+    "hold_3s": 114,
+    "hold_end": 42,
+    "vs_similar_3s": 0.49,
     "dur_s": 12
    },
    "KUxB6wN9wcQ": {
@@ -201,7 +201,7 @@
     "hold_1s": 118,
     "hold_3s": 113,
     "hold_end": 32,
-    "vs_similar_3s": 0.4,
+    "vs_similar_3s": 0.39,
     "dur_s": 12
    },
    "WNHIcpawJd0": {
@@ -234,9 +234,9 @@
     "avg_view_pct": 76.8,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 122,
+    "hold_1s": 123,
     "hold_3s": 116,
-    "hold_end": 29,
+    "hold_end": 30,
     "vs_similar_3s": 0.44,
     "dur_s": 13
    },
@@ -333,7 +333,7 @@
    "4OP-ZecVf8g": {
     "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
     "published": "2026-12-06",
-    "views": 67,
+    "views": 65,
     "likes": 1,
     "comments": 1,
     "dur": 12,
@@ -803,145 +803,145 @@
   {
    "title": "Ruby and Rey Love Story! (Brawl Stars Animation)",
    "channel": "Brawl Stars",
-   "views": 14188475,
+   "views": 14485143,
    "published": "2026-12-12"
   },
   {
    "title": "Is GTA6's Airport Realistic?",
    "channel": "Any Austin",
-   "views": 909158,
+   "views": 1033954,
    "published": "2026-12-12"
   },
   {
    "title": "I Opened Another School in Gilla...",
    "channel": "Slat",
-   "views": 537016,
+   "views": 605075,
    "published": "2026-12-12"
   },
   {
    "title": "10,000 Minecraft Player War: END vs NETHER",
    "channel": "Spoke",
-   "views": 5394811,
+   "views": 5502091,
    "published": "2026-12-11"
   },
   {
    "title": "Do What Suzy Says Or Die?!",
    "channel": "Joe Bart Games",
-   "views": 380964,
+   "views": 436005,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Home Alone On New Years\u2026",
+   "channel": "CaseOh",
+   "views": 252632,
    "published": "2026-12-12"
   },
   {
    "title": "From POOR to MILLIONAIRE Chunk In Minecraft!",
    "channel": "PrestonPlayz",
-   "views": 334477,
+   "views": 358573,
    "published": "2026-12-12"
   },
   {
    "title": "Animation vs. Sonic",
    "channel": "Alan Becker",
-   "views": 2655869,
+   "views": 2928050,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "SIDEMEN AMONG US CHAOS VOTING",
+   "channel": "MoreSidemen",
+   "views": 833372,
    "published": "2026-12-12"
   },
   {
    "title": "New Gotham Chess Bot (It's Terrifying)",
    "channel": "GothamChess",
-   "views": 5971349,
+   "views": 6102818,
    "published": "2026-12-11"
-  },
-  {
-   "title": "Official ASL Feed: The Game Awards 2026",
-   "channel": "thegameawards",
-   "views": 5445020,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "SIDEMEN AMONG US CHAOS VOTING",
-   "channel": "MoreSidemen",
-   "views": 662150,
-   "published": "2026-12-12"
-  },
-  {
-   "title": "I Flooded My ENTIRE House in Roblox...",
-   "channel": "More Techy",
-   "views": 325758,
-   "published": "2026-12-12"
   },
   {
    "title": "I Hosted the Ultimate Pokemon Tournament",
    "channel": "WolfeyVGC",
-   "views": 368016,
+   "views": 400992,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Official ASL Feed: The Game Awards 2026",
+   "channel": "thegameawards",
+   "views": 5446239,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "I Flooded My ENTIRE House in Roblox...",
+   "channel": "More Techy",
+   "views": 354762,
    "published": "2026-12-12"
   },
   {
    "title": "Unlocking Everything In Rivals Christmas Update...",
    "channel": "Techy Plays",
-   "views": 329444,
-   "published": "2026-12-12"
-  },
-  {
-   "title": "Escaping A Kidnappers House\u2026",
-   "channel": "CaseOh",
-   "views": 845691,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Final Life: Episode 7 - THE SIEGE!",
-   "channel": "Grian",
-   "views": 1608729,
-   "published": "2026-12-11"
-  },
-  {
-   "title": "Eating 837,729 Cookies In Roblox\u2026",
-   "channel": "Techys",
-   "views": 323712,
-   "published": "2026-12-12"
-  },
-  {
-   "title": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
-   "channel": "Fortnite",
-   "views": 629755,
-   "published": "2026-12-12"
-  },
-  {
-   "title": "We made a game in 30 days",
-   "channel": "Jacob Alpharad",
-   "views": 312797,
-   "published": "2026-12-12"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1365300,
+   "views": 369572,
    "published": "2026-12-12"
   },
   {
    "title": "I Need To Clean The Backrooms While Im Being Watched By This Ugly Dude",
    "channel": "Kubz Scouts",
-   "views": 114103,
+   "views": 145606,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Final Life: Episode 7 - THE SIEGE!",
+   "channel": "Grian",
+   "views": 1640561,
+   "published": "2026-12-11"
+  },
+  {
+   "title": "Eating 837,729 Cookies In Roblox\u2026",
+   "channel": "Techys",
+   "views": 348171,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "We made a game in 30 days",
+   "channel": "Jacob Alpharad",
+   "views": 346107,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
+   "channel": "Fortnite",
+   "views": 643988,
    "published": "2026-12-12"
   },
   {
    "title": "My EVIL TEACHER Found Me in Roblox!",
    "channel": "ItsFunneh",
-   "views": 187178,
+   "views": 224719,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1369320,
    "published": "2026-12-12"
   },
   {
    "title": "MONSTERS vs Most Secure Minecraft House!",
    "channel": "TechyCraft",
-   "views": 375273,
-   "published": "2026-12-12"
-  },
-  {
-   "title": "JJ and Mikey escape MAZE WITH KEYS O ALGO & HELP THE KEYS ARE CHASING ME in Minecraft! (Maizen)",
-   "channel": "Cody Toon",
-   "views": 457176,
+   "views": 394860,
    "published": "2026-12-12"
   },
   {
    "title": "Drunken Goddess Reflux: Drink and Gamble Against a Demon, or Die",
    "channel": "RTGame",
-   "views": 205716,
+   "views": 235759,
+   "published": "2026-12-12"
+  },
+  {
+   "title": "JJ and Mikey escape MAZE WITH KEYS O ALGO & HELP THE KEYS ARE CHASING ME in Minecraft! (Maizen)",
+   "channel": "Cody Toon",
+   "views": 520460,
    "published": "2026-12-12"
   }
  ],
@@ -951,144 +951,144 @@
  ],
  "outliers": [
   [
-   120.44988899660486,
-   28700920,
-   199000,
+   50.98350431317475,
+   30609181,
+   208000,
    "STH",
    "What color are Lucia gloves? | GTA 6 Jeson & Lucia #gta6 #grandtheftauto6 #papercraft"
   ],
   [
-   50.85187706910034,
-   4515095,
-   25800,
+   45.82385636616868,
+   4555665,
+   25900,
    "Mad Jason",
    "What If Jason & Lucia Got the Perfect Ending? | GTA 6"
   ],
   [
-   35.68095927137621,
-   20416162,
+   35.75492292219971,
+   20458483,
    3050000,
    "Affry Jultendra",
    "\ud83d\ude31Gangnam style\ud83d\udc45 Trend \ud83e\udd2a | VICE CITY | GTA 6 GAMEPLAY#shorts#viral"
   ],
   [
-   29.92376168864283,
-   5578601,
+   30.9670380721013,
+   5841237,
    121000,
    "Craigo Games",
    "How To Launch Your Car in GTA 6 \ud83d\ude97"
   ],
   [
-   16.563978386489968,
-   4775044,
+   16.45684592499071,
+   4807333,
    159000,
    "FLAME_EDITZ",
    "One Of The Most Emotional Scene Of GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA 6 Edit || Love Me Not (Slowed) || #edit #gta6"
   ],
   [
-   14.054014771158913,
-   38566832,
+   14.092164151755636,
+   38671521,
    139000,
    "Creative art Zone ",
    "Choose correct! in GTA 6 Jason Duval x Lucia x giant rock #gta6 #shorts"
   ],
   [
-   10.737545130691947,
-   8411203,
+   10.744101628233528,
+   8416339,
    2660000,
    "Mu Mu Life Diary",
    "\u9c81\u7c73\u597d\u5bb3\u6015#gta  #gta6  #shorts #kpop"
   ],
   [
-   8.432690826437009,
-   7832588,
+   10.654424271017456,
+   29237723,
+   139000,
+   "Creative art Zone ",
+   "Choose correct! in GTA 6 Jason Duval X Lucia #gta6 #shorts"
+  ],
+  [
+   8.725656386430405,
+   8104705,
    228000,
    "ObbersGTA",
    "Lucia's Perfect Revenge on Mandy in GTA 6 #gta #gta6 #gtavi"
   ],
   [
-   6.299944816644387,
-   3552007,
-   73000,
+   6.362088169991786,
+   32849,
+   79400,
+   "Shweta Kumar",
+   "\u0926\u093f\u0938\u092e\u094d\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947 3 \u0915\u093e\u092e 14 20 ,21 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 \u0915\u093e \u0935\u093f\u0937\u0947\u0936 \u0909\u092a\u093e\u092f #shortvideos #ytshorts #facts"
+  ],
+  [
+   6.228148919076083,
+   3565923,
+   73100,
    "W Razexss",
    "Coolest ending in gta 6!\u2764\ufe0f\u200d\ud83e\ude79\ud83d\ude2d|#shorts #gta5 #gta #gta6"
   ],
   [
-   5.7004863903674945,
-   11211,
-   726,
-   "Divine Rekha Healing",
-   "\u092e\u0940\u0928 \u0930\u093e\u0936\u093f: \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u092e\u094b\u0921\u093c \u0906\u092a\u0915\u093e! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u092e\u0940\u0928\u0930\u093e\u0936\u093f #WeeklyRashifal #Shorts"
-  ],
-  [
-   5.2122062968257215,
-   7626392,
+   5.26787753537739,
+   7707849,
    31000,
    "Artistic Studioo",
    "Which one is correct in GTA 6 ? Jason & Lucia #gta6  #art #shorts #gaming"
   ],
   [
-   3.306878055726967,
-   436437,
+   4.519819604781224,
+   7038524,
+   950000,
+   "Moment Editz",
+   "\"13 Years Of Memories Comes To An End\" | Gta 6 Edit | Love Me Not (Slowed) | #gtavi #edit"
+  ],
+  [
+   4.205972314578763,
+   46476,
+   34500,
+   "Aditi official12",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947 \u092f\u0947 3 \u0915\u093e\u092e\u0964 14,20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0939 \u0924\u093e\u0930\u0940\u0916 \u0939\u0948\u0964#pradeepmishraji #upay"
+  ],
+  [
+   4.133837306527213,
+   91970,
+   63600,
+   "Divya taneja ",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3 \u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902 \ud83e\udd14#pardeepmishraji"
+  ],
+  [
+   3.3012923748714984,
+   437627,
    34200,
    "Creepy Gamer",
    "Every Major Winner at The Game Awards 2026! #shorts #shortvideo #goty #gameoftheyear #shortsfeed"
   ],
   [
-   2.9962053000774183,
-   6015190,
-   4750,
+   3.023870135663044,
+   6070730,
+   4830,
    "Kai Inc",
    "Beer is All You Need to Rob a Store in GTA 6"
   ],
   [
-   2.956357917596861,
-   291312,
-   222000,
+   2.957785992045867,
+   291579,
+   223000,
    "MrDino",
    "Los ganadores m\u00e1s relevantes de The Game Awards 2026. #noticias #ultimahora"
   ],
   [
-   2.6410914205822014,
-   4859,
-   21600,
-   "Carrot Tarot",
-   "AQUARIUS \u2652 This Decision Could Change Everything! | Dec 7\u201313 Tarot Reading"
+   2.6014393821750983,
+   26083,
+   18800,
+   "Nakshtranama",
+   "\u0935\u0943\u0937 \u0930\u093e\u0936\u093f 14-20 \u0926\u093f\u0938\u0902\u092c\u0930: \u0915\u093f\u0938\u094d\u092e\u0924 \u0932\u0947\u0917\u0940 \u0915\u0930\u0935\u091f, \u0930\u0941\u0915\u0947 \u0939\u0941\u090f \u0915\u093e\u092e \u0939\u094b\u0902\u0917\u0947 \u092a\u0942\u0930\u0947 \u0914\u0930 \u092e\u093f\u0932\u0947\u0917\u093e \u0927\u0928 \u0932\u093e\u092d  #viral #astrology"
   ],
   [
-   2.4243303386340753,
-   287451,
-   32300,
-   "Gamexboi",
-   "What Happens When Helicopter Blades Hit a Train in GTA 6? \ud83e\udd14"
-  ],
-  [
-   2.395952044026825,
-   4408,
-   21600,
-   "Carrot Tarot",
-   "CAPRICORN \u2651 This Reading Gave Me CHILLS! Divine Timing | Dec 7\u201313 Tarot"
-  ],
-  [
-   2.3945844177271067,
-   2382172,
-   669000,
-   "JtheSlopFrog",
-   "game of the year awards 2026 #gaming #news"
-  ],
-  [
-   2.103551172683108,
-   4137,
-   726,
-   "Divine Rekha Healing",
-   "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f: \u0905\u092c \u0917\u093e\u0921\u093c\u0940 \u0938\u094d\u091f\u093e\u0930\u094d\u091f! | 7-13 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u093e\u0936\u093f\u092b\u0932 #\u092e\u0915\u0930\u0930\u093e\u0936\u093f #Rashifal #Shorts"
-  ],
-  [
-   2.0850981842818905,
-   2074290,
-   669000,
-   "JtheSlopFrog",
-   "how to ruin your own reputation #gaming #news"
+   2.4188782242665026,
+   83657,
+   107000,
+   "TheAD_78",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3 \u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902\ud83e\udd14 #pradeepmishraji #upay"
   ]
  ],
  "ig_graph": {
@@ -1100,11 +1100,11 @@
    "likes": 0,
    "comments": 0,
    "views": 122,
-   "reach": 104,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4893
+   "ig_reels_avg_watch_time": 4911
   },
   "17982508626171633": {
    "sent": "2026-12-12",
@@ -1829,28 +1829,28 @@
   },
   "2026-12-12b": {
    "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
-   "youtube_short": 331,
+   "youtube_short": 335,
    "instagram_reel": 137,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-12": {
    "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
-   "youtube_short": 114,
+   "youtube_short": 128,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-11c": {
    "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
-   "youtube_short": 437,
+   "youtube_short": 440,
    "instagram_reel": 144,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-11b": {
    "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
-   "youtube_short": 89,
+   "youtube_short": 90,
    "instagram_reel": 166,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1864,7 +1864,7 @@
   },
   "2026-12-10c": {
    "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
-   "youtube_short": 780,
+   "youtube_short": 779,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -1955,7 +1955,7 @@
   },
   "2026-12-06b": {
    "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
-   "youtube_short": 67,
+   "youtube_short": 65,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
