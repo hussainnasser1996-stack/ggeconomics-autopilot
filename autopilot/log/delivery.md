@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-12 21:09 UTC · took 9 s
+# Delivery check · 2026-12-13 03:09 UTC · took 15 s
 
 ## Problems
 - none
@@ -14,22 +14,22 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1491 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1528 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-12 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
 - 2026-12-12 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-12b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-12c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-13 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-13 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-13b instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-13b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-13c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-13c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-13: {'video': 'G77OYE4kFmk', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-13b: {'video': 'MxVHB86aaiU', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-13c: {'video': 'HzflDAJEjOg', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-07 | youtube_short | direct (own API) | 2026-12-07T23:00:00.000Z | https://www.youtube.com/shorts/rRzLAPeI_Kc | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-07 | instagram_reel | direct (own API) | 2026-12-07T23:00:00.000Z | 18021530600744752 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
-| 2026-12-07b | youtube_short | direct (own API) | 2026-12-07T14:00:00.000Z | https://www.youtube.com/shorts/o14BkxLQY-8 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07b | instagram_reel | direct (own API) | 2026-12-07T14:00:00.000Z | 17955177843055897 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
-| 2026-12-07c | youtube_short | direct (own API) | 2026-12-07T12:00:00.000Z | https://www.youtube.com/shorts/wZXRcYGhMU0 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-07c | instagram_reel | direct (own API) | 2026-12-07T12:00:00.000Z | 18141451273644463 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-08 | youtube_short | direct (own API) | 2026-12-08T23:00:00.000Z | https://www.youtube.com/shorts/WNHIcpawJd0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-08 | instagram_reel | direct (own API) | 2026-12-08T23:00:00.000Z | 18022733948960843 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-08b | youtube_short | direct (own API) | 2026-12-08T14:00:00.000Z | https://www.youtube.com/shorts/BzCTm0cowPU | Hollow Knight Costs You 28¢ an Hour. Worth It? |
@@ -55,7 +55,11 @@ GitHub Actions minutes used this month: ~1491 (public repo: free, no cap)
 | 2026-12-11c | youtube_short | direct (own API) | 2026-12-11T12:00:00.000Z | https://www.youtube.com/shorts/Aq5_tQTPXrY | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-11c | instagram_reel | direct (own API) | 2026-12-11T12:00:00.000Z | 18086094836443776 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-12 | youtube_short | direct (own API) | 2026-12-12T23:00:00.000Z | https://www.youtube.com/shorts/-YQBgfr4vyk | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
+| 2026-12-12 | instagram_reel | direct (own API) | 2026-12-12T23:00:00.000Z | 17911521648672233 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-12b | youtube_short | direct (own API) | 2026-12-12T14:00:00.000Z | https://www.youtube.com/shorts/xR7FbaZwCgM | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12b | instagram_reel | direct (own API) | 2026-12-12T14:00:00.000Z | 17982508626171633 | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12c | youtube_short | direct (own API) | 2026-12-12T12:00:00.000Z | https://www.youtube.com/shorts/el1-0CNqSU0 | Monster Hunter World Costs You 17¢ an Hour. Worth  |
 | 2026-12-12c | instagram_reel | direct (own API) | 2026-12-12T12:00:00.000Z | 18122157029584740 | Monster Hunter World Costs You 17¢ an Hour. Worth  |
+| 2026-12-13 | youtube_short | direct (own API) | 2026-12-13T23:00:00.000Z | https://www.youtube.com/shorts/G77OYE4kFmk | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-13b | youtube_short | direct (own API) | 2026-12-13T14:00:00.000Z | https://www.youtube.com/shorts/MxVHB86aaiU | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
+| 2026-12-13c | youtube_short | direct (own API) | 2026-12-13T12:00:00.000Z | https://www.youtube.com/shorts/HzflDAJEjOg | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
