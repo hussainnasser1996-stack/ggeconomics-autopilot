@@ -160,6 +160,8 @@ First candidate = best fit. For GTA VI use the library files (alternate them day
 `{"title": "<≤ 60 chars, a claim with you/your + the number (BENCHMARK.md); no clickbait the video doesn't pay off>",
 "caption": "<2–3 lines: the fact, why it matters, a question to drive comments>\n\nSources: <names>",
 "hashtags": ["#<game>", "#gaming", "#shorts", "#gamingnews", "#<search phrase>"], "ig_first_line": "<≤125 chars>", "title_candidates": [{"t": "...", "score": 9}], "keywords": [...], "hook_style": "...", "series": "<gta6|cost_per_hour|top5|real_or_rumour|scoreboard|news>", "carousel": <true if D's weekday is in CONTROL.md carousel_days>}`
+Optional `"comment": "<exact text>"`: the channel's own first comment on the YouTube Short (yt_engage.py); without it the
+question line is posted. The on-screen end card is spec.json `endLine`.
 Carousel days also need `autopilot/queue/D/carousel.json` = 5 slides, same shape as
 `autopilot/queue/2026-11-16/slide_props_1.json` but WITHOUT `i`, and every slide's `"bg": {"at": null}` (the build fills
 in footage frames): slide 1 = the hook (`kicker`, `head` with |highlight|, `sub` ending "→"), slides 2–4 = one card each,
