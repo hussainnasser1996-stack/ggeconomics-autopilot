@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS CYBERPUNK · COST PER HOUR #67",
+  "tag": "GTA 6 VS CYBERPUNK \u00b7 COST PER HOUR #67",
   "headline": "GTA 6 |$1.47/HR| VS CYBERPUNK $2.31",
-  "topic": "GTA VI Standard $79.99 (Rockstar; used 4-12 Dec) ÷ HLTB main 54.5 h (Dekudeals 13 Dec ~00:30 UTC: main 54.5, +extra 85, completionist 123; up from 54 h on 12 Dec) = $1.47/h (79.99/54.5 = 1.468). Cyberpunk 2077 Steam US appid 1091500 $59.99 (no discount; appdetails cc=us 13 Dec) ÷ HLTB main 26 h (Dekudeals 13 Dec; HLTB mirror howlongto.gametimes 25 h → $2.40) = $2.31/h (59.99/26 = 2.307). 'gta 6 cyberpunk 2077' is a live search phrase (keywords.py 13 Dec). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm B (versus, pair card at frame 0), E10 B adopted.",
+  "topic": "GTA VI Standard $79.99 (Rockstar; used 4-12 Dec) \u00f7 HLTB main 54.5 h (Dekudeals 13 Dec ~00:30 UTC: main 54.5, +extra 85, completionist 123; up from 54 h on 12 Dec) = $1.47/h (79.99/54.5 = 1.468). Cyberpunk 2077 Steam US appid 1091500 $59.99 (no discount; appdetails cc=us 13 Dec) \u00f7 HLTB main 26 h (Dekudeals 13 Dec; HLTB mirror howlongto.gametimes 25 h \u2192 $2.40) = $2.31/h (59.99/26 = 2.307). 'gta 6 cyberpunk 2077' is a live search phrase (keywords.py 13 Dec). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm B (versus, pair card at frame 0), E10 B adopted.",
   "vo": "vo/d_2026_12_13/vo.wav",
   "timelinePath": "vo/d_2026_12_13/timeline.json",
   "timeline": {
@@ -11,7 +11,64 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_13",
+    "from": 30.57,
+    "dur": 2.2,
+    "shot": 12,
+    "zoom": 1.367
+   },
+   {
+    "src": "d_2026_12_13",
+    "from": 45.83,
+    "dur": 2.2,
+    "shot": 20,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_13",
+    "from": 20.43,
+    "dur": 1.36,
+    "shot": 6,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_13",
+    "from": 71.1,
+    "dur": 1.75,
+    "shot": 28,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_13",
+    "from": 7.43,
+    "dur": 2.2,
+    "shot": 3,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_13",
+    "from": 66.5,
+    "dur": 2.2,
+    "shot": 26,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_13",
+    "from": 42.03,
+    "dur": 1.42,
+    "shot": 18,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2026_12_13",
+    "from": 38.63,
+    "dur": 1.6,
+    "shot": 17,
+    "zoom": 1.37
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -24,7 +81,7 @@
      "value": "$2.31/HR",
      "label": "CYBERPUNK 2077"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +97,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
