@@ -8,18 +8,18 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-14c | 0 | — | — | — | 0 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
-| 2026-12-14b | 0 | — | — | — | 0 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
+| 2026-12-14c | 67 | 29 | — | — | 96 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
+| 2026-12-14b | 11 | 3 | — | — | 14 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | 0 | — | — | — | 0 | GTA 6 Day 26: It Costs You $1.45 an Hour |
-| 2026-12-13c | 632 | 122 | — | — | 754 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
-| 2026-12-13b | 222 | 139 | — | — | 361 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
-| 2026-12-13 | 195 | 1411 | — | — | 1606 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
-| 2026-12-12c | 547 | 131 | — | — | 678 | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
-| 2026-12-12b | 450 | 137 | — | — | 587 | Is Dying Light Worth It in 2026? 14¢ an Hour |
-| 2026-12-12 | 131 | 122 | — | — | 253 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
+| 2026-12-13c | 741 | 122 | — | — | 863 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
+| 2026-12-13b | 236 | 140 | — | — | 376 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
+| 2026-12-13 | 297 | 1416 | — | — | 1713 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-12c | 550 | 131 | — | — | 681 | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
+| 2026-12-12b | 459 | 137 | — | — | 596 | Is Dying Light Worth It in 2026? 14¢ an Hour |
+| 2026-12-12 | 138 | 122 | — | — | 260 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-11c | 449 | 144 | — | — | 593 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-11b | 105 | 166 | — | — | 271 | Days Gone Costs You $1.10 an Hour. Worth It? |
-| 2026-12-11 | 1068 | 148 | — | — | 1216 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
+| 2026-12-11 | 1069 | 148 | — | — | 1217 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
 | 2026-12-10c | 788 | 120 | — | — | 908 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10b | 58 | 16 | — | — | 74 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
 | 2026-12-10 | 251 | 139 | — | — | 390 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
@@ -72,8 +72,8 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 | 2026-11-24b | — | — | — | — | 0 | Sekiro Costs You $2 an Hour. Worth It? |
 | 2026-11-24 | — | — | — | — | 0 | Witcher 3 vs Cyberpunk 2077: 96¢ vs $2.31 an Hour |
 | 2026-11-23c | — | — | — | — | 0 | Terraria Costs You 19¢ an Hour. Worth It? |
-| 2026-11-23b | — | 173 | — | — | 173 | Hades Costs You $1.06 an Hour. Worth It? |
-| 2026-11-23 | — | 347 | — | — | 347 | Elden Ring vs Dark Souls 3: $1 vs $1.92 an Hour |
+| 2026-11-23b | — | — | — | — | 0 | Hades Costs You $1.06 an Hour. Worth It? |
+| 2026-11-23 | — | — | — | — | 0 | Elden Ring vs Dark Souls 3: $1 vs $1.92 an Hour |
 | 2026-11-22c | — | — | — | — | 0 | Is Skyrim Worth It in 2026? $1.14 an Hour |
 | 2026-11-22b | — | — | — | — | 0 | Witcher 3 Worth It in 2026? 96¢ an Hour |
 | 2026-11-22 | — | — | — | — | 0 | GTA 6 Sales Numbers: Week 1 in 4 Numbers |
@@ -99,17 +99,17 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | 0 | — | — | — | — | — | 0 | — | — | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
-| 2026-12-14 | 0 | — | — | — | — | — | 0 | — | — | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
+| 2026-12-14 | 11 | — | — | — | — | — | 0 | — | — | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
+| 2026-12-14 | 67 | — | — | — | — | — | 1 | — | — | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-14 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Day 26: It Costs You $1.45 an Hour |
-| 2026-12-13 | 195 | — | — | — | — | — | 1 | — | — | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
-| 2026-12-13 | 222 | — | — | — | — | — | 1 | — | — | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
-| 2026-12-13 | 632 | — | — | — | — | — | 7 | — | — | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
-| 2026-12-12 | 131 | — | — | — | — | — | 2 | — | — | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
+| 2026-12-13 | 297 | — | — | — | — | — | 2 | — | — | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-13 | 236 | — | — | — | — | — | 1 | — | — | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
+| 2026-12-13 | 741 | — | — | — | — | — | 7 | — | — | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
+| 2026-12-12 | 138 | — | — | — | — | — | 2 | — | — | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-12 | 3 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
-| 2026-12-12 | 450 | — | — | — | — | — | 3 | — | — | Is Dying Light Worth It in 2026? 14¢ an Hour |
-| 2026-12-12 | 547 | — | — | — | — | — | 1 | — | — | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
-| 2026-12-11 | 1068 | 68.5 | 9 | 119 | 113 | 0.32 | 6 | 0 | 1 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
+| 2026-12-12 | 459 | — | — | — | — | — | 3 | — | — | Is Dying Light Worth It in 2026? 14¢ an Hour |
+| 2026-12-12 | 550 | — | — | — | — | — | 1 | — | — | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
+| 2026-12-11 | 1069 | 68.5 | 9 | 119 | 113 | 0.32 | 6 | 0 | 1 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
 | 2026-12-11 | 105 | 66.6 | 7 | 120 | 110 | 0.37 | 1 | 0 | 0 | Days Gone Costs You $1.10 an Hour. Worth It? |
 | 2026-12-11 | 449 | 77.6 | 9 | 118 | 112 | 0.4 | 2 | 0 | 0 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-10 | 251 | 60.0 | 9 | 114 | 114 | 0.29 | 0 | 0 | 0 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
@@ -161,8 +161,10 @@ Traffic sources (all time): SHORTS 13195, YT_SEARCH 2303, YT_OTHER_PAGE 413, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | reel | 1411 | 1127 | 3 | 0 | 0 | 1 | 6.8 | GTA 6 costs $20 more than Cyberpunk 2077, but every hour of  |
-| 2026-12-13 | reel | 139 | 109 | 0 | 0 | 0 | 0 | 5.8 | 11.5 hours in Columbia for $7. BioShock Infinite costs you 6 |
+| 2026-12-14 | reel | 3 | 0 | 0 | 0 | 0 | 0 | 0.0 | 24.5 hours of parkour and zombies for $5.99. Dying Light 2 c |
+| 2026-12-14 | reel | 29 | 26 | 0 | 0 | 0 | 0 | 4.1 | 27 hours in the Mojave for $9.99. Fallout: New Vegas costs y |
+| 2026-12-13 | reel | 1416 | 1136 | 3 | 0 | 0 | 1 | 6.8 | GTA 6 costs $20 more than Cyberpunk 2077, but every hour of  |
+| 2026-12-13 | reel | 140 | 110 | 0 | 0 | 0 | 0 | 5.8 | 11.5 hours in Columbia for $7. BioShock Infinite costs you 6 |
 | 2026-12-13 | reel | 122 | 106 | 0 | 0 | 0 | 1 | 4.8 | 61.5 hours of Viking raids for $5.99. Assassin's Creed Valha |
 | 2026-12-12 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 4.9 | Game of the Year, 8 trophies, and it costs you $1.48 an hour |
 | 2026-12-12 | reel | 137 | 110 | 0 | 0 | 0 | 0 | 6.3 | 18 hours of zombie parkour for $2.49. Dying Light costs you  |
@@ -209,8 +211,6 @@ Traffic sources (all time): SHORTS 13195, YT_SEARCH 2303, YT_OTHER_PAGE 413, YT_
 | 2026-11-29 | reel | 125 | 110 | 0 | 0 | 0 | 0 | 4.3 | Send this to the friend with 300 deaths in Celeste: it's $4. |
 | 2026-11-29 | reel | 215 | 191 | 2 | 0 | 0 | 0 | 6.1 | Send this to the friend with 300 hours in Persona 5 Royal: i |
 | 2026-11-29 | reel | 123 | 112 | 0 | 0 | 0 | 0 | 3.8 | Send this to your friend who still hasn't played Mass Effect |
-| 2026-11-23 | reel | 347 | 298 | 1 | 0 | 0 | 0 | 6.8 | Send this to your Dark Souls friend: same $59.99, but Elden  |
-| 2026-11-23 | reel | 173 | 142 | 0 | 0 | 0 | 0 | 5.6 | Send this to the friend with 300 hours in Hades. Its main st |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
