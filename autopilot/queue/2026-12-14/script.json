@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_14",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 costs you $1.45 an hour on day 26"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 55 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}

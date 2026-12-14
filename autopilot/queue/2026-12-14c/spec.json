@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #68",
+  "headline": "FALLOUT NEW VEGAS COSTS YOU |37¢/HR|",
+  "topic": "Fallout: New Vegas (Bethesda / Obsidian). Steam US appid 22380 $9.99 (full price, no discount; storesearch cc=us 14 Dec ~00:30 UTC) ÷ HLTB main 27 h (Dekudeals 14 Dec: main 27, +extra 60.5, completionist 131; HLTB mirror howlongto.gametimes 29 h → 34¢) = 37¢/h (9.99/27 = 0.370). Completionist 131 h = 8¢ (caption). Follows Fallout 3 (1,385) and Fallout 4 (785). No sale, E8 n/a. vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm A (locked title).",
+  "vo": "vo/d_2026_12_14c/vo.wav",
+  "timelinePath": "vo/d_2026_12_14c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "37¢/HR",
+    "label": "Fallout: New Vegas, main story",
+    "note": "$9.99 ÷ 27 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "37¢/HR",
+     "label": "NEW VEGAS"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: BETHESDA SOFTWORKS · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

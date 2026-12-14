@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "GTA 6 · DAY 26 · COST PER HOUR #70",
+  "headline": "GTA 6 COSTS YOU |$1.45/HR|",
+  "topic": "GTA VI launched 19 Nov (Day 1; 14 Dec = Day 26, same count as the 20 Nov 'Day 2' post). GTA VI Standard $79.99 (Rockstar; used 4-13 Dec) ÷ HLTB main 55 h (Dekudeals 14 Dec ~00:30 UTC: main 55, +extra 86.5, completionist 123; was 52.5 on 8 Dec, 54.5 on 13 Dec) = $1.45/h (79.99/55 = 1.454). Completionist 123 h = 65¢ (caption). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm A (single-game, single big card at frame 0), E10 B adopted.",
+  "vo": "vo/d_2026_12_14/vo.wav",
+  "timelinePath": "vo/d_2026_12_14/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.45/HR",
+    "label": "GTA 6, main story",
+    "note": "$79.99 ÷ 55 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.45/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

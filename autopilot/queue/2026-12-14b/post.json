@@ -1,0 +1,66 @@
+{
+ "title": "Is Dying Light 2 Worth It in 2026? 24¢ an Hour",
+ "caption": "Dying Light 2 Stay Human is $5.99 on Steam until 17 Dec (90% off). HowLongToBeat players average 24.5 hours for the main story: 24 cents an hour. At the full $59.99 it's $2.45. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Dying Light 2 take you?\n\nSources: Steam store (US price, 14 Dec), HowLongToBeat via Dekudeals, GameSpot",
+ "ig_first_line": "24.5 hours of parkour and zombies for $5.99. Dying Light 2 costs you 24 cents an hour this week.",
+ "hashtags": [
+  "#DyingLight2",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#dyinglight2worthit"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Dying Light 2 Worth It in 2026? 24¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Dying Light 2 Costs You 24¢ an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "Dying Light 2 Is $5.99: 24.5 Hours",
+   "score": 6
+  },
+  {
+   "t": "Dying Light 2 vs a Movie: 24¢ vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "Dying Light 2 for $5.99. Worth It?",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Dying Light 2 en 2026? 24¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Dying Light 2 vale a pena em 2026? 24¢ por hora"
+  },
+  "ar": {
+   "title": "هل يستحق Dying Light 2 في 2026؟ 24¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या 2026 में Dying Light 2 लायक है? 24¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Dying Light 2 Masih Worth It di 2026? 24¢ per Jam"
+  }
+ },
+ "keywords": [
+  "dying light 2 worth it 2026",
+  "dying light 2 is it worth it",
+  "dying light 2 stay human"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B"
+ }
+}
