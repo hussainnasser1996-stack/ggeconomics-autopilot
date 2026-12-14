@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-14b · Is Dying Light 2 Worth It in 2026? 24¢ an Hour · footage: Dying Light 2 Stay Human: Reloaded Edition — Reloaded Edition Trailer EN · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-14 · GTA 6 Day 26: It Costs You $1.45 an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-13c · Is AC Valhalla Worth It in 2026? 10¢ an Hour · footage: Assassin's Creed Valhalla — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-13b · BioShock Infinite Costs You 61¢ an Hour. Worth It? · footage: BioShock Infinite: Legacy Edition — BioShock Infinite - False Shepherd · VO similarity 1.00 ·  · due 23:00 UTC

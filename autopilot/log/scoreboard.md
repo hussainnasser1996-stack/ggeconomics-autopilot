@@ -8,10 +8,11 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-14b | — | — | — | — | 0 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | — | — | — | — | 0 | GTA 6 Day 26: It Costs You $1.45 an Hour |
 | 2026-12-13c | 451 | 122 | — | — | 573 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
 | 2026-12-13b | 182 | 139 | — | — | 321 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
-| 2026-12-13 | 87 | 1365 | — | — | 1452 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-13 | 96 | 1376 | — | — | 1472 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-12c | 538 | 131 | — | — | 669 | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
 | 2026-12-12b | 433 | 137 | — | — | 570 | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12 | 124 | 122 | — | — | 246 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
@@ -97,7 +98,8 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | 87 | — | — | — | — | — | 1 | — | — | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-14 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 Day 26: It Costs You $1.45 an Hour |
+| 2026-12-13 | 96 | — | — | — | — | — | 1 | — | — | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-13 | 182 | — | — | — | — | — | 1 | — | — | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
 | 2026-12-13 | 451 | — | — | — | — | — | 7 | — | — | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
 | 2026-12-12 | 124 | — | — | — | — | — | 1 | — | — | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
@@ -146,21 +148,19 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 | 2026-11-29 | 92 | 55.2 | 8 | 109 | 100 | 0.24 | 0 | 0 | 0 | Arkham Knight Costs You 23¢ an Hour. Worth It? |
 | 2026-11-28 | 217 | 58.2 | 9 | 111 | 100 | 0.2 | 1 | 0 | 0 | Mass Effect Trilogy: $8.99 vs Your $12 Movie |
 | 2026-11-28 | 457 | 71.2 | 10 | 114 | 109 | 0.37 | 5 | 0 | 0 | Persona 5 Royal Costs You 17¢ an Hour. Worth It? |
-| 2026-11-28 | 12 | 10.7 | 47 | — | — | — | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-12 | 7:24 | 2 | — | — | — | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 7:28 | 15 | 12.5 | 56 | 1 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
-| 2026-11-28 | 7:23 | 12 | 10.7 | 47 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Nov 2026) |
 
 Traffic sources (all time): SHORTS 13989, YT_SEARCH 2496, YT_OTHER_PAGE 452, YT_CHANNEL 104, SUBSCRIBER 18, RELATED_VIDEO 10, HASHTAGS 5, NO_LINK_OTHER 3, NOTIFICATION 2, EXT_URL 1, PLAYLIST 1
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | reel | 1365 | 857 | 3 | 0 | 0 | 0 | 6.7 | GTA 6 costs $20 more than Cyberpunk 2077, but every hour of  |
+| 2026-12-13 | reel | 1376 | 1100 | 3 | 0 | 0 | 0 | 6.7 | GTA 6 costs $20 more than Cyberpunk 2077, but every hour of  |
 | 2026-12-13 | reel | 139 | 109 | 0 | 0 | 0 | 0 | 5.8 | 11.5 hours in Columbia for $7. BioShock Infinite costs you 6 |
 | 2026-12-13 | reel | 122 | 106 | 0 | 0 | 0 | 1 | 4.8 | 61.5 hours of Viking raids for $5.99. Assassin's Creed Valha |
 | 2026-12-12 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 4.9 | Game of the Year, 8 trophies, and it costs you $1.48 an hour |
@@ -215,4 +215,4 @@ Traffic sources (all time): SHORTS 13989, YT_SEARCH 2496, YT_OTHER_PAGE 452, YT_
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 
-Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 2 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 46 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo | youtube 12 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: Buffer metrics failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called · REACH ALARM: youtube 2 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 46 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo

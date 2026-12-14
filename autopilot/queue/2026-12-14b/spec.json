@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #69",
-  "headline": "DYING LIGHT 2 COSTS YOU |24¢/HR|",
-  "topic": "Dying Light 2 Stay Human: Reloaded Edition (Techland). Steam US appid 534380 $5.99 (90% off $59.99; storesearch cc=us 14 Dec ~00:30 UTC; store page 'Offer ends December 17' → 17 Dec 18:00 UTC is ~76 h after the 14:00 slot, E8 n/a) ÷ HLTB main 24.5 h (Dekudeals 14 Dec: main 24.5, +extra 49.5, completionist 102.5; GameSpot critical path 20-25 h, Techland ~20 h) = 24¢/h (5.99/24.5 = 0.244). Full price $59.99 = $2.45 (caption). Dying Light 1 (12b, 14¢) drew 417. vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm B (title 'Is <Game> Worth It in 2026?'; 'dying light 2 worth it 2026' live in keywords.py 14 Dec).",
+  "headline": "DYING LIGHT 2 COSTS YOU |24\u00a2/HR|",
+  "topic": "Dying Light 2 Stay Human: Reloaded Edition (Techland). Steam US appid 534380 $5.99 (90% off $59.99; storesearch cc=us 14 Dec ~00:30 UTC; store page 'Offer ends December 17' \u2192 17 Dec 18:00 UTC is ~76 h after the 14:00 slot, E8 n/a) \u00f7 HLTB main 24.5 h (Dekudeals 14 Dec: main 24.5, +extra 49.5, completionist 102.5; GameSpot critical path 20-25 h, Techland ~20 h) = 24\u00a2/h (5.99/24.5 = 0.244). Full price $59.99 = $2.45 (caption). Dying Light 1 (12b, 14\u00a2) drew 417. vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm B (title 'Is <Game> Worth It in 2026?'; 'dying light 2 worth it 2026' live in keywords.py 14 Dec).",
   "vo": "vo/d_2026_12_14b/vo.wav",
   "timelinePath": "vo/d_2026_12_14b/timeline.json",
   "timeline": {
@@ -11,21 +11,76 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_14b",
+    "from": 30.7,
+    "dur": 1.39,
+    "shot": 19.0
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 43.85,
+    "dur": 2.2,
+    "shot": 23.03
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 24.37,
+    "dur": 1.42,
+    "shot": 14
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 76.88,
+    "dur": 1.74,
+    "shot": 36.01
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 91.68,
+    "dur": 1.91,
+    "shot": 42.02
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 69.1,
+    "dur": 1.29,
+    "shot": 31.0
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 32.9,
+    "dur": 2.09,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 84.62,
+    "dur": 1.44,
+    "shot": 39.02
+   },
+   {
+    "src": "d_2026_12_14b",
+    "from": 86.42,
+    "dur": 1.2,
+    "shot": 39.03
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "24¢/HR",
+    "value": "24\u00a2/HR",
     "label": "Dying Light 2, main story",
-    "note": "$5.99 ÷ 24.5 h to beat · our math",
+    "note": "$5.99 \u00f7 24.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "24¢/HR",
+     "value": "24\u00a2/HR",
      "label": "DYING LIGHT 2"
     },
     "b": {
@@ -35,7 +90,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: TECHLAND · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: TECHLAND \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
