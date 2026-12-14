@@ -1,6 +1,6 @@
 # Scoreboard (rewritten daily by analytics.py)
 
-Updated 2026-12-13. YouTube Analytics lags 1-3 days.
+Updated 2026-12-14. YouTube Analytics lags 1-3 days.
 
 Followers: YouTube 19 subscribers · Instagram 0 followers
 
@@ -8,21 +8,22 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-13c | 360 | 122 | — | — | 482 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
-| 2026-12-13b | 163 | 139 | — | — | 302 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
-| 2026-12-13 | 0 | — | — | — | 0 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-14 | — | — | — | — | 0 | GTA 6 Day 26: It Costs You $1.45 an Hour |
+| 2026-12-13c | 451 | 122 | — | — | 573 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
+| 2026-12-13b | 182 | 139 | — | — | 321 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
+| 2026-12-13 | 87 | 1365 | — | — | 1452 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-12c | 538 | 131 | — | — | 669 | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
-| 2026-12-12b | 417 | 137 | — | — | 554 | Is Dying Light Worth It in 2026? 14¢ an Hour |
+| 2026-12-12b | 433 | 137 | — | — | 570 | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12 | 124 | 122 | — | — | 246 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-11c | 449 | 144 | — | — | 593 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-11b | 105 | 166 | — | — | 271 | Days Gone Costs You $1.10 an Hour. Worth It? |
 | 2026-12-11 | 1066 | 148 | — | — | 1214 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
-| 2026-12-10c | 785 | 120 | — | — | 905 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-10c | 786 | 120 | — | — | 906 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10b | 57 | 16 | — | — | 73 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
 | 2026-12-10 | 250 | 139 | — | — | 389 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-09c | 569 | 131 | — | — | 700 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-09c | 572 | 131 | — | — | 703 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-09b | 1019 | 142 | — | — | 1161 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09 | 340 | 125 | — | — | 465 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-09 | 341 | 125 | — | — | 466 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-08c | 71 | 118 | — | — | 189 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
 | 2026-12-08b | 477 | 134 | — | — | 611 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 46 | 121 | — | — | 167 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
@@ -30,7 +31,7 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 | 2026-12-07b | 704 | 141 | — | — | 845 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07 | 1014 | 123 | — | — | 1137 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-06c | 195 | 129 | — | — | 324 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
-| 2026-12-06b | 68 | 122 | — | — | 190 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06b | 69 | 122 | — | — | 191 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | 458 | 110 | — | — | 568 | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-05c | 1027 | 119 | — | — | 1146 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05b | 27 | 122 | — | — | 149 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
@@ -96,22 +97,22 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | 163 | — | — | — | — | — | 2 | — | — | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
-| 2026-12-13 | 360 | — | — | — | — | — | 7 | — | — | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
-| 2026-12-13 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-13 | 87 | — | — | — | — | — | 1 | — | — | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
+| 2026-12-13 | 182 | — | — | — | — | — | 1 | — | — | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
+| 2026-12-13 | 451 | — | — | — | — | — | 7 | — | — | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
 | 2026-12-12 | 124 | — | — | — | — | — | 1 | — | — | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-12 | 2 | — | — | — | — | — | 0 | — | — | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
-| 2026-12-12 | 417 | — | — | — | — | — | 3 | — | — | Is Dying Light Worth It in 2026? 14¢ an Hour |
+| 2026-12-12 | 433 | — | — | — | — | — | 3 | — | — | Is Dying Light Worth It in 2026? 14¢ an Hour |
 | 2026-12-12 | 538 | — | — | — | — | — | 1 | — | — | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
 | 2026-12-11 | 1066 | 68.5 | 9 | 119 | 113 | 0.32 | 6 | 0 | 1 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
 | 2026-12-11 | 105 | 66.6 | 7 | 120 | 110 | 0.37 | 1 | 0 | 0 | Days Gone Costs You $1.10 an Hour. Worth It? |
 | 2026-12-11 | 449 | 77.6 | 9 | 118 | 112 | 0.4 | 2 | 0 | 0 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-10 | 250 | 60.0 | 9 | 114 | 114 | 0.29 | 0 | 0 | 0 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-10 | 57 | 62.8 | 8 | — | — | — | 0 | 0 | 0 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
-| 2026-12-10 | 785 | 82.7 | 9 | 121 | 114 | 0.44 | 0 | 0 | 1 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
-| 2026-12-09 | 340 | 69.8 | 9 | 116 | 113 | 0.31 | 5 | 0 | 0 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
+| 2026-12-10 | 786 | 82.7 | 9 | 121 | 114 | 0.44 | 0 | 0 | 1 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-09 | 341 | 69.8 | 9 | 116 | 113 | 0.31 | 5 | 0 | 0 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-09 | 1019 | 84.5 | 10 | 121 | 114 | 0.49 | 7 | 0 | 0 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09 | 569 | 77.4 | 9 | 118 | 113 | 0.39 | 1 | 0 | 0 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
+| 2026-12-09 | 572 | 77.4 | 9 | 118 | 113 | 0.39 | 1 | 0 | 0 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-08 | 46 | 73.4 | 9 | 120 | 120 | 0.48 | 0 | 0 | 0 | GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour |
 | 2026-12-08 | 477 | 76.3 | 9 | 122 | 115 | 0.43 | 5 | 0 | 0 | Hollow Knight Costs You 28¢ an Hour. Worth It? |
 | 2026-12-08 | 71 | 63.7 | 8 | 116 | 112 | 0.27 | 1 | 0 | 0 | Phantom Blade Zero Costs You $1.94 an Hour. Worth It? |
@@ -119,7 +120,7 @@ Followers: YouTube 19 subscribers · Instagram 0 followers
 | 2026-12-07 | 704 | 74.0 | 9 | 116 | 112 | 0.39 | 2 | 0 | 0 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07 | 737 | 77.4 | 10 | 120 | 113 | 0.43 | 2 | 0 | 0 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
 | 2026-12-06 | 458 | 69.4 | 9 | 117 | 112 | 0.3 | 2 | 0 | 0 | GTA 6 Costs You $1 an Hour. Worth It? |
-| 2026-12-06 | 68 | 81.2 | 9 | 117 | 113 | 0.51 | 1 | 0 | 0 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
+| 2026-12-06 | 69 | 81.2 | 9 | 117 | 113 | 0.51 | 1 | 0 | 0 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
 | 2026-12-06 | 195 | 68.0 | 9 | 116 | 109 | 0.31 | 0 | 0 | 0 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-05 | 446 | 70.9 | 9 | 117 | 113 | 0.34 | 1 | 0 | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
 | 2026-12-05 | 1027 | 66.9 | 9 | 118 | 112 | 0.31 | 4 | 0 | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
@@ -159,6 +160,7 @@ Traffic sources (all time): SHORTS 13989, YT_SEARCH 2496, YT_OTHER_PAGE 452, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | reel | 1365 | 857 | 3 | 0 | 0 | 0 | 6.7 | GTA 6 costs $20 more than Cyberpunk 2077, but every hour of  |
 | 2026-12-13 | reel | 139 | 109 | 0 | 0 | 0 | 0 | 5.8 | 11.5 hours in Columbia for $7. BioShock Infinite costs you 6 |
 | 2026-12-13 | reel | 122 | 106 | 0 | 0 | 0 | 1 | 4.8 | 61.5 hours of Viking raids for $5.99. Assassin's Creed Valha |
 | 2026-12-12 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 4.9 | Game of the Year, 8 trophies, and it costs you $1.48 an hour |
@@ -208,7 +210,6 @@ Traffic sources (all time): SHORTS 13989, YT_SEARCH 2496, YT_OTHER_PAGE 452, YT_
 | 2026-11-29 | reel | 123 | 112 | 0 | 0 | 0 | 0 | 3.8 | Send this to your friend who still hasn't played Mass Effect |
 | 2026-11-23 | reel | 347 | 298 | 1 | 0 | 0 | 0 | 6.8 | Send this to your Dark Souls friend: same $59.99, but Elden  |
 | 2026-11-23 | reel | 173 | 142 | 0 | 0 | 0 | 0 | 5.6 | Send this to the friend with 300 hours in Hades. Its main st |
-| 2026-11-23 | post | 1 | 1 | 0 | 0 | 0 | 0 | — | We priced 11 games by the hour. Cheapest first: Terraria 19¢ |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |

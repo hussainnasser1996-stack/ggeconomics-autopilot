@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-14 · GTA 6 Day 26: It Costs You $1.45 an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-13c · Is AC Valhalla Worth It in 2026? 10¢ an Hour · footage: Assassin's Creed Valhalla — Steam screenshots · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-13b · BioShock Infinite Costs You 61¢ an Hour. Worth It? · footage: BioShock Infinite: Legacy Edition — BioShock Infinite - False Shepherd · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-13 · GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour · footage: Cyberpunk 2077 — Cyberpunk 2077: Ultimate Edition — City of Dreams · VO similarity 1.00 ·  · due 23:00 UTC
