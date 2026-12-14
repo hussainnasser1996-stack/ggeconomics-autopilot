@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #68",
-  "headline": "FALLOUT NEW VEGAS COSTS YOU |37¢/HR|",
-  "topic": "Fallout: New Vegas (Bethesda / Obsidian). Steam US appid 22380 $9.99 (full price, no discount; storesearch cc=us 14 Dec ~00:30 UTC) ÷ HLTB main 27 h (Dekudeals 14 Dec: main 27, +extra 60.5, completionist 131; HLTB mirror howlongto.gametimes 29 h → 34¢) = 37¢/h (9.99/27 = 0.370). Completionist 131 h = 8¢ (caption). Follows Fallout 3 (1,385) and Fallout 4 (785). No sale, E8 n/a. vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm A (locked title).",
+  "headline": "FALLOUT NEW VEGAS COSTS YOU |37\u00a2/HR|",
+  "topic": "Fallout: New Vegas (Bethesda / Obsidian). Steam US appid 22380 $9.99 (full price, no discount; storesearch cc=us 14 Dec ~00:30 UTC) \u00f7 HLTB main 27 h (Dekudeals 14 Dec: main 27, +extra 60.5, completionist 131; HLTB mirror howlongto.gametimes 29 h \u2192 34\u00a2) = 37\u00a2/h (9.99/27 = 0.370). Completionist 131 h = 8\u00a2 (caption). Follows Fallout 3 (1,385) and Fallout 4 (785). No sale, E8 n/a. vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm A (locked title).",
   "vo": "vo/d_2026_12_14c/vo.wav",
   "timelinePath": "vo/d_2026_12_14c/timeline.json",
   "timeline": {
@@ -11,21 +11,76 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_14c",
+    "from": 56.37,
+    "dur": 1.29,
+    "shot": 8.0
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 50.37,
+    "dur": 1.42,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 90.3,
+    "dur": 1.62,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 71.7,
+    "dur": 2.49,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 86.17,
+    "dur": 1.82,
+    "shot": 18
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 74.37,
+    "dur": 1.35,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 48.83,
+    "dur": 1.36,
+    "shot": 4
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 72.0,
+    "dur": 2.1900000000000004,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_14c",
+    "from": 86.47,
+    "dur": 1.52,
+    "shot": 18
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "37¢/HR",
+    "value": "37\u00a2/HR",
     "label": "Fallout: New Vegas, main story",
-    "note": "$9.99 ÷ 27 h to beat · our math",
+    "note": "$9.99 \u00f7 27 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "37¢/HR",
+     "value": "37\u00a2/HR",
      "label": "NEW VEGAS"
     },
     "b": {
@@ -35,7 +90,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: BETHESDA SOFTWORKS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: BETHESDA SOFTWORKS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
