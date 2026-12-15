@@ -163,6 +163,11 @@
     "run": "monitor",
     "at": "2026-12-15T14:25Z",
     "error": "2026-12-15b: NOT BOOKED after a retry (build failed)"
+   },
+   {
+    "run": "monitor",
+    "at": "2026-12-15T15:09Z",
+    "error": "2026-12-15b: NOT BOOKED after a retry (build failed)"
    }
   ]
  }

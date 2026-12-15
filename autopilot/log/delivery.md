@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-15 14:25 UTC · took 9 s
+# Delivery check · 2026-12-15 15:09 UTC · took 9 s
 
 ## Problems
 - 2026-12-15b: NOT BOOKED after a retry (build failed)
@@ -14,7 +14,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1329 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1328 (public repo: free, no cap)
 
 ## Actions taken
 - 2026-12-15 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
