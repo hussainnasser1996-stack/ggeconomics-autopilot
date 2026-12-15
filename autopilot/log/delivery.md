@@ -1,11 +1,9 @@
-# Delivery check · 2026-12-15 21:09 UTC · took 12 s
+# Delivery check · 2026-12-15 22:50 UTC · took 10 s
 
 ## Problems
 - 2026-12-14 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-14b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-14c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-15b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-15c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 
 ## Old (before yesterday, past the re-book window, no alert)
 - 2026-12-10 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
@@ -26,12 +24,11 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1373 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1360 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-15 instagram_reel: re-booked after publish-time failure: rebooked instagram_reel {'id': '6b21ac919c2749b1efa04dfd', 'dueAt': '2026-12-15T21:14:00.000Z'}
-- 2026-12-15 tiktok_video: re-booked after publish-time failure: rebooked tiktok_video {'id': '6b21ac929c2749b1efa04dff', 'dueAt': '2026-12-15T21:14:00.000Z'}
-- 2026-12-15b: {'video': 'PLVcnTGBwUo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-15b tiktok_video: re-booked after publish-time failure: rebooked tiktok_video {'id': '6b21c438807eb274112d1cfa', 'dueAt': '2026-12-15T22:55:00.000Z'}
+- 2026-12-15c tiktok_video: re-booked after publish-time failure: rebooked tiktok_video {'id': '6b21c43847f497f3275cec45', 'dueAt': '2026-12-15T22:55:00.000Z'}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -66,6 +63,8 @@ GitHub Actions minutes used this month: ~1373 (public repo: free, no cap)
 | 2026-12-14c | youtube_short | direct (own API) | 2026-12-14T12:00:00.000Z | https://www.youtube.com/shorts/pcLzNM-ryEw | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-14c | instagram_reel | direct (own API) | 2026-12-14T12:00:00.000Z | 17896501098449553 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-15 | youtube_short | direct (own API) | 2026-12-15T23:00:00.000Z | https://www.youtube.com/shorts/tKr_KKsC440 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-15b | youtube_short | direct (own API) | 2026-12-15T17:12:00.000Z | https://www.youtube.com/shorts/PLVcnTGBwUo | Resident Evil Village Costs You $1 an Hour. Worth  |
 | 2026-12-15b | instagram_reel | direct (own API) | 2026-12-15T17:12:00.000Z | 18131846071872323 | Resident Evil Village Costs You $1 an Hour. Worth  |
 | 2026-12-15c | youtube_short | direct (own API) | 2026-12-15T12:00:00.000Z | https://www.youtube.com/shorts/GCD5Wues4jY | Is AC Odyssey Worth It in 2026? 26¢ an Hour |

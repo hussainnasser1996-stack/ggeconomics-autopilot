@@ -127,7 +127,7 @@
     "error": "2026-12-11: NOT BOOKED after a retry (gates failed: VO similarity 1.00\nduration 13.2s\nmusic: library pump.m4a (fallback: footage: speech in 52% of the best window)\nFAIL\noverlay safe zones FAIL)"
    }
   ],
-  "fix": "root cause: overlay safe FAIL was the top bar, not a card: the 43-char tag 'GOTY 2026 VS GOTY 2025 · COST PER HOUR #61' shrank its font but not its letter-spacing, so the brand+tag row ran to x=953 (right UI zone starts 939), 0.24% ink > 0.20% on every frame. NewsShort TopBar now sizes the tag to the room between padL/padR and scales spacing with it (re-run locally: right/bottom/left 0.00%; short tags unchanged). branch eng/2026-12-11-fix-tag @8119933; gates_failed is cleared and 2026-12-11 is rebuilt once the gate merges (slot 23:00 UTC)",
+  "fix": "root cause: overlay safe FAIL was the top bar, not a card: the 43-char tag 'GOTY 2026 VS GOTY 2025 \u00b7 COST PER HOUR #61' shrank its font but not its letter-spacing, so the brand+tag row ran to x=953 (right UI zone starts 939), 0.24% ink > 0.20% on every frame. NewsShort TopBar now sizes the tag to the room between padL/padR and scales spacing with it (re-run locally: right/bottom/left 0.00%; short tags unchanged). branch eng/2026-12-11-fix-tag @8119933; gates_failed is cleared and 2026-12-11 is rebuilt once the gate merges (slot 23:00 UTC)",
   "resolved": "2026-12-11T21:09Z",
   "resolved_by": "monitor: no longer reported"
  },
@@ -187,6 +187,11 @@
     "run": "monitor",
     "at": "2026-12-15T21:09Z",
     "error": "2026-12-14 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   },
+   {
+    "run": "monitor",
+    "at": "2026-12-15T22:50Z",
+    "error": "2026-12-14 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
    }
   ],
   "fix": "root cause: monitor.py never re-booked a TikTok whose slot had passed (old rule 'Buffer only takes future times'), so TikToks missed during the Buffer pause (lifted 15 Dec 18:24 UTC) stayed failed although publish.py --rebook posts at now+5 min. monitor now re-books late TikToks inside RETRY_H (12 h); publish.py --rebook also keeps a slot still ahead (it sent the 2026-12-15 Reel/TikTok at 21:14 instead of 23:00). branch eng/2026-12-15-fix-tiktok @cc6cc04",
@@ -204,6 +209,11 @@
    {
     "run": "monitor",
     "at": "2026-12-15T21:09Z",
+    "error": "2026-12-14b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   },
+   {
+    "run": "monitor",
+    "at": "2026-12-15T22:50Z",
     "error": "2026-12-14b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
    }
   ],
@@ -223,6 +233,11 @@
     "run": "monitor",
     "at": "2026-12-15T21:09Z",
     "error": "2026-12-14c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   },
+   {
+    "run": "monitor",
+    "at": "2026-12-15T22:50Z",
+    "error": "2026-12-14c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
    }
   ],
   "fix": "root cause: monitor.py never re-booked a TikTok whose slot had passed (old rule 'Buffer only takes future times'), so TikToks missed during the Buffer pause (lifted 15 Dec 18:24 UTC) stayed failed although publish.py --rebook posts at now+5 min. monitor now re-books late TikToks inside RETRY_H (12 h); publish.py --rebook also keeps a slot still ahead (it sent the 2026-12-15 Reel/TikTok at 21:14 instead of 23:00). branch eng/2026-12-15-fix-tiktok @cc6cc04",
@@ -234,7 +249,7 @@
   "target": "2026-12-15b",
   "job": "tiktok_video",
   "opened": "2026-12-15T21:09Z",
-  "status": "fixing",
+  "status": "resolved",
   "kind": "delivery",
   "runs": [
    {
@@ -243,7 +258,9 @@
     "error": "2026-12-15b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
    }
   ],
-  "fix": "root cause: monitor.py never re-booked a TikTok whose slot had passed (old rule 'Buffer only takes future times'), so TikToks missed during the Buffer pause (lifted 15 Dec 18:24 UTC) stayed failed although publish.py --rebook posts at now+5 min. monitor now re-books late TikToks inside RETRY_H (12 h); publish.py --rebook also keeps a slot still ahead (it sent the 2026-12-15 Reel/TikTok at 21:14 instead of 23:00). branch eng/2026-12-15-fix-tiktok @cc6cc04; monitor.yml is dispatched after the gate merges to re-book this TikTok inside its 12 h window"
+  "fix": "root cause: monitor.py never re-booked a TikTok whose slot had passed (old rule 'Buffer only takes future times'), so TikToks missed during the Buffer pause (lifted 15 Dec 18:24 UTC) stayed failed although publish.py --rebook posts at now+5 min. monitor now re-books late TikToks inside RETRY_H (12 h); publish.py --rebook also keeps a slot still ahead (it sent the 2026-12-15 Reel/TikTok at 21:14 instead of 23:00). branch eng/2026-12-15-fix-tiktok @cc6cc04; monitor.yml is dispatched after the gate merges to re-book this TikTok inside its 12 h window",
+  "resolved": "2026-12-15T22:50Z",
+  "resolved_by": "monitor: no longer reported"
  },
  {
   "id": "delivery-2026-12-15c-tiktok_video",
@@ -251,7 +268,7 @@
   "target": "2026-12-15c",
   "job": "tiktok_video",
   "opened": "2026-12-15T21:09Z",
-  "status": "fixing",
+  "status": "resolved",
   "kind": "delivery",
   "runs": [
    {
@@ -260,6 +277,8 @@
     "error": "2026-12-15c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
    }
   ],
-  "fix": "root cause: monitor.py never re-booked a TikTok whose slot had passed (old rule 'Buffer only takes future times'), so TikToks missed during the Buffer pause (lifted 15 Dec 18:24 UTC) stayed failed although publish.py --rebook posts at now+5 min. monitor now re-books late TikToks inside RETRY_H (12 h); publish.py --rebook also keeps a slot still ahead (it sent the 2026-12-15 Reel/TikTok at 21:14 instead of 23:00). branch eng/2026-12-15-fix-tiktok @cc6cc04; monitor.yml is dispatched after the gate merges to re-book this TikTok inside its 12 h window"
+  "fix": "root cause: monitor.py never re-booked a TikTok whose slot had passed (old rule 'Buffer only takes future times'), so TikToks missed during the Buffer pause (lifted 15 Dec 18:24 UTC) stayed failed although publish.py --rebook posts at now+5 min. monitor now re-books late TikToks inside RETRY_H (12 h); publish.py --rebook also keeps a slot still ahead (it sent the 2026-12-15 Reel/TikTok at 21:14 instead of 23:00). branch eng/2026-12-15-fix-tiktok @cc6cc04; monitor.yml is dispatched after the gate merges to re-book this TikTok inside its 12 h window",
+  "resolved": "2026-12-15T22:50Z",
+  "resolved_by": "monitor: no longer reported"
  }
 ]
