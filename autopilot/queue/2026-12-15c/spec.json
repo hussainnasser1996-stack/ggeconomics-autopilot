@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #71",
-  "headline": "AC ODYSSEY COSTS YOU |26¢/HR|",
-  "topic": "Assassin's Creed Odyssey (Ubisoft). Steam US appid 812140 $11.99 (80% off $59.99; appdetails + topsellers specials cc=us 15 Dec ~00:30 UTC; store page 'Offer ends December 17' = 17 Dec 18:00 UTC, ~54 h after the 12:00 publish, so E8 n/a) ÷ HLTB main 45.5 h (Dekudeals 15 Dec: main 45.5, +extra 85.5, completionist 145.5; Gamepressure ~45 h; Epic Dope ~44 h) = 26¢/h (11.99/45.5 = 0.264). Completionist 145.5 h = 8¢ (caption). Full $59.99 = $1.32 (caption). 'assassin's creed odyssey worth it 2026' is live (keywords.py 15 Dec). vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm B (search title).",
+  "headline": "AC ODYSSEY COSTS YOU |26\u00a2/HR|",
+  "topic": "Assassin's Creed Odyssey (Ubisoft). Steam US appid 812140 $11.99 (80% off $59.99; appdetails + topsellers specials cc=us 15 Dec ~00:30 UTC; store page 'Offer ends December 17' = 17 Dec 18:00 UTC, ~54 h after the 12:00 publish, so E8 n/a) \u00f7 HLTB main 45.5 h (Dekudeals 15 Dec: main 45.5, +extra 85.5, completionist 145.5; Gamepressure ~45 h; Epic Dope ~44 h) = 26\u00a2/h (11.99/45.5 = 0.264). Completionist 145.5 h = 8\u00a2 (caption). Full $59.99 = $1.32 (caption). 'assassin's creed odyssey worth it 2026' is live (keywords.py 15 Dec). vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm B (search title).",
   "vo": "vo/d_2026_12_15c/vo.wav",
   "timelinePath": "vo/d_2026_12_15c/timeline.json",
   "timeline": {
@@ -11,21 +11,85 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_15c",
+    "from": 90.57,
+    "dur": 2.2,
+    "shot": 48.0,
+    "zoom": 1.347
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 18.17,
+    "dur": 1.48,
+    "shot": 8,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 68.77,
+    "dur": 1.95,
+    "shot": 36,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 12.43,
+    "dur": 1.89,
+    "shot": 5,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 55.97,
+    "dur": 2.2,
+    "shot": 33,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 99.9,
+    "dur": 1.29,
+    "shot": 54,
+    "zoom": 1.347
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 33.9,
+    "dur": 1.62,
+    "shot": 17,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 75.1,
+    "dur": 1.38,
+    "shot": 40,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_15c",
+    "from": 101.37,
+    "dur": 1.2,
+    "shot": 55,
+    "zoom": 1.35
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "26¢/HR",
+    "value": "26\u00a2/HR",
     "label": "AC Odyssey, main story",
-    "note": "$11.99 ÷ 45.5 h to beat · our math",
+    "note": "$11.99 \u00f7 45.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
     "kind": "pair",
     "line": "movie",
     "a": {
-     "value": "26¢/HR",
+     "value": "26\u00a2/HR",
      "label": "AC ODYSSEY"
     },
     "b": {
@@ -35,7 +99,7 @@
     "note": "~$12 ticket for a 2-hour film"
    }
   ],
-  "credit": "GAMEPLAY: UBISOFT · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: UBISOFT \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }

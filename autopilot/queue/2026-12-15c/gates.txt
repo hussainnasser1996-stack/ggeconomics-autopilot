@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 11.9s
+music: library dangerous.m4a (fallback: footage: speech in 67% of the best window; trailer src0: speech in 67% of the best window)
+PASS
