@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-14 21:09 UTC · took 11 s
+# Delivery check · 2026-12-15 03:09 UTC · took 66 s
 
 ## Problems
 - none
@@ -14,22 +14,21 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1234 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1289 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-14 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-14 instagram_reel: re-booked after publish-time failure: posted direct instagram_reel 18063076100655440
 - 2026-12-14 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-14b tiktok_video: Buffer rate-limited this run, re-book waits for the next run
-- 2026-12-14c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-15 instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-15 tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-15b: not booked → build re-dispatched (retry 1)
+- 2026-12-15c instagram_reel: Buffer rate-limited this run, re-book waits for the next run (Reel goes direct once its slot passes)
+- 2026-12-15c tiktok_video: Buffer rate-limited this run, re-book waits for the next run
+- 2026-12-15: {'video': 'tKr_KKsC440', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-15c: {'video': 'GCD5Wues4jY', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-09 | youtube_short | direct (own API) | 2026-12-09T23:00:00.000Z | https://www.youtube.com/shorts/FQvyRJLy73w | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
-| 2026-12-09 | instagram_reel | direct (own API) | 2026-12-09T23:00:00.000Z | 18134557369772455 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
-| 2026-12-09b | youtube_short | direct (own API) | 2026-12-09T14:00:00.000Z | https://www.youtube.com/shorts/la5fxMIBeJo | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09b | instagram_reel | direct (own API) | 2026-12-09T14:00:00.000Z | 18177130564460475 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
-| 2026-12-09c | youtube_short | direct (own API) | 2026-12-09T12:00:00.000Z | https://www.youtube.com/shorts/KUxB6wN9wcQ | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
-| 2026-12-09c | instagram_reel | direct (own API) | 2026-12-09T12:00:00.000Z | 18147102556612296 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
 | 2026-12-10 | youtube_short | direct (own API) | 2026-12-10T23:00:00.000Z | https://www.youtube.com/shorts/ERBIsXkgGvw | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-10 | instagram_reel | direct (own API) | 2026-12-10T23:00:00.000Z | 18003375494822903 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-10b | youtube_short | direct (own API) | 2026-12-10T14:00:00.000Z | https://www.youtube.com/shorts/LNX-iHJW9bQ | The Last of Us 2 Costs You $2.17 an Hour. Worth It |
@@ -59,3 +58,5 @@ GitHub Actions minutes used this month: ~1234 (public repo: free, no cap)
 | 2026-12-14b | instagram_reel | direct (own API) | 2026-12-14T14:00:00.000Z | 18108846563546946 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14c | youtube_short | direct (own API) | 2026-12-14T12:00:00.000Z | https://www.youtube.com/shorts/pcLzNM-ryEw | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-14c | instagram_reel | direct (own API) | 2026-12-14T12:00:00.000Z | 17896501098449553 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
+| 2026-12-15 | youtube_short | direct (own API) | 2026-12-15T23:00:00.000Z | https://www.youtube.com/shorts/tKr_KKsC440 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15c | youtube_short | direct (own API) | 2026-12-15T12:00:00.000Z | https://www.youtube.com/shorts/GCD5Wues4jY | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
