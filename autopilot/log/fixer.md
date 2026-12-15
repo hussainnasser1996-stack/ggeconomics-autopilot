@@ -270,3 +270,4 @@
 - 2026-12-15T10:25Z no open failures
 - 2026-12-15T12:25Z no open failures
 - 2026-12-15T14:25Z no open failures
+- 2026-12-15T16:25Z entry delivery--2026-12-15b (NOT BOOKED, 3 failed builds): cause = autopick logo_hit false positives on Resident Evil Village's dark textured gameplay (degenerate RANSAC homographies, sv ratio 0.000-0.11, 34-119 inliers) -> PV3 1 clean, combined 5 < 6. Fix = logo_hit requires det>0 and sv_min >= 0.3*sv_max (branch eng/2026-12-15-fix-logo @2b6288e); local PV3 re-count 10, real end logo still rejected. Result: pending eng-test; then clear gates_failed + rebuild 2026-12-15b.
