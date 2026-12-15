@@ -103,7 +103,12 @@ def logo_hit(f):
         good = [m for m, n in (x for x in BF.knnMatch(d1, d2, k=2) if len(x) == 2) if m.distance < 0.75 * n.distance]
         if len(good) < 12: continue
         H, mask = cv2.findHomography(np.float32([k1[m.queryIdx].pt for m in good]), np.float32([k2[m.trainIdx].pt for m in good]), cv2.RANSAC, 6.0)
-        if H is not None and int(mask.sum()) >= 25: return True
+        if H is None or int(mask.sum()) < 25: continue
+        # a real logo lands as a near-similarity (15 Dec, 15b: Village PV3's end logo = singular values 1.36/1.36). Dense
+        # dark gameplay texture gave RANSAC 34-119 "inliers" on a DEGENERATE homography that squashes the logo onto a
+        # line (singular-value ratio 0.000-0.11), so 9 gameplay shots read as "logo" and every trailer counted 0-1 clean.
+        sv = np.linalg.svd(H[:2, :2], compute_uv=False)
+        if np.linalg.det(H[:2, :2]) > 0 and sv[1] >= 0.3 * sv[0]: return True
     return False
 def textiness(f):
     g = cv2.cvtColor(cv2.resize(f, (480, 270)), cv2.COLOR_BGR2GRAY)
