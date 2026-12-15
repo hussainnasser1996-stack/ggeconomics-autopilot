@@ -85,7 +85,9 @@ for q in sorted(Qd.iterdir()):
                 if not go_direct and BUF["limited"]:
                     actions.append(f"{q.name} {name}: Buffer rate-limited this run, re-book waits for the next run"
                                    + (" (Reel goes direct once its slot passes)" if name == "instagram_reel" else "")); continue
-                if not late or go_direct:
+                # 15 Dec: a late TikTok re-book is fine too (publish.py --rebook posts it in 5 min); before, TikToks missed during a
+                # Buffer pause were never re-booked once the pause lifted, even inside their RETRY_H window.
+                if not late or go_direct or name == "tiktok_video":
                     if go_direct: ig_direct[0] += 1
                     r = run_pub([q.name, "--rebook", name] + (["--direct"] if go_direct else []))
                     (actions if r.returncode == 0 else problems).append(f"{q.name} {name}: re-booked after publish-time failure: {(r.stdout + r.stderr).strip()[-200:]}")

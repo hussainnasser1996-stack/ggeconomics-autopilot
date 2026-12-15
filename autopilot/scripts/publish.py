@@ -32,7 +32,8 @@ DATE = D[:10]
 due = f"{DATE}T{hh}:{mm}:00.000Z"
 from datetime import timezone, timedelta
 _now = datetime.now(timezone.utc)
-if rebook or datetime.fromisoformat(due.replace("Z", "+00:00")) < _now + timedelta(minutes=4):    # built late: post in 5 min
+# 15 Dec: a re-book keeps its slot if it is still ahead (was: always now+5, so the 15 Dec Reel/TikTok went out 21:14, not 23:00)
+if datetime.fromisoformat(due.replace("Z", "+00:00")) < _now + timedelta(minutes=4):    # built/re-booked late: post in 5 min
     due = (_now + timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:00.000Z")
 
 # ---- 1. host media
