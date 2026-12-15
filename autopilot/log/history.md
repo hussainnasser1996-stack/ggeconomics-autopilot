@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-15b · Resident Evil Village Costs You $1 an Hour. Worth It? · footage: Resident Evil Village — Village_PV3_Multi_01_ESRB-EN_NoSub_FullHD.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-15c · Is AC Odyssey Worth It in 2026? 26¢ an Hour · footage: Assassin's Creed® Odyssey — Launch ESRB · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-15 · GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour · footage: gta6_trailer_VQRLujxTm3c.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-14c · Fallout New Vegas Costs You 37¢ an Hour. Worth It? · footage: Fallout: New Vegas — Fallout New Vegas E3 2010 trailer · VO similarity 1.00 ·  · due 23:00 UTC
