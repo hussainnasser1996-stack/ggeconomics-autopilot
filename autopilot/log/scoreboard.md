@@ -158,7 +158,7 @@ Followers: YouTube 20 subscribers · Instagram 0 followers
 | 2026-12-12 | 7:24 | 3 | 0 | 0 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 7:28 | 15 | 12.5 | 56 | 1 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 
-Traffic sources (all time): SHORTS 14115, YT_SEARCH 2561, YT_OTHER_PAGE 433, YT_CHANNEL 95, SUBSCRIBER 18, RELATED_VIDEO 10, HASHTAGS 5, NO_LINK_OTHER 3, EXT_URL 2, NOTIFICATION 2, PLAYLIST 1
+Traffic sources (all time): SHORTS 14105, YT_SEARCH 2558, YT_OTHER_PAGE 432, YT_CHANNEL 95, SUBSCRIBER 17, RELATED_VIDEO 10, HASHTAGS 5, NO_LINK_OTHER 3, EXT_URL 2, NOTIFICATION 2, PLAYLIST 1
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |

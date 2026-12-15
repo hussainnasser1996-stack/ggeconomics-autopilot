@@ -8,11 +8,11 @@
    "videoCount": 90
   },
   "traffic_sources": {
-   "SHORTS": 14115,
-   "YT_SEARCH": 2561,
-   "YT_OTHER_PAGE": 433,
+   "SHORTS": 14105,
+   "YT_SEARCH": 2558,
+   "YT_OTHER_PAGE": 432,
    "YT_CHANNEL": 95,
-   "SUBSCRIBER": 18,
+   "SUBSCRIBER": 17,
    "RELATED_VIDEO": 10,
    "HASHTAGS": 5,
    "NO_LINK_OTHER": 3,
@@ -1158,12 +1158,12 @@
    "link": "https://www.instagram.com/reel/Dg7aLKShkqw/",
    "likes": 0,
    "comments": 0,
-   "views": 145,
-   "reach": 121,
+   "views": 146,
+   "reach": 122,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6159
+   "ig_reels_avg_watch_time": 6134
   },
   "17993238549082042": {
    "sent": "2026-12-13",
