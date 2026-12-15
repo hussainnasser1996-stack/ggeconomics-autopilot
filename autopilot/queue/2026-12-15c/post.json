@@ -1,0 +1,66 @@
+{
+ "title": "Is AC Odyssey Worth It in 2026? 26¢ an Hour",
+ "caption": "Assassin's Creed Odyssey is $11.99 on Steam until 17 Dec (80% off). HowLongToBeat players average 45.5 hours for the main story: 26 cents an hour. At the full $59.99 it's $1.32. Go 100% (145.5 h) and it's 8 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did Odyssey take you?\n\nSources: Steam store (US price, 15 Dec), HowLongToBeat via Dekudeals, Gamepressure",
+ "ig_first_line": "45 hours of Ancient Greece for $11.99. AC Odyssey costs you 26 cents an hour this week.",
+ "hashtags": [
+  "#ACOdyssey",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#acodysseyworthit"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is AC Odyssey Worth It in 2026? 26¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "AC Odyssey Costs You 26¢ an Hour. Worth It?",
+   "score": 10
+  },
+  {
+   "t": "AC Odyssey vs a Movie: 26¢ vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "AC Odyssey Is $11.99: 45 Hours",
+   "score": 6
+  },
+  {
+   "t": "45 Hours of Greece for $11.99",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena AC Odyssey en 2026? 26¢ por hora"
+  },
+  "pt-BR": {
+   "title": "AC Odyssey vale a pena em 2026? 26¢ por hora"
+  },
+  "ar": {
+   "title": "هل يستحق AC Odyssey في 2026؟ 26¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या 2026 में AC Odyssey लायक है? 26¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "AC Odyssey Masih Worth It di 2026? 26¢ per Jam"
+  }
+ },
+ "keywords": [
+  "assassin's creed odyssey worth it 2026",
+  "assassin's creed odyssey is it worth it",
+  "assassin's creed odyssey vs origins"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B"
+ }
+}

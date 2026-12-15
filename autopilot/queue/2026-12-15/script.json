@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_15",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 vs GTA 5: $1.47 vs 47¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 54.5 hours vs $14.99 ÷ 32"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "deadline",
+   "text": "The GTA 5 deal ends Thursday"
+  }
+ ]
+}

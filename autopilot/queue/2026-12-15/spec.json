@@ -1,0 +1,54 @@
+{
+ "spec": {
+  "tag": "GTA 6 VS GTA 5 · COST PER HOUR #73",
+  "headline": "GTA 6 |$1.47/HR| VS GTA 5 47¢",
+  "topic": "GTA VI Standard $79.99 (Rockstar; used 4-14 Dec) ÷ HLTB main 54.5 h (Dekudeals 15 Dec ~00:30 UTC: main 54.5, +extra 86.5, completionist 122; 55 on 14 Dec, 54.5 on 13 Dec) = $1.47/h (79.99/54.5 = 1.468). GTA V Enhanced Steam US appid 3240220 $14.99 (50% off $29.99; storesearch + featured specials cc=us 15 Dec; store page 'Offer ends December 17', discount_expiration 1797530400 = 17 Dec 18:00 UTC = 10 AM PT Thursday) ÷ HLTB main 32 h (HLTB id 4064 read directly 26 Nov: 32.1 h, 3,411 submissions; Progameguides citing HLTB 31.5 h; Gamepressure ~30 h) = 47¢/h (14.99/32 = 0.468). E8: the deal ends ~43 h after the 23:00 publish (inside 48 h) → deadline last line + date card (not 'tomorrow': it is Thursday, 2 days out in US time). 'gta 5 vs gta 6' is the top live search (keywords.py 15 Dec). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm B (versus, pair card at frame 0).",
+  "vo": "vo/d_2026_12_15/vo.wav",
+  "timelinePath": "vo/d_2026_12_15/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.47/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "47¢/HR",
+     "label": "GTA 5 ON SALE"
+    },
+    "note": "main story · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1.47/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   },
+   {
+    "kind": "date",
+    "line": "deadline",
+    "big": "DEC 17",
+    "small": "GTA 5 DEAL ENDS 10 AM PT",
+    "note": "Steam store countdown"
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "GTA 5 DEAL ENDS THURSDAY",
+  "noCaptions": true
+ }
+}

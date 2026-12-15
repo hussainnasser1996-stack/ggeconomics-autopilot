@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #72",
+  "headline": "RE VILLAGE COSTS YOU |$1/HR|",
+  "topic": "Resident Evil Village (Capcom). Steam US appid 1196590 $9.99 (75% off $39.99; appdetails + topsellers specials cc=us 15 Dec ~00:30 UTC; store page 'Offer ends December 17' = 17 Dec 18:00 UTC, ~52 h after the 14:00 publish, so E8 n/a) ÷ HLTB main 10 h (Dekudeals 15 Dec: main 10, +extra 13, completionist 38.5; PC Gamer ~10 h) = $1.00/h (9.99/10 = 0.999). Under the $1.60 ceiling. Completionist 38.5 h = 26¢ (caption). Full $39.99 = $4 (caption). vs ~$12 / 2 h = $6/h movie. E10 B adopted, E12 arm A (locked title).",
+  "vo": "vo/d_2026_12_15b/vo.wav",
+  "timelinePath": "vo/d_2026_12_15b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1/HR",
+    "label": "RE Village, main story",
+    "note": "$9.99 ÷ 10 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "a": {
+     "value": "$1/HR",
+     "label": "RE VILLAGE"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    },
+    "note": "~$12 ticket for a 2-hour film"
+   }
+  ],
+  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

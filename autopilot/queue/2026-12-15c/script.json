@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_15c",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Assassin's Creed Odyssey costs you 26¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$11.99 ÷ 45.5 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}
