@@ -1,6 +1,9 @@
 {
  "due": "2026-12-15T23:00:00.000Z",
- "ids": {},
+ "ids": {
+  "instagram_reel": "6b21ac919c2749b1efa04dfd",
+  "tiktok_video": "6b21ac929c2749b1efa04dff"
+ },
  "urls": {
   "video": "https://raw.githubusercontent.com/hussainnasser1996-stack/savestate-media/main/video/2026-12-15-ce923018.mp4",
   "images": []
@@ -8,8 +11,13 @@
  "direct": {
   "youtube_short": "tKr_KKsC440"
  },
- "failed": {
-  "instagram_reel": "Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called",
-  "tiktok_video": "Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
- }
+ "failed": {},
+ "replaced": [
+  {
+   "instagram_reel": null
+  },
+  {
+   "tiktok_video": null
+  }
+ ]
 }

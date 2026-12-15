@@ -156,7 +156,7 @@
   "target": "",
   "job": "2026-12-15b: NOT BOOKED after a retry (build failed)",
   "opened": "2026-12-15T14:25Z",
-  "status": "fixing",
+  "status": "resolved",
   "kind": "delivery",
   "runs": [
    {
@@ -170,6 +170,88 @@
     "error": "2026-12-15b: NOT BOOKED after a retry (build failed)"
    }
   ],
-  "fix": "root cause: Resident Evil Village's dark textured gameplay fooled autopick's SIFT logo check: RANSAC found 34-119 'inliers' on degenerate homographies (logo squashed to a line, singular-value ratio 0.000-0.11), so 9 PV3 gameplay shots read as 'logo' and every trailer/stills/mix counted 0-5 clean (runs 49429814160, 49452804434, 49504595985). logo_hit now needs det>0 and sv ratio>=0.3 (real end logo 1.36/1.36 still caught); local re-count PV3 1 -> 10. branch eng/2026-12-15-fix-logo @2b6288e; gates_failed cleared and 2026-12-15b rebuilt after the gate merges (slot 14:00 UTC, stale after 02:00 UTC 16 Dec)"
+  "fix": "root cause: Resident Evil Village's dark textured gameplay fooled autopick's SIFT logo check: RANSAC found 34-119 'inliers' on degenerate homographies (logo squashed to a line, singular-value ratio 0.000-0.11), so 9 PV3 gameplay shots read as 'logo' and every trailer/stills/mix counted 0-5 clean (runs 49429814160, 49452804434, 49504595985). logo_hit now needs det>0 and sv ratio>=0.3 (real end logo 1.36/1.36 still caught); local re-count PV3 1 -> 10. branch eng/2026-12-15-fix-logo @2b6288e; gates_failed cleared and 2026-12-15b rebuilt after the gate merges (slot 14:00 UTC, stale after 02:00 UTC 16 Dec)",
+  "resolved": "2026-12-15T21:09Z",
+  "resolved_by": "monitor: no longer reported"
+ },
+ {
+  "id": "delivery-2026-12-14-tiktok_video",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "2026-12-14",
+  "job": "tiktok_video",
+  "opened": "2026-12-15T21:09Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-15T21:09Z",
+    "error": "2026-12-14 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   }
+  ]
+ },
+ {
+  "id": "delivery-2026-12-14b-tiktok_video",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "2026-12-14b",
+  "job": "tiktok_video",
+  "opened": "2026-12-15T21:09Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-15T21:09Z",
+    "error": "2026-12-14b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   }
+  ]
+ },
+ {
+  "id": "delivery-2026-12-14c-tiktok_video",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "2026-12-14c",
+  "job": "tiktok_video",
+  "opened": "2026-12-15T21:09Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-15T21:09Z",
+    "error": "2026-12-14c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   }
+  ]
+ },
+ {
+  "id": "delivery-2026-12-15b-tiktok_video",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "2026-12-15b",
+  "job": "tiktok_video",
+  "opened": "2026-12-15T21:09Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-15T21:09Z",
+    "error": "2026-12-15b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   }
+  ]
+ },
+ {
+  "id": "delivery-2026-12-15c-tiktok_video",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "2026-12-15c",
+  "job": "tiktok_video",
+  "opened": "2026-12-15T21:09Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-15T21:09Z",
+    "error": "2026-12-15c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called"
+   }
+  ]
  }
 ]
