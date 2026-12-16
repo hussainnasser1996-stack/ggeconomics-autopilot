@@ -1,0 +1,67 @@
+{
+ "title": "Resident Evil 7 Costs You 89¢ an Hour. Worth It?",
+ "caption": "Resident Evil 7 is $7.99 on Steam until 17 Dec, 10 AM PT (60% off $19.99). HowLongToBeat players average 9 hours for the main story: 89 cents an hour. At the full $19.99 it's $2.22. Go 100% (28.5 h) and it's 28 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hours did the Baker house take you?\n\nSources: Steam store (US price, 16 Dec), HowLongToBeat via Dekudeals, Game Rant, Insider Gaming",
+ "ig_first_line": "9 hours in the Baker house for $7.99. Resident Evil 7 costs you 89 cents an hour until tomorrow.",
+ "hashtags": [
+  "#ResidentEvil7",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#residentevil7worthit"
+ ],
+ "title_candidates": [
+  {
+   "t": "Resident Evil 7 Costs You 89¢ an Hour. Worth It?",
+   "score": 9
+  },
+  {
+   "t": "Is Resident Evil 7 Worth It in 2026? 89¢ an Hour",
+   "score": 9
+  },
+  {
+   "t": "RE7 vs RE8: Which Costs You Less an Hour?",
+   "score": 7
+  },
+  {
+   "t": "Resident Evil 7 Is $7.99 Until Tomorrow",
+   "score": 6
+  },
+  {
+   "t": "RE7: 9 Hours for $7.99",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Resident Evil 7 te cuesta 89¢ por hora. ¿Vale la pena?"
+  },
+  "pt-BR": {
+   "title": "Resident Evil 7 custa 89¢ por hora. Vale a pena?"
+  },
+  "ar": {
+   "title": "Resident Evil 7 يكلفك 89¢ في الساعة. هل يستحق؟"
+  },
+  "hi": {
+   "title": "Resident Evil 7 की कीमत 89¢ प्रति घंटा। क्या यह लायक है?"
+  },
+  "id": {
+   "title": "Resident Evil 7 Cuma 89¢ per Jam. Worth It?"
+  }
+ },
+ "keywords": [
+  "resident evil 7 is it worth it",
+  "resident evil 7 vs resident evil 8",
+  "resident evil price"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "A",
+  "E8": "deadline"
+ }
+}

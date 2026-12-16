@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_16c",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Resident Evil 7 costs you 89¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$7.99 ÷ 9 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "deadline",
+   "text": "The sale ends tomorrow"
+  }
+ ]
+}

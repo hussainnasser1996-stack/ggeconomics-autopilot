@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "GTA 6 · DAY 28 · COST PER HOUR #76",
+  "headline": "GTA 6 COSTS YOU |$1.47/HR|",
+  "topic": "GTA VI launched 19 Nov (Day 1; 16 Dec = Day 28, same count as the 14 Dec 'Day 26' post). GTA VI Standard $79.99 (Rockstar; used 4-15 Dec) ÷ HLTB main 54.5 h (Dekudeals 16 Dec ~00:30 UTC: main 54.5, +extra 88, completionist 123; 55 on 14 Dec, 54.5 on 15 Dec) = $1.47/h (79.99/54.5 = 1.468). Completionist dropped (Dekudeals 123 h vs press ~200 h). No official sales update since Take-Two's 32.5M (20 Nov); the 58.5-60M figures are third-party estimates, not used. GTA VI has no PC version, so it is not in tomorrow's Steam Winter Sale (caption only). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm A (single, Day-N series repeat of 14 Dec's 990-view Day 26), E10 adopted.",
+  "vo": "vo/d_2026_12_16/vo.wav",
+  "timelinePath": "vo/d_2026_12_16/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.47/HR",
+    "label": "GTA 6, main story",
+    "note": "$79.99 ÷ 54.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.47/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

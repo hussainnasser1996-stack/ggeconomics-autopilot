@@ -1,0 +1,49 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #74",
+  "headline": "RE7 COSTS YOU |89¢/HR|",
+  "topic": "Resident Evil 7 Biohazard (Capcom). Steam US appid 418370 $7.99 (60% off $19.99; appdetails + storesearch cc=us 16 Dec ~00:30 UTC; IStoreBrowseService GetItems discount_end_date = 17 Dec 18:00 UTC = 10 AM PT, 30 h after the 12:00 publish → E8 deadline line + date card) ÷ HLTB main 9 h (Dekudeals: main 9, +extra 12, completionist 28.5; SVG and Game Rant citing HLTB 9 h; Insider Gaming 9.5 h) = 89¢/h (7.99/9 = 0.888). Under the $1.60 ceiling. Full $19.99 = $2.22 (caption). Completionist 28.5 h = 28¢ (caption). vs ~$12 / 2 h = $6/h movie. E12 arm A (locked title), E8 deadline.",
+  "vo": "vo/d_2026_12_16c/vo.wav",
+  "timelinePath": "vo/d_2026_12_16c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "89¢/HR",
+    "label": "RE7, main story",
+    "note": "$7.99 ÷ 9 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "89¢/HR",
+     "label": "RE7"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   },
+   {
+    "kind": "date",
+    "line": "deadline",
+    "big": "DEC 17",
+    "small": "$7.99 DEAL ENDS 10 AM PT",
+    "note": "Steam store countdown"
+   }
+  ],
+  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "THE SALE ENDS TOMORROW",
+  "noCaptions": true
+ }
+}
