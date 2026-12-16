@@ -3,19 +3,19 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 50613,
-   "subscriberCount": 21,
+   "viewCount": 51671,
+   "subscriberCount": 22,
    "videoCount": 95
   },
   "traffic_sources": {
-   "SHORTS": 13813,
-   "YT_SEARCH": 2685,
-   "YT_OTHER_PAGE": 417,
+   "SHORTS": 15378,
+   "YT_SEARCH": 3177,
+   "YT_OTHER_PAGE": 449,
    "YT_CHANNEL": 102,
-   "SUBSCRIBER": 17,
+   "SUBSCRIBER": 18,
    "RELATED_VIDEO": 6,
    "HASHTAGS": 5,
-   "NO_LINK_OTHER": 3,
+   "NO_LINK_OTHER": 4,
    "EXT_URL": 2,
    "NOTIFICATION": 2,
    "PLAYLIST": 1,
@@ -25,17 +25,17 @@
    "-Kpu3RgSFA8": {
     "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
     "published": "2026-12-16",
-    "views": 4,
-    "likes": 0,
-    "comments": 0,
+    "views": 45,
+    "likes": 1,
+    "comments": 1,
     "dur": 11
    },
    "Nh8-6T7jz7Q": {
     "title": "Resident Evil 7 Costs You 89\u00a2 an Hour. Worth It?",
     "published": "2026-12-16",
-    "views": 76,
+    "views": 95,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "dur": 12
    },
    "z2ZLZhkqN2k": {
@@ -49,7 +49,7 @@
    "tKr_KKsC440": {
     "title": "GTA 6 vs GTA 5: $1.47 vs 47\u00a2 an Hour",
     "published": "2026-12-15",
-    "views": 375,
+    "views": 511,
     "likes": 3,
     "comments": 1,
     "dur": 13
@@ -57,16 +57,16 @@
    "PLVcnTGBwUo": {
     "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
     "published": "2026-12-15",
-    "views": 636,
-    "likes": 3,
+    "views": 831,
+    "likes": 4,
     "comments": 1,
     "dur": 12
    },
    "GCD5Wues4jY": {
     "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
     "published": "2026-12-15",
-    "views": 440,
-    "likes": 3,
+    "views": 516,
+    "likes": 4,
     "comments": 1,
     "dur": 12
    },
@@ -76,15 +76,35 @@
     "views": 1023,
     "likes": 7,
     "comments": 3,
-    "dur": 13
+    "dur": 13,
+    "an_views": 978,
+    "avg_view_s": 24,
+    "avg_view_pct": 185.3,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 237,
+    "hold_3s": 232,
+    "hold_end": 17,
+    "vs_similar_3s": 0.52,
+    "dur_s": 13
    },
    "ZE88rHSL7cY": {
     "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
     "published": "2026-12-14",
-    "views": 564,
+    "views": 582,
     "likes": 5,
     "comments": 1,
-    "dur": 12
+    "dur": 12,
+    "an_views": 301,
+    "avg_view_s": 117,
+    "avg_view_pct": 979.9,
+    "subs": 1,
+    "shares": 0,
+    "hold_1s": 1034,
+    "hold_3s": 1028,
+    "hold_end": 953,
+    "vs_similar_3s": 0.65,
+    "dur_s": 12
    },
    "pcLzNM-ryEw": {
     "title": "Fallout New Vegas Costs You 37\u00a2 an Hour. Worth It?",
@@ -92,7 +112,17 @@
     "views": 222,
     "likes": 1,
     "comments": 1,
-    "dur": 12
+    "dur": 12,
+    "an_views": 170,
+    "avg_view_s": 9,
+    "avg_view_pct": 79.3,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 119,
+    "hold_3s": 111,
+    "hold_end": 36,
+    "vs_similar_3s": 0.45,
+    "dur_s": 12
    },
    "G77OYE4kFmk": {
     "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
@@ -101,51 +131,51 @@
     "likes": 4,
     "comments": 1,
     "dur": 13,
-    "an_views": 239,
+    "an_views": 433,
     "avg_view_s": 10,
-    "avg_view_pct": 78.7,
+    "avg_view_pct": 77.4,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 121,
+    "hold_1s": 118,
     "hold_3s": 117,
-    "hold_end": 37,
-    "vs_similar_3s": 0.48,
+    "hold_end": 33,
+    "vs_similar_3s": 0.46,
     "dur_s": 13
    },
    "MxVHB86aaiU": {
     "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
     "published": "2026-12-13",
-    "views": 279,
+    "views": 281,
     "likes": 2,
     "comments": 1,
     "dur": 12,
-    "an_views": 227,
+    "an_views": 270,
     "avg_view_s": 10,
-    "avg_view_pct": 87.7,
+    "avg_view_pct": 84.8,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 124,
-    "hold_3s": 120,
-    "hold_end": 51,
-    "vs_similar_3s": 0.57,
+    "hold_1s": 122,
+    "hold_3s": 118,
+    "hold_end": 48,
+    "vs_similar_3s": 0.55,
     "dur_s": 12
    },
    "HzflDAJEjOg": {
     "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-13",
-    "views": 1133,
+    "views": 1139,
     "likes": 8,
     "comments": 1,
     "dur": 12,
-    "an_views": 706,
+    "an_views": 1025,
     "avg_view_s": 9,
-    "avg_view_pct": 77.3,
+    "avg_view_pct": 75.9,
     "subs": 0,
     "shares": 0,
     "hold_1s": 118,
-    "hold_3s": 106,
-    "hold_end": 40,
-    "vs_similar_3s": 0.47,
+    "hold_3s": 105,
+    "hold_end": 38,
+    "vs_similar_3s": 0.45,
     "dur_s": 12
    },
    "-YQBgfr4vyk": {
@@ -155,15 +185,15 @@
     "likes": 2,
     "comments": 1,
     "dur": 13,
-    "an_views": 136,
+    "an_views": 141,
     "avg_view_s": 8,
-    "avg_view_pct": 66.9,
+    "avg_view_pct": 65.3,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 119,
+    "hold_1s": 118,
     "hold_3s": 114,
-    "hold_end": 19,
-    "vs_similar_3s": 0.33,
+    "hold_end": 18,
+    "vs_similar_3s": 0.31,
     "dur_s": 13
    },
    "J5cm2ecxA2E": {
@@ -182,19 +212,19 @@
    "xR7FbaZwCgM": {
     "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
     "published": "2026-12-12",
-    "views": 472,
+    "views": 476,
     "likes": 3,
     "comments": 1,
     "dur": 12,
-    "an_views": 456,
+    "an_views": 471,
     "avg_view_s": 10,
-    "avg_view_pct": 84.4,
+    "avg_view_pct": 83.9,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 131,
-    "hold_3s": 122,
+    "hold_1s": 130,
+    "hold_3s": 121,
     "hold_end": 41,
-    "vs_similar_3s": 0.52,
+    "vs_similar_3s": 0.51,
     "dur_s": 12
    },
    "el1-0CNqSU0": {
@@ -204,15 +234,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 12,
-    "an_views": 550,
+    "an_views": 569,
     "avg_view_s": 9,
-    "avg_view_pct": 81.7,
+    "avg_view_pct": 82.3,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 127,
-    "hold_3s": 115,
+    "hold_1s": 128,
+    "hold_3s": 117,
     "hold_end": 43,
-    "vs_similar_3s": 0.53,
+    "vs_similar_3s": 0.55,
     "dur_s": 12
    },
    "pckYdS6bzno": {
@@ -222,15 +252,15 @@
     "likes": 6,
     "comments": 1,
     "dur": 14,
-    "an_views": 1065,
+    "an_views": 1075,
     "avg_view_s": 9,
-    "avg_view_pct": 68.0,
+    "avg_view_pct": 67.9,
     "subs": 1,
     "shares": 0,
     "hold_1s": 119,
     "hold_3s": 112,
     "hold_end": 20,
-    "vs_similar_3s": 0.33,
+    "vs_similar_3s": 0.32,
     "dur_s": 14
    },
    "C6wzZKSTQEw": {
@@ -294,15 +324,15 @@
     "likes": 0,
     "comments": 1,
     "dur": 13,
-    "an_views": 58,
+    "an_views": 59,
     "avg_view_s": 8,
-    "avg_view_pct": 64.1,
+    "avg_view_pct": 67.0,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 110,
+    "hold_1s": 109,
     "hold_3s": 100,
-    "hold_end": 20,
-    "vs_similar_3s": 0.18,
+    "hold_end": 27,
+    "vs_similar_3s": 0.24,
     "dur_s": 13
    },
    "nqLHaJU8eAo": {
@@ -312,14 +342,14 @@
     "likes": 0,
     "comments": 1,
     "dur": 12,
-    "an_views": 788,
+    "an_views": 796,
     "avg_view_s": 9,
-    "avg_view_pct": 82.9,
+    "avg_view_pct": 83.2,
     "subs": 1,
     "shares": 0,
     "hold_1s": 120,
-    "hold_3s": 113,
-    "hold_end": 34,
+    "hold_3s": 114,
+    "hold_end": 35,
     "vs_similar_3s": 0.44,
     "dur_s": 12
    },
@@ -330,9 +360,9 @@
     "likes": 5,
     "comments": 4,
     "dur": 14,
-    "an_views": 341,
+    "an_views": 342,
     "avg_view_s": 9,
-    "avg_view_pct": 70.6,
+    "avg_view_pct": 70.3,
     "subs": 0,
     "shares": 0,
     "hold_1s": 116,
@@ -366,7 +396,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 12,
-    "an_views": 572,
+    "an_views": 575,
     "avg_view_s": 9,
     "avg_view_pct": 77.0,
     "subs": 0,
@@ -420,7 +450,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 72,
+    "an_views": 74,
     "avg_view_s": 8,
     "avg_view_pct": 63.7,
     "subs": 0,
@@ -438,9 +468,9 @@
     "likes": 7,
     "comments": 1,
     "dur": 14,
-    "an_views": 1014,
+    "an_views": 1015,
     "avg_view_s": 9,
-    "avg_view_pct": 64.5,
+    "avg_view_pct": 64.4,
     "subs": 0,
     "shares": 0,
     "hold_1s": 112,
@@ -510,15 +540,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 12,
-    "an_views": 69,
+    "an_views": 71,
     "avg_view_s": 9,
-    "avg_view_pct": 79.7,
+    "avg_view_pct": 81.9,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 120,
-    "hold_3s": 108,
-    "hold_end": 36,
-    "vs_similar_3s": 0.51,
+    "hold_1s": 123,
+    "hold_3s": 112,
+    "hold_end": 38,
+    "vs_similar_3s": 0.55,
     "dur_s": 12
    },
    "bhxXBiYONGs": {
@@ -528,7 +558,7 @@
     "likes": 0,
     "comments": 1,
     "dur": 14,
-    "an_views": 195,
+    "an_views": 196,
     "avg_view_s": 9,
     "avg_view_pct": 68.0,
     "subs": 0,
@@ -564,7 +594,7 @@
     "likes": 4,
     "comments": 1,
     "dur": 14,
-    "an_views": 1027,
+    "an_views": 1028,
     "avg_view_s": 9,
     "avg_view_pct": 66.9,
     "subs": 0,
@@ -787,7 +817,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 72,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 123,
+    "hold_3s": 106,
+    "hold_end": 16,
+    "vs_similar_3s": 0.34,
+    "dur_s": 14
    },
    "djdQIR8n9iI": {
     "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
@@ -800,7 +835,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 53.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 104,
+    "hold_3s": 100,
+    "hold_end": 12,
+    "vs_similar_3s": 0.11,
+    "dur_s": 15
    }
   }
  },
@@ -1546,294 +1586,293 @@
  },
  "trending": [
   {
+   "title": "I Recreated Video Games in Real Life",
+   "channel": "MrBeast",
+   "views": 5962371,
+   "published": "2026-12-16"
+  },
+  {
    "title": "\ud83d\udd34LIVE | TUESDAY NIGHT PARTY GAMES | LIARS BAR | HUTCH X WINNIE X KONA | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1287394,
+   "views": 1321729,
    "published": "2026-12-16"
   },
   {
    "title": "How did we end up in this situation again?",
    "channel": "SMii7Yplus",
-   "views": 1420803,
+   "views": 1765152,
    "published": "2026-12-15"
   },
   {
    "title": "Escaping An Evil Doll\u2026",
    "channel": "CaseOh",
-   "views": 523906,
+   "views": 625095,
    "published": "2026-12-15"
   },
   {
-   "title": "\ud83d\udd34Robbing BANK and GANGS in GTA 6",
-   "channel": "Lucky Chamu",
-   "views": 236549,
+   "title": "They told people to quit. They did..",
+   "channel": "Asmongold TV  ",
+   "views": 438340,
    "published": "2026-12-16"
   },
   {
    "title": "GRANDMASTER GOTHAM CHESS.",
    "channel": "GothamChess",
-   "views": 3185427,
+   "views": 3794548,
    "published": "2026-12-15"
   },
   {
-   "title": "SOLO Q TO DIAMOND",
-   "channel": "Jynxzi",
-   "views": 720510,
+   "title": "\ud83d\udd34Robbing BANK and GANGS in GTA 6",
+   "channel": "Lucky Chamu",
+   "views": 240645,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "We tried an 8 player cross-game RANDOMIZER",
+   "channel": "cjya",
+   "views": 128476,
    "published": "2026-12-16"
   },
   {
    "title": "Jeopardy, but it's all about Pok\u00e9mon",
    "channel": "Jacob Alpharad",
-   "views": 677792,
+   "views": 807161,
    "published": "2026-12-15"
   },
   {
-   "title": "A MILLIONAIRE Moved in With Me..",
-   "channel": "Cash",
-   "views": 823699,
-   "published": "2026-12-15"
-  },
-  {
-   "title": "Our Team is Falling Apart...",
-   "channel": "Jynxzi Esports",
-   "views": 519009,
+   "title": "SOLO Q TO DIAMOND",
+   "channel": "Jynxzi",
+   "views": 741671,
    "published": "2026-12-16"
-  },
-  {
-   "title": "I MADE MY OWN GAME WITH AI..",
-   "channel": "Asmongold TV  ",
-   "views": 1375789,
-   "published": "2026-12-15"
   },
   {
    "title": "Roblox: dont touch the waters",
    "channel": "Slushy Noobz",
-   "views": 221711,
+   "views": 317847,
    "published": "2026-12-16"
   },
   {
-   "title": "\ud83d\udd34 GTA 6 LIVE | Chat Picks the First Stop | Let\u2019s Go to Work Day 15 | PS5 Pro 60 FPS Frame Gen",
-   "channel": "SteveTheGamer55",
-   "views": 100049,
+   "title": "Our Team is Falling Apart...",
+   "channel": "Jynxzi Esports",
+   "views": 657667,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "The Flamingo Dating Simulator",
+   "channel": "Flamingo",
+   "views": 313957,
    "published": "2026-12-16"
   },
   {
    "title": "Grinding Roblox Slop Games & Sonic Pico Park w/ Chat | Joe Bartolozzi",
    "channel": "Joe Bart VODs",
-   "views": 178930,
+   "views": 275506,
    "published": "2026-12-16"
   },
   {
-   "title": "16K TONIGHT WITH SFAM",
-   "channel": "Ludwig",
-   "views": 613221,
+   "title": "A MILLIONAIRE Moved in With Me..",
+   "channel": "Cash",
+   "views": 902591,
+   "published": "2026-12-15"
+  },
+  {
+   "title": "Squadron 42 | Official Release Date Trailer",
+   "channel": "Squadron 42",
+   "views": 187985,
    "published": "2026-12-16"
   },
   {
-   "title": "ROBLOX PEPPA'S HOUSE...",
-   "channel": "Techys",
-   "views": 562274,
+   "title": "I Had To Cut EVERY Rubber Band",
+   "channel": "DangerouslyFunny",
+   "views": 200753,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "Roblox Horror Stories Are Getting WAY Too Real",
+   "channel": "special edd",
+   "views": 320965,
    "published": "2026-12-15"
   },
   {
    "title": "its actually ridiculous how terrifying this is",
    "channel": "Kubz Scouts",
-   "views": 340152,
+   "views": 395851,
    "published": "2026-12-15"
   },
   {
-   "title": "EVERYONE is CRYING!",
-   "channel": "Aphmau",
-   "views": 370514,
-   "published": "2026-12-15"
-  },
-  {
-   "title": "Roblox Horror Stories Are Getting WAY Too Real",
-   "channel": "special edd",
-   "views": 255979,
-   "published": "2026-12-15"
-  },
-  {
-   "title": "I Had To Cut EVERY Rubber Band",
-   "channel": "DangerouslyFunny",
-   "views": 158608,
+   "title": "\ud83d\udd34 GTA 6 LIVE | Chat Picks the First Stop | Let\u2019s Go to Work Day 15 | PS5 Pro 60 FPS Frame Gen",
+   "channel": "SteveTheGamer55",
+   "views": 103186,
    "published": "2026-12-16"
   },
   {
-   "title": "IN THIS WORLD YOU CAN BUY YOUR CRUSH'S HEART\u2764\ufe0f",
-   "channel": "Dino Rants",
-   "views": 372283,
-   "published": "2026-12-15"
-  },
-  {
-   "title": "Oh. We're in the cockpit. | I'm on Observation 8",
-   "channel": "GameGrumps",
-   "views": 201953,
-   "published": "2026-12-15"
-  },
-  {
-   "title": "$0 to $1,000,000 SPEEDRUN in GTA 6!",
-   "channel": "Swagg",
-   "views": 97416,
-   "published": "2026-12-15"
-  },
-  {
-   "title": "STEAL OR DIE IN ROBLOX!",
-   "channel": "ItsFunneh",
-   "views": 318834,
-   "published": "2026-12-15"
-  },
-  {
-   "title": "The Flamingo Dating Simulator",
-   "channel": "Flamingo",
-   "views": 170353,
+   "title": "16K TONIGHT WITH SFAM",
+   "channel": "Ludwig",
+   "views": 635927,
    "published": "2026-12-16"
+  },
+  {
+   "title": "I'm really sorry",
+   "channel": "Ken",
+   "views": 320933,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "SQUISHY BUTTER Rises Every Minute...",
+   "channel": "TechyCraft",
+   "views": 217114,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "ROBLOX PEPPA'S HOUSE...",
+   "channel": "Techys",
+   "views": 606564,
+   "published": "2026-12-15"
   }
  ],
  "notes": [
-  "retention oKOIpiBGXS8: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM",
   "REACH ALARM: tiktok 0 views: 10 hours with Lady Dimitrescu for $9.99. | tiktok 0 views: 45 hours of Ancient Greece for $11.99. A | tiktok 0 views: GTA 5 costs you 47 cents an hour this we | instagram 0 views: GTA 5 costs you 47 cents an hour this we | youtube 3 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo"
  ],
  "outliers": [
   [
-   65.54080804426701,
-   4035375,
-   6140,
+   66.89531977768767,
+   4083868,
+   6160,
    "MAD GAM3R2",
    "Manni so funny \ud83e\udd23 #lucia #gta6 #mannilperez #gta #meme"
   ],
   [
-   51.081030625700855,
-   5519236,
+   52.61012934709568,
+   5703662,
    110000,
    "Ravi Shorts ",
    "Boom Clap Trend | VICE CITY | GTA 6  GAMEPLAY #shorts #viral"
   ],
   [
-   38.044121274639515,
-   166869,
-   1310,
+   47.389549579552074,
+   233277,
+   1320,
    "Computer Geek",
    "India Media Day by Day \ud83d\ude02 GTA 6 Explained by News #shorts"
   ],
   [
-   36.06162655273071,
-   4366989,
+   38.53528206483107,
+   4688807,
    143000,
    "ChetX",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   31.03879855054348,
-   10374861,
-   17900,
+   25.210268330940597,
+   10413524,
+   18900,
    "SL RAI FF",
    "GTA 6 New Character Style \ud83d\udd25#gta #gta6 #grandtheftauto6 #shorts"
   ],
   [
-   27.853157964265076,
-   9310046,
-   17900,
+   23.64256292859436,
+   9765957,
+   18900,
    "SL RAI FF",
    "GTA 6 New Character Style \ud83d\udd25#gta #gta6 #grandtheftauto6 #shorts"
   ],
   [
-   27.666414517687073,
-   998731,
-   215000,
-   "Jay Black",
-   "Historically UNPOPULAR Trump is BOOED at Army-Navy game"
-  ],
-  [
-   16.821785671785634,
-   2798577,
-   266000,
-   "PX Neves",
-   "Travesseiro do GTA 6 \ud83e\udd2f #shorts"
-  ],
-  [
-   15.605610276166997,
-   3822930,
+   17.76611436220794,
+   4369560,
    192000,
    "HIMANSHU LEGEND ",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   11.52364905613923,
-   13709,
-   36200,
+   16.022875592936337,
+   4649199,
+   9780,
+   "ZeroClutch",
+   "GTA 6-Hulk Vs Spiderman Challenge \ud83d\ude02 #hulk #spiderman #gta #gta6 #shorts"
+  ],
+  [
+   11.585570469798657,
+   13810,
+   36300,
    "gkm monu story ",
    "\u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 14-20 \u0926\u093f\u0938\u0902\u092c\u0930 2026 | Vrishabh Rashi Weekly Horoscope | Taurus Horoscope 2026 #shorts"
   ],
   [
-   8.276334903288436,
-   5397022,
-   280000,
-   "CJJBR",
-   "Tank VS Plane \ud83d\udee9\ufe0f\ud83d\udca5 (GTA 3\u27a1\ufe0f GTA 6) #gta #gta6 #gta5 #gtav #gtavi"
+   7.921546355218227,
+   4105562,
+   94300,
+   "PrajaGamer",
+   "Jason Is Absolutely Merciless \ud83d\udc80 GTA 6"
   ],
   [
-   6.826074974531134,
-   163943,
-   2570,
-   "Tishan Gaming",
-   "LOLZZZ REACT ON JELLY BREAK TR\ud83d\udc94 #shorts #trending #esports #jonathan"
+   7.210460115051025,
+   76509,
+   20300,
+   "Nakshtranama",
+   "\u0935\u0943\u0936\u094d\u091a\u093f\u0915 \u0930\u093e\u0936\u093f 14 \u0938\u0947 20 \u0926\u093f\u0938\u0902\u092c\u0930 \u0905\u091a\u093e\u0928\u0915 \u092e\u093f\u0932\u0947\u0917\u0940 \u0916\u0941\u0936\u0916\u092c\u0930\u0940! \u0915\u094d\u092f\u093e \u0906\u092a\u0915\u0940 \u0915\u094b\u0908 \u092c\u0921\u093c\u0940 \u0907\u091a\u094d\u091b\u093e \u092a\u0942\u0930\u0940 \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u0940 \u0939\u0948 #viral"
   ],
   [
-   6.467707349893351,
-   491746,
+   7.068124773915065,
+   537543,
    920000,
    "SpecterChannel",
    "\u0424\u0430\u043d\u0430\u0442\u044b \u0437\u0430\u043f\u0443\u0441\u0442\u0438\u043b\u0438 GTA \u0432\u043d\u0443\u0442\u0440\u0438 GTA 6 #shorts #gta #gta6 #\u0433\u0442\u0430 #\u0433\u0442\u04306 #\u043d\u043e\u0432\u043e\u0441\u0442\u0438"
   ],
   [
-   6.413700412860056,
-   32389359,
-   135000,
-   "GTA6-\u730e\u9b54\u90fd\u5e02",
-   "\u7231\u6ee1\u5230\u6ea2\u51fa\u5566#gta  #gta6  #shorts"
+   6.7894188155816195,
+   122820,
+   44500,
+   "PixelViet",
+   "Die meistgesuchten Videospielcharaktere"
   ],
   [
-   6.393605475325122,
-   3300563,
-   94000,
-   "PrajaGamer",
-   "Jason Is Absolutely Merciless \ud83d\udc80 GTA 6"
-  ],
-  [
-   6.051574346177499,
-   2019057,
-   39100,
+   6.072030427859522,
+   2025882,
+   39400,
    "\uc81c\ub178 \uc5d0\ub51b",
    "13 years era with golden memories \ud83d\udc94\ud83e\udd40 #shorts #gta5 #gta #gta6"
   ],
   [
-   5.093736788049886,
-   5255813,
-   456000,
-   "toaster",
-   "GTA 6's Most Disturbing Island"
+   5.4785647534804784,
+   871538,
+   2690,
+   "Dofdof",
+   "Bu Kad\u0131n \u0130nan\u0131lmaz Bir \u015eey Yapt\u0131!\ud83d\ude31"
   ],
   [
-   4.730874281024851,
-   2372205,
-   2820000,
-   "Ricardo Games",
-   "Mais de uma d\u00e9cada para isso...\ud83e\udd2f #gta6 #gta #gta5"
-  ],
-  [
-   4.477633633478366,
-   172823,
+   4.587503166207573,
+   177347,
    71900,
    "Becksters",
    "The BEST Loadouts for Fortnite Infninite! #fortnite #loadouts #news"
   ],
   [
-   3.9530622359816805,
-   39912,
+   4.109088410568687,
+   41521,
    50600,
    "PokeNaviYT",
    "\u00a1Eventos Pok\u00e9mon GO! \u00a1Vuelve Mewtwo Acorazado y los Clones! (14-20 DIC)"
+  ],
+  [
+   3.7957266542920096,
+   2958582,
+   2670000,
+   "Mu Mu Life Diary",
+   "Tell me what you see below #gta  #gta6  #shorts #kpop"
+  ],
+  [
+   3.784192757525823,
+   34397,
+   4650,
+   "Meteored Espa\u00f1a",
+   "El tiempo en #Espa\u00f1a del 14 al 20 de diciembre: varios frentes dejar\u00e1n lluvias, nieve y vientos"
+  ],
+  [
+   2.907519628521131,
+   21544,
+   1100,
+   "Ullrich Jan\u00dfen",
+   "\u041d\u0435\u043e\u0436\u0438\u0434\u0430\u043d\u043d\u044b\u0439 \u0434\u043e\u0445\u043e\u0434 14\u201320 \u0434\u0435\u043a\u0430\u0431\u0440\u044f: \u043a\u043e\u043c\u0443 \u043f\u043e\u0432\u0435\u0437\u0451\u0442 \u0441 \u0434\u0435\u043d\u044c\u0433\u0430\u043c\u0438 \ud83d\udcb8"
   ]
  ],
  "ig_graph": {
@@ -1844,12 +1883,12 @@
    "link": "https://www.instagram.com/reel/DhAxXQHhltz/",
    "likes": 0,
    "comments": 0,
-   "views": 114,
-   "reach": 49,
+   "views": 127,
+   "reach": 106,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4802
+   "ig_reels_avg_watch_time": 4765
   },
   "17920940535544736": {
    "sent": "2026-12-16",
@@ -1858,12 +1897,12 @@
    "link": "https://www.instagram.com/reel/DhAjrfeCCHR/",
    "likes": 0,
    "comments": 0,
-   "views": 100,
-   "reach": 83,
+   "views": 114,
+   "reach": 99,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3966
+   "ig_reels_avg_watch_time": 3907
   },
   "17974213956076743": {
    "sent": "2026-12-15",
@@ -1872,12 +1911,12 @@
    "link": "https://www.instagram.com/reel/Dg--GJcoSFe/",
    "likes": 0,
    "comments": 0,
-   "views": 131,
-   "reach": 111,
+   "views": 132,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6934
+   "ig_reels_avg_watch_time": 6897
   },
   "18131846071872323": {
    "sent": "2026-12-15",
@@ -1970,12 +2009,12 @@
    "link": "https://www.instagram.com/reel/Dg5DHgPCtT0/",
    "likes": 0,
    "comments": 0,
-   "views": 140,
-   "reach": 110,
+   "views": 142,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5772
+   "ig_reels_avg_watch_time": 5758
   },
   "18390837967233384": {
    "sent": "2026-12-13",
@@ -2404,12 +2443,12 @@
    "link": "https://www.instagram.com/reel/DgfFjB-hhWw/",
    "likes": 1,
    "comments": 0,
-   "views": 98,
-   "reach": 84,
+   "views": 100,
+   "reach": 85,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3686
+   "ig_reels_avg_watch_time": 3815
   },
   "18091007906303916": {
    "sent": "2026-12-02",
@@ -2547,15 +2586,15 @@
  "per_post": {
   "2026-12-16c": {
    "title": "Resident Evil 7 Costs You 89\u00a2 an Hour. Worth It?",
-   "youtube_short": 76,
-   "instagram_reel": 100,
+   "youtube_short": 95,
+   "instagram_reel": 114,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-16b": {
    "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
-   "youtube_short": 4,
-   "instagram_reel": 114,
+   "youtube_short": 45,
+   "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2568,22 +2607,22 @@
   },
   "2026-12-15c": {
    "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
-   "youtube_short": 440,
+   "youtube_short": 516,
    "instagram_reel": 115,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-15b": {
    "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
-   "youtube_short": 636,
+   "youtube_short": 831,
    "instagram_reel": 121,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-15": {
    "title": "GTA 6 vs GTA 5: $1.47 vs 47\u00a2 an Hour",
-   "youtube_short": 375,
-   "instagram_reel": 131,
+   "youtube_short": 511,
+   "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
@@ -2596,7 +2635,7 @@
   },
   "2026-12-14b": {
    "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
-   "youtube_short": 564,
+   "youtube_short": 582,
    "instagram_reel": 148,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2610,15 +2649,15 @@
   },
   "2026-12-13c": {
    "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 1133,
+   "youtube_short": 1139,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-13b": {
    "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
-   "youtube_short": 279,
-   "instagram_reel": 140,
+   "youtube_short": 281,
+   "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2638,7 +2677,7 @@
   },
   "2026-12-12b": {
    "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
-   "youtube_short": 472,
+   "youtube_short": 476,
    "instagram_reel": 137,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2821,7 +2860,7 @@
   "2026-12-03c": {
    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
    "youtube_short": 186,
-   "instagram_reel": 98,
+   "instagram_reel": 100,
    "instagram_carousel": null,
    "tiktok_video": null
   },
