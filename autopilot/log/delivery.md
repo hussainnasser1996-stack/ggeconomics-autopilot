@@ -1,14 +1,9 @@
-# Delivery check · 2026-12-15 22:50 UTC · took 10 s
+# Delivery check · 2026-12-16 03:09 UTC · took 18 s
 
 ## Problems
-- 2026-12-14 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-14b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-14c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
+- none
 
 ## Old (before yesterday, past the re-book window, no alert)
-- 2026-12-10 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-10b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-10c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-11 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-11b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-11c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
@@ -18,26 +13,24 @@
 - 2026-12-13 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-13b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-13c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
+- 2026-12-14 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
+- 2026-12-14b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
+- 2026-12-14c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
 - none
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1360 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1371 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-15b tiktok_video: re-booked after publish-time failure: rebooked tiktok_video {'id': '6b21c438807eb274112d1cfa', 'dueAt': '2026-12-15T22:55:00.000Z'}
-- 2026-12-15c tiktok_video: re-booked after publish-time failure: rebooked tiktok_video {'id': '6b21c43847f497f3275cec45', 'dueAt': '2026-12-15T22:55:00.000Z'}
+- 2026-12-16: {'video': 'z2ZLZhkqN2k', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-16b: {'video': '-Kpu3RgSFA8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-16c: {'video': 'Nh8-6T7jz7Q', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-10 | youtube_short | direct (own API) | 2026-12-10T23:00:00.000Z | https://www.youtube.com/shorts/ERBIsXkgGvw | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-10 | instagram_reel | direct (own API) | 2026-12-10T23:00:00.000Z | 18003375494822903 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
-| 2026-12-10b | youtube_short | direct (own API) | 2026-12-10T14:00:00.000Z | https://www.youtube.com/shorts/LNX-iHJW9bQ | The Last of Us 2 Costs You $2.17 an Hour. Worth It |
-| 2026-12-10b | instagram_reel | direct (own API) | 2026-12-10T14:00:00.000Z | 18029222903928416 | The Last of Us 2 Costs You $2.17 an Hour. Worth It |
-| 2026-12-10c | youtube_short | direct (own API) | 2026-12-10T12:00:00.000Z | https://www.youtube.com/shorts/nqLHaJU8eAo | Fallout 4 Costs You 71¢ an Hour. Worth It? |
-| 2026-12-10c | instagram_reel | direct (own API) | 2026-12-10T12:00:00.000Z | 18118073881871075 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-11 | youtube_short | direct (own API) | 2026-12-11T23:00:00.000Z | https://www.youtube.com/shorts/pckYdS6bzno | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
 | 2026-12-11 | instagram_reel | direct (own API) | 2026-12-11T23:00:00.000Z | 18134915332830263 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
 | 2026-12-11b | youtube_short | direct (own API) | 2026-12-11T14:00:00.000Z | https://www.youtube.com/shorts/C6wzZKSTQEw | Days Gone Costs You $1.10 an Hour. Worth It? |
@@ -63,9 +56,20 @@ GitHub Actions minutes used this month: ~1360 (public repo: free, no cap)
 | 2026-12-14c | youtube_short | direct (own API) | 2026-12-14T12:00:00.000Z | https://www.youtube.com/shorts/pcLzNM-ryEw | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-14c | instagram_reel | direct (own API) | 2026-12-14T12:00:00.000Z | 17896501098449553 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-15 | youtube_short | direct (own API) | 2026-12-15T23:00:00.000Z | https://www.youtube.com/shorts/tKr_KKsC440 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
-| 2026-12-15 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
-| 2026-12-15 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15 | instagram_reel | sent | 2026-12-15T21:17:00.956Z | https://www.instagram.com/reel/Dg--GJcoSFe/ | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15 | tiktok_video | sent | 2026-12-15T21:15:45.071Z | https://tiktok.com/@ggeconomics/video/7719642065092496661 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-15b | youtube_short | direct (own API) | 2026-12-15T17:12:00.000Z | https://www.youtube.com/shorts/PLVcnTGBwUo | Resident Evil Village Costs You $1 an Hour. Worth  |
 | 2026-12-15b | instagram_reel | direct (own API) | 2026-12-15T17:12:00.000Z | 18131846071872323 | Resident Evil Village Costs You $1 an Hour. Worth  |
+| 2026-12-15b | tiktok_video | sent | 2026-12-15T22:56:45.134Z | https://tiktok.com/@ggeconomics/video/7719668112215313665 | Resident Evil Village Costs You $1 an Hour. Worth  |
 | 2026-12-15c | youtube_short | direct (own API) | 2026-12-15T12:00:00.000Z | https://www.youtube.com/shorts/GCD5Wues4jY | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-15c | instagram_reel | direct (own API) | 2026-12-15T12:00:00.000Z | 18657907483028353 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
+| 2026-12-15c | tiktok_video | sent | 2026-12-15T22:55:44.466Z | https://tiktok.com/@ggeconomics/video/7719668134080285970 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
+| 2026-12-16 | youtube_short | direct (own API) | 2026-12-16T23:00:00.000Z | https://www.youtube.com/shorts/z2ZLZhkqN2k | GTA 6 Day 28: It Costs You $1.47 an Hour |
+| 2026-12-16 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 Day 28: It Costs You $1.47 an Hour |
+| 2026-12-16 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 Day 28: It Costs You $1.47 an Hour |
+| 2026-12-16b | youtube_short | direct (own API) | 2026-12-16T14:00:00.000Z | https://www.youtube.com/shorts/-Kpu3RgSFA8 | Is BioShock Worth It in 2026? 33¢ an Hour |
+| 2026-12-16b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is BioShock Worth It in 2026? 33¢ an Hour |
+| 2026-12-16b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is BioShock Worth It in 2026? 33¢ an Hour |
+| 2026-12-16c | youtube_short | direct (own API) | 2026-12-16T12:00:00.000Z | https://www.youtube.com/shorts/Nh8-6T7jz7Q | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
+| 2026-12-16c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
+| 2026-12-16c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |

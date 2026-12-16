@@ -496,11 +496,24 @@
  },
  "tKr_KKsC440": {
   "queue": "2026-12-15",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "Which one took you longer, 5 or 6?"
  },
  "PLVcnTGBwUo": {
   "queue": "2026-12-15b",
   "comment": "How many hours did Village take you?",
+  "captions": "skipped: music-only"
+ },
+ "Nh8-6T7jz7Q": {
+  "queue": "2026-12-16c",
+  "captions": "skipped: music-only"
+ },
+ "-Kpu3RgSFA8": {
+  "queue": "2026-12-16b",
+  "captions": "skipped: music-only"
+ },
+ "z2ZLZhkqN2k": {
+  "queue": "2026-12-16",
   "captions": "skipped: music-only"
  }
 }
