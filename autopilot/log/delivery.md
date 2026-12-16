@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-16 09:09 UTC · took 8 s
+# Delivery check · 2026-12-16 15:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -22,7 +22,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1324 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1286 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -66,8 +66,8 @@ GitHub Actions minutes used this month: ~1324 (public repo: free, no cap)
 | 2026-12-16 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16b | youtube_short | direct (own API) | 2026-12-16T14:00:00.000Z | https://www.youtube.com/shorts/-Kpu3RgSFA8 | Is BioShock Worth It in 2026? 33¢ an Hour |
-| 2026-12-16b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is BioShock Worth It in 2026? 33¢ an Hour |
-| 2026-12-16b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is BioShock Worth It in 2026? 33¢ an Hour |
+| 2026-12-16b | instagram_reel | sent | 2026-12-16T14:02:45.794Z | https://www.instagram.com/reel/DhAxXQHhltz/ | Is BioShock Worth It in 2026? 33¢ an Hour |
+| 2026-12-16b | tiktok_video | sent | 2026-12-16T14:04:01.766Z | https://tiktok.com/@ggeconomics/video/7719902022027332882 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16c | youtube_short | direct (own API) | 2026-12-16T12:00:00.000Z | https://www.youtube.com/shorts/Nh8-6T7jz7Q | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
-| 2026-12-16c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
-| 2026-12-16c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
+| 2026-12-16c | instagram_reel | sent | 2026-12-16T12:03:11.050Z | https://www.instagram.com/reel/DhAjrfeCCHR/ | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
+| 2026-12-16c | tiktok_video | sent | 2026-12-16T12:04:20.173Z | https://tiktok.com/@ggeconomics/video/7719871067644284178 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
