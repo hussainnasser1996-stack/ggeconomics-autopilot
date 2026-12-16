@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 12.0s
+music: library exhilarate.m4a (fallback: footage: speech in 50% of the best window)
+PASS
