@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #74",
-  "headline": "RE7 COSTS YOU |89¢/HR|",
-  "topic": "Resident Evil 7 Biohazard (Capcom). Steam US appid 418370 $7.99 (60% off $19.99; appdetails + storesearch cc=us 16 Dec ~00:30 UTC; IStoreBrowseService GetItems discount_end_date = 17 Dec 18:00 UTC = 10 AM PT, 30 h after the 12:00 publish → E8 deadline line + date card) ÷ HLTB main 9 h (Dekudeals: main 9, +extra 12, completionist 28.5; SVG and Game Rant citing HLTB 9 h; Insider Gaming 9.5 h) = 89¢/h (7.99/9 = 0.888). Under the $1.60 ceiling. Full $19.99 = $2.22 (caption). Completionist 28.5 h = 28¢ (caption). vs ~$12 / 2 h = $6/h movie. E12 arm A (locked title), E8 deadline.",
+  "headline": "RE7 COSTS YOU |89\u00a2/HR|",
+  "topic": "Resident Evil 7 Biohazard (Capcom). Steam US appid 418370 $7.99 (60% off $19.99; appdetails + storesearch cc=us 16 Dec ~00:30 UTC; IStoreBrowseService GetItems discount_end_date = 17 Dec 18:00 UTC = 10 AM PT, 30 h after the 12:00 publish \u2192 E8 deadline line + date card) \u00f7 HLTB main 9 h (Dekudeals: main 9, +extra 12, completionist 28.5; SVG and Game Rant citing HLTB 9 h; Insider Gaming 9.5 h) = 89\u00a2/h (7.99/9 = 0.888). Under the $1.60 ceiling. Full $19.99 = $2.22 (caption). Completionist 28.5 h = 28\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E12 arm A (locked title), E8 deadline.",
   "vo": "vo/d_2026_12_16c/vo.wav",
   "timelinePath": "vo/d_2026_12_16c/timeline.json",
   "timeline": {
@@ -11,14 +11,63 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_16c",
+    "from": 118.3,
+    "dur": 1.22,
+    "shot": 40
+   },
+   {
+    "src": "d_2026_12_16c",
+    "from": 181.37,
+    "dur": 2.2,
+    "shot": 70.0
+   },
+   {
+    "src": "d_2026_12_16c",
+    "from": 148.57,
+    "dur": 2.08,
+    "shot": 48
+   },
+   {
+    "src": "d_2026_12_16c",
+    "from": 90.52,
+    "dur": 1.34,
+    "shot": 26.01
+   },
+   {
+    "src": "d_2026_12_16c",
+    "from": 170.23,
+    "dur": 1.76,
+    "shot": 62
+   },
+   {
+    "src": "d_2026_12_16c",
+    "from": 88.32,
+    "dur": 1.47,
+    "shot": 25.04
+   },
+   {
+    "src": "d_2026_12_16c",
+    "from": 144.97,
+    "dur": 2.2,
+    "shot": 46
+   },
+   {
+    "src": "d_2026_12_16c",
+    "from": 95.83,
+    "dur": 1.2,
+    "shot": 30
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "89¢/HR",
+    "value": "89\u00a2/HR",
     "label": "RE7, main story",
-    "note": "$7.99 ÷ 9 h to beat · our math",
+    "note": "$7.99 \u00f7 9 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +75,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "89¢/HR",
+     "value": "89\u00a2/HR",
      "label": "RE7"
     },
     "b": {
@@ -42,7 +91,7 @@
     "note": "Steam store countdown"
    }
   ],
-  "credit": "GAMEPLAY: CAPCOM · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: CAPCOM \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "THE SALE ENDS TOMORROW",
   "noCaptions": true
  }
