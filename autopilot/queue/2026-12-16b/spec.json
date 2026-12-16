@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #75",
-  "headline": "BIOSHOCK COSTS YOU |33¢/HR|",
-  "topic": "BioShock (2007) (2K). Steam US appid 7670 $3.99 (80% off $19.99; appdetails + storesearch cc=us 16 Dec ~00:30 UTC; IStoreBrowseService GetItems active_discounts discount_end_date = 17 Dec 18:00 UTC = 10 AM PT, 28 h after the 14:00 publish → E8 deadline line + date card) ÷ HLTB main 12 h (Dekudeals BioShock Remastered: main 12, +extra 15.5, completionist 23.5; Screen Rant citing HLTB ~12 h; Gamepressure 11-12 h; GOG 12 h) = 33¢/h (3.99/12 = 0.3325). Full $19.99 = $1.67 (caption). Completionist 23.5 h = 17¢ (caption). vs ~$12 / 2 h = $6/h movie. E12 arm B (search title), E8 deadline.",
+  "headline": "BIOSHOCK COSTS YOU |33\u00a2/HR|",
+  "topic": "BioShock (2007) (2K). Steam US appid 7670 $3.99 (80% off $19.99; appdetails + storesearch cc=us 16 Dec ~00:30 UTC; IStoreBrowseService GetItems active_discounts discount_end_date = 17 Dec 18:00 UTC = 10 AM PT, 28 h after the 14:00 publish \u2192 E8 deadline line + date card) \u00f7 HLTB main 12 h (Dekudeals BioShock Remastered: main 12, +extra 15.5, completionist 23.5; Screen Rant citing HLTB ~12 h; Gamepressure 11-12 h; GOG 12 h) = 33\u00a2/h (3.99/12 = 0.3325). Full $19.99 = $1.67 (caption). Completionist 23.5 h = 17\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E12 arm B (search title), E8 deadline.",
   "vo": "vo/d_2026_12_16b/vo.wav",
   "timelinePath": "vo/d_2026_12_16b/timeline.json",
   "timeline": {
@@ -11,14 +11,52 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_16b",
+    "from": 25.3,
+    "dur": 2.2,
+    "shot": 6,
+    "zoom": 1.072
+   },
+   {
+    "src": "d_2026_12_16b",
+    "from": 8.5,
+    "dur": 2.2,
+    "shot": 2
+   },
+   {
+    "src": "d_2026_12_16b",
+    "from": 33.7,
+    "dur": 2.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_16b",
+    "from": 0.1,
+    "dur": 2.2,
+    "shot": 0
+   },
+   {
+    "src": "d_2026_12_16b",
+    "from": 29.5,
+    "dur": 2.2,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_12_16b",
+    "from": 12.7,
+    "dur": 1.49,
+    "shot": 3
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "33¢/HR",
+    "value": "33\u00a2/HR",
     "label": "BioShock, main story",
-    "note": "$3.99 ÷ 12 h to beat · our math",
+    "note": "$3.99 \u00f7 12 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +64,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "33¢/HR",
+     "value": "33\u00a2/HR",
      "label": "BIOSHOCK"
     },
     "b": {
@@ -42,7 +80,7 @@
     "note": "Steam store countdown"
    }
   ],
-  "credit": "GAMEPLAY: 2K · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: 2K \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "THE SALE ENDS TOMORROW",
   "noCaptions": true
  }

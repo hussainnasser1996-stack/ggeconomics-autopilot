@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-16b · Is BioShock Worth It in 2026? 33¢ an Hour · footage: BioShock™ (2007) — Steam screenshots · VO similarity 1.00 · instagram_reel 6b21dde6356d5179d41de73f · tiktok_video 6b21dde7c3be3b34d9950335 · due 23:00 UTC
 - 2026-12-16 · GTA 6 Day 28: It Costs You $1.47 an Hour · footage: gta6_official_launch.mp4 · VO similarity 1.00 · instagram_reel 6b21db7ceef6e307abf10a97 · tiktok_video 6b21db7deef6e307abf10a99 · due 23:00 UTC
 - 2026-12-15b · Resident Evil Village Costs You $1 an Hour. Worth It? · footage: Resident Evil Village — Village_PV3_Multi_01_ESRB-EN_NoSub_FullHD.mp4 · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-15c · Is AC Odyssey Worth It in 2026? 26¢ an Hour · footage: Assassin's Creed® Odyssey — Launch ESRB · VO similarity 1.00 ·  · due 23:00 UTC
