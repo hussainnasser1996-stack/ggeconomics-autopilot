@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-17b · The Division 2 Costs You 29¢ an Hour. Worth It? · footage: Tom Clancy’s The Division® 2 — Launch Trailer · VO similarity 1.00 · instagram_reel 6b232f815124c03760f1c784 · tiktok_video 6b232f82b6be098f59446f8f · due 23:00 UTC
 - 2026-12-17 · GTA 6 vs Zelda: $1.45 vs $1.18 an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 · instagram_reel 6b232c5f5124c03760f0ad83 · tiktok_video 6b232c60b6be098f59436e5f · due 23:00 UTC
 - 2026-12-16c · Resident Evil 7 Costs You 89¢ an Hour. Worth It? · footage: Resident Evil 7 Biohazard — 03_Resident Evil 7 biohazard: TAPE-4 “Biohazard"_US · VO similarity 1.00 · instagram_reel 6b21e09eeef6e307abf29e71 · tiktok_video 6b21e09f356d5179d41eca6f · due 23:00 UTC
 - 2026-12-16b · Is BioShock Worth It in 2026? 33¢ an Hour · footage: BioShock™ (2007) — Steam screenshots · VO similarity 1.00 · instagram_reel 6b21dde6356d5179d41de73f · tiktok_video 6b21dde7c3be3b34d9950335 · due 23:00 UTC

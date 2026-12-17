@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #78",
-  "headline": "DIVISION 2 COSTS YOU |29¢/HR|",
-  "topic": "Tom Clancy's The Division 2 (Ubisoft). Steam US appid 2221490 $7.49 (75% off $29.99; storesearch cc=us + IStoreBrowseService GetItems 17 Dec ~00:40 UTC; active discount_end_date = 17 Dec 18:00 UTC = 10 AM PT, 4 h after the 14:00 publish → E8 deadline line 'ends today' + date card; the Winter Sale starts the same hour, so the caption says the price may change) ÷ HLTB main 26 h (Dekudeals 17 Dec: main 26, +extra 48.5, completionist 103.5; Twinfinite ~30 h, PCGamesN ~20 h, Ubisoft pre-launch ~40 h incl. more) = 29¢/h (7.49/26 = 0.288). Full $29.99 = $1.15 (caption). Completionist 103.5 h = 7¢. vs ~$12 / 2 h = $6/h movie. E12 arm A (locked title), E8 deadline.",
+  "headline": "DIVISION 2 COSTS YOU |29\u00a2/HR|",
+  "topic": "Tom Clancy's The Division 2 (Ubisoft). Steam US appid 2221490 $7.49 (75% off $29.99; storesearch cc=us + IStoreBrowseService GetItems 17 Dec ~00:40 UTC; active discount_end_date = 17 Dec 18:00 UTC = 10 AM PT, 4 h after the 14:00 publish \u2192 E8 deadline line 'ends today' + date card; the Winter Sale starts the same hour, so the caption says the price may change) \u00f7 HLTB main 26 h (Dekudeals 17 Dec: main 26, +extra 48.5, completionist 103.5; Twinfinite ~30 h, PCGamesN ~20 h, Ubisoft pre-launch ~40 h incl. more) = 29\u00a2/h (7.49/26 = 0.288). Full $29.99 = $1.15 (caption). Completionist 103.5 h = 7\u00a2. vs ~$12 / 2 h = $6/h movie. E12 arm A (locked title), E8 deadline.",
   "vo": "vo/d_2026_12_17b/vo.wav",
   "timelinePath": "vo/d_2026_12_17b/timeline.json",
   "timeline": {
@@ -11,14 +11,63 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_17b",
+    "from": 59.88,
+    "dur": 1.64,
+    "shot": 33.03
+   },
+   {
+    "src": "d_2026_12_17b",
+    "from": 74.63,
+    "dur": 2.2,
+    "shot": 43.0
+   },
+   {
+    "src": "d_2026_12_17b",
+    "from": 10.08,
+    "dur": 2.2,
+    "shot": 6.04
+   },
+   {
+    "src": "d_2026_12_17b",
+    "from": 26.1,
+    "dur": 1.22,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_17b",
+    "from": 15.57,
+    "dur": 1.82,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_12_17b",
+    "from": 41.7,
+    "dur": 1.75,
+    "shot": 24
+   },
+   {
+    "src": "d_2026_12_17b",
+    "from": 37.7,
+    "dur": 1.82,
+    "shot": 21
+   },
+   {
+    "src": "d_2026_12_17b",
+    "from": 72.22,
+    "dur": 1.2,
+    "shot": 41.01
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "29¢/HR",
+    "value": "29\u00a2/HR",
     "label": "The Division 2, main story",
-    "note": "$7.49 ÷ 26 h to beat · our math",
+    "note": "$7.49 \u00f7 26 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +75,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "29¢/HR",
+     "value": "29\u00a2/HR",
      "label": "DIVISION 2"
     },
     "b": {
@@ -42,7 +91,7 @@
     "note": "Steam store countdown"
    }
   ],
-  "credit": "GAMEPLAY: UBISOFT · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: UBISOFT \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "THE DEAL ENDS TODAY",
   "noCaptions": true
  }
