@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #77",
   "headline": "SUBNAUTICA COSTS YOU |$1.02/HR|",
-  "topic": "Subnautica (Unknown Worlds). Steam US appid 264710 $29.99 full price (storesearch + IStoreBrowseService cc=us 17 Dec ~00:40 UTC; no active discount, so E8 n/a; published 12:00 UTC, before the Winter Sale starts at 18:00 UTC) ÷ HLTB main 29.5 h (Dekudeals 17 Dec: main 29.5, +extra 42.5, completionist 51.5; vgkami/hermitgamer ~30 h main, ~42 h with extras) = $1.02/h (29.99/29.5 = 1.017). Under the $1.60 ceiling. Completionist 51.5 h = 58¢ (caption). vs ~$12 / 2 h = $6/h movie. E12 arm B (search title; 'subnautica is it worth it' live), E10 last line.",
+  "topic": "Subnautica (Unknown Worlds). Steam US appid 264710 $29.99 full price (storesearch + IStoreBrowseService cc=us 17 Dec ~00:40 UTC; no active discount, so E8 n/a; published 12:00 UTC, before the Winter Sale starts at 18:00 UTC) \u00f7 HLTB main 29.5 h (Dekudeals 17 Dec: main 29.5, +extra 42.5, completionist 51.5; vgkami/hermitgamer ~30 h main, ~42 h with extras) = $1.02/h (29.99/29.5 = 1.017). Under the $1.60 ceiling. Completionist 51.5 h = 58\u00a2 (caption). vs ~$12 / 2 h = $6/h movie. E12 arm B (search title; 'subnautica is it worth it' live), E10 last line.",
   "vo": "vo/d_2026_12_17c/vo.wav",
   "timelinePath": "vo/d_2026_12_17c/timeline.json",
   "timeline": {
@@ -11,14 +11,57 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_17c",
+    "from": 46.63,
+    "dur": 2.2,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_17c",
+    "from": 37.77,
+    "dur": 1.82,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_12_17c",
+    "from": 90.23,
+    "dur": 2.2,
+    "shot": 24
+   },
+   {
+    "src": "d_2026_12_17c",
+    "from": 9.63,
+    "dur": 1.29,
+    "shot": 2
+   },
+   {
+    "src": "d_2026_12_17c",
+    "from": 100.92,
+    "dur": 2.2,
+    "shot": 27.02
+   },
+   {
+    "src": "d_2026_12_17c",
+    "from": 41.63,
+    "dur": 2.2,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_17c",
+    "from": 95.03,
+    "dur": 1.34,
+    "shot": 26.0
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1.02/HR",
     "label": "Subnautica, main story",
-    "note": "$29.99 ÷ 29.5 h to beat · our math",
+    "note": "$29.99 \u00f7 29.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -35,7 +78,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: UNKNOWN WORLDS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: UNKNOWN WORLDS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
