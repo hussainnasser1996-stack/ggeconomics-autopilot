@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-17 13:44 UTC · took 7 s
+# Delivery check · 2026-12-17 15:09 UTC · took 9 s
 
 ## Problems
 - none
@@ -19,7 +19,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1273 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1272 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -66,8 +66,8 @@ GitHub Actions minutes used this month: ~1273 (public repo: free, no cap)
 | 2026-12-17 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17b | youtube_short | direct (own API) | 2026-12-17T14:00:00.000Z | https://www.youtube.com/shorts/77hPIffIbjs | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17b | instagram_reel | sent | 2026-12-17T14:05:10.680Z | https://www.instagram.com/reel/DhDWRyTF3VE/ | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17b | tiktok_video | sent | 2026-12-17T14:04:55.560Z | https://tiktok.com/@ggeconomics/video/7720273162054733077 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17c | youtube_short | direct (own API) | 2026-12-17T12:00:00.000Z | https://www.youtube.com/shorts/gZpYAyeh7xg | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17c | instagram_reel | sent | 2026-12-17T12:03:55.091Z | https://www.instagram.com/reel/DhDIeHytArD/ | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17c | tiktok_video | sent | 2026-12-17T12:03:05.346Z | https://tiktok.com/@ggeconomics/video/7720242124301536564 | Is Subnautica Worth It in 2026? $1.02 an Hour |
