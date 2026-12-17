@@ -1,12 +1,9 @@
-# Delivery check · 2026-12-16 21:23 UTC · took 9 s
+# Delivery check · 2026-12-17 03:09 UTC · took 19 s
 
 ## Problems
 - none
 
 ## Old (before yesterday, past the re-book window, no alert)
-- 2026-12-11 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-11b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-11c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-12 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-12b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-12c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
@@ -22,19 +19,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1286 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1327 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-17: {'video': 'DwMo_OMPX9c', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-17b: {'video': '77hPIffIbjs', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-17c: {'video': 'gZpYAyeh7xg', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-11 | youtube_short | direct (own API) | 2026-12-11T23:00:00.000Z | https://www.youtube.com/shorts/pckYdS6bzno | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
-| 2026-12-11 | instagram_reel | direct (own API) | 2026-12-11T23:00:00.000Z | 18134915332830263 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
-| 2026-12-11b | youtube_short | direct (own API) | 2026-12-11T14:00:00.000Z | https://www.youtube.com/shorts/C6wzZKSTQEw | Days Gone Costs You $1.10 an Hour. Worth It? |
-| 2026-12-11b | instagram_reel | direct (own API) | 2026-12-11T14:00:00.000Z | 17983374687132093 | Days Gone Costs You $1.10 an Hour. Worth It? |
-| 2026-12-11c | youtube_short | direct (own API) | 2026-12-11T12:00:00.000Z | https://www.youtube.com/shorts/Aq5_tQTPXrY | Crimson Desert Costs You 99¢ an Hour. Worth It? |
-| 2026-12-11c | instagram_reel | direct (own API) | 2026-12-11T12:00:00.000Z | 18086094836443776 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-12 | youtube_short | direct (own API) | 2026-12-12T23:00:00.000Z | https://www.youtube.com/shorts/-YQBgfr4vyk | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-12 | instagram_reel | direct (own API) | 2026-12-12T23:00:00.000Z | 17911521648672233 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-12b | youtube_short | direct (own API) | 2026-12-12T14:00:00.000Z | https://www.youtube.com/shorts/xR7FbaZwCgM | Is Dying Light Worth It in 2026? 14¢ an Hour |
@@ -63,11 +56,20 @@ GitHub Actions minutes used this month: ~1286 (public repo: free, no cap)
 | 2026-12-15c | instagram_reel | direct (own API) | 2026-12-15T12:00:00.000Z | 18657907483028353 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-15c | tiktok_video | sent | 2026-12-15T22:55:44.466Z | https://tiktok.com/@ggeconomics/video/7719668134080285970 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-16 | youtube_short | direct (own API) | 2026-12-16T23:00:00.000Z | https://www.youtube.com/shorts/z2ZLZhkqN2k | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-16 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-16 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 Day 28: It Costs You $1.47 an Hour |
+| 2026-12-16 | instagram_reel | sent | 2026-12-16T23:07:52.254Z | https://www.instagram.com/reel/DhBvUgjJOVf/ | GTA 6 Day 28: It Costs You $1.47 an Hour |
+| 2026-12-16 | tiktok_video | sent | 2026-12-16T23:02:52.848Z | https://tiktok.com/@ggeconomics/video/7720040990509206836 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16b | youtube_short | direct (own API) | 2026-12-16T14:00:00.000Z | https://www.youtube.com/shorts/-Kpu3RgSFA8 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16b | instagram_reel | sent | 2026-12-16T14:02:45.794Z | https://www.instagram.com/reel/DhAxXQHhltz/ | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16b | tiktok_video | sent | 2026-12-16T14:04:01.766Z | https://tiktok.com/@ggeconomics/video/7719902022027332882 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16c | youtube_short | direct (own API) | 2026-12-16T12:00:00.000Z | https://www.youtube.com/shorts/Nh8-6T7jz7Q | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-16c | instagram_reel | sent | 2026-12-16T12:03:11.050Z | https://www.instagram.com/reel/DhAjrfeCCHR/ | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-16c | tiktok_video | sent | 2026-12-16T12:04:20.173Z | https://tiktok.com/@ggeconomics/video/7719871067644284178 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
+| 2026-12-17 | youtube_short | direct (own API) | 2026-12-17T23:00:00.000Z | https://www.youtube.com/shorts/DwMo_OMPX9c | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
+| 2026-12-17 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
+| 2026-12-17 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
+| 2026-12-17b | youtube_short | direct (own API) | 2026-12-17T14:00:00.000Z | https://www.youtube.com/shorts/77hPIffIbjs | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17c | youtube_short | direct (own API) | 2026-12-17T12:00:00.000Z | https://www.youtube.com/shorts/gZpYAyeh7xg | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Subnautica Worth It in 2026? $1.02 an Hour |
