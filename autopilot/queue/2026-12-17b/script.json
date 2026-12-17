@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_17b",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The Division 2 costs you 29¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$7.49 ÷ 26 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "deadline",
+   "text": "The deal ends today"
+  }
+ ]
+}

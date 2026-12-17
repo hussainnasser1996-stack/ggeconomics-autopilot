@@ -6,7 +6,7 @@
   1. ✅ DONE 17 Nov: TikTok @ggeconomics created + connected in Buffer; publish.py books every Short there.
   2. ✅ DONE 17 Nov: YouTube Analytics API enabled; token has `youtube.force-ssl`.
   3. ✅ DONE 19 Nov: Meta app "GG Economics Publisher" + IG token. Trial Reels stay locked until 1,000 followers (API error 2207081).
-  5. 🔴 STILL OPEN 21 Nov: TikTok shows 0 plays on every video (public, not secret, checked 21 Nov 09:30 UTC). In the TikTok app as @ggeconomics:
+  5. 🔴 STILL OPEN (re-raised 17 Dec by the brain: after the 15 Dec Buffer reset, all 3 new TikToks have 0 views / 0 reach at ~24-30 h, so posting there earns nothing until this is checked). 21 Nov: TikTok shows 0 plays on every video (public, not secret, checked 21 Nov 09:30 UTC). In the TikTok app as @ggeconomics:
      open any video → is there an "Ineligible for For You feed" / "Not eligible for recommendation" note? Also Settings → Account → Account status.
      If it says unoriginal content: TikTok is treating trailer footage as a re-upload, and the fix is more of OUR graphics per frame there.
      If it says nothing: 10 min/day of normal use on the phone for 2-3 days (watch, like, follow gaming creators).
