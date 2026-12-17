@@ -3,18 +3,18 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 51671,
+   "viewCount": 52543,
    "subscriberCount": 22,
    "videoCount": 96
   },
   "traffic_sources": {
-   "SHORTS": 14954,
-   "YT_SEARCH": 2956,
-   "YT_OTHER_PAGE": 419,
+   "SHORTS": 14938,
+   "YT_SEARCH": 2957,
+   "YT_OTHER_PAGE": 418,
    "YT_CHANNEL": 91,
    "SUBSCRIBER": 17,
    "RELATED_VIDEO": 6,
-   "HASHTAGS": 5,
+   "HASHTAGS": 6,
    "NO_LINK_OTHER": 4,
    "EXT_URL": 2,
    "NOTIFICATION": 2,
@@ -49,15 +49,15 @@
    "z2ZLZhkqN2k": {
     "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
     "published": "2026-12-16",
-    "views": 60,
-    "likes": 1,
-    "comments": 0,
+    "views": 69,
+    "likes": 0,
+    "comments": 1,
     "dur": 13
    },
    "-Kpu3RgSFA8": {
     "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
     "published": "2026-12-16",
-    "views": 75,
+    "views": 113,
     "likes": 1,
     "comments": 1,
     "dur": 11
@@ -65,7 +65,7 @@
    "Nh8-6T7jz7Q": {
     "title": "Resident Evil 7 Costs You 89\u00a2 an Hour. Worth It?",
     "published": "2026-12-16",
-    "views": 108,
+    "views": 110,
     "likes": 1,
     "comments": 1,
     "dur": 12
@@ -73,7 +73,7 @@
    "tKr_KKsC440": {
     "title": "GTA 6 vs GTA 5: $1.47 vs 47\u00a2 an Hour",
     "published": "2026-12-15",
-    "views": 577,
+    "views": 586,
     "likes": 3,
     "comments": 1,
     "dur": 13
@@ -81,7 +81,7 @@
    "PLVcnTGBwUo": {
     "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
     "published": "2026-12-15",
-    "views": 870,
+    "views": 905,
     "likes": 4,
     "comments": 1,
     "dur": 12
@@ -89,7 +89,7 @@
    "GCD5Wues4jY": {
     "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
     "published": "2026-12-15",
-    "views": 581,
+    "views": 592,
     "likes": 4,
     "comments": 1,
     "dur": 12
@@ -115,7 +115,7 @@
    "ZE88rHSL7cY": {
     "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
     "published": "2026-12-14",
-    "views": 622,
+    "views": 625,
     "likes": 5,
     "comments": 1,
     "dur": 12,
@@ -169,7 +169,7 @@
    "MxVHB86aaiU": {
     "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
     "published": "2026-12-13",
-    "views": 281,
+    "views": 282,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -178,16 +178,16 @@
     "avg_view_pct": 84.8,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 122,
-    "hold_3s": 118,
+    "hold_1s": 123,
+    "hold_3s": 120,
     "hold_end": 48,
-    "vs_similar_3s": 0.55,
+    "vs_similar_3s": 0.56,
     "dur_s": 12
    },
    "HzflDAJEjOg": {
     "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-13",
-    "views": 1145,
+    "views": 1149,
     "likes": 8,
     "comments": 1,
     "dur": 12,
@@ -198,7 +198,7 @@
     "shares": 0,
     "hold_1s": 118,
     "hold_3s": 105,
-    "hold_end": 38,
+    "hold_end": 37,
     "vs_similar_3s": 0.45,
     "dur_s": 12
    },
@@ -236,7 +236,7 @@
    "xR7FbaZwCgM": {
     "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
     "published": "2026-12-12",
-    "views": 477,
+    "views": 478,
     "likes": 3,
     "comments": 1,
     "dur": 12,
@@ -272,7 +272,7 @@
    "pckYdS6bzno": {
     "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
     "published": "2026-12-11",
-    "views": 1083,
+    "views": 1084,
     "likes": 6,
     "comments": 1,
     "dur": 14,
@@ -452,7 +452,7 @@
    "BzCTm0cowPU": {
     "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
     "published": "2026-12-08",
-    "views": 481,
+    "views": 482,
     "likes": 5,
     "comments": 1,
     "dur": 13,
@@ -632,7 +632,7 @@
    "tbH0KAveHfA": {
     "title": "Top 10 Games on Steam This Week: Worth the Money? (Dec 2026)",
     "published": "2026-12-05",
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "dur": 448,
@@ -1546,279 +1546,285 @@
   {
    "title": "We Played A Game About Shoveling Snow...",
    "channel": "SMii7Y",
-   "views": 912922,
+   "views": 1276802,
    "published": "2026-12-16"
   },
   {
    "title": "Was Rockstar Lying About GTA6's Rooftops and Alleys?",
    "channel": "Any Austin",
-   "views": 807864,
+   "views": 1361587,
    "published": "2026-12-16"
   },
   {
-   "title": "How did we end up in this situation again?",
-   "channel": "SMii7Yplus",
-   "views": 1984085,
-   "published": "2026-12-15"
+   "title": "JUGAMOS EL PRIMER JUEGO DE ROXY",
+   "channel": "Fede Vigevani",
+   "views": 8495090,
+   "published": "2026-12-17"
   },
   {
-   "title": "\ud83d\udd34LIVE | TUESDAY NIGHT PARTY GAMES | LIARS BAR | HUTCH X WINNIE X KONA | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1366168,
+   "title": "No More Seats\u2026",
+   "channel": "CaseOh",
+   "views": 284521,
    "published": "2026-12-16"
   },
   {
    "title": "JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS",
    "channel": "GothamChess",
-   "views": 790183,
+   "views": 1007247,
    "published": "2026-12-16"
   },
   {
-   "title": "They told people to quit. They did..",
+   "title": "A Snow Game For THE AGES! Wheel of MUT! Ep. #24",
+   "channel": "MMG",
+   "views": 236582,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "I\u2019M MAKING DARK SOULS BUT YOU\u2019RE A ROACH..",
    "channel": "Asmongold TV  ",
-   "views": 787714,
+   "views": 735459,
    "published": "2026-12-16"
   },
   {
-   "title": "Escaping An Evil Doll\u2026",
-   "channel": "CaseOh",
-   "views": 711571,
+   "title": "How did we end up in this situation again?",
+   "channel": "SMii7Yplus",
+   "views": 2073024,
    "published": "2026-12-15"
   },
   {
    "title": "We tried an 8 player cross-game RANDOMIZER",
    "channel": "cjya",
-   "views": 265110,
+   "views": 330518,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | TUESDAY NIGHT PARTY GAMES | LIARS BAR | HUTCH X WINNIE X KONA | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1377100,
    "published": "2026-12-16"
   },
   {
    "title": "Pretending to be Noob in +1 Scary Evolution...",
    "channel": "Techy Plays",
-   "views": 302506,
-   "published": "2026-12-16"
-  },
-  {
-   "title": "WHOS YOUR DADDY In GTA 5\u2026",
-   "channel": "TechyCrew",
-   "views": 414498,
-   "published": "2026-12-16"
-  },
-  {
-   "title": "I Became a BODYGUARD to Protect My Friends..",
-   "channel": "Cash",
-   "views": 427967,
-   "published": "2026-12-16"
-  },
-  {
-   "title": "SQUISHY BUTTER Rises Every Minute...",
-   "channel": "TechyCraft",
-   "views": 359254,
-   "published": "2026-12-16"
-  },
-  {
-   "title": "Every Gilla Monster Explained",
-   "channel": "Slat",
-   "views": 388880,
-   "published": "2026-12-16"
-  },
-  {
-   "title": "The Flamingo Dating Simulator",
-   "channel": "Flamingo",
-   "views": 461716,
+   "views": 367015,
    "published": "2026-12-16"
   },
   {
    "title": "Im Working at a Japanese Capsule Hotel and i swear on someones mom its my last",
    "channel": "Kubz Scouts",
-   "views": 112350,
+   "views": 174214,
    "published": "2026-12-16"
   },
   {
-   "title": "\ud83d\udd34Robbing BANK and GANGS in GTA 6",
-   "channel": "Lucky Chamu",
-   "views": 242622,
+   "title": "Gilla VR Has GONE TOO FAR",
+   "channel": "RICHLEV",
+   "views": 206970,
    "published": "2026-12-16"
   },
   {
-   "title": "ELEMENTAL TSUNAMIS vs DOOMSDAY BUNKER \ud83c\udf0a",
-   "channel": "Peter",
-   "views": 347809,
+   "title": "I Became a BODYGUARD to Protect My Friends..",
+   "channel": "Cash",
+   "views": 513618,
    "published": "2026-12-16"
   },
   {
-   "title": "FORTNITE HAS NO BUSINESS BEING THIS FUN AGAIN... \ud83d\udd25",
-   "channel": "NICKMERCS",
-   "views": 286814,
+   "title": "WHOS YOUR DADDY In GTA 5\u2026",
+   "channel": "TechyCrew",
+   "views": 480147,
    "published": "2026-12-16"
   },
   {
-   "title": "Roblox: dont touch the waters",
-   "channel": "Slushy Noobz",
-   "views": 424256,
+   "title": "Every Gilla Monster Explained",
+   "channel": "Slat",
+   "views": 507246,
    "published": "2026-12-16"
   },
   {
-   "title": "Jeopardy, but it's all about Pok\u00e9mon",
-   "channel": "Jacob Alpharad",
-   "views": 913813,
-   "published": "2026-12-15"
+   "title": "\ud83d\udd34DR DISRESPECT - VIBE CODING MY OWN GAME WITH AI",
+   "channel": "DrDisRespect",
+   "views": 841647,
+   "published": "2026-12-17"
   },
   {
-   "title": "We Cleaned The Dirtiest Pool In Roblox\u2026",
-   "channel": "Techys",
-   "views": 317705,
+   "title": "SQUISHY BUTTER Rises Every Minute...",
+   "channel": "TechyCraft",
+   "views": 412742,
    "published": "2026-12-16"
   },
   {
-   "title": "Grinding Roblox Slop Games & Sonic Pico Park w/ Chat | Joe Bartolozzi",
-   "channel": "Joe Bart VODs",
-   "views": 385361,
+   "title": "GTA 6 STUNT JUMPS aren't as easy as I thought",
+   "channel": "JEV",
+   "views": 217105,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "I Joined the Strength SMP",
+   "channel": "SB737",
+   "views": 430476,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "These Minigames Were Absolutely HILARIOUS",
+   "channel": "Clooless Gaming",
+   "views": 117683,
+   "published": "2026-12-17"
+  },
+  {
+   "title": "The Flamingo Dating Simulator",
+   "channel": "Flamingo",
+   "views": 530707,
+   "published": "2026-12-16"
+  },
+  {
+   "title": "SCRAPSCRAP speedruns destroyed my faith in humanity",
+   "channel": "EazySpeezy",
+   "views": 192135,
    "published": "2026-12-16"
   }
  ],
  "notes": [
-  "REACH ALARM: instagram 0 views: A trip to Rapture for $3.99: BioShock co | tiktok 0 views: Day 28 of GTA 6: every story hour costs  | instagram 0 views: Day 28 of GTA 6: every story hour costs  | youtube 3 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 15 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo"
+  "REACH ALARM: instagram 0 views: A trip to Rapture for $3.99: BioShock co | tiktok 0 views: Day 28 of GTA 6: every story hour costs  | instagram 0 views: Day 28 of GTA 6: every story hour costs  | youtube 3 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo"
  ],
  "outliers": [
   [
-   67.360719204291,
-   4112280,
+   66.65332215525842,
+   4126166,
    6160,
    "MAD GAM3R2",
    "Manni so funny \ud83e\udd23 #lucia #gta6 #mannilperez #gta #meme"
   ],
   [
-   59.366154029998775,
-   3765800,
-   10000,
-   "KR FAMILY MAGIC ",
-   "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   53.979466582055096,
-   5852117,
+   54.243434375596266,
+   5901923,
    110000,
    "Ravi Shorts ",
    "Boom Clap Trend | VICE CITY | GTA 6  GAMEPLAY #shorts #viral"
   ],
   [
-   49.058087863902536,
-   240178,
+   43.57681909332666,
+   246241,
    1330,
    "Computer Geek",
    "India Media Day by Day \ud83d\ude02 GTA 6 Explained by News #shorts"
   ],
   [
-   41.25377909936341,
-   5019582,
+   42.3393464266083,
+   5213939,
    143000,
    "ChetX",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   22.8895555998415,
-   10438100,
-   19500,
+   32.45341496092993,
+   31851,
+   3560,
+   "Smitas Kitchen",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u092f\u0947 3 \u0915\u093e\u092e \u0915\u0930 \u0932\u0947\u0902! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u0916\u093e\u0938 \u092c\u093e\u0924\u0947\u0902\u0964 #PradeepMishra #upay"
+  ],
+  [
+   23.610091711113018,
+   10450012,
+   19700,
    "SL RAI FF",
    "GTA 6 New Character Style \ud83d\udd25#gta #gta6 #grandtheftauto6 #shorts"
   ],
   [
-   17.197619659165323,
-   3924311,
+   21.000165059761343,
+   4325740,
+   2620,
+   "MimiVII",
+   "GTA 6 Jason & Lucia \u2764\ufe0f Which One Is Correct? 1 or 2? \ud83d\udc40 #shorts"
+  ],
+  [
+   19.951819346765063,
+   347954,
+   2610,
+   "INDIAN TRAINDING GAMER ",
+   "GTA 6 Physical Edition \ud83d\udc80 #gta6 #gta #gta5 #ps5 #gaming #ps #games #shorts"
+  ],
+  [
+   18.98239094767975,
+   4383899,
+   59000,
+   "VertyGoose",
+   "POV: GTA 6 Players When This Song Comes On \ud83d\ude2d"
+  ],
+  [
+   17.770736188769114,
+   4055090,
    152000,
    "Project Americas",
    "Rockstar Knew Players Would Try This With Lucia in GTA 6"
   ],
   [
-   11.623322147651006,
-   13855,
+   11.494255233346776,
+   13914,
    36300,
    "gkm monu story ",
    "\u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 14-20 \u0926\u093f\u0938\u0902\u092c\u0930 2026 | Vrishabh Rashi Weekly Horoscope | Taurus Horoscope 2026 #shorts"
   ],
   [
-   9.73684302698037,
-   2460293,
-   151000,
-   "JayWayyGaming",
-   "We Should NOT Be in Here in GTA 6"
+   11.383904986227675,
+   2884758,
+   7620,
+   "CrazyyLore",
+   "Never Help Andy in GTA 6 Because she was already addicted #gta6 #gtavi"
   ],
   [
-   9.028060943691926,
-   4679044,
-   94600,
+   9.341776406945723,
+   4873284,
+   94700,
    "PrajaGamer",
    "Jason Is Absolutely Merciless \ud83d\udc80 GTA 6"
   ],
   [
-   8.781322112121623,
-   9584,
-   67,
-   "AstroMood",
-   "\u0130kizler Burcu: Bu Hafta Biri Seni Ger\u00e7ekten G\u00f6r\u00fcyor! \u264a 14\u201320 Aral\u0131k #shorts"
+   9.3165595692727,
+   334425,
+   4820,
+   "Sky Heist",
+   "GTA 6 Players Ignoring Main Missions on Chapter 3"
   ],
   [
-   7.231434703896528,
-   549963,
+   7.273532776584386,
+   553419,
    920000,
    "SpecterChannel",
    "\u0424\u0430\u043d\u0430\u0442\u044b \u0437\u0430\u043f\u0443\u0441\u0442\u0438\u043b\u0438 GTA \u0432\u043d\u0443\u0442\u0440\u0438 GTA 6 #shorts #gta #gta6 #\u0433\u0442\u0430 #\u0433\u0442\u04306 #\u043d\u043e\u0432\u043e\u0441\u0442\u0438"
   ],
   [
-   6.259313166140344,
-   2297319,
+   6.401039540650424,
+   2349336,
    167000,
    "Durgun Bilgi",
    "Annenden Gizli Nas\u0131l GTA6 Oynars\u0131n\ud83e\udd14\ud83c\udfae"
   ],
   [
-   6.078989991473538,
-   2028204,
-   39400,
-   "\uc81c\ub178 \uc5d0\ub51b",
-   "13 years era with golden memories \ud83d\udc94\ud83e\udd40 #shorts #gta5 #gta #gta6"
-  ],
-  [
-   5.815599659385453,
-   925154,
-   2690,
+   5.708552277388522,
+   931847,
+   2700,
    "Dofdof",
    "Bu Kad\u0131n \u0130nan\u0131lmaz Bir \u015eey Yapt\u0131!\ud83d\ude31"
   ],
   [
-   3.8695645509915333,
-   35173,
+   3.863259921891349,
+   35207,
    4650,
    "Meteored Espa\u00f1a",
    "El tiempo en #Espa\u00f1a del 14 al 20 de diciembre: varios frentes dejar\u00e1n lluvias, nieve y vientos"
   ],
   [
-   3.829546676403352,
-   2981754,
-   2670000,
-   "Mu Mu Life Diary",
-   "Tell me what you see below #gta  #gta6  #shorts #kpop"
-  ],
-  [
-   3.2804669560835062,
-   34958,
-   20300,
+   3.3777792804000746,
+   35995,
+   20400,
    "Nakshtranama",
    "\u092e\u0940\u0928 \u0930\u093e\u0936\u093f 14-20 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u093f\u0938\u094d\u092e\u0924 \u0926\u0947\u0917\u0940 \u0938\u093e\u0925 \u092f\u093e \u092c\u0922\u093c\u0947\u0902\u0917\u0940 \u092e\u0941\u0936\u094d\u0915\u093f\u0932\u0947\u0902 \u0907\u0938 \u0938\u092a\u094d\u0924\u093e\u0939 \u0915\u0940 5 \u092c\u0921\u093c\u0940 \u092d\u0935\u093f\u0937\u094d\u092f\u0935\u093e\u0923\u093f\u092f\u093e\u0902 #viral"
   ],
   [
-   2.9318119388225514,
-   21724,
+   2.9473167426462283,
+   21749,
    1100,
    "Ullrich Jan\u00dfen",
    "\u041d\u0435\u043e\u0436\u0438\u0434\u0430\u043d\u043d\u044b\u0439 \u0434\u043e\u0445\u043e\u0434 14\u201320 \u0434\u0435\u043a\u0430\u0431\u0440\u044f: \u043a\u043e\u043c\u0443 \u043f\u043e\u0432\u0435\u0437\u0451\u0442 \u0441 \u0434\u0435\u043d\u044c\u0433\u0430\u043c\u0438 \ud83d\udcb8"
-  ],
-  [
-   2.704397126922046,
-   24447,
-   86700,
-   "Silvia Suryodaya Grupp Offiziell",
-   "14.-20. Dez 2026: Mediale Wochenbotschaft  #wochenenergie #geistigewelt #anunnaki  #dnaaktivierung"
   ]
  ],
  "ig_graph": {
@@ -1829,12 +1835,12 @@
    "link": "https://www.instagram.com/reel/DhBvUgjJOVf/",
    "likes": 0,
    "comments": 0,
-   "views": 123,
-   "reach": 106,
+   "views": 124,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5845
+   "ig_reels_avg_watch_time": 5739
   },
   "18223686850347580": {
    "sent": "2026-12-16",
@@ -2553,42 +2559,42 @@
   },
   "2026-12-16c": {
    "title": "Resident Evil 7 Costs You 89\u00a2 an Hour. Worth It?",
-   "youtube_short": 108,
+   "youtube_short": 110,
    "instagram_reel": 114,
    "instagram_carousel": null,
    "tiktok_video": 72
   },
   "2026-12-16b": {
    "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
-   "youtube_short": 75,
+   "youtube_short": 113,
    "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": 48
   },
   "2026-12-16": {
    "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
-   "youtube_short": 60,
-   "instagram_reel": 123,
+   "youtube_short": 69,
+   "instagram_reel": 124,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-15c": {
    "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
-   "youtube_short": 581,
+   "youtube_short": 592,
    "instagram_reel": 115,
    "instagram_carousel": null,
    "tiktok_video": 186
   },
   "2026-12-15b": {
    "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
-   "youtube_short": 870,
+   "youtube_short": 905,
    "instagram_reel": 121,
    "instagram_carousel": null,
    "tiktok_video": 347
   },
   "2026-12-15": {
    "title": "GTA 6 vs GTA 5: $1.47 vs 47\u00a2 an Hour",
-   "youtube_short": 577,
+   "youtube_short": 586,
    "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": 403
@@ -2602,7 +2608,7 @@
   },
   "2026-12-14b": {
    "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
-   "youtube_short": 622,
+   "youtube_short": 625,
    "instagram_reel": 148,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2616,14 +2622,14 @@
   },
   "2026-12-13c": {
    "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 1145,
+   "youtube_short": 1149,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-13b": {
    "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
-   "youtube_short": 281,
+   "youtube_short": 282,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2644,7 +2650,7 @@
   },
   "2026-12-12b": {
    "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
-   "youtube_short": 477,
+   "youtube_short": 478,
    "instagram_reel": 137,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2672,7 +2678,7 @@
   },
   "2026-12-11": {
    "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
-   "youtube_short": 1083,
+   "youtube_short": 1084,
    "instagram_reel": 148,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2728,7 +2734,7 @@
   },
   "2026-12-08b": {
    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
-   "youtube_short": 481,
+   "youtube_short": 482,
    "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": null
