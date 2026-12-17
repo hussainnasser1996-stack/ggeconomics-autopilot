@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS ZELDA · COST PER HOUR #79",
+  "tag": "GTA 6 VS ZELDA \u00b7 COST PER HOUR #79",
   "headline": "GTA 6 |$1.45/HR| VS ZELDA $1.18",
-  "topic": "GTA VI Standard $79.99 (Rockstar; used 4-16 Dec) ÷ HLTB main 55 h (Dekudeals 17 Dec ~00:40 UTC: main 55, +extra 88.5, completionist 135.5; 54.5 on 16 Dec) = $1.45/h (79.99/55 = 1.454). Zelda: Tears of the Kingdom MSRP $69.99 (Nintendo; Dekudeals MSRP + Nintendo eShop digital $69.99 on 17 Dec; some retailers have the physical at $56.99) ÷ HLTB main 59.5 h (Dekudeals; Pocket Tactics citing HLTB 60 h; Game8 / Nintendo Life 50-60 h) = $1.18/h (69.99/59.5 = 1.176). Partner picked off Steam on purpose: the Winter Sale starts 18:00 UTC, 5 h before this slot, so a Steam partner's price could change before publish; neither game is on Steam. 'gta 6 vs zelda tears of the kingdom' is a live search (keywords.py 17 Dec). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm B (versus, pair card at frame 0), E10 last line.",
+  "topic": "GTA VI Standard $79.99 (Rockstar; used 4-16 Dec) \u00f7 HLTB main 55 h (Dekudeals 17 Dec ~00:40 UTC: main 55, +extra 88.5, completionist 135.5; 54.5 on 16 Dec) = $1.45/h (79.99/55 = 1.454). Zelda: Tears of the Kingdom MSRP $69.99 (Nintendo; Dekudeals MSRP + Nintendo eShop digital $69.99 on 17 Dec; some retailers have the physical at $56.99) \u00f7 HLTB main 59.5 h (Dekudeals; Pocket Tactics citing HLTB 60 h; Game8 / Nintendo Life 50-60 h) = $1.18/h (69.99/59.5 = 1.176). Partner picked off Steam on purpose: the Winter Sale starts 18:00 UTC, 5 h before this slot, so a Steam partner's price could change before publish; neither game is on Steam. 'gta 6 vs zelda tears of the kingdom' is a live search (keywords.py 17 Dec). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 arm B (versus, pair card at frame 0), E10 last line.",
   "vo": "vo/d_2026_12_17/vo.wav",
   "timelinePath": "vo/d_2026_12_17/timeline.json",
   "timeline": {
@@ -11,7 +11,62 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_17",
+    "from": 27.57,
+    "dur": 1.35,
+    "shot": 14
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 35.77,
+    "dur": 1.62,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 55.1,
+    "dur": 2.15,
+    "shot": 33
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 72.97,
+    "dur": 2.2,
+    "shot": 45
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 6.63,
+    "dur": 1.76,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 21.83,
+    "dur": 1.36,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 37.57,
+    "dur": 2.15,
+    "shot": 21
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 23.37,
+    "dur": 1.42,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_17",
+    "from": 74.79,
+    "dur": 1.66,
+    "shot": 45
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -24,7 +79,7 @@
      "value": "$1.18/HR",
      "label": "ZELDA TOTK"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +95,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, NINTENDO, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, NINTENDO, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
