@@ -8,17 +8,17 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-17c | 147 | 156 | — | — | 303 | Is Subnautica Worth It in 2026? $1.02 an Hour |
-| 2026-12-17b | 31 | 76 | — | — | 107 | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17c | 149 | 157 | — | — | 306 | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17b | 30 | 87 | — | — | 117 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 0 | — | — | — | 0 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-16c | 117 | 114 | — | 72 | 303 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
-| 2026-12-16b | 154 | 127 | — | 48 | 329 | Is BioShock Worth It in 2026? 33¢ an Hour |
+| 2026-12-16b | 159 | 127 | — | 48 | 334 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 82 | 125 | — | 0 | 207 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-15c | 636 | 116 | — | 186 | 938 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
-| 2026-12-15b | 994 | 122 | — | 347 | 1463 | Resident Evil Village Costs You $1 an Hour. Worth It? |
-| 2026-12-15 | 654 | 132 | — | 403 | 1189 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15b | 995 | 122 | — | 347 | 1464 | Resident Evil Village Costs You $1 an Hour. Worth It? |
+| 2026-12-15 | 656 | 132 | — | 403 | 1191 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-14c | 223 | 149 | — | — | 372 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
-| 2026-12-14b | 639 | 148 | — | — | 787 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
+| 2026-12-14b | 644 | 148 | — | — | 792 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | 1025 | 132 | — | — | 1157 | GTA 6 Day 26: It Costs You $1.45 an Hour |
 | 2026-12-13c | 1160 | 122 | — | — | 1282 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
 | 2026-12-13b | 282 | 142 | — | — | 424 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
@@ -29,7 +29,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-11c | 449 | 144 | — | — | 593 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-11b | 111 | 166 | — | — | 277 | Days Gone Costs You $1.10 an Hour. Worth It? |
 | 2026-12-11 | 1084 | 148 | — | — | 1232 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
-| 2026-12-10c | 811 | 120 | — | — | 931 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-10c | 812 | 120 | — | — | 932 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10b | 61 | 16 | — | — | 77 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
 | 2026-12-10 | 251 | 139 | — | — | 390 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-09c | 577 | 133 | — | — | 710 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
@@ -108,17 +108,17 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 | 31 | — | — | — | — | — | 0 | — | — | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17 | 147 | — | — | — | — | — | 3 | — | — | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17 | 30 | — | — | — | — | — | 0 | — | — | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17 | 149 | — | — | — | — | — | 3 | — | — | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-16 | 82 | — | — | — | — | — | 0 | — | — | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-16 | 154 | — | — | — | — | — | 1 | — | — | Is BioShock Worth It in 2026? 33¢ an Hour |
+| 2026-12-16 | 159 | — | — | — | — | — | 1 | — | — | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 117 | — | — | — | — | — | 1 | — | — | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
-| 2026-12-15 | 654 | 72.6 | 9 | 121 | 115 | 0.41 | 4 | 0 | 0 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
-| 2026-12-15 | 994 | 78.1 | 9 | 119 | 112 | 0.43 | 5 | 0 | 1 | Resident Evil Village Costs You $1 an Hour. Worth It? |
+| 2026-12-15 | 656 | 72.6 | 9 | 121 | 115 | 0.41 | 4 | 0 | 0 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15 | 995 | 78.1 | 9 | 119 | 112 | 0.43 | 5 | 0 | 1 | Resident Evil Village Costs You $1 an Hour. Worth It? |
 | 2026-12-15 | 636 | 74.1 | 8 | 121 | 108 | 0.41 | 4 | 0 | 0 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-14 | 1025 | 179.7 | 23 | 231 | 226 | 0.51 | 7 | 0 | 0 | GTA 6 Day 26: It Costs You $1.45 an Hour |
-| 2026-12-14 | 639 | 632.1 | 75 | 686 | 678 | 0.67 | 5 | 0 | 1 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
+| 2026-12-14 | 644 | 632.1 | 75 | 686 | 678 | 0.67 | 5 | 0 | 1 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | 223 | 108.0 | 12 | 149 | 140 | 0.66 | 1 | 0 | 0 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-13 | 478 | 76.8 | 9 | 118 | 116 | 0.43 | 4 | 0 | 0 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-13 | 282 | 84.2 | 10 | 123 | 120 | 0.55 | 2 | 0 | 0 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
@@ -132,7 +132,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-11 | 449 | 78.6 | 9 | 119 | 114 | 0.42 | 2 | 0 | 0 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-10 | 251 | 59.5 | 9 | 113 | 113 | 0.29 | 0 | 0 | 0 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
 | 2026-12-10 | 61 | 67.8 | 8 | 108 | 100 | 0.22 | 0 | 0 | 0 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
-| 2026-12-10 | 811 | 83.2 | 9 | 121 | 114 | 0.45 | 0 | 0 | 1 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
+| 2026-12-10 | 812 | 83.2 | 9 | 121 | 114 | 0.45 | 0 | 0 | 1 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-09 | 344 | 69.9 | 9 | 115 | 112 | 0.32 | 5 | 0 | 0 | GTA 6 vs Elden Ring: $1.51 vs $1 an Hour |
 | 2026-12-09 | 1021 | 85.9 | 10 | 121 | 113 | 0.49 | 7 | 0 | 0 | Kingdom Come 2 Costs You $1.07 an Hour. Worth It? |
 | 2026-12-09 | 577 | 77.0 | 9 | 118 | 112 | 0.39 | 1 | 0 | 0 | Baldur's Gate 3 Costs You 80¢ an Hour. Worth It? |
@@ -170,15 +170,15 @@ Traffic sources (all time): SHORTS 16323, YT_SEARCH 3385, YT_OTHER_PAGE 438, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 | reel | 76 | 60 | 0 | 0 | 0 | 0 | 4.5 | 26 hours in a ruined Washington DC for $7.49. The Division 2 |
-| 2026-12-17 | reel | 156 | 123 | 0 | 0 | 0 | 0 | 6.5 | An alien ocean for $29.99: Subnautica costs you about $1 an  |
+| 2026-12-17 | reel | 87 | 66 | 0 | 0 | 0 | 0 | 4.4 | 26 hours in a ruined Washington DC for $7.49. The Division 2 |
+| 2026-12-17 | reel | 157 | 124 | 0 | 0 | 0 | 0 | 6.5 | An alien ocean for $29.99: Subnautica costs you about $1 an  |
 | 2026-12-16 | reel | 125 | 108 | 0 | 0 | 0 | 0 | 5.7 | Day 28 of GTA 6: every story hour costs you $1.47. A movie c |
 | 2026-12-16 | reel | 127 | 106 | 0 | 0 | 0 | 0 | 4.8 | A trip to Rapture for $3.99: BioShock costs you 33 cents an  |
 | 2026-12-16 | reel | 114 | 99 | 0 | 0 | 0 | 0 | 3.9 | 9 hours in the Baker house for $7.99. Resident Evil 7 costs  |
 | 2026-12-15 | reel | 132 | 112 | 0 | 0 | 0 | 0 | 6.9 | GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4 |
 | 2026-12-15 | reel | 122 | 103 | 1 | 0 | 0 | 0 | 5.1 | 10 hours with Lady Dimitrescu for $9.99. Resident Evil Villa |
-| 2026-12-15 | reel | 116 | 105 | 0 | 0 | 0 | 0 | 4.2 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
-| 2026-12-15 | reel | 132 | 109 | 0 | 0 | 0 | 1 | 6.1 | GTA 6 keeps getting cheaper: 26 days in, every story hour co |
+| 2026-12-15 | reel | 116 | 106 | 0 | 0 | 0 | 0 | 4.3 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
+| 2026-12-15 | reel | 132 | 110 | 0 | 0 | 0 | 1 | 6.0 | GTA 6 keeps getting cheaper: 26 days in, every story hour co |
 | 2026-12-14 | reel | 148 | 126 | 0 | 0 | 0 | 0 | 6.2 | 24.5 hours of parkour and zombies for $5.99. Dying Light 2 c |
 | 2026-12-14 | reel | 149 | 124 | 0 | 0 | 0 | 1 | 6.1 | 27 hours in the Mojave for $9.99. Fallout: New Vegas costs y |
 | 2026-12-13 | reel | 1419 | 1140 | 3 | 0 | 0 | 1 | 6.8 | GTA 6 costs $20 more than Cyberpunk 2077, but every hour of  |
