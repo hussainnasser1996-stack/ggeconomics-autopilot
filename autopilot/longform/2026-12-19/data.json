@@ -1,0 +1,483 @@
+{
+ "week_end": "2026-12-17",
+ "publish": "2026-12-19",
+ "entries": [
+  {
+   "key": "g10",
+   "rank": 10,
+   "appid": 1091500,
+   "name": "Cyberpunk 2077",
+   "dev": "CD PROJEKT RED",
+   "genre": "RPG",
+   "released": "Dec 2020",
+   "players": 50865,
+   "price": "$17.99",
+   "priceNote": "-70%",
+   "reviews": "927,216",
+   "meta": "86",
+   "facts": [
+    "70% off this week: $17.99 instead of $59.99",
+    "Released in 2020 and still in the top 10"
+   ],
+   "verdict": "Top 10 for under $18",
+   "movies": [
+    [
+     "Cyberpunk 2077 | Broken Dreams | Edgerunners 2 Update Launch Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/319068602/a0e7ceceecf759bf446feac0658b6fe58a970b94/1792676918/hls_264_master.m3u8?t=1792682497"
+    ],
+    [
+     "Cyberpunk 2077 | Edgerunners 2 Update Features Overview",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/610694132/b86c1d064cf8dee0a53e186c4cdbdf89251cebed/1792586286/hls_264_master.m3u8?t=1792663566"
+    ],
+    [
+     "Cyberpunk 2077: Ultimate Edition \u2014 City of Dreams",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/801198/1b8aa4d59e19e69218c59bf1a6d9d23daedb01ab/1750617889/hls_264_master.m3u8?t=1734434767"
+    ],
+    [
+     "027_2_1_UpdateTrailer_EN_ESRB M_16x9_1080",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/637423/44479aeec630d03dd9af567048ac1d7f055d8d3c/1750617739/hls_264_master.m3u8?t=1701872775"
+    ],
+    [
+     "001 BaseGame Accolades Trailer EN ESRB-M 16x9 1080",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/632017/2db7b2d525405284f2067818e73af9c4b41c0a93/1750617625/hls_264_master.m3u8?t=1700653190"
+    ],
+    [
+     "006_EP1_2.0_trailer_ES-MX_ESRB-ES M_16x9_1080",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/622166/58525c61321ec58ceaaf6080cbd50af808325adb/1750617832/hls_264_master.m3u8?t=1698157619"
+    ],
+    [
+     "093_NWTP_trailer_EN_ESRB M_16x9_1080_",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/625489/b17c143a0048fc22ae864431e9e3c1bcf57d4d74/1750617472/hls_264_master.m3u8?t=1699262705"
+    ],
+    [
+     "061_BuildVideos_Ninja_EN_ESRB M_16x9_1080__Burned in Subs",
+     "https://video.akamai.steamstatic.com/store_trailers/1091500/617915/f4c202638dc4d036ae7d83bc39b9ffff3a14381a/1750617267/hls_264_master.m3u8?t=1697117131"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/0ed9487e305983d60646ba163a3d8970efb6b347/ss_0ed9487e305983d60646ba163a3d8970efb6b347.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_0e64170751e1ae20ff8fdb7001a8892fd48260e7.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f39ac45fd0d29c687b0c822b704f93a0764ce3e0/ss_f39ac45fd0d29c687b0c822b704f93a0764ce3e0.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_af2804aa4bf35d4251043744412ce3b359a125ef.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_7924f64b6e5d586a80418c9896a1c92881a7905b.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_4eb068b1cf52c91b57157b84bed18a186ed7714b.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_b529b0abc43f55fc23fe8058eddb6e37c9629a6a.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_8640d9db74f7cad714f6ecfb0e1aceaa3f887e58.1920x1080.jpg?t=1794474878",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_9284d1c5b248726760233a933dbb83757d7d5d95.1920x1080.jpg?t=1794474878"
+   ]
+  },
+  {
+   "key": "g9",
+   "rank": 9,
+   "appid": 4080220,
+   "name": "EA SPORTS FC 27",
+   "dev": "EA CANADA",
+   "genre": "Simulation Sports",
+   "released": "24 Sep 2026",
+   "players": 53603,
+   "price": "$27.99",
+   "priceNote": "-60%",
+   "reviews": "19,145",
+   "facts": [
+    "60% off this week: $27.99 instead of $69.99",
+    "19,145 Steam reviews"
+   ],
+   "verdict": "$27.99 for a top 9 game",
+   "movies": [
+    [
+     "EA SPORTS FC 27 | Official Launch Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/4080220/1900282602/3682a522ac27a81f43ccbd532a56c76a1d3f2425/1790352546/hls_264_master.m3u8?t=1790353906"
+    ],
+    [
+     "EA SPORTS FC 27 | Official Reveal Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/4080220/1363878536/8694e560583523587f1c13c04bd480ad364b30ab/1788365732/hls_264_master.m3u8?t=1790290776"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/8b060e82405b4c33c0fae74113d09a21d001e95a/ss_8b060e82405b4c33c0fae74113d09a21d001e95a.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/f390f1ffc3aad9710f5824b30868278e97213d38/ss_f390f1ffc3aad9710f5824b30868278e97213d38.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ccd88260677c782de8123f8f8b82b4ac1ad69963/ss_ccd88260677c782de8123f8f8b82b4ac1ad69963.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/355cc351a503a81c19ab33deaf6f3b8c223e4453/ss_355cc351a503a81c19ab33deaf6f3b8c223e4453.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/f3e109f380b7de00f561cb47db15e0eca7432b9e/ss_f3e109f380b7de00f561cb47db15e0eca7432b9e.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/59fc6fd21c2a692b27bf585a95c62dfcf708e5d1/ss_59fc6fd21c2a692b27bf585a95c62dfcf708e5d1.1920x1080.jpg?t=1796407205",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/6947a982f3e91132ef4c3b6c7738e995c7d9e13b/ss_6947a982f3e91132ef4c3b6c7738e995c7d9e13b.1920x1080.jpg?t=1796407205"
+   ]
+  },
+  {
+   "key": "g8",
+   "rank": 8,
+   "appid": 1030300,
+   "name": "Hollow Knight: Silksong",
+   "dev": "Team Cherry",
+   "genre": "Action",
+   "released": "Sep 2025",
+   "players": 53964,
+   "price": "$14.99",
+   "priceNote": "-25%",
+   "reviews": "411,270",
+   "meta": "90",
+   "facts": [
+    "25% off this week: $14.99 instead of $19.99",
+    "Up 24 places on Steam's chart this week"
+   ],
+   "verdict": "$14.99 for a top 8 game",
+   "movies": [
+    [
+     "Release Trailer English",
+     "https://video.akamai.steamstatic.com/store_trailers/1030300/970174968/f2c514c96548048dd1dca6ef500877916b75fe5a/1755841475/hls_264_master.m3u8?t=1764916585"
+    ],
+    [
+     "Reveal Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/1030300/209267/a7f0f21deb650c2ebbd0e7a9bcd44a1b8c8b5868/1751178761/hls_264_master.m3u8?t=1755838174"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d1a893ec6357b347a55ed929833ba793b57a79d2/ss_d1a893ec6357b347a55ed929833ba793b57a79d2.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/856e33e755a0b9a785c645d116036516ea08812b/ss_856e33e755a0b9a785c645d116036516ea08812b.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478/ss_8e09f2b2eedd3fa9b4479dd5c26d8bdf60562478.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d907d0cc2b10b5ea4788b8d502cc27787d520c1d/ss_d907d0cc2b10b5ea4788b8d502cc27787d520c1d.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/1b93e8131cb6f4bd9e3791a606d0da8f9ee78276/ss_1b93e8131cb6f4bd9e3791a606d0da8f9ee78276.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/d20b045b8bdaea6ace2ca4170875772b439c2c2e/ss_d20b045b8bdaea6ace2ca4170875772b439c2c2e.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e/ss_2ebe4dc35ad33ad86b672f7cf9faed44c9b1668e.1920x1080.jpg?t=1797001238",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/dae3a0798c6c59a433b46de8f5ec18b21ad97fcd/ss_dae3a0798c6c59a433b46de8f5ec18b21ad97fcd.1920x1080.jpg?t=1797001238"
+   ]
+  },
+  {
+   "key": "g7",
+   "rank": 7,
+   "appid": 1174180,
+   "name": "Red Dead Redemption 2",
+   "dev": "Rockstar Games",
+   "genre": "Action",
+   "released": "Dec 2019",
+   "players": 54277,
+   "price": "$14.99",
+   "priceNote": "-75%",
+   "reviews": "895,038",
+   "meta": "93",
+   "facts": [
+    "75% off this week: $14.99 instead of $59.99",
+    "Released in 2019 and still in the top 10"
+   ],
+   "verdict": "Critics love it, players too",
+   "movies": [
+    [
+     "RDR2 Launch Trailer (US)",
+     "https://video.akamai.steamstatic.com/store_trailers/1174180/254050/b2cc520c692391e65f2d09067f95001dcf4b434d/1750634049/hls_264_master.m3u8?t=1574881964"
+    ],
+    [
+     "RDR2 60 FPS Trailer (US)",
+     "https://video.akamai.steamstatic.com/store_trailers/1174180/254038/f9d6239440402cbc2d1a8dac68da112c9c7f45a9/1750634048/hls_264_master.m3u8?t=1574881973"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg?t=1759502961"
+   ]
+  },
+  {
+   "key": "g6",
+   "rank": 6,
+   "appid": 4530370,
+   "name": "Football Manager 27",
+   "dev": "Sports Interactive",
+   "genre": "Simulation Sports",
+   "released": "10 Nov 2026",
+   "players": 55844,
+   "price": "$47.99",
+   "priceNote": "-20%",
+   "reviews": "4,166",
+   "facts": [
+    "20% off this week: $47.99 instead of $59.99",
+    "Out 10 Nov. Top 10 on Steam already"
+   ],
+   "verdict": "Newest game on the list",
+   "movies": [
+    [
+     "Gameplay Preview: New Features & Upgrades in Action (EN)",
+     "https://video.akamai.steamstatic.com/store_trailers/4530370/1558087152/d0fd0ddfed7d25d6fb8053b68510ead50d35f255/1794247879/hls_264_master.m3u8?t=1794326459"
+    ],
+    [
+     "Gameplay (English Unrated)",
+     "https://video.akamai.steamstatic.com/store_trailers/4530370/1816077302/6587dfc0c159860075299deccd9db578a691d7b2/1791378091/hls_264_master.m3u8?t=1792662585"
+    ],
+    [
+     "Tactic Training (EN)",
+     "https://video.akamai.steamstatic.com/store_trailers/4530370/1233037776/5088d15729cd87f491c13ed26b5815ddd62d0773/1793167037/hls_264_master.m3u8?t=1793248580"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/cdf9b7284171c68a66f187e8af0ed95f60d960cb/ss_cdf9b7284171c68a66f187e8af0ed95f60d960cb.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/b9cdcb8e49e10028875f641a444edc9cf00fdb8a/ss_b9cdcb8e49e10028875f641a444edc9cf00fdb8a.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/1ae7c9eb7963a1b2e07464bfe2688f249e9ba55a/ss_1ae7c9eb7963a1b2e07464bfe2688f249e9ba55a.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/2b85bf2feea14d84de963a30b6e77dccb16fdfdd/ss_2b85bf2feea14d84de963a30b6e77dccb16fdfdd.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/8ae7b1398fe36a2e594e1382bf266c537d77071c/ss_8ae7b1398fe36a2e594e1382bf266c537d77071c.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/f32ff2ad1d4c36ffc09c965a82f81e62f80b84f2/ss_f32ff2ad1d4c36ffc09c965a82f81e62f80b84f2.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/4918995d271ed4221cb0bb7c6c05bd1b924b2e30/ss_4918995d271ed4221cb0bb7c6c05bd1b924b2e30.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/e1a6d6e0421e1e8b199ee76398d85b3cd1cc0f7e/ss_e1a6d6e0421e1e8b199ee76398d85b3cd1cc0f7e.1920x1080.jpg?t=1796173149",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/7bec5873b9e0392b588a28f752f19ba8a11158c8/ss_7bec5873b9e0392b588a28f752f19ba8a11158c8.1920x1080.jpg?t=1796173149"
+   ]
+  },
+  {
+   "key": "g5",
+   "rank": 5,
+   "appid": 413150,
+   "name": "Stardew Valley",
+   "dev": "ConcernedApe",
+   "genre": "RPG Simulation",
+   "released": "Feb 2016",
+   "players": 60369,
+   "price": "$8.99",
+   "priceNote": "-40%",
+   "reviews": "911,275",
+   "meta": "89",
+   "facts": [
+    "40% off this week: $8.99 instead of $14.99",
+    "Released in 2016 and still in the top 10"
+   ],
+   "verdict": "Cheapest game on the list",
+   "movies": [
+    [
+     "Stardew Valley Trailer 1080p",
+     "https://video.akamai.steamstatic.com/store_trailers/413150/336433/0058de516bf7c46986ba1e81172ffd3c2ca6cad7/1750527541/hls_264_master.m3u8?t=1754692862"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_9ac899fe2cda15d48b0549bba77ef8c4a090a71c.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_4fa0866709ede3753fdf2745349b528d5e8c4054.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_d836f0a5b0447fb6a2bdb0a6ac5f954949d3c41e.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_10628b4a811c0a925a1433d4323f78c7017dbbe4.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_6422d297347258086b389e3d5d9c0e0c698312e4.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_a3ddf22cda3bd722df77dbdd58dbec393906b654.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_30aeedc47e731232ade368831a598d6545346f70.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_64d942a86eb527ac817f30cc04406796860a6fc1.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_37f15ea893ec1fa7c9e73106f512e98161bac61b.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_5e327e4cfc49d8137f8014e728eae3c0e6be2dca.1920x1080.jpg?t=1786554168",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_980472fb4f4860639155880938b6ec292a0648c4.1920x1080.jpg?t=1786554168"
+   ]
+  },
+  {
+   "key": "g4",
+   "rank": 4,
+   "appid": 1623730,
+   "name": "Palworld",
+   "dev": "Pocketpair",
+   "genre": "Action RPG",
+   "released": "Jul 2026",
+   "players": 67422,
+   "price": "$20.99",
+   "priceNote": "-30%",
+   "reviews": "433,095",
+   "facts": [
+    "30% off this week: $20.99 instead of $29.99",
+    "Up 36 places on Steam's chart this week"
+   ],
+   "verdict": "$20.99 for a top 4 game",
+   "movies": [
+    [
+     "Palworld 1.0 Official Launch Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/1623730/1248102289/5810f9197a1aa0ad560333997b04947d443c7bcd/1783607226/hls_264_master.m3u8?t=1783652949"
+    ],
+    [
+     "Side by Side Update Launch Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/1623730/1843924597/b5700fe6816f3cf7a0fd30d3dc1e13434a5c899c/1797305713/hls_264_master.m3u8?t=1797307549"
+    ],
+    [
+     "Palworld 1.0 Cinematic Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/1623730/1835768144/fe4d152e82cc30c4a0c6b66de7a4326410e0cf5d/1780700542/hls_264_master.m3u8?t=1780701306"
+    ],
+    [
+     "Side by Side Update Announcement Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/1623730/1418319105/d12bcbd6577661c0cb44e09cf732f86685682ea3/1796373290/hls_264_master.m3u8?t=1796374665"
+    ],
+    [
+     "Tides of Terraria Update Gameplay Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/1623730/113039709/3b5ebaedd8250085a582f5078ba2f873d868f6ed/1750822061/hls_264_master.m3u8?t=1752129517"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/648ed4266fc18f413292292741304ef648421c55/ss_648ed4266fc18f413292292741304ef648421c55.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_b3cea7c9f04a67d784d4c6a0c157a11d6268b189.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/cd7b46028d10c21db8fc8217192094d309efcebc/ss_cd7b46028d10c21db8fc8217192094d309efcebc.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_06e27c15c7b4b10233c937b887cf6a6925c83009.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_a99fba5536acde781bd863cb3555c10b5b96c0ae.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_1e6f7cf3c58086df2a3e9b13a988c2681d372b2d.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/b463e0cc770b5ea81230a1db561c100f5fdb3c30/ss_b463e0cc770b5ea81230a1db561c100f5fdb3c30.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e2c34987fa3f3893480afed747b0c2ede52e5a31/ss_e2c34987fa3f3893480afed747b0c2ede52e5a31.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/348aae38bc825f667656e5f9c1287761c1d339f7/ss_348aae38bc825f667656e5f9c1287761c1d339f7.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_6ce0960860f1009b7d10ba225ead4cc377286115.1920x1080.jpg?t=1797307552",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/efec2f6aaaca15d66e30455e3b57383fdaa246c5/ss_efec2f6aaaca15d66e30455e3b57383fdaa246c5.1920x1080.jpg?t=1797307552"
+   ]
+  },
+  {
+   "key": "g3",
+   "rank": 3,
+   "appid": 3240220,
+   "name": "Grand Theft Auto V Enhanced",
+   "dev": "Rockstar North",
+   "genre": "Action Racing",
+   "released": "Mar 2025",
+   "players": 96298,
+   "price": "$14.99",
+   "priceNote": "-50%",
+   "reviews": "246,946",
+   "facts": [
+    "50% off this week: $14.99 instead of $29.99",
+    "246,946 Steam reviews"
+   ],
+   "verdict": "Top 10 for under $15",
+   "movies": [
+    [
+     "Oscar Guzman Flies Again",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/844207/973b531959db4e15682893543d6a27a70e7e1eb3/1750825075/hls_264_master.m3u8?t=1741098100"
+    ],
+    [
+     "Agents of Sabotage",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/832632/4b8d5f06cf0a13255e89153bd952e5c7c9d41fe1/1750825051/hls_264_master.m3u8?t=1740681447"
+    ],
+    [
+     "Bottom Dollar Bounties",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/840633/811cbebcd754c5028b19dd7c353e0e30af4624d4/1750825072/hls_264_master.m3u8?t=1740681450"
+    ],
+    [
+     "Cluckin' Bell Farm Raid",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/840632/e563e0e788371fcadb925449e0ed485937ddb129/1750825067/hls_264_master.m3u8?t=1740681453"
+    ],
+    [
+     "The Chop Shop",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/840631/488112001bd68beffa78b212b3c5dd16f1153a0e/1750825065/hls_264_master.m3u8?t=1740681456"
+    ],
+    [
+     "Los Santos Drug Wars",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/840628/3ec4cf2586fb21ad5a79622cf649f06748827dd2/1750825064/hls_264_master.m3u8?t=1740681459"
+    ],
+    [
+     "San Andreas Mercenaries",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/840626/9b790211e084514a1bf5b34898f6dc6b895bf267/1750825064/hls_264_master.m3u8?t=1740681461"
+    ],
+    [
+     "The Contract",
+     "https://video.akamai.steamstatic.com/store_trailers/3240220/840625/67e524e038983956dd18f3c9d01f76100448ec4b/1750825059/hls_264_master.m3u8?t=1740681464"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/6959cc5d64cce82cb68a27457cfa46fb4d50f897/ss_6959cc5d64cce82cb68a27457cfa46fb4d50f897.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/0231bf16835cd4f6d83523d76aa8d91cb2dfef9b/ss_0231bf16835cd4f6d83523d76aa8d91cb2dfef9b.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/60690d0fdbd022ab1527ba6d080d42c1812a0f39/ss_60690d0fdbd022ab1527ba6d080d42c1812a0f39.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/cf15774bb38c9b74f9e98c985228510c97df80b6/ss_cf15774bb38c9b74f9e98c985228510c97df80b6.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/808b550269f898e227dae2c64b5e026f90da85f9/ss_808b550269f898e227dae2c64b5e026f90da85f9.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/85ff4a9fad2064c201c00c27d8d28c28fa03c481/ss_85ff4a9fad2064c201c00c27d8d28c28fa03c481.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f4a6f63b4f7cb42262152449ba5e5c5837f20ff4/ss_f4a6f63b4f7cb42262152449ba5e5c5837f20ff4.1920x1080.jpg?t=1781187782",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/7f432690bd6365e871a2463a5db9cc4e7ebe1151/ss_7f432690bd6365e871a2463a5db9cc4e7ebe1151.1920x1080.jpg?t=1781187782"
+   ]
+  },
+  {
+   "key": "g2",
+   "rank": 2,
+   "appid": 2868840,
+   "name": "Slay the Spire 2",
+   "dev": "Mega Crit",
+   "genre": "Strategy",
+   "released": "Mar 2026",
+   "players": 108059,
+   "price": "$19.99",
+   "priceNote": "-20%",
+   "reviews": "245,614",
+   "facts": [
+    "20% off this week: $19.99 instead of $24.99",
+    "Still in Early Access"
+   ],
+   "verdict": "Top 10 for under $20",
+   "movies": [
+    [
+     "Slay the Spire 2 - Early Access Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/2868840/1627257579/a83072d3f9fb135618cc17b8390a50a19656a00d/1771464864/hls_264_master.m3u8?t=1771531786"
+    ],
+    [
+     "Slay the Spire 2 - Gameplay Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/2868840/640808763/5e2d60a7b2b5b59366ac22b2450aa134ee2b822a/1770238477/hls_264_master.m3u8?t=1770241819"
+    ],
+    [
+     "Slay the Spire 2 - Reveal Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/2868840/686069/9a613cda73f7c0b5efe76b909ad55ddd23a0d044/1750949055/hls_264_master.m3u8?t=1712785134"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.1920x1080.jpg?t=1787169309",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b/ss_0aa6bff0eff26e37ccfdb07ad6cab52f8ab1ed4b.1920x1080.jpg?t=1787169309"
+   ]
+  },
+  {
+   "key": "g1",
+   "rank": 1,
+   "appid": 252490,
+   "name": "Rust",
+   "dev": "Facepunch Studios",
+   "genre": "Action RPG",
+   "released": "Feb 2018",
+   "players": 111016,
+   "price": "$19.99",
+   "priceNote": "-50%",
+   "reviews": "1,190,187",
+   "meta": "69",
+   "facts": [
+    "3% more players than number two",
+    "50% off this week: $19.99 instead of $39.99",
+    "Released in 2018 and still in the top 10"
+   ],
+   "verdict": "Buy it on sale this week",
+   "movies": [
+    [
+     "Official Trailer",
+     "https://video.akamai.steamstatic.com/store_trailers/252490/102019/c573f5b01317174c7ae20a0abbcc3a39ccad32c2/1750487766/hls_264_master.m3u8?t=1699598112"
+    ],
+    [
+     "The Primitive Update",
+     "https://video.akamai.steamstatic.com/store_trailers/252490/824633/5cc1654f16b5276ffc863ba20a16278255996ceb/1750487790/hls_264_master.m3u8?t=1738927715"
+    ],
+    [
+     "World Update 2.0",
+     "https://video.akamai.steamstatic.com/store_trailers/252490/296402/e37c6d86e5500349a2eb83ba4c4691b59a3f6944/1750487788/hls_264_master.m3u8?t=1736337052"
+    ],
+    [
+     "Scrap Helicopter",
+     "https://video.akamai.steamstatic.com/store_trailers/252490/242376/dc8326605886898c86189b549303e57fad692554/1750487768/hls_264_master.m3u8?t=1699598120"
+    ]
+   ],
+   "screens": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/69dc23d53163b755e809a562a377bd276154c70e/ss_69dc23d53163b755e809a562a377bd276154c70e.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_1c2d0d1eefee54f0c67626c74eb21699bbb0ef52.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_d0fdacaeef5a28a7cee525fd73376adfe083c964.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_bbf6c96e490326ec877ae548cb148e53516b5f83.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_2a8518810024a5fbf9c714e697a43a1201b5d53e.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_c88939db635d959b25eb1bcf9b4c4dcdec04b3fe.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_eafe26f0577f9fc25d7a89884ea6f40381973c8a.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_9652dbaf2de41b8c8f8305af714ee258564c453d.1920x1080.jpg?t=1781536981",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/69d62fcffcc5db58fb8459b84ca9d0f2c0b5cf53/ss_69d62fcffcc5db58fb8459b84ca9d0f2c0b5cf53.1920x1080.jpg?t=1781536981"
+   ]
+  }
+ ]
+}
