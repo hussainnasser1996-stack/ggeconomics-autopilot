@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-18 13:21 UTC · took 7 s
+# Delivery check · 2026-12-18 15:09 UTC · took 9 s
 
 ## Problems
 - none
@@ -16,7 +16,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1379 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1378 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -66,8 +66,8 @@ GitHub Actions minutes used this month: ~1379 (public repo: free, no cap)
 | 2026-12-18 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-18 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-18b | youtube_short | direct (own API) | 2026-12-18T14:00:00.000Z | https://www.youtube.com/shorts/qcuD163Q9Zk | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
-| 2026-12-18b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
-| 2026-12-18b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18b | instagram_reel | sent | 2026-12-18T14:04:18.482Z | https://www.instagram.com/reel/DhF7AstlZ4T/ | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18b | tiktok_video | sent | 2026-12-18T14:04:27.214Z | https://tiktok.com/@ggeconomics/video/7720644159228529928 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18c | youtube_short | direct (own API) | 2026-12-18T12:00:00.000Z | https://www.youtube.com/shorts/ViL45prN7kI | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-18c | instagram_reel | sent | 2026-12-18T12:04:32.396Z | https://www.instagram.com/reel/DhFtVKNqX0-/ | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-18c | tiktok_video | sent | 2026-12-18T12:03:16.528Z | https://tiktok.com/@ggeconomics/video/7720613188554837266 | Elden Ring Costs You 65¢ an Hour. Worth It? |

@@ -8,16 +8,16 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-18c | 18 | 142 | — | — | 160 | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18b | 0 | — | — | — | 0 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18c | 64 | 144 | — | — | 208 | Elden Ring Costs You 65¢ an Hour. Worth It? |
+| 2026-12-18b | 25 | 124 | — | — | 149 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 0 | — | — | — | 0 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17c | 397 | 157 | — | 0 | 554 | Is Subnautica Worth It in 2026? $1.02 an Hour |
-| 2026-12-17b | 79 | 126 | — | 0 | 205 | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17b | 88 | 126 | — | 0 | 214 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 513 | 133 | — | 0 | 646 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-16c | 124 | 114 | — | 197 | 435 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-16b | 206 | 127 | — | 238 | 571 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 85 | 126 | — | 98 | 309 | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-15c | 644 | 116 | — | 211 | 971 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
+| 2026-12-15c | 646 | 116 | — | 211 | 973 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-15b | 996 | 122 | — | 347 | 1465 | Resident Evil Village Costs You $1 an Hour. Worth It? |
 | 2026-12-15 | 685 | 132 | — | 491 | 1308 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-14c | 225 | 149 | — | — | 374 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
@@ -61,7 +61,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-02 | — | 51 | — | — | 51 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | — | — | — | — | 0 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
 | 2026-12-01b | — | — | — | — | 0 | 007 First Light Costs You $2.19 an Hour. Worth It? |
-| 2026-12-01 | — | 164 | — | — | 164 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
+| 2026-12-01 | — | — | — | — | 0 | FF7 Rebirth Costs You 15¢ an Hour. Worth It? |
 | 2026-11-30c | — | — | — | — | 0 | DOOM Eternal Costs You 68¢ an Hour. Worth It? |
 | 2026-11-30b | — | — | — | — | 0 | Disco Elysium Costs You 43¢ an Hour. Worth It? |
 | 2026-11-30 | — | — | — | — | 0 | Spider-Man Costs You $1.41 an Hour. Worth It? |
@@ -111,18 +111,18 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 | 18 | — | — | — | — | — | 0 | — | — | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18 | 0 | — | — | — | — | — | 0 | — | — | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18 | 25 | — | — | — | — | — | 0 | — | — | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18 | 64 | — | — | — | — | — | 2 | — | — | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-18 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17 | 513 | — | — | — | — | — | 1 | — | — | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
-| 2026-12-17 | 79 | — | — | — | — | — | 2 | — | — | The Division 2 Costs You 29¢ an Hour. Worth It? |
+| 2026-12-17 | 88 | — | — | — | — | — | 2 | — | — | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 397 | — | — | — | — | — | 7 | — | — | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-16 | 85 | — | — | — | — | — | 0 | — | — | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16 | 206 | — | — | — | — | — | 1 | — | — | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 124 | — | — | — | — | — | 1 | — | — | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-15 | 685 | 72.6 | 9 | 121 | 115 | 0.41 | 4 | 0 | 0 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-15 | 996 | 78.1 | 9 | 119 | 112 | 0.43 | 5 | 0 | 1 | Resident Evil Village Costs You $1 an Hour. Worth It? |
-| 2026-12-15 | 644 | 74.1 | 8 | 121 | 108 | 0.41 | 4 | 0 | 0 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
+| 2026-12-15 | 646 | 74.1 | 8 | 121 | 108 | 0.41 | 4 | 0 | 0 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-14 | 1026 | 179.7 | 23 | 232 | 227 | 0.51 | 7 | 0 | 0 | GTA 6 Day 26: It Costs You $1.45 an Hour |
 | 2026-12-14 | 665 | 632.1 | 75 | 686 | 678 | 0.67 | 5 | 0 | 1 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | 225 | 108.0 | 12 | 149 | 140 | 0.66 | 1 | 0 | 0 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
@@ -173,7 +173,8 @@ Traffic sources (all time): SHORTS 15677, YT_SEARCH 3181, YT_OTHER_PAGE 421, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 | reel | 142 | 105 | 0 | 0 | 0 | 0 | 6.6 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
+| 2026-12-18 | reel | 124 | 97 | 0 | 0 | 0 | 0 | 4.7 | 75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h |
+| 2026-12-18 | reel | 144 | 107 | 0 | 0 | 0 | 0 | 6.5 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
 | 2026-12-17 | reel | 133 | 107 | 0 | 0 | 0 | 0 | 7.3 | Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 fo |
 | 2026-12-17 | reel | 126 | 103 | 0 | 0 | 0 | 0 | 5.0 | 26 hours in a ruined Washington DC for $7.49. The Division 2 |
 | 2026-12-17 | reel | 157 | 124 | 0 | 0 | 0 | 0 | 6.5 | An alien ocean for $29.99: Subnautica costs you about $1 an  |
@@ -222,7 +223,6 @@ Traffic sources (all time): SHORTS 15677, YT_SEARCH 3181, YT_OTHER_PAGE 421, YT_
 | 2026-12-02 | reel | 51 | 45 | 0 | 0 | 0 | 0 | 3.8 | An hour of Resident Evil Requiem costs more than an hour at  |
 | 2026-12-02 | reel | 118 | 105 | 0 | 0 | 0 | 0 | 4.6 | Right now Control Resonant's Deluxe Edition is $4 cheaper th |
 | 2026-12-02 | reel | 152 | 116 | 2 | 0 | 0 | 0 | 7.1 | 28 hours of Silksong for $19.99. That's 71¢ an hour, and a m |
-| 2026-12-02 | reel | 164 | 140 | 0 | 0 | 0 | 1 | 5.8 | FF7 Rebirth for 15¢ an hour, a movie for $6. The $7.49 Steam |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
