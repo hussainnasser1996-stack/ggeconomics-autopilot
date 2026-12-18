@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS WITCHER 3 · COST PER HOUR #82",
-  "headline": "GTA 6 |$1.43/HR| VS WITCHER 3 38¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar; used 4-17 Dec) ÷ HLTB main 56 h (Dekudeals 18 Dec ~00:20 UTC: main 56, completionist 134.5; 55 on 17 Dec) = $1.43/h (79.99/56 = 1.428). The Witcher 3: Wild Hunt Remastered, Steam US appid 292030 $19.99 (60% off $49.99; appdetails cc=us + IStoreBrowseService 18 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 52 h (mirror howlongto.gametimes 52 h; Dekudeals 51.5 h) = 38¢/h (19.99/52 = 0.384). Witcher 3 is a Steam Awards 2026 Hall of Fame nominee (vote 150). 'gta 5 vs witcher 3' / 'gta v vs witcher 3' are live searches (keywords.py 18 Dec). Last versus partners: RDR2 7 Dec, Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17: Witcher 3 is new. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 B adopted (versus default), E10 last line.",
+  "tag": "GTA 6 VS WITCHER 3 \u00b7 COST PER HOUR #82",
+  "headline": "GTA 6 |$1.43/HR| VS WITCHER 3 38\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar; used 4-17 Dec) \u00f7 HLTB main 56 h (Dekudeals 18 Dec ~00:20 UTC: main 56, completionist 134.5; 55 on 17 Dec) = $1.43/h (79.99/56 = 1.428). The Witcher 3: Wild Hunt Remastered, Steam US appid 292030 $19.99 (60% off $49.99; appdetails cc=us + IStoreBrowseService 18 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 52 h (mirror howlongto.gametimes 52 h; Dekudeals 51.5 h) = 38\u00a2/h (19.99/52 = 0.384). Witcher 3 is a Steam Awards 2026 Hall of Fame nominee (vote 150). 'gta 5 vs witcher 3' / 'gta v vs witcher 3' are live searches (keywords.py 18 Dec). Last versus partners: RDR2 7 Dec, Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17: Witcher 3 is new. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 B adopted (versus default), E10 last line.",
   "vo": "vo/d_2026_12_18/vo.wav",
   "timelinePath": "vo/d_2026_12_18/timeline.json",
   "timeline": {
@@ -11,7 +11,71 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_18",
+    "from": 49.97,
+    "dur": 1.82,
+    "shot": 16,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 92.1,
+    "dur": 2.2,
+    "shot": 35,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 141.97,
+    "dur": 1.68,
+    "shot": 66,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 18.97,
+    "dur": 1.42,
+    "shot": 6,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 117.23,
+    "dur": 1.56,
+    "shot": 52,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 41.7,
+    "dur": 2.2,
+    "shot": 14,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 83.23,
+    "dur": 1.82,
+    "shot": 28,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 129.5,
+    "dur": 2.2,
+    "shot": 61,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_18",
+    "from": 13.77,
+    "dur": 1.2,
+    "shot": 5,
+    "zoom": 1.275
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +85,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "38¢/HR",
+     "value": "38\u00a2/HR",
      "label": "WITCHER 3"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +104,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
