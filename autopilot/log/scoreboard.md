@@ -8,10 +8,10 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-18c | 152 | 145 | — | — | 297 | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18b | 172 | 128 | — | — | 300 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18c | 239 | 145 | — | — | 384 | Elden Ring Costs You 65¢ an Hour. Worth It? |
+| 2026-12-18b | 232 | 128 | — | — | 360 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 0 | — | — | — | 0 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-17c | 485 | 157 | — | 0 | 642 | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17c | 514 | 157 | — | 0 | 671 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17b | 102 | 126 | — | 0 | 228 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 594 | 133 | — | 0 | 727 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-16c | 124 | 114 | — | 197 | 435 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
@@ -111,12 +111,12 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 | 172 | — | — | — | — | — | 1 | — | — | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
-| 2026-12-18 | 152 | — | — | — | — | — | 2 | — | — | Elden Ring Costs You 65¢ an Hour. Worth It? |
+| 2026-12-18 | 232 | — | — | — | — | — | 1 | — | — | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18 | 239 | — | — | — | — | — | 4 | — | — | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-18 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17 | 594 | — | — | — | — | — | 1 | — | — | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 102 | — | — | — | — | — | 2 | — | — | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17 | 485 | — | — | — | — | — | 7 | — | — | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17 | 514 | — | — | — | — | — | 7 | — | — | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-16 | 100 | 62.5 | 8 | 108 | 108 | 0.24 | 0 | 0 | 0 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16 | 213 | 69.5 | 7 | 120 | 97 | 0.36 | 1 | 0 | 0 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 124 | 88.4 | 10 | 133 | 127 | 0.57 | 1 | 0 | 0 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
