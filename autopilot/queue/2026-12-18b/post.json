@@ -1,0 +1,66 @@
+{
+ "title": "Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour",
+ "caption": "Baldur's Gate 3 is $38.99 in the Steam Winter Sale (35% off $59.99, until 4 Jan). HowLongToBeat players average 75 hours for the main story: 52 cents an hour. At full price it's 80 cents. Go 100% (146 h) and it's 27 cents. A $12 movie for 2 hours is $6 an hour. Our own math. It's up for Steam's Hall of Fame award too.\nHow many hours did your first run take?\n\nSources: Steam store (US price, 18 Dec), Steam Awards 2026, HowLongToBeat",
+ "ig_first_line": "75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an hour in the Winter Sale.",
+ "hashtags": [
+  "#BaldursGate3",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#bg3worthit"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour",
+   "score": 9
+  },
+  {
+   "t": "Baldur's Gate 3 Costs You 52¢ an Hour. Worth It?",
+   "score": 9
+  },
+  {
+   "t": "Baldur's Gate 3 Sale: 75 Hours for $38.99",
+   "score": 7
+  },
+  {
+   "t": "BG3 vs a Movie: 52¢ vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "Baldur's Gate 3 Just Got Cheaper per Hour",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Baldur's Gate 3 en 2026? 52¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Baldur's Gate 3 vale a pena em 2026? 52¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Baldur's Gate 3 في 2026؟ 52¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Baldur's Gate 3 2026 में लायक है? 52¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Baldur's Gate 3 Worth It di 2026? 52¢ per Jam"
+  }
+ },
+ "keywords": [
+  "baldur's gate 3 worth it",
+  "baldur's gate 3 is it worth it",
+  "baldur's gate 3 sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B"
+ }
+}

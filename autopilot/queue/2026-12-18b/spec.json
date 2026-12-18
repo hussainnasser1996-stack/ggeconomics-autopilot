@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #81",
+  "headline": "BALDUR'S GATE 3 COSTS YOU |52¢/HR|",
+  "topic": "Baldur's Gate 3 (Larian Studios). Steam US appid 1086940 $38.99 (35% off $59.99; appdetails cc=us + IStoreBrowseService 18 Dec ~00:20 UTC; Winter Sale discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 75 h (HLTB mirror howlongto.gametimes 18 Dec: main 75, +extra 98, completionist 146; 9c on 9 Dec used 75 h, 18c on 18 Nov 73 h) = 52¢/h (38.99/75 = 0.520). Full $59.99 = 80¢ (priced 9c). Completionist 146 h = 27¢. Steam Awards 2026 Hall of Fame nominee (vote 150, open 17 Dec-2 Jan). Re-price at the sale price, not a repeat of 9c's 80¢. vs ~$12 / 2 h = $6/h movie. E12 arm B (search title, extension sample).",
+  "vo": "vo/d_2026_12_18b/vo.wav",
+  "timelinePath": "vo/d_2026_12_18b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "52¢/HR",
+    "label": "Baldur's Gate 3, main story",
+    "note": "$38.99 ÷ 75 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "52¢/HR",
+     "label": "BALDUR'S GATE 3"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: LARIAN STUDIOS · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

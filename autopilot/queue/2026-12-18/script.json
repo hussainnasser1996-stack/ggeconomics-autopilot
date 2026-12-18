@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_18",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 vs Witcher 3: $1.43 vs 38¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 56 hours vs $19.99 ÷ 52"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}
