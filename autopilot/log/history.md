@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-18c · Elden Ring Costs You 65¢ an Hour. Worth It? · footage: ELDEN RING — ELDEN RING - Rise, Tarnished | Official Launch Trailer · VO similarity 1.00 · instagram_reel 6b2485ad1944729d889c6238 · tiktok_video 6b2485ae4487d8c969115a59 · due 23:00 UTC
 - 2026-12-18b · Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour · footage: Baldur's Gate 3 — Baldur's Gate 3 - Launch Trailer · VO similarity 1.00 · instagram_reel 6b24823d1944729d889b5b82 · tiktok_video 6b24823e4487d8c969102647 · due 23:00 UTC
 - 2026-12-18 · GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour · footage: gta6_trailer_VQRLujxTm3c.mp4 · VO similarity 1.00 · instagram_reel 6b247f2ec0c7ba1de1672aa4 · tiktok_video 6b247f2f51188606e6026102 · due 23:00 UTC
 - 2026-12-17c · Is Subnautica Worth It in 2026? $1.02 an Hour · footage: Subnautica 2 — Subnautica 2 - Early Access Cinematic Trailer  · VO similarity 1.00 · instagram_reel 6b2332ef9cdc00899a686ff9 · tiktok_video 6b2332ef5124c03760f2bd48 · due 23:00 UTC

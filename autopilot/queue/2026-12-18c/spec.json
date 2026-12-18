@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #80",
-  "headline": "ELDEN RING COSTS YOU |65¢/HR|",
-  "topic": "ELDEN RING (FromSoftware / Bandai Namco). Steam US appid 1245620 $38.99 (35% off $59.99; appdetails cc=us + IStoreBrowseService GetItems 18 Dec ~00:20 UTC; Winter Sale discount ends 4 Jan 2027 18:00 UTC, so E8 n/a) ÷ HLTB main 60 h (Dekudeals 18 Dec: main 60, completionist 136.5; HLTB mirror howlongto.gametimes 58 h / 134 h) = 65¢/h (38.99/60 = 0.650; at the mirror's 58 h 67¢). Full $59.99 = $1.00 (caption). Completionist 136.5 h = 29¢. Steam Awards 2026 Hall of Fame nominee (store.steampowered.com/steamawards/2026, vote 150 'Hall of Fame': Witcher 3, BG3, RDR2, Elden Ring, GTA V Enhanced; open 17 Dec 18:00 UTC to 2 Jan 18:00 UTC). vs ~$12 / 2 h = $6/h movie. E12 arm A (locked title, extension sample).",
+  "headline": "ELDEN RING COSTS YOU |65\u00a2/HR|",
+  "topic": "ELDEN RING (FromSoftware / Bandai Namco). Steam US appid 1245620 $38.99 (35% off $59.99; appdetails cc=us + IStoreBrowseService GetItems 18 Dec ~00:20 UTC; Winter Sale discount ends 4 Jan 2027 18:00 UTC, so E8 n/a) \u00f7 HLTB main 60 h (Dekudeals 18 Dec: main 60, completionist 136.5; HLTB mirror howlongto.gametimes 58 h / 134 h) = 65\u00a2/h (38.99/60 = 0.650; at the mirror's 58 h 67\u00a2). Full $59.99 = $1.00 (caption). Completionist 136.5 h = 29\u00a2. Steam Awards 2026 Hall of Fame nominee (store.steampowered.com/steamawards/2026, vote 150 'Hall of Fame': Witcher 3, BG3, RDR2, Elden Ring, GTA V Enhanced; open 17 Dec 18:00 UTC to 2 Jan 18:00 UTC). vs ~$12 / 2 h = $6/h movie. E12 arm A (locked title, extension sample).",
   "vo": "vo/d_2026_12_18c/vo.wav",
   "timelinePath": "vo/d_2026_12_18c/timeline.json",
   "timeline": {
@@ -11,14 +11,57 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_18c",
+    "from": 69.88,
+    "dur": 2.2,
+    "shot": 15.03
+   },
+   {
+    "src": "d_2026_12_18c",
+    "from": 53.35,
+    "dur": 2.17,
+    "shot": 12.02
+   },
+   {
+    "src": "d_2026_12_18c",
+    "from": 133.17,
+    "dur": 2.2,
+    "shot": 44
+   },
+   {
+    "src": "d_2026_12_18c",
+    "from": 106.43,
+    "dur": 2.2,
+    "shot": 31
+   },
+   {
+    "src": "d_2026_12_18c",
+    "from": 85.83,
+    "dur": 1.82,
+    "shot": 24
+   },
+   {
+    "src": "d_2026_12_18c",
+    "from": 43.57,
+    "dur": 2.2,
+    "shot": 8.0
+   },
+   {
+    "src": "d_2026_12_18c",
+    "from": 83.63,
+    "dur": 1.2,
+    "shot": 23
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "65¢/HR",
+    "value": "65\u00a2/HR",
     "label": "Elden Ring, main story",
-    "note": "$38.99 ÷ 60 h to beat · our math",
+    "note": "$38.99 \u00f7 60 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +69,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "65¢/HR",
+     "value": "65\u00a2/HR",
      "label": "ELDEN RING"
     },
     "b": {
@@ -35,7 +78,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: BANDAI NAMCO / FROMSOFTWARE · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: BANDAI NAMCO / FROMSOFTWARE \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
