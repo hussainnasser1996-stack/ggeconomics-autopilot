@@ -1,12 +1,9 @@
-# Delivery check · 2026-12-17 22:28 UTC · took 8 s
+# Delivery check · 2026-12-18 03:09 UTC · took 14 s
 
 ## Problems
 - none
 
 ## Old (before yesterday, past the re-book window, no alert)
-- 2026-12-12 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-12b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-12c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-13 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-13b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
 - 2026-12-13c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
@@ -19,19 +16,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1272 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1273 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-18: {'video': 'b9meOvkw7yY', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-18b: {'video': 'qcuD163Q9Zk', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-18c: {'video': 'ViL45prN7kI', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-12 | youtube_short | direct (own API) | 2026-12-12T23:00:00.000Z | https://www.youtube.com/shorts/-YQBgfr4vyk | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
-| 2026-12-12 | instagram_reel | direct (own API) | 2026-12-12T23:00:00.000Z | 17911521648672233 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
-| 2026-12-12b | youtube_short | direct (own API) | 2026-12-12T14:00:00.000Z | https://www.youtube.com/shorts/xR7FbaZwCgM | Is Dying Light Worth It in 2026? 14¢ an Hour |
-| 2026-12-12b | instagram_reel | direct (own API) | 2026-12-12T14:00:00.000Z | 17982508626171633 | Is Dying Light Worth It in 2026? 14¢ an Hour |
-| 2026-12-12c | youtube_short | direct (own API) | 2026-12-12T12:00:00.000Z | https://www.youtube.com/shorts/el1-0CNqSU0 | Monster Hunter World Costs You 17¢ an Hour. Worth  |
-| 2026-12-12c | instagram_reel | direct (own API) | 2026-12-12T12:00:00.000Z | 18122157029584740 | Monster Hunter World Costs You 17¢ an Hour. Worth  |
 | 2026-12-13 | youtube_short | direct (own API) | 2026-12-13T23:00:00.000Z | https://www.youtube.com/shorts/G77OYE4kFmk | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-13 | instagram_reel | direct (own API) | 2026-12-13T23:00:00.000Z | 17993238549082042 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-13b | youtube_short | direct (own API) | 2026-12-13T14:00:00.000Z | https://www.youtube.com/shorts/MxVHB86aaiU | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
@@ -63,11 +56,20 @@ GitHub Actions minutes used this month: ~1272 (public repo: free, no cap)
 | 2026-12-16c | instagram_reel | sent | 2026-12-16T12:03:11.050Z | https://www.instagram.com/reel/DhAjrfeCCHR/ | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-16c | tiktok_video | sent | 2026-12-16T12:04:20.173Z | https://tiktok.com/@ggeconomics/video/7719871067644284178 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-17 | youtube_short | direct (own API) | 2026-12-17T23:00:00.000Z | https://www.youtube.com/shorts/DwMo_OMPX9c | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
-| 2026-12-17 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
-| 2026-12-17 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
+| 2026-12-17 | instagram_reel | sent | 2026-12-17T23:03:02.658Z | https://www.instagram.com/reel/DhET_kmNT6B/ | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
+| 2026-12-17 | tiktok_video | sent | 2026-12-17T23:02:28.664Z | https://tiktok.com/@ggeconomics/video/7720412005072440594 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17b | youtube_short | direct (own API) | 2026-12-17T14:00:00.000Z | https://www.youtube.com/shorts/77hPIffIbjs | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17b | instagram_reel | sent | 2026-12-17T14:05:10.680Z | https://www.instagram.com/reel/DhDWRyTF3VE/ | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17b | tiktok_video | sent | 2026-12-17T14:04:55.560Z | https://tiktok.com/@ggeconomics/video/7720273162054733077 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17c | youtube_short | direct (own API) | 2026-12-17T12:00:00.000Z | https://www.youtube.com/shorts/gZpYAyeh7xg | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17c | instagram_reel | sent | 2026-12-17T12:03:55.091Z | https://www.instagram.com/reel/DhDIeHytArD/ | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17c | tiktok_video | sent | 2026-12-17T12:03:05.346Z | https://tiktok.com/@ggeconomics/video/7720242124301536564 | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-18 | youtube_short | direct (own API) | 2026-12-18T23:00:00.000Z | https://www.youtube.com/shorts/b9meOvkw7yY | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
+| 2026-12-18 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
+| 2026-12-18 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
+| 2026-12-18b | youtube_short | direct (own API) | 2026-12-18T14:00:00.000Z | https://www.youtube.com/shorts/qcuD163Q9Zk | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18c | youtube_short | direct (own API) | 2026-12-18T12:00:00.000Z | https://www.youtube.com/shorts/ViL45prN7kI | Elden Ring Costs You 65¢ an Hour. Worth It? |
+| 2026-12-18c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Elden Ring Costs You 65¢ an Hour. Worth It? |
+| 2026-12-18c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Elden Ring Costs You 65¢ an Hour. Worth It? |
