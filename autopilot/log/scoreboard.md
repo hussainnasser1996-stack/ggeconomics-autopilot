@@ -8,10 +8,11 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-18b | — | — | — | — | 0 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | — | — | — | — | 0 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17c | 212 | 157 | — | 0 | 369 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17b | 41 | 126 | — | 0 | 167 | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17 | 213 | 133 | — | 0 | 346 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
+| 2026-12-17 | 228 | 133 | — | 0 | 361 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-16c | 117 | 114 | — | 197 | 428 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-16b | 170 | 127 | — | 238 | 535 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 82 | 125 | — | 98 | 305 | GTA 6 Day 28: It Costs You $1.47 an Hour |
@@ -54,7 +55,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-03c | 186 | 100 | — | — | 286 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | 697 | 153 | — | — | 850 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 | 2026-12-03 | 125 | 122 | — | — | 247 | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-02c | 593 | 152 | — | — | 745 | Silksong Costs You 71¢ an Hour. Worth It? |
+| 2026-12-02c | — | 152 | — | — | 152 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | 166 | 118 | — | — | 284 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | 59 | 51 | — | — | 110 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-01c | — | — | — | — | 0 | Outer Wilds Costs You 73¢ an Hour. Worth It? |
@@ -109,7 +110,8 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 | 213 | — | — | — | — | — | 0 | — | — | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
+| 2026-12-18 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
+| 2026-12-17 | 228 | — | — | — | — | — | 0 | — | — | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 41 | — | — | — | — | — | 0 | — | — | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 212 | — | — | — | — | — | 4 | — | — | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-16 | 82 | — | — | — | — | — | 0 | — | — | GTA 6 Day 28: It Costs You $1.47 an Hour |
@@ -158,7 +160,6 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-03 | 186 | 91.6 | 13 | 126 | 119 | 0.54 | 1 | 0 | 0 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-02 | 59 | 98.4 | 13 | — | — | — | 0 | 0 | 0 | RE Requiem Costs You $6.36 an Hour. Worth It? |
 | 2026-12-02 | 166 | 55.6 | 8 | 107 | 105 | 0.16 | 1 | 0 | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
-| 2026-12-02 | 593 | 76.7 | 9 | 121 | 112 | 0.43 | 2 | 0 | 1 | Silksong Costs You 71¢ an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
