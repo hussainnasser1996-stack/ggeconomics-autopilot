@@ -2,7 +2,7 @@
  "spec": {
   "tag": "COST PER HOUR #84",
   "headline": "SEKIRO COSTS YOU |$1/HR|",
-  "topic": "Sekiro: Shadows Die Twice (FromSoftware / Activision). Steam US appid 814380 $29.99 (50% off $59.99; appdetails cc=us 19 Dec ~00:20 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 30 h (Dekudeals 19 Dec: main 30, completionist 69.5; HLTB mirror howlongto.gametimes 29 h; Game Rant ~30 h) = $1.00/h (29.99/30 = 0.9997). Full $59.99 = $2 (priced 24b). Completionist 69.5 h = 43¢. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Hades). B title per GROWTH 19-20 Dec (not counted in E12).",
+  "topic": "Sekiro: Shadows Die Twice (FromSoftware / Activision). Steam US appid 814380 $29.99 (50% off $59.99; appdetails cc=us 19 Dec ~00:20 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 30 h (Dekudeals 19 Dec: main 30, completionist 69.5; HLTB mirror howlongto.gametimes 29 h; Game Rant ~30 h) = $1.00/h (29.99/30 = 0.9997). Full $59.99 = $2 (priced 24b). Completionist 69.5 h = 43\u00a2. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Hades). B title per GROWTH 19-20 Dec (not counted in E12).",
   "vo": "vo/d_2026_12_19b/vo.wav",
   "timelinePath": "vo/d_2026_12_19b/timeline.json",
   "timeline": {
@@ -11,14 +11,69 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_19b",
+    "from": 85.58,
+    "dur": 2.2,
+    "shot": 37.01
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 132.08,
+    "dur": 1.64,
+    "shot": 53.01
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 48.85,
+    "dur": 1.34,
+    "shot": 19.03
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 71.98,
+    "dur": 1.64,
+    "shot": 28.01
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 41.5,
+    "dur": 1.39,
+    "shot": 15.0
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 108.62,
+    "dur": 1.24,
+    "shot": 46.03
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 16.38,
+    "dur": 2.2,
+    "shot": 5.01
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 57.7,
+    "dur": 1.6,
+    "shot": 24
+   },
+   {
+    "src": "d_2026_12_19b",
+    "from": 139.77,
+    "dur": 1.2,
+    "shot": 55
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
     "value": "$1/HR",
     "label": "Sekiro, main story",
-    "note": "$29.99 ÷ 30 h to beat · our math",
+    "note": "$29.99 \u00f7 30 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -35,8 +90,8 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: FROMSOFTWARE / ACTIVISION · DATA: STEAM, HOWLONGTOBEAT",
-  "endLine": "NEW GAME PRICED EVERY DAY · SUBSCRIBE",
+  "credit": "GAMEPLAY: FROMSOFTWARE / ACTIVISION \u00b7 DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "NEW GAME PRICED EVERY DAY \u00b7 SUBSCRIBE",
   "noCaptions": true
  }
 }
