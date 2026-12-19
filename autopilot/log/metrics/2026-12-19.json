@@ -1,0 +1,3071 @@
+{
+ "date": "2026-12-19",
+ "youtube": {
+  "channel": {
+   "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
+   "viewCount": 54222,
+   "subscriberCount": 22,
+   "videoCount": 102
+  },
+  "traffic_sources": {
+   "SHORTS": 16650,
+   "YT_SEARCH": 3554,
+   "YT_OTHER_PAGE": 431,
+   "YT_CHANNEL": 89,
+   "SUBSCRIBER": 18,
+   "RELATED_VIDEO": 6,
+   "HASHTAGS": 6,
+   "NO_LINK_OTHER": 3,
+   "EXT_URL": 2,
+   "NOTIFICATION": 2,
+   "PLAYLIST": 1,
+   "SOUND_PAGE": 1
+  },
+  "videos": {
+   "b9meOvkw7yY": {
+    "title": "GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour",
+    "published": "2026-12-18",
+    "views": 15,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
+   "qcuD163Q9Zk": {
+    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
+    "published": "2026-12-18",
+    "views": 232,
+    "likes": 1,
+    "comments": 2,
+    "dur": 12
+   },
+   "ViL45prN7kI": {
+    "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
+    "published": "2026-12-18",
+    "views": 286,
+    "likes": 5,
+    "comments": 2,
+    "dur": 12
+   },
+   "DwMo_OMPX9c": {
+    "title": "GTA 6 vs Zelda: $1.45 vs $1.18 an Hour",
+    "published": "2026-12-17",
+    "views": 603,
+    "likes": 1,
+    "comments": 1,
+    "dur": 13
+   },
+   "77hPIffIbjs": {
+    "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
+    "published": "2026-12-17",
+    "views": 109,
+    "likes": 2,
+    "comments": 1,
+    "dur": 12
+   },
+   "gZpYAyeh7xg": {
+    "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
+    "published": "2026-12-17",
+    "views": 527,
+    "likes": 7,
+    "comments": 1,
+    "dur": 12
+   },
+   "z2ZLZhkqN2k": {
+    "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
+    "published": "2026-12-16",
+    "views": 100,
+    "likes": 0,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 72,
+    "avg_view_s": 8,
+    "avg_view_pct": 62.5,
+    "subs": 0,
+    "shares": 0
+   },
+   "-Kpu3RgSFA8": {
+    "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
+    "published": "2026-12-16",
+    "views": 213,
+    "likes": 1,
+    "comments": 1,
+    "dur": 11,
+    "an_views": 127,
+    "avg_view_s": 7,
+    "avg_view_pct": 69.5,
+    "subs": 0,
+    "shares": 0
+   },
+   "Nh8-6T7jz7Q": {
+    "title": "Resident Evil 7 Costs You 89\u00a2 an Hour. Worth It?",
+    "published": "2026-12-16",
+    "views": 125,
+    "likes": 1,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 112,
+    "avg_view_s": 10,
+    "avg_view_pct": 88.4,
+    "subs": 0,
+    "shares": 0
+   },
+   "tKr_KKsC440": {
+    "title": "GTA 6 vs GTA 5: $1.47 vs 47\u00a2 an Hour",
+    "published": "2026-12-15",
+    "views": 686,
+    "likes": 4,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 602,
+    "avg_view_s": 9,
+    "avg_view_pct": 70.2,
+    "subs": 0,
+    "shares": 0
+   },
+   "PLVcnTGBwUo": {
+    "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
+    "published": "2026-12-15",
+    "views": 996,
+    "likes": 5,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 980,
+    "avg_view_s": 9,
+    "avg_view_pct": 82.9,
+    "subs": 1,
+    "shares": 0
+   },
+   "GCD5Wues4jY": {
+    "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
+    "published": "2026-12-15",
+    "views": 648,
+    "likes": 4,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 610,
+    "avg_view_s": 8,
+    "avg_view_pct": 74.5,
+    "subs": 1,
+    "shares": 0
+   },
+   "_kukmOhP0Hw": {
+    "title": "GTA 6 Day 26: It Costs You $1.45 an Hour",
+    "published": "2026-12-14",
+    "views": 1026,
+    "likes": 7,
+    "comments": 3,
+    "dur": 13,
+    "an_views": 1030,
+    "avg_view_s": 23,
+    "avg_view_pct": 179.5,
+    "subs": 0,
+    "shares": 0
+   },
+   "ZE88rHSL7cY": {
+    "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
+    "published": "2026-12-14",
+    "views": 671,
+    "likes": 5,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 633,
+    "avg_view_s": 63,
+    "avg_view_pct": 529.9,
+    "subs": 1,
+    "shares": 0
+   },
+   "pcLzNM-ryEw": {
+    "title": "Fallout New Vegas Costs You 37\u00a2 an Hour. Worth It?",
+    "published": "2026-12-14",
+    "views": 226,
+    "likes": 1,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 226,
+    "avg_view_s": 12,
+    "avg_view_pct": 106.0,
+    "subs": 0,
+    "shares": 0
+   },
+   "G77OYE4kFmk": {
+    "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
+    "published": "2026-12-13",
+    "views": 478,
+    "likes": 4,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 478,
+    "avg_view_s": 9,
+    "avg_view_pct": 76.6,
+    "subs": 0,
+    "shares": 0
+   },
+   "MxVHB86aaiU": {
+    "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
+    "published": "2026-12-13",
+    "views": 288,
+    "likes": 2,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 282,
+    "avg_view_s": 10,
+    "avg_view_pct": 84.6,
+    "subs": 0,
+    "shares": 0
+   },
+   "HzflDAJEjOg": {
+    "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
+    "published": "2026-12-13",
+    "views": 1169,
+    "likes": 8,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 1153,
+    "avg_view_s": 8,
+    "avg_view_pct": 74.6,
+    "subs": 0,
+    "shares": 0
+   },
+   "-YQBgfr4vyk": {
+    "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
+    "published": "2026-12-12",
+    "views": 142,
+    "likes": 2,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 142,
+    "avg_view_s": 8,
+    "avg_view_pct": 64.1,
+    "subs": 0,
+    "shares": 0
+   },
+   "J5cm2ecxA2E": {
+    "title": "Top 10 Games on Steam This Week: Worth the Money? (Dec 2026)",
+    "published": "2026-12-12",
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "dur": 444,
+    "an_views": 3,
+    "avg_view_s": 28,
+    "avg_view_pct": 6.3,
+    "subs": 0,
+    "shares": 0
+   },
+   "xR7FbaZwCgM": {
+    "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
+    "published": "2026-12-12",
+    "views": 484,
+    "likes": 3,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 479,
+    "avg_view_s": 10,
+    "avg_view_pct": 83.8,
+    "subs": 0,
+    "shares": 0
+   },
+   "el1-0CNqSU0": {
+    "title": "Monster Hunter World Costs You 17\u00a2 an Hour. Worth It?",
+    "published": "2026-12-12",
+    "views": 575,
+    "likes": 1,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 572,
+    "avg_view_s": 9,
+    "avg_view_pct": 82.1,
+    "subs": 0,
+    "shares": 0
+   },
+   "pckYdS6bzno": {
+    "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
+    "published": "2026-12-11",
+    "views": 1088,
+    "likes": 6,
+    "comments": 1,
+    "dur": 14,
+    "an_views": 1084,
+    "avg_view_s": 9,
+    "avg_view_pct": 67.9,
+    "subs": 1,
+    "shares": 0
+   },
+   "C6wzZKSTQEw": {
+    "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
+    "published": "2026-12-11",
+    "views": 111,
+    "likes": 1,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 110,
+    "avg_view_s": 9,
+    "avg_view_pct": 77.5,
+    "subs": 0,
+    "shares": 0
+   },
+   "Aq5_tQTPXrY": {
+    "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
+    "published": "2026-12-11",
+    "views": 449,
+    "likes": 2,
+    "comments": 3,
+    "dur": 12,
+    "an_views": 449,
+    "avg_view_s": 9,
+    "avg_view_pct": 78.6,
+    "subs": 0,
+    "shares": 0
+   },
+   "ERBIsXkgGvw": {
+    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
+    "published": "2026-12-10",
+    "views": 251,
+    "likes": 0,
+    "comments": 1,
+    "dur": 16,
+    "an_views": 251,
+    "avg_view_s": 9,
+    "avg_view_pct": 59.5,
+    "subs": 0,
+    "shares": 0
+   },
+   "LNX-iHJW9bQ": {
+    "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
+    "published": "2026-12-10",
+    "views": 61,
+    "likes": 0,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 61,
+    "avg_view_s": 8,
+    "avg_view_pct": 67.8,
+    "subs": 0,
+    "shares": 0
+   },
+   "nqLHaJU8eAo": {
+    "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
+    "published": "2026-12-10",
+    "views": 815,
+    "likes": 0,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 805,
+    "avg_view_s": 9,
+    "avg_view_pct": 83.2,
+    "subs": 1,
+    "shares": 0
+   },
+   "FQvyRJLy73w": {
+    "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
+    "published": "2026-12-09",
+    "views": 344,
+    "likes": 5,
+    "comments": 4,
+    "dur": 14,
+    "an_views": 344,
+    "avg_view_s": 9,
+    "avg_view_pct": 69.9,
+    "subs": 0,
+    "shares": 0
+   },
+   "la5fxMIBeJo": {
+    "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
+    "published": "2026-12-09",
+    "views": 1022,
+    "likes": 7,
+    "comments": 3,
+    "dur": 12,
+    "an_views": 1020,
+    "avg_view_s": 10,
+    "avg_view_pct": 85.9,
+    "subs": 0,
+    "shares": 0
+   },
+   "KUxB6wN9wcQ": {
+    "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
+    "published": "2026-12-09",
+    "views": 577,
+    "likes": 1,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 577,
+    "avg_view_s": 9,
+    "avg_view_pct": 77.0,
+    "subs": 0,
+    "shares": 0
+   },
+   "WNHIcpawJd0": {
+    "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
+    "published": "2026-12-08",
+    "views": 48,
+    "likes": 0,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 48,
+    "avg_view_s": 9,
+    "avg_view_pct": 73.4,
+    "subs": 0,
+    "shares": 0
+   },
+   "BzCTm0cowPU": {
+    "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
+    "published": "2026-12-08",
+    "views": 482,
+    "likes": 5,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 482,
+    "avg_view_s": 9,
+    "avg_view_pct": 76.3,
+    "subs": 0,
+    "shares": 0
+   },
+   "zMRSff-H6Q0": {
+    "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
+    "published": "2026-12-08",
+    "views": 74,
+    "likes": 1,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 74,
+    "avg_view_s": 8,
+    "avg_view_pct": 63.7,
+    "subs": 0,
+    "shares": 0
+   },
+   "rRzLAPeI_Kc": {
+    "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
+    "published": "2026-12-07",
+    "views": 1015,
+    "likes": 7,
+    "comments": 1,
+    "dur": 14,
+    "an_views": 1015,
+    "avg_view_s": 9,
+    "avg_view_pct": 64.4,
+    "subs": 0,
+    "shares": 0
+   },
+   "o14BkxLQY-8": {
+    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
+    "published": "2026-12-07",
+    "views": 705,
+    "likes": 2,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 705,
+    "avg_view_s": 9,
+    "avg_view_pct": 74.1,
+    "subs": 0,
+    "shares": 0
+   },
+   "wZXRcYGhMU0": {
+    "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
+    "published": "2026-12-07",
+    "views": 737,
+    "likes": 2,
+    "comments": 10,
+    "dur": 13,
+    "an_views": 737,
+    "avg_view_s": 10,
+    "avg_view_pct": 77.2,
+    "subs": 0,
+    "shares": 0
+   },
+   "lpJmz59riTg": {
+    "title": "GTA 6 Costs You $1 an Hour. Worth It?",
+    "published": "2026-12-06",
+    "views": 458,
+    "likes": 2,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 458,
+    "avg_view_s": 9,
+    "avg_view_pct": 69.4,
+    "subs": 0,
+    "shares": 0
+   },
+   "4OP-ZecVf8g": {
+    "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
+    "published": "2026-12-06",
+    "views": 71,
+    "likes": 1,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 71,
+    "avg_view_s": 9,
+    "avg_view_pct": 81.9,
+    "subs": 0,
+    "shares": 0
+   },
+   "bhxXBiYONGs": {
+    "title": "Resident Evil 4 Costs You 59\u00a2 an Hour. Worth It?",
+    "published": "2026-12-06",
+    "views": 196,
+    "likes": 0,
+    "comments": 1,
+    "dur": 14,
+    "an_views": 196,
+    "avg_view_s": 9,
+    "avg_view_pct": 68.0,
+    "subs": 0,
+    "shares": 0
+   },
+   "zbzyrDM-Keg": {
+    "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
+    "published": "2026-12-05",
+    "views": 446,
+    "likes": 1,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 446,
+    "avg_view_s": 9,
+    "avg_view_pct": 70.9,
+    "subs": 0,
+    "shares": 0
+   },
+   "cj_QGnRzGGo": {
+    "title": "Red Dead 2 Costs You 30\u00a2 an Hour. Worth It?",
+    "published": "2026-12-05",
+    "views": 1032,
+    "likes": 4,
+    "comments": 1,
+    "dur": 14,
+    "an_views": 1030,
+    "avg_view_s": 9,
+    "avg_view_pct": 66.9,
+    "subs": 0,
+    "shares": 0
+   },
+   "tbH0KAveHfA": {
+    "title": "Top 10 Games on Steam This Week: Worth the Money? (Dec 2026)",
+    "published": "2026-12-05",
+    "views": 16,
+    "likes": 0,
+    "comments": 0,
+    "dur": 448,
+    "an_views": 16,
+    "avg_view_s": 56,
+    "avg_view_pct": 12.5,
+    "subs": 1,
+    "shares": 0
+   },
+   "vBBgdi5ugtI": {
+    "title": "Cyberpunk 2077 Costs You 69\u00a2 an Hour. Worth It?",
+    "published": "2026-12-05",
+    "views": 27,
+    "likes": 0,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 27,
+    "avg_view_s": 9,
+    "avg_view_pct": 76.1,
+    "subs": 0,
+    "shares": 0
+   },
+   "NF_Cj_Jsf6w": {
+    "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
+    "published": "2026-12-04",
+    "views": 1035,
+    "likes": 5,
+    "comments": 1,
+    "dur": 12,
+    "an_views": 1035,
+    "avg_view_s": 10,
+    "avg_view_pct": 84.7,
+    "subs": 0,
+    "shares": 0
+   },
+   "jiWRNwj0y84": {
+    "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
+    "published": "2026-12-04",
+    "views": 273,
+    "likes": 2,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 273,
+    "avg_view_s": 9,
+    "avg_view_pct": 71.3,
+    "subs": 0,
+    "shares": 0
+   },
+   "B5mETBaNEo8": {
+    "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
+    "published": "2026-12-04",
+    "views": 405,
+    "likes": 1,
+    "comments": 1,
+    "dur": 13,
+    "an_views": 405,
+    "avg_view_s": 9,
+    "avg_view_pct": 72.3,
+    "subs": 0,
+    "shares": 0
+   },
+   "cCgiBddirV4": {
+    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
+    "published": "2026-12-03",
+    "views": 125,
+    "likes": 0,
+    "comments": 1,
+    "dur": 16,
+    "an_views": 125,
+    "avg_view_s": 9,
+    "avg_view_pct": 59.7,
+    "subs": 0,
+    "shares": 0
+   },
+   "NpAYnp_3k80": {
+    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
+    "published": "2026-12-03",
+    "views": 699,
+    "likes": 1,
+    "comments": 3,
+    "dur": 14,
+    "an_views": 697,
+    "avg_view_s": 10,
+    "avg_view_pct": 73.0,
+    "subs": 0,
+    "shares": 0
+   },
+   "nYZAEfRctDg": {
+    "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
+    "published": "2026-12-03",
+    "views": 186,
+    "likes": 1,
+    "comments": 1,
+    "dur": 15,
+    "an_views": 186,
+    "avg_view_s": 13,
+    "avg_view_pct": 91.6,
+    "subs": 0,
+    "shares": 0
+   }
+  }
+ },
+ "instagram": {
+  "6b2485ae4487d8c969115a59": {
+   "sent": "2026-12-18",
+   "text": "60 hours in the Lands Between for $38.99. Elden Ring costs y",
+   "link": "https://tiktok.com/@ggeconomics/video/7720613188554837266",
+   "service": "tiktok",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  },
+  "6b2485ad1944729d889c6238": {
+   "sent": "2026-12-18",
+   "text": "60 hours in the Lands Between for $38.99. Elden Ring costs y",
+   "link": "https://www.instagram.com/reel/DhFtVKNqX0-/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 142,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 11.71,
+   "averageTimeWatched": 6.57,
+   "reach": 105
+  },
+  "6b24823e4487d8c969102647": {
+   "sent": "2026-12-18",
+   "text": "75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h",
+   "link": "https://tiktok.com/@ggeconomics/video/7720644159228529928",
+   "service": "tiktok",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  },
+  "6b24823d1944729d889b5b82": {
+   "sent": "2026-12-18",
+   "text": "75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h",
+   "link": "https://www.instagram.com/reel/DhF7AstlZ4T/",
+   "service": "instagram"
+  },
+  "6b247f2f51188606e6026102": {
+   "sent": "2026-12-18",
+   "text": "The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6",
+   "link": "https://tiktok.com/@ggeconomics/video/7720783017106590983",
+   "service": "tiktok",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  },
+  "6b247f2ec0c7ba1de1672aa4": {
+   "sent": "2026-12-18",
+   "text": "The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6",
+   "link": "https://www.instagram.com/reel/DhG4wZIlVo9/",
+   "service": "instagram"
+  },
+  "6b2332ef9cdc00899a686ff9": {
+   "sent": "2026-12-17",
+   "text": "An alien ocean for $29.99: Subnautica costs you about $1 an ",
+   "link": "https://www.instagram.com/reel/DhDIeHytArD/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 157,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 13.35,
+   "averageTimeWatched": 6.46,
+   "reach": 124
+  },
+  "6b2332ef5124c03760f2bd48": {
+   "sent": "2026-12-17",
+   "text": "An alien ocean for $29.99: Subnautica costs you about $1 an ",
+   "link": "https://tiktok.com/@ggeconomics/video/7720242124301536564",
+   "service": "tiktok",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.3,
+   "views": 332,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 25.33,
+   "averageTimeWatched": 4.03
+  },
+  "6b232f82b6be098f59446f8f": {
+   "sent": "2026-12-17",
+   "text": "26 hours in a ruined Washington DC for $7.49. The Division 2",
+   "link": "https://tiktok.com/@ggeconomics/video/7720273162054733077",
+   "service": "tiktok",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 148,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 7.57,
+   "averageTimeWatched": 2.86
+  },
+  "6b232f815124c03760f1c784": {
+   "sent": "2026-12-17",
+   "text": "26 hours in a ruined Washington DC for $7.49. The Division 2",
+   "link": "https://www.instagram.com/reel/DhDWRyTF3VE/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 126,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.32,
+   "averageTimeWatched": 4.99,
+   "reach": 103
+  },
+  "6b232c60b6be098f59436e5f": {
+   "sent": "2026-12-17",
+   "text": "Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 fo",
+   "link": "https://tiktok.com/@ggeconomics/video/7720412005072440594",
+   "service": "tiktok",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.93,
+   "views": 108,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 9.18,
+   "averageTimeWatched": 4.35
+  },
+  "6b232c5f5124c03760f0ad83": {
+   "sent": "2026-12-17",
+   "text": "Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 fo",
+   "link": "https://www.instagram.com/reel/DhET_kmNT6B/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 133,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 12.96,
+   "averageTimeWatched": 7.34,
+   "reach": 107
+  },
+  "6b22925b03a025af779e9d03": {
+   "sent": "2026-12-15",
+   "text": "10 hours with Lady Dimitrescu for $9.99. Resident Evil Villa",
+   "link": "https://www.instagram.com/reel/Dg-h4MYhj3f/",
+   "service": "instagram",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.97,
+   "views": 122,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 9.07,
+   "averageTimeWatched": 5.13,
+   "reach": 103
+  },
+  "6b21e09f356d5179d41eca6f": {
+   "sent": "2026-12-16",
+   "text": "9 hours in the Baker house for $7.99. Resident Evil 7 costs ",
+   "link": "https://www.tiktok.com/@ggeconomics/video/7719871067644284178?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "service": "tiktok",
+   "reactions": 3,
+   "comments": 0,
+   "engagementRate": 0.79,
+   "views": 505,
+   "shares": 1,
+   "reach": 0,
+   "totalTimeWatched": 35.05,
+   "averageTimeWatched": 3.66
+  },
+  "6b21e09eeef6e307abf29e71": {
+   "sent": "2026-12-16",
+   "text": "9 hours in the Baker house for $7.99. Resident Evil 7 costs ",
+   "link": "https://www.instagram.com/reel/DhAjrfeCCHR/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 114,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 6.45,
+   "averageTimeWatched": 3.91,
+   "reach": 99
+  },
+  "6b21dde7c3be3b34d9950335": {
+   "sent": "2026-12-16",
+   "text": "A trip to Rapture for $3.99: BioShock costs you 33 cents an ",
+   "link": "https://www.tiktok.com/@ggeconomics/video/7719902022027332882?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "service": "tiktok",
+   "reactions": 5,
+   "comments": 0,
+   "engagementRate": 1.32,
+   "views": 378,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 28.35,
+   "averageTimeWatched": 3.82
+  },
+  "6b21dde6356d5179d41de73f": {
+   "sent": "2026-12-16",
+   "text": "A trip to Rapture for $3.99: BioShock costs you 33 cents an ",
+   "link": "https://www.instagram.com/reel/DhAxXQHhltz/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 127,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.34,
+   "averageTimeWatched": 4.76,
+   "reach": 106
+  },
+  "6b21db7deef6e307abf10a99": {
+   "sent": "2026-12-16",
+   "text": "Day 28 of GTA 6: every story hour costs you $1.47. A movie c",
+   "link": "https://tiktok.com/@ggeconomics/video/7720040990509206836",
+   "service": "tiktok",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.49,
+   "views": 406,
+   "shares": 1,
+   "reach": 0,
+   "totalTimeWatched": 36.67,
+   "averageTimeWatched": 4.47
+  },
+  "6b21db7ceef6e307abf10a97": {
+   "sent": "2026-12-16",
+   "text": "Day 28 of GTA 6: every story hour costs you $1.47. A movie c",
+   "link": "https://www.instagram.com/reel/DhBvUgjJOVf/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 126,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.29,
+   "averageTimeWatched": 5.67,
+   "reach": 109
+  },
+  "6b21c438807eb274112d1cfa": {
+   "sent": "2026-12-15",
+   "text": "10 hours with Lady Dimitrescu for $9.99. Resident Evil Villa",
+   "link": "https://www.tiktok.com/@ggeconomics/video/7719668112215313665?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "service": "tiktok",
+   "reactions": 3,
+   "comments": 0,
+   "engagementRate": 0.86,
+   "views": 348,
+   "shares": 0,
+   "reach": 9,
+   "totalTimeWatched": 26.65,
+   "averageTimeWatched": 3.61
+  },
+  "6b21c43847f497f3275cec45": {
+   "sent": "2026-12-15",
+   "text": "45 hours of Ancient Greece for $11.99. AC Odyssey costs you ",
+   "link": "https://www.tiktok.com/@ggeconomics/video/7719668134080285970?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "service": "tiktok",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.47,
+   "views": 211,
+   "shares": 0,
+   "reach": 10,
+   "totalTimeWatched": 15.72,
+   "averageTimeWatched": 3.53
+  },
+  "6b21ac929c2749b1efa04dff": {
+   "sent": "2026-12-15",
+   "text": "GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4",
+   "link": "https://www.tiktok.com/@ggeconomics/video/7719642065092496661?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "service": "tiktok",
+   "reactions": 3,
+   "comments": 0,
+   "engagementRate": 0.81,
+   "views": 494,
+   "shares": 1,
+   "reach": 38,
+   "totalTimeWatched": 46.35,
+   "averageTimeWatched": 4.8
+  },
+  "6b21ac919c2749b1efa04dfd": {
+   "sent": "2026-12-15",
+   "text": "GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4",
+   "link": "https://www.instagram.com/reel/Dg--GJcoSFe/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 132,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 12.87,
+   "averageTimeWatched": 6.9,
+   "reach": 112
+  },
+  "6b2144543adace5c5124dc2e": {
+   "sent": "2026-12-14",
+   "text": "24.5 hours of parkour and zombies for $5.99. Dying Light 2 c",
+   "link": "https://www.instagram.com/reel/Dg7oCAhJHXK/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 148,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 13.06,
+   "averageTimeWatched": 6.17,
+   "reach": 126
+  },
+  "6b2144543adace5c5124dc2d": {
+   "sent": "2026-12-15",
+   "text": "GTA 6 keeps getting cheaper: 26 days in, every story hour co",
+   "link": "https://www.instagram.com/reel/Dg9B5mYzrim/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0.91,
+   "views": 132,
+   "shares": 0,
+   "saves": 1,
+   "totalTimeWatched": 11.18,
+   "averageTimeWatched": 6.04,
+   "reach": 110
+  },
+  "6b2144543adace5c5124dc2c": {
+   "sent": "2026-12-15",
+   "text": "45 hours of Ancient Greece for $11.99. AC Odyssey costs you ",
+   "link": "https://www.instagram.com/reel/Dg9-_zYO_lL/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 116,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 7.53,
+   "averageTimeWatched": 4.26,
+   "reach": 106
+  },
+  "6b1fef4624b7156dcf03800b": {
+   "sent": "2026-12-14",
+   "text": "27 hours in the Mojave for $9.99. Fallout: New Vegas costs y",
+   "link": "https://www.instagram.com/reel/Dg7aLKShkqw/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0.81,
+   "views": 149,
+   "shares": 0,
+   "saves": 1,
+   "totalTimeWatched": 12.47,
+   "averageTimeWatched": 6.08,
+   "reach": 124
+  },
+  "6b1fef4624b7156dcf03800a": {
+   "sent": "2026-12-13",
+   "text": "GTA 6 costs $20 more than Cyberpunk 2077, but every hour of ",
+   "link": "https://www.instagram.com/reel/Dg6A-KavgsO/",
+   "service": "instagram",
+   "reactions": 3,
+   "comments": 0,
+   "engagementRate": 0.35,
+   "views": 1419,
+   "shares": 0,
+   "saves": 1,
+   "totalTimeWatched": 129.64,
+   "averageTimeWatched": 6.8,
+   "reach": 1140
+  },
+  "6b1fef4624b7156dcf038009": {
+   "sent": "2026-12-13",
+   "text": "11.5 hours in Columbia for $7. BioShock Infinite costs you 6",
+   "link": "https://www.instagram.com/reel/Dg5DHgPCtT0/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 142,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.65,
+   "averageTimeWatched": 5.76,
+   "reach": 111
+  },
+  "6b1e9dbc883295b777b481e1": {
+   "sent": "2026-12-12",
+   "text": "18 hours of zombie parkour for $2.49. Dying Light costs you ",
+   "link": "https://www.instagram.com/reel/Dg2eVfzygVf/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 137,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 11.64,
+   "averageTimeWatched": 6.35,
+   "reach": 110
+  },
+  "6b1e9dbc883295b777b481e0": {
+   "sent": "2026-12-13",
+   "text": "61.5 hours of Viking raids for $5.99. Assassin's Creed Valha",
+   "link": "https://www.instagram.com/reel/Dg41Y6JhbFv/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0.94,
+   "views": 122,
+   "shares": 0,
+   "saves": 1,
+   "totalTimeWatched": 8.44,
+   "averageTimeWatched": 4.77,
+   "reach": 106
+  },
+  "6b1e9dbc883295b777b481df": {
+   "sent": "2026-12-12",
+   "text": "Game of the Year, 8 trophies, and it costs you $1.48 an hour",
+   "link": "https://www.instagram.com/reel/Dg3cGsrBxe0/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 122,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.52,
+   "averageTimeWatched": 4.87,
+   "reach": 105
+  },
+  "6b1d4c3204b4966b3f447a65": {
+   "sent": "2026-12-11",
+   "text": "The new Game of the Year costs you less per hour than last y",
+   "link": "https://www.instagram.com/reel/Dg03VOdyMmc/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 148,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 16.31,
+   "averageTimeWatched": 8.16,
+   "reach": 119
+  },
+  "6b1d4c3204b4966b3f447a64": {
+   "sent": "2026-12-12",
+   "text": "46.5 hours of monster hunting for $7.79: that's 17 cents an ",
+   "link": "https://www.instagram.com/reel/Dg2Qs_9hT8a/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 131,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 12.83,
+   "averageTimeWatched": 7.33,
+   "reach": 106
+  },
+  "6b1d4c3204b4966b3f447a63": {
+   "sent": "2026-12-11",
+   "text": "36.5 hours of Deacon and the Freakers for $39.99. That's $1.",
+   "link": "https://www.instagram.com/reel/Dgz5jtyxVsG/",
+   "service": "instagram",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.74,
+   "views": 166,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 13.68,
+   "averageTimeWatched": 6.08,
+   "reach": 136
+  },
+  "6b1bfe2ce2f63d1183dbce77": {
+   "sent": "2026-12-10",
+   "text": "Game of the Year 2020, 23 hours for $49.99: The Last of Us P",
+   "link": "https://www.instagram.com/reel/DgxUyAfqVkx/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 16,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0.62,
+   "averageTimeWatched": 2.86,
+   "reach": 12
+  },
+  "6b1bfe2ce2f63d1183dbce76": {
+   "sent": "2026-12-10",
+   "text": "Game of the Year favourite tonight, and you paid $1.51 an ho",
+   "link": "https://www.instagram.com/reel/DgySkXjhxUw/",
+   "service": "instagram",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.89,
+   "views": 139,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 13.95,
+   "averageTimeWatched": 7.61,
+   "reach": 112
+  },
+  "6b1bfe2ce2f63d1183dbce75": {
+   "sent": "2026-12-11",
+   "text": "71 hours of story for $69.99: Crimson Desert costs you 99 ce",
+   "link": "https://www.instagram.com/reel/Dgzryq4h5eI/",
+   "service": "instagram",
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.88,
+   "views": 144,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.99,
+   "averageTimeWatched": 5.78,
+   "reach": 114
+  },
+  "6b1aa91faf67df20395ff345": {
+   "sent": "2026-12-09",
+   "text": "Last year's Game of the Year nominee: 56 hours of Kingdom Co",
+   "link": "https://www.instagram.com/reel/Dguv6IgQwCL/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 142,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 11.95,
+   "averageTimeWatched": 6.34,
+   "reach": 116
+  },
+  "6b1aa91faf67df20395ff344": {
+   "sent": "2026-12-09",
+   "text": "Tomorrow's Game of the Year favourite vs the 2022 winner: GT",
+   "link": "https://www.instagram.com/reel/DgvtszRIw13/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 125,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 9.93,
+   "averageTimeWatched": 5.51,
+   "reach": 108
+  },
+  "6b1aa91faf67df20395ff343": {
+   "sent": "2026-12-10",
+   "text": "28 hours of Fallout 4 for $19.99. That's 71 cents an hour, l",
+   "link": "https://www.instagram.com/reel/DgxG_8XQ-Sj/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 120,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.65,
+   "averageTimeWatched": 5.04,
+   "reach": 104
+  },
+  "6b195794e824a25df376f0ae": {
+   "sent": "2026-12-08",
+   "text": "Half price this week: 27 hours of Hollow Knight for $7.49. T",
+   "link": "https://www.instagram.com/reel/DgsLHsGvpjf/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0.88,
+   "views": 134,
+   "shares": 1,
+   "saves": 0,
+   "totalTimeWatched": 11.29,
+   "averageTimeWatched": 6.1,
+   "reach": 113
+  },
+  "6b195794e824a25df376f0ac": {
+   "sent": "2026-12-08",
+   "text": "Game of the Year race, per hour: GTA 6 costs you $1.52, Resi",
+   "link": "https://www.instagram.com/reel/DgtI8GStINZ/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 121,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.64,
+   "averageTimeWatched": 4.84,
+   "reach": 107
+  },
+  "6b195794e824a25df376f09b": {
+   "sent": "2026-12-09",
+   "text": "Game of the Year 2023 for 80 cents an hour: 75 hours of Bald",
+   "link": "https://www.instagram.com/reel/DguhpPfq9yR/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 133,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.01,
+   "averageTimeWatched": 5.31,
+   "reach": 112
+  },
+  "6b18060a3584a07ca76dd7a3": {
+   "sent": "2026-12-07",
+   "text": "Rockstar vs Rockstar: GTA 6 costs you $1.52 an hour, Red Dea",
+   "link": "https://www.instagram.com/reel/DgqkG1fB1PT/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 123,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.88,
+   "averageTimeWatched": 5.94,
+   "reach": 109
+  },
+  "6b18060a3584a07ca76dd7a0": {
+   "sent": "2026-12-07",
+   "text": "The Witcher 3 is $19.99 this week. 52 hours of story for 38\u00a2",
+   "link": "https://www.instagram.com/reel/DgpmbY3Oi5V/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 141,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.6,
+   "averageTimeWatched": 4.78,
+   "reach": 108
+  },
+  "6b18060a3584a07ca76dd796": {
+   "sent": "2026-12-08",
+   "text": "A Game of the Year nominee for $1.94 an hour: Phantom Blade ",
+   "link": "https://www.instagram.com/reel/Dgr9Z85hXTi/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 118,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 9.55,
+   "averageTimeWatched": 5.36,
+   "reach": 107
+  },
+  "6b16b480d587e1c65f6242b7": {
+   "sent": "2026-12-06",
+   "text": "80 hours of GTA 6 for $79.99. A dollar an hour, and Rockstar",
+   "link": "https://www.instagram.com/reel/Dgn_VlBJavy/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 110,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.29,
+   "averageTimeWatched": 4.93,
+   "reach": 103
+  },
+  "6b16b480d587e1c65f6242ac": {
+   "sent": "2026-12-07",
+   "text": "Last year's Game of the Year is $47.99 right now. 29.5 hours",
+   "link": "https://www.instagram.com/reel/DgpYo4vhVZM/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 142,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 12.88,
+   "averageTimeWatched": 6.28,
+   "reach": 124
+  },
+  "6b16b480d587e1c65f6242aa": {
+   "sent": "2026-12-06",
+   "text": "Dark Souls 3 is half price until tomorrow: 97\u00a2 an hour of dy",
+   "link": "https://www.instagram.com/reel/DgnBj4lCx1G/",
+   "service": "instagram",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 122,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 8.53,
+   "averageTimeWatched": 4.74,
+   "reach": 108
+  }
+ },
+ "trending": [
+  {
+   "title": "I Secretly Made a Viral Game",
+   "channel": "Dani",
+   "views": 3369832,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "100,000 Player Minecraft War: Nether VS Overworld",
+   "channel": "Parrot",
+   "views": 733317,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Final Life: Episode 8 - THE FINALE!",
+   "channel": "Grian",
+   "views": 586396,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "This Might Be The Best Christmas Horror Game\u2026",
+   "channel": "CaseOh",
+   "views": 1248748,
+   "published": "2026-12-17"
+  },
+  {
+   "title": "ROBLOX THE HOB!",
+   "channel": "Foltyn",
+   "views": 224568,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Digging a Hole Until This Server Bans Me",
+   "channel": "Yeah Jaron",
+   "views": 675807,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "skibidi toilet 83 (full episode)",
+   "channel": "skibidi",
+   "views": 2986985,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "FIRST CHESS UPDATE IN 2000 YEARS",
+   "channel": "GothamChess",
+   "views": 1062542,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1242148,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "How the f*ck is this only day two??",
+   "channel": "Asmongold TV  ",
+   "views": 438774,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "FINAL LIFE: End of an era",
+   "channel": "Mumbo Jumbo",
+   "views": 230861,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Using //GOOGLE to Cheat in a Build Competition! (Minecraft)",
+   "channel": "Cash",
+   "views": 376638,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "We Played Beerio Kart... It Got Out Of Hand.",
+   "channel": "Joe Bart Games",
+   "views": 187796,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Good Game - FINAL LIFE #8",
+   "channel": "GeminiTay",
+   "views": 197039,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Can 1 Champion beat 4 Silvers?",
+   "channel": "Jynxzi",
+   "views": 1017148,
+   "published": "2026-12-17"
+  },
+  {
+   "title": "Speed Chess Championship XI: #1 Magnus v. Abdusattorov With Ticket To London On The Line! QF",
+   "channel": "Chess.com",
+   "views": 1255512,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "never invite a trapper to your minecraft server",
+   "channel": "JudeLow",
+   "views": 1696753,
+   "published": "2026-12-17"
+  },
+  {
+   "title": "The Usual, Please & Creepy Games | Joe Bartolozzi",
+   "channel": "Joe Bart VODs",
+   "views": 181463,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "4 vs 1,000,000 Player Manhunt in GTA 5...",
+   "channel": "TechyCrew",
+   "views": 350420,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "I Added a Minecraft Ragdoll Mod...",
+   "channel": "TechyCraft",
+   "views": 310831,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "The Worst Pok\u00e9mon You Used",
+   "channel": "MandJTV",
+   "views": 254691,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Attempting EVERY Mega Pok\u00e9mon",
+   "channel": "Jacob Alpharad",
+   "views": 79019,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "I Have To Hammer 1,000,000 Nails in Roblox...",
+   "channel": "Techys",
+   "views": 169975,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "\ud83d\udd34Robbing BANK and GANGS in GTA 6",
+   "channel": "Lucky Chamu",
+   "views": 293717,
+   "published": "2026-12-18"
+  }
+ ],
+ "notes": [
+  "retention b9meOvkw7yY: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM",
+  "REACH ALARM: tiktok 0 views: 60 hours in the Lands Between for $38.99 | tiktok 0 views: 75 hours of Baldur's Gate 3 for $38.99.  | instagram 0 views: 75 hours of Baldur's Gate 3 for $38.99.  | tiktok 0 views: The Witcher 3 gives you 52 hours for $19 | instagram 0 views: The Witcher 3 gives you 52 hours for $19 | youtube 15 views after 24h: GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour | youtube 4 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo"
+ ],
+ "outliers": [
+  [
+   39.59285018805467,
+   56257,
+   9310,
+   "DivineBhakti \ud83e\udd9a\ud83d\udcff",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3\u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902#motivation #upay #viral"
+  ],
+  [
+   36.57045586290317,
+   10032900,
+   2160,
+   "ELIgible",
+   "GTA 6: His Wife Must See This Receipt \ud83d\udc80"
+  ],
+  [
+   22.156460714513383,
+   6209936,
+   3610,
+   "MimiVII",
+   "GTA 6 Jason & Lucia \u2764\ufe0f Which One Is Correct? 1 or 2? \ud83d\udc40 #shorts"
+  ],
+  [
+   21.43481280479176,
+   3902168,
+   18200,
+   "movie shorts-Ra",
+   "Likes last digit = ur OREO GTA 6 edition! \ud83d\uddff"
+  ],
+  [
+   19.562222096519776,
+   4134997,
+   184000,
+   "Ryezy",
+   "Rockstar Kept This Joke Going For 20 Years || #shorts #gta6"
+  ],
+  [
+   15.701171978867128,
+   7043684,
+   65400,
+   "DoubleJump2K",
+   "not today grandma! \ud83e\udd19 #gta6"
+  ],
+  [
+   13.204709654144947,
+   334340,
+   2740,
+   "Tishan Gaming",
+   "TAG JONATHAN FUNNY STREAM\ud83d\ude02 #shorts #trending #esports #jonathan"
+  ],
+  [
+   11.659004142559033,
+   2055952,
+   99900,
+   "Jaycerr",
+   "New PERFECT Bank Robbery Guide (Pro Stealth) \ud83e\udd2f\ud83d\udc40 | GTA 6"
+  ],
+  [
+   8.382271104592132,
+   2454916,
+   312000,
+   "Jimmy Cruck",
+   "Attempt 6 was\ud83e\udd23\ud83d\udd25 #gta6 #gta #gta5 #gtavi #gta6trailer #gta6news #shorts"
+  ],
+  [
+   7.002029961642593,
+   2838,
+   2140,
+   "Vansh video \ud83d\udcf8",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947 \u092f\u0939 3 \u0915\u093e\u092e 14 ,20 ,21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u093f\u092f\u093e 3 \u0924\u093e\u0930\u0940\u0916#shorts#pardeepmishraofficial\ud83c\udf39"
+  ],
+  [
+   5.610192004006118,
+   4373468,
+   2680000,
+   "Mu Mu Life Diary",
+   "Love lives in daily life and every trip #gta  #gta6  #shorts #kpop"
+  ],
+  [
+   5.165770469634944,
+   236646,
+   17400,
+   "Ripslon",
+   "Diese Debatte nimmt kein Ende #gta #gaming"
+  ],
+  [
+   4.792841231410106,
+   288192,
+   3360,
+   "DEXA ESPORTS ",
+   "Saumraj's Tough Choice: Destro or Jonathan? \ud83e\udd2f #8bitThug #Saumaraj #Jonathan #BGMIcommunity"
+  ],
+  [
+   4.745112339498287,
+   5063403,
+   143000,
+   "Tashu Tutorial ",
+   "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
+  ],
+  [
+   4.532597741189874,
+   127313,
+   7160,
+   "Bantai Playz",
+   "ROBLOX IS GIVING EVERYONE FREE GIFTS! \ud83c\udf81\ud83e\udd2f"
+  ],
+  [
+   4.410552606188604,
+   458922,
+   8730,
+   "KiLLTeN Gaming",
+   "BIGG BOSS 20| FIR POLICE COMPLAIN AGAINST SCOUT BB FOR CALLING YUNG? #shorts"
+  ],
+  [
+   3.7111046040720894,
+   5866,
+   32600,
+   "cuty_pankhu",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3 \u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902#pardeepmishrajitotke"
+  ],
+  [
+   3.394078161466813,
+   5034,
+   5100,
+   "Digital Brahmin",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0939 3 \u0915\u093e\u092e \u0964 14,20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0939 \u0924\u0940\u0928\u094b\u0902 \u0924\u093e\u0930\u0940\u0916\u0947\u0902 \u0939\u0948#short"
+  ],
+  [
+   3.3191551310012994,
+   7558,
+   22600,
+   "Astro Upay",
+   "14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u094b \u091c\u0930\u0942\u0930 \u0915\u0930\u0947\u0902 \u092f\u0947 \u091a\u092e\u0924\u094d\u0915\u093e\u0930\u0940 \u0909\u092a\u093e\u092f\ud83d\ude4f#pandit_pradeep_ji_mishra #shorts #mahadev #yt"
+  ],
+  [
+   3.0851251650759153,
+   5235833,
+   222000,
+   "Zexx edits",
+   "Gta 6 Aura... \ud83d\udd25"
+  ]
+ ],
+ "ig_graph": {
+  "18125395271601364": {
+   "sent": "2026-12-18",
+   "type": "reel",
+   "caption": "The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6 gives you 56 for $79.99. Your call.\nGTA 6 is $79.99 for a 56-hour main story (HowLongToBeat): $1.43 an hour. The Witcher 3 (Remastered) is $19.99 in the Steam Winter Sale (60% off, until 4 Jan) for 52 hours: 38 cents. At its full $49.99 it",
+   "link": "https://www.instagram.com/reel/DhG4wZIlVo9/",
+   "likes": 0,
+   "comments": 0,
+   "views": 138,
+   "reach": 114,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6550
+  },
+  "18136257166838586": {
+   "sent": "2026-12-18",
+   "type": "reel",
+   "caption": "75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an hour in the Winter Sale.\nBaldur's Gate 3 is $38.99 in the Steam Winter Sale (35% off $59.99, until 4 Jan). HowLongToBeat players average 75 hours for the main story: 52 cents an hour. At full price it's 80 cents. Go 100% (146 h) and it's 27 ",
+   "link": "https://www.instagram.com/reel/DhF7AstlZ4T/",
+   "likes": 0,
+   "comments": 0,
+   "views": 128,
+   "reach": 110,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4680
+  },
+  "18418042723092434": {
+   "sent": "2026-12-18",
+   "type": "reel",
+   "caption": "60 hours in the Lands Between for $38.99. Elden Ring costs you 65 cents an hour this Winter Sale.\nElden Ring is $38.99 in the Steam Winter Sale (35% off $59.99, until 4 Jan). HowLongToBeat players average 60 hours for the main story: 65 cents an hour. At full price it's $1. Go 100% (136.5 h) and it'",
+   "link": "https://www.instagram.com/reel/DhFtVKNqX0-/",
+   "likes": 0,
+   "comments": 0,
+   "views": 147,
+   "reach": 109,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6519
+  },
+  "18233617306331545": {
+   "sent": "2026-12-17",
+   "type": "reel",
+   "caption": "Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 for $79.99. One is cheaper per hour.\nGTA 6 is $79.99 for a 55-hour main story (HowLongToBeat): $1.45 an hour. Zelda: Tears of the Kingdom is $69.99 for 59.5 hours: $1.18. Neither is on Steam, so today's Winter Sale won't touch them (some stor",
+   "link": "https://www.instagram.com/reel/DhET_kmNT6B/",
+   "likes": 0,
+   "comments": 0,
+   "views": 133,
+   "reach": 107,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7335
+  },
+  "17907338721370705": {
+   "sent": "2026-12-17",
+   "type": "reel",
+   "caption": "26 hours in a ruined Washington DC for $7.49. The Division 2 costs you 29 cents an hour, today only.\nThe Division 2 is $7.49 on Steam until today, 10 AM PT (75% off $29.99). HowLongToBeat players average 26 hours for the main story: 29 cents an hour. At the full $29.99 it's $1.15. Go 100% (103.5 h) ",
+   "link": "https://www.instagram.com/reel/DhDWRyTF3VE/",
+   "likes": 0,
+   "comments": 0,
+   "views": 126,
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4993
+  },
+  "18665093437001412": {
+   "sent": "2026-12-17",
+   "type": "reel",
+   "caption": "An alien ocean for $29.99: Subnautica costs you about $1 an hour. A movie costs $6.\nSubnautica is $29.99 on Steam (full price, 17 Dec). HowLongToBeat players average 29.5 hours for the main story: $1.02 an hour. Go 100% (51.5 h) and it's 58 cents. A $12 movie for 2 hours is $6 an hour. Our own math.",
+   "link": "https://www.instagram.com/reel/DhDIeHytArD/",
+   "likes": 0,
+   "comments": 0,
+   "views": 157,
+   "reach": 124,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6458
+  },
+  "18361278580173468": {
+   "sent": "2026-12-16",
+   "type": "reel",
+   "caption": "Day 28 of GTA 6: every story hour costs you $1.47. A movie costs $6. No Steam sale is coming for it.\n28 days after launch, HowLongToBeat players put GTA 6's main story at 54.5 hours. At $79.99 that's $1.47 an hour. Steam's Winter Sale starts tomorrow, but GTA 6 isn't on PC, so this is the price. A $",
+   "link": "https://www.instagram.com/reel/DhBvUgjJOVf/",
+   "likes": 0,
+   "comments": 0,
+   "views": 126,
+   "reach": 109,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5665
+  },
+  "18223686850347580": {
+   "sent": "2026-12-16",
+   "type": "reel",
+   "caption": "A trip to Rapture for $3.99: BioShock costs you 33 cents an hour until tomorrow.\nBioShock is $3.99 on Steam until 17 Dec, 10 AM PT (80% off $19.99). HowLongToBeat players average 12 hours for the main story: 33 cents an hour. At the full $19.99 it's $1.67. Go 100% (23.5 h) and it's 17 cents. A $12 m",
+   "link": "https://www.instagram.com/reel/DhAxXQHhltz/",
+   "likes": 0,
+   "comments": 0,
+   "views": 127,
+   "reach": 106,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4765
+  },
+  "17920940535544736": {
+   "sent": "2026-12-16",
+   "type": "reel",
+   "caption": "9 hours in the Baker house for $7.99. Resident Evil 7 costs you 89 cents an hour until tomorrow.\nResident Evil 7 is $7.99 on Steam until 17 Dec, 10 AM PT (60% off $19.99). HowLongToBeat players average 9 hours for the main story: 89 cents an hour. At the full $19.99 it's $2.22. Go 100% (28.5 h) and ",
+   "link": "https://www.instagram.com/reel/DhAjrfeCCHR/",
+   "likes": 0,
+   "comments": 0,
+   "views": 114,
+   "reach": 99,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3907
+  },
+  "17974213956076743": {
+   "sent": "2026-12-15",
+   "type": "reel",
+   "caption": "GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.47. Both beat a $6-an-hour movie.\nGTA 6 is $79.99 for a 54.5-hour main story (HowLongToBeat): $1.47 an hour. GTA 5 Enhanced is $14.99 on Steam right now (50% off) for about 32 hours: 47 cents. The deal ends Thursday 17 Dec, 10 AM PT. A $12 m",
+   "link": "https://www.instagram.com/reel/Dg--GJcoSFe/",
+   "likes": 0,
+   "comments": 0,
+   "views": 132,
+   "reach": 112,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6897
+  },
+  "18131846071872323": {
+   "sent": "2026-12-15",
+   "type": "reel",
+   "caption": "10 hours with Lady Dimitrescu for $9.99. Resident Evil Village costs you $1 an hour this week.\nResident Evil Village is $9.99 on Steam until 17 Dec (75% off). HowLongToBeat players average 10 hours for the main story: $1 an hour. At the full $39.99 it's $4. Go 100% (38.5 h) and it's 26 cents. A $12 ",
+   "link": "https://www.instagram.com/reel/Dg-h4MYhj3f/",
+   "likes": 1,
+   "comments": 0,
+   "views": 122,
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5132
+  },
+  "18657907483028353": {
+   "sent": "2026-12-15",
+   "type": "reel",
+   "caption": "45 hours of Ancient Greece for $11.99. AC Odyssey costs you 26 cents an hour this week.\nAssassin's Creed Odyssey is $11.99 on Steam until 17 Dec (80% off). HowLongToBeat players average 45.5 hours for the main story: 26 cents an hour. At the full $59.99 it's $1.32. Go 100% (145.5 h) and it's 8 cents",
+   "link": "https://www.instagram.com/reel/Dg9-_zYO_lL/",
+   "likes": 0,
+   "comments": 0,
+   "views": 116,
+   "reach": 106,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4262
+  },
+  "18063076100655440": {
+   "sent": "2026-12-15",
+   "type": "reel",
+   "caption": "GTA 6 keeps getting cheaper: 26 days in, every story hour costs you $1.45. A movie costs $6.\n26 days after launch, HowLongToBeat players put GTA 6's main story at 55 hours (it was 52.5 a week ago). At $79.99 that's $1.45 an hour, and the longer people play, the cheaper each hour gets. Go 100% (123 h",
+   "link": "https://www.instagram.com/reel/Dg9B5mYzrim/",
+   "likes": 0,
+   "comments": 0,
+   "views": 132,
+   "reach": 110,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6043
+  },
+  "18108846563546946": {
+   "sent": "2026-12-14",
+   "type": "reel",
+   "caption": "24.5 hours of parkour and zombies for $5.99. Dying Light 2 costs you 24 cents an hour this week.\nDying Light 2 Stay Human is $5.99 on Steam until 17 Dec (90% off). HowLongToBeat players average 24.5 hours for the main story: 24 cents an hour. At the full $59.99 it's $2.45. A $12 movie ticket for 2 h",
+   "link": "https://www.instagram.com/reel/Dg7oCAhJHXK/",
+   "likes": 0,
+   "comments": 0,
+   "views": 148,
+   "reach": 126,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6168
+  },
+  "17896501098449553": {
+   "sent": "2026-12-14",
+   "type": "reel",
+   "caption": "27 hours in the Mojave for $9.99. Fallout: New Vegas costs you 37 cents an hour, 16 years later.\nFallout: New Vegas is $9.99 on Steam. HowLongToBeat players average 27 hours for the main story: 37 cents an hour. Go 100% (131 h) and it's 8 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own ",
+   "link": "https://www.instagram.com/reel/Dg7aLKShkqw/",
+   "likes": 0,
+   "comments": 0,
+   "views": 149,
+   "reach": 124,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6083
+  },
+  "17993238549082042": {
+   "sent": "2026-12-13",
+   "type": "reel",
+   "caption": "GTA 6 costs $20 more than Cyberpunk 2077, but every hour of it is 84 cents cheaper.\nGTA 6 is $79.99 for about 54.5 hours of main story (HowLongToBeat): $1.47 an hour. Cyberpunk 2077 is $59.99 on Steam for about 26 hours: $2.31 an hour. The more expensive game is the cheaper hour. A $12 movie ticket ",
+   "link": "https://www.instagram.com/reel/Dg6A-KavgsO/",
+   "likes": 3,
+   "comments": 0,
+   "views": 1419,
+   "reach": 1140,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 6799
+  },
+  "18033683267919792": {
+   "sent": "2026-12-13",
+   "type": "reel",
+   "caption": "11.5 hours in Columbia for $7. BioShock Infinite costs you 61 cents an hour this week.\nBioShock Infinite is $7 on Steam until 18 Dec (65% off). HowLongToBeat players average 11.5 hours for the main story: 61 cents an hour. At the full $19.99 it's $1.74. A $12 movie ticket for 2 hours is $6 an hour. ",
+   "link": "https://www.instagram.com/reel/Dg5DHgPCtT0/",
+   "likes": 0,
+   "comments": 0,
+   "views": 142,
+   "reach": 111,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5758
+  },
+  "18390837967233384": {
+   "sent": "2026-12-13",
+   "type": "reel",
+   "caption": "61.5 hours of Viking raids for $5.99. Assassin's Creed Valhalla costs you 10 cents an hour this week.\nAssassin's Creed Valhalla is $5.99 on Steam until 17 Dec (90% off). HowLongToBeat players average 61.5 hours for the main story: 10 cents an hour. Even at the full $59.99 it's 98 cents. A $12 movie ",
+   "link": "https://www.instagram.com/reel/Dg41Y6JhbFv/",
+   "likes": 0,
+   "comments": 0,
+   "views": 122,
+   "reach": 106,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4774
+  },
+  "17911521648672233": {
+   "sent": "2026-12-12",
+   "type": "reel",
+   "caption": "Game of the Year, 8 trophies, and it costs you $1.48 an hour. A movie costs $6.\nGTA 6 is Game of the Year, with 8 wins at The Game Awards on the Push Square and GamesBeat winners lists (Variety counts 10). At $79.99 and HowLongToBeat's 54-hour main story, that's $1.48 an hour. Go 100% (119 h) and it",
+   "link": "https://www.instagram.com/reel/Dg3cGsrBxe0/",
+   "likes": 0,
+   "comments": 0,
+   "views": 122,
+   "reach": 105,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4866
+  },
+  "17982508626171633": {
+   "sent": "2026-12-12",
+   "type": "reel",
+   "caption": "18 hours of zombie parkour for $2.49. Dying Light costs you 14 cents an hour this week.\nDying Light is $2.49 on Steam until 17 Dec (90% off). HowLongToBeat players average 18 hours for the main story: 14 cents an hour. At the full $24.99 it's $1.39. A $12 movie ticket for 2 hours is $6 an hour. Our ",
+   "link": "https://www.instagram.com/reel/Dg2eVfzygVf/",
+   "likes": 0,
+   "comments": 0,
+   "views": 137,
+   "reach": 110,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6350
+  },
+  "18122157029584740": {
+   "sent": "2026-12-12",
+   "type": "reel",
+   "caption": "46.5 hours of monster hunting for $7.79: that's 17 cents an hour, and a movie costs you $6.\nMonster Hunter: World is $7.79 on Steam this week (74% off, until 17 Dec). HowLongToBeat players average 46.5 hours for the main story: 17 cents an hour. Even at the full $29.99 it's 64 cents. A $12 movie tic",
+   "link": "https://www.instagram.com/reel/Dg2Qs_9hT8a/",
+   "likes": 0,
+   "comments": 0,
+   "views": 131,
+   "reach": 106,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7332
+  },
+  "18134915332830263": {
+   "sent": "2026-12-11",
+   "type": "reel",
+   "caption": "The new Game of the Year costs you less per hour than last year's: GTA 6 $1.48, Expedition 33 $1.63.\nGTA 6 just won Game of the Year at The Game Awards. At $79.99 for about 54 hours of main story (HowLongToBeat) it costs you $1.48 an hour. Last year's winner, Clair Obscur: Expedition 33, is $47.99 o",
+   "link": "https://www.instagram.com/reel/Dg03VOdyMmc/",
+   "likes": 0,
+   "comments": 0,
+   "views": 148,
+   "reach": 119,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 8156
+  },
+  "17983374687132093": {
+   "sent": "2026-12-11",
+   "type": "reel",
+   "caption": "36.5 hours of Deacon and the Freakers for $39.99. That's $1.10 an hour, a movie is $6.\nDays Gone is $39.99 on Steam. HowLongToBeat players average 36.5 hours for the main story: $1.10 an hour (Bend's own estimate is 30-35 h). Go 100% (65.5 h) and it's 61 cents. A $12 movie ticket for 2 hours is $6 a",
+   "link": "https://www.instagram.com/reel/Dgz5jtyxVsG/",
+   "likes": 1,
+   "comments": 0,
+   "views": 166,
+   "reach": 136,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6080
+  },
+  "18086094836443776": {
+   "sent": "2026-12-11",
+   "type": "reel",
+   "caption": "71 hours of story for $69.99: Crimson Desert costs you 99 cents an hour, a movie costs $6.\nCrimson Desert just won Best Community Support at The Game Awards. It's $69.99 on Steam, and HowLongToBeat players average 71 hours for the main story: 99 cents an hour (Pearl Abyss said 50-80 h). Go 100% (254",
+   "link": "https://www.instagram.com/reel/Dgzryq4h5eI/",
+   "likes": 1,
+   "comments": 0,
+   "views": 144,
+   "reach": 114,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5782
+  },
+  "18003375494822903": {
+   "sent": "2026-12-10",
+   "type": "reel",
+   "caption": "Game of the Year favourite tonight, and you paid $1.51 an hour for it: GTA 6 at The Game Awards.\nGTA 6 has 8 nominations at The Game Awards tonight, the most of any game, Game of the Year included. You paid $79.99 for about 53 hours of main story (HowLongToBeat): $1.51 an hour. With side content (82",
+   "link": "https://www.instagram.com/reel/DgySkXjhxUw/",
+   "likes": 1,
+   "comments": 0,
+   "views": 139,
+   "reach": 112,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 7606
+  },
+  "18029222903928416": {
+   "sent": "2026-12-10",
+   "type": "reel",
+   "caption": "Game of the Year 2020, 23 hours for $49.99: The Last of Us Part 2 costs you $2.17 an hour.\nThe Last of Us Part II Remastered is $49.99 on Steam. HowLongToBeat players average 23 hours for the story (GameSpot says 23-27): $2.17 an hour. Go 100% (45 h) and it's $1.11. It won Game of the Year in 2020; ",
+   "link": "https://www.instagram.com/reel/DgxUyAfqVkx/",
+   "likes": 0,
+   "comments": 0,
+   "views": 16,
+   "reach": 12,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2859
+  },
+  "18118073881871075": {
+   "sent": "2026-12-10",
+   "type": "reel",
+   "caption": "28 hours of Fallout 4 for $19.99. That's 71 cents an hour, less than a cup of coffee.\nFallout 4 is $19.99 on Steam. HowLongToBeat players average 28 hours for the main story: 71 cents an hour. Go 100% (160 h) and it's 12 cents. A $12 movie ticket for 2 hours is $6 an hour. Our own math.\nHow many hou",
+   "link": "https://www.instagram.com/reel/DgxG_8XQ-Sj/",
+   "likes": 0,
+   "comments": 0,
+   "views": 120,
+   "reach": 104,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5041
+  },
+  "18134557369772455": {
+   "sent": "2026-12-09",
+   "type": "reel",
+   "caption": "Tomorrow's Game of the Year favourite vs the 2022 winner: GTA 6 costs you $1.51 an hour, Elden Ring $1.\nGTA 6 is $79.99 for about 53 hours of main story (HowLongToBeat): $1.51 an hour. Elden Ring, Game of the Year 2022, is $59.99 for about 60 hours: $1. Tomorrow GTA 6 goes for Game of the Year at Th",
+   "link": "https://www.instagram.com/reel/DgvtszRIw13/",
+   "likes": 0,
+   "comments": 0,
+   "views": 125,
+   "reach": 108,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5514
+  },
+  "18177130564460475": {
+   "sent": "2026-12-09",
+   "type": "reel",
+   "caption": "Last year's Game of the Year nominee: 56 hours of Kingdom Come 2 for $59.99. That's $1.07 an hour.\nKingdom Come: Deliverance II is $59.99 on Steam. HowLongToBeat players average 56 hours for the main story: $1.07 an hour (PCGamesN finished it in about 50, so $1.20). Go 100% (149 h) and it's 40 cents",
+   "link": "https://www.instagram.com/reel/Dguv6IgQwCL/",
+   "likes": 0,
+   "comments": 0,
+   "views": 142,
+   "reach": 116,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6343
+  },
+  "18147102556612296": {
+   "sent": "2026-12-09",
+   "type": "reel",
+   "caption": "Game of the Year 2023 for 80 cents an hour: 75 hours of Baldur's Gate 3 for $59.99.\nBaldur's Gate 3, Game of the Year 2023, is $59.99 on Steam. HowLongToBeat players average 75 hours for the main story (Larian says 75-100): 80 cents an hour. Go 100% (146 h) and it's 41 cents. A $12 movie ticket for ",
+   "link": "https://www.instagram.com/reel/DguhpPfq9yR/",
+   "likes": 0,
+   "comments": 0,
+   "views": 133,
+   "reach": 112,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5312
+  },
+  "18022733948960843": {
+   "sent": "2026-12-08",
+   "type": "reel",
+   "caption": "Game of the Year race, per hour: GTA 6 costs you $1.52, Resident Evil Requiem $3.63. Who wins Thursday?\nBoth are up for Game of the Year at The Game Awards on 10 Dec. GTA 6 is $79.99 for about 52.5 hours of main story (HowLongToBeat): $1.52 an hour. Resident Evil Requiem is $39.89 on Steam this week",
+   "link": "https://www.instagram.com/reel/DgtI8GStINZ/",
+   "likes": 0,
+   "comments": 0,
+   "views": 121,
+   "reach": 107,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4844
+  },
+  "17924990610464888": {
+   "sent": "2026-12-08",
+   "type": "reel",
+   "caption": "Half price this week: 27 hours of Hollow Knight for $7.49. That's 28 cents an hour.\nHollow Knight is $7.49 on Steam (50% off $14.99, until 14 Dec). HowLongToBeat players average 27 hours for the main story: 28 cents an hour. Go 100% (65.5 h) and it's 11 cents. A $12 movie ticket for 2 hours is $6 an",
+   "link": "https://www.instagram.com/reel/DgsLHsGvpjf/",
+   "likes": 0,
+   "comments": 0,
+   "views": 134,
+   "reach": 113,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6104
+  },
+  "18126213170011935": {
+   "sent": "2026-12-08",
+   "type": "reel",
+   "caption": "A Game of the Year nominee for $1.94 an hour: Phantom Blade Zero is 31 hours of story for $59.99.\nPhantom Blade Zero is $59.99 on Steam and up for Game of the Year at The Game Awards on 10 Dec. HowLongToBeat players average 31 hours for the main story: $1.94 an hour. Main + extras (42.5 h) brings it",
+   "link": "https://www.instagram.com/reel/Dgr9Z85hXTi/",
+   "likes": 0,
+   "comments": 0,
+   "views": 118,
+   "reach": 107,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5357
+  },
+  "18021530600744752": {
+   "sent": "2026-12-07",
+   "type": "reel",
+   "caption": "Rockstar vs Rockstar: GTA 6 costs you $1.52 an hour, Red Dead 2 only $1.19.\nGTA 6 is $79.99 for about 52.5 hours of main story (HowLongToBeat): $1.52 an hour. Red Dead 2 at its $59.99 full price runs 50.5 hours: $1.19. Same studio, and the older game still wins per hour. A $12 movie ticket for 2 hou",
+   "link": "https://www.instagram.com/reel/DgqkG1fB1PT/",
+   "likes": 0,
+   "comments": 0,
+   "views": 123,
+   "reach": 109,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5936
+  },
+  "17955177843055897": {
+   "sent": "2026-12-07",
+   "type": "reel",
+   "caption": "The Witcher 3 is $19.99 this week. 52 hours of story for 38\u00a2 an hour, a movie is $6.\nThe Witcher 3 is $19.99 on Steam (60% off $49.99, until 10 Dec). HowLongToBeat puts the main story at about 52 hours: 38\u00a2 an hour. Main + extras (105 h) brings it to 19\u00a2. A $12 movie ticket for 2 hours is $6 an hour",
+   "link": "https://www.instagram.com/reel/DgpmbY3Oi5V/",
+   "likes": 0,
+   "comments": 0,
+   "views": 141,
+   "reach": 108,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4780
+  },
+  "18141451273644463": {
+   "sent": "2026-12-07",
+   "type": "reel",
+   "caption": "Last year's Game of the Year is $47.99 right now. 29.5 hours of story: $1.63 an hour.\nClair Obscur: Expedition 33 is $47.99 on Steam (20% off $59.99, until 17 Dec). HowLongToBeat players average 29.5 hours for the main story: $1.63 an hour. Main + extras (46.5 h) brings it to $1.03. A $12 movie tick",
+   "link": "https://www.instagram.com/reel/DgpYo4vhVZM/",
+   "likes": 0,
+   "comments": 0,
+   "views": 142,
+   "reach": 124,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6282
+  },
+  "18082129952431239": {
+   "sent": "2026-12-06",
+   "type": "reel",
+   "caption": "80 hours of GTA 6 for $79.99. A dollar an hour, and Rockstar's own studio head took about that long.\nGTA 6 is $79.99. Play the story plus side content and you're at about 80 hours: HowLongToBeat players average 80.5, and Rockstar North's Rob Nelson said his own run took about 80. That's $1 an hour. ",
+   "link": "https://www.instagram.com/reel/Dgn_VlBJavy/",
+   "likes": 0,
+   "comments": 0,
+   "views": 110,
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4925
+  },
+  "17876890398640531": {
+   "sent": "2026-12-06",
+   "type": "reel",
+   "caption": "Dark Souls 3 is half price until tomorrow: 97\u00a2 an hour of dying, a movie is $6.\nDark Souls 3 is $29.99 on Steam (50% off $59.99), and the deal ends 7 Dec at 10 AM PT. HowLongToBeat players average about 31 hours for the main story: 97\u00a2 an hour. Main + extras (48.5 h) brings it to 62\u00a2. A $12 movie ti",
+   "link": "https://www.instagram.com/reel/DgnBj4lCx1G/",
+   "likes": 0,
+   "comments": 0,
+   "views": 122,
+   "reach": 108,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4737
+  },
+  "17902472091397332": {
+   "sent": "2026-12-06",
+   "type": "reel",
+   "caption": "Resident Evil 4 for $9.99: that's 17 hours of Leon for less than two hours of a movie.\nThe Resident Evil 4 remake is $9.99 on Steam right now (75% off $39.99, until 17 Dec). HowLongToBeat players average about 17 hours for the main story: 59\u00a2 an hour. Rush it in 15 and it's still 67\u00a2. A $12 movie ti",
+   "link": "https://www.instagram.com/reel/Dgmz0LkPY2L/",
+   "likes": 1,
+   "comments": 0,
+   "views": 129,
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6382
+  },
+  "18652861786031488": {
+   "sent": "2026-12-05",
+   "type": "reel",
+   "caption": "GTA 6 Ultimate is $99.99. Per story hour that's $1.90, still under a third of a movie. Send this to your movie friend.\nGTA 6's Ultimate Edition is $99.99, $20 more than the $79.99 Standard. Players on HowLongToBeat average 52.5 hours for the main story: $1.90 an hour, against $1.52 for Standard. So ",
+   "link": "https://www.instagram.com/reel/DglaibiIEH3/",
+   "likes": 0,
+   "comments": 0,
+   "views": 127,
+   "reach": 111,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4514
+  },
+  "17921317725516021": {
+   "sent": "2026-12-05",
+   "type": "reel",
+   "caption": "Red Dead 2 for 30\u00a2 an hour. That's 20 hours of Arthur Morgan for the price of one movie hour.\nRed Dead Redemption 2 is $14.99 on Steam right now (75% off $59.99, until 7 Dec). The main story takes about 50.5 hours (HowLongToBeat): 30\u00a2 an hour. Go 100% (about 196 hours) and it's under 8\u00a2. A $12 movie",
+   "link": "https://www.instagram.com/reel/DgkyqiazPNc/",
+   "likes": 0,
+   "comments": 0,
+   "views": 119,
+   "reach": 101,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 4806
+  },
+  "18127370812939809": {
+   "sent": "2026-12-05",
+   "type": "reel",
+   "caption": "Cyberpunk 2077 just dropped to 69\u00a2 an hour on Steam. Two weeks ago we priced it at $2.31.\nCyberpunk 2077 is $17.99 on Steam right now (70% off $59.99, until 10 Dec). The main story takes about 26 hours (HowLongToBeat): 69\u00a2 an hour. At full price it was $2.31. A $12 movie ticket for 2 hours is $6 an ",
+   "link": "https://www.instagram.com/reel/DgkcvZRBAtf/",
+   "likes": 0,
+   "comments": 0,
+   "views": 122,
+   "reach": 105,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5732
+  },
+  "18084378527750108": {
+   "sent": "2026-12-04",
+   "type": "reel",
+   "caption": "$79.99 sounded expensive. GTA 6 works out to $1.52 an hour, a quarter of a movie. Send this to your movie friend.\nGTA 6 is $79.99 (Standard Edition). Players on HowLongToBeat average 52.5 hours for the main story: $1.52 an hour. Go 100% (about 104 hours) and it's 77\u00a2. A $12 movie ticket for 2 hours ",
+   "link": "https://www.instagram.com/reel/Dgi1vGiys7e/",
+   "likes": 0,
+   "comments": 0,
+   "views": 112,
+   "reach": 108,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5601
+  },
+  "17897471850685992": {
+   "sent": "2026-12-04",
+   "type": "reel",
+   "caption": "Capcom's Pragmata costs you $3.30 an hour on sale. Still about half the price of a movie hour.\nPragmata is $39.59 on Steam right now (34% off $59.99, until 17 Dec). The main story takes about 12 hours (HowLongToBeat; Insider Gaming says 10-12): $3.30 an hour. A $12 movie ticket for 2 hours is $6 an ",
+   "link": "https://www.instagram.com/reel/Dgh3-xHh3pt/",
+   "likes": 0,
+   "comments": 0,
+   "views": 120,
+   "reach": 107,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5004
+  },
+  "18120795953120083": {
+   "sent": "2026-12-04",
+   "type": "reel",
+   "caption": "Split Fiction for $2.22 an hour, and your co-op partner plays free with the Friend's Pass. A movie costs you $6.\nSplit Fiction is $29.99 on Steam right now (40% off $49.99). The main story takes about 13.5 hours (HowLongToBeat; reviewers say 10-15): $2.22 an hour. A $12 movie ticket for 2 hours is $",
+   "link": "https://www.instagram.com/reel/DghqPfOv-qR/",
+   "likes": 0,
+   "comments": 0,
+   "views": 135,
+   "reach": 120,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5250
+  },
+  "17881449993636798": {
+   "sent": "2026-12-03",
+   "type": "reel",
+   "caption": "90% off: Dead Space is $5.99, 50\u00a2 an hour. At full price it cost almost as much as a movie. Send this to your movie friend.\nDead Space (the 2023 remake) is $5.99 on Steam right now, 90% off $59.99. The main story takes about 12 hours (HowLongToBeat): 50\u00a2 an hour. At full price it was $5 an hour, clo",
+   "link": "https://www.instagram.com/reel/DggQ-8-BhN1/",
+   "likes": 0,
+   "comments": 0,
+   "views": 122,
+   "reach": 105,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5871
+  },
+  "18173661436479323": {
+   "sent": "2026-12-03",
+   "type": "reel",
+   "caption": "A 9.5-hour Warhammer campaign for $14.99: Space Marine 2 costs you $1.58 an hour. A movie costs $6.\nWarhammer 40,000: Space Marine 2 is $14.99 on Steam right now (75% off $59.99). The campaign takes about 9.5 hours (HowLongToBeat): $1.58 an hour. A $12 movie ticket for 2 hours is $6 an hour. Our own",
+   "link": "https://www.instagram.com/reel/DgfTVf2NQu8/",
+   "likes": 0,
+   "comments": 0,
+   "views": 153,
+   "reach": 126,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4938
+  },
+  "18132602230856803": {
+   "sent": "2026-12-03",
+   "type": "reel",
+   "caption": "16 hours of Silent Hill 2 for $19.59. That's $1.22 an hour, and a movie costs you $6.\nSilent Hill 2 (the 2024 remake) is $19.59 on Steam right now, 72% off $69.99. The main story takes about 16 hours (HowLongToBeat; the director said 16-18): $1.22 an hour. Go for 100% (about 32.5 hours) and it's 60\u00a2",
+   "link": "https://www.instagram.com/reel/DgfFjB-hhWw/",
+   "likes": 1,
+   "comments": 0,
+   "views": 100,
+   "reach": 85,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3815
+  },
+  "18091007906303916": {
+   "sent": "2026-12-02",
+   "type": "reel",
+   "caption": "An hour of Resident Evil Requiem costs more than an hour at the movies: $6.36 vs $6. Send this to your movie friend.\nResident Evil Requiem is $69.99 on Steam and the main story takes about 11 hours (HowLongToBeat): $6.36 an hour. A $12 movie ticket for 2 hours is $6 an hour, so this hour costs more ",
+   "link": "https://www.instagram.com/reel/DgdsL_dIX8N/",
+   "likes": 0,
+   "comments": 0,
+   "views": 51,
+   "reach": 45,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3804
+  },
+  "17946803709388087": {
+   "sent": "2026-12-02",
+   "type": "reel",
+   "caption": "Right now Control Resonant's Deluxe Edition is $4 cheaper than the Standard. $2.29 an hour vs a $6 movie hour.\nControl Resonant, a Game of the Year nominee at The Game Awards 2026: the Digital Deluxe Edition is $55.99 on Steam right now (20% off $69.99), $4 LESS than the $59.99 Standard. Main story ",
+   "link": "https://www.instagram.com/reel/DgcucesTkTS/",
+   "likes": 0,
+   "comments": 0,
+   "views": 118,
+   "reach": 105,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4648
+  }
+ },
+ "ig_account": {
+  "username": "ggeconomics",
+  "followers_count": 1,
+  "follows_count": 0,
+  "media_count": 90
+ },
+ "per_post": {
+  "2026-12-19": {
+   "title": "GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": 138,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-18c": {
+   "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
+   "youtube_short": 286,
+   "instagram_reel": 147,
+   "instagram_carousel": null,
+   "tiktok_video": 0
+  },
+  "2026-12-18b": {
+   "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
+   "youtube_short": 232,
+   "instagram_reel": 128,
+   "instagram_carousel": null,
+   "tiktok_video": 0
+  },
+  "2026-12-18": {
+   "title": "GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour",
+   "youtube_short": 15,
+   "instagram_reel": 138,
+   "instagram_carousel": null,
+   "tiktok_video": 0
+  },
+  "2026-12-17c": {
+   "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
+   "youtube_short": 527,
+   "instagram_reel": 157,
+   "instagram_carousel": null,
+   "tiktok_video": 332
+  },
+  "2026-12-17b": {
+   "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
+   "youtube_short": 109,
+   "instagram_reel": 126,
+   "instagram_carousel": null,
+   "tiktok_video": 148
+  },
+  "2026-12-17": {
+   "title": "GTA 6 vs Zelda: $1.45 vs $1.18 an Hour",
+   "youtube_short": 603,
+   "instagram_reel": 133,
+   "instagram_carousel": null,
+   "tiktok_video": 108
+  },
+  "2026-12-16c": {
+   "title": "Resident Evil 7 Costs You 89\u00a2 an Hour. Worth It?",
+   "youtube_short": 125,
+   "instagram_reel": 114,
+   "instagram_carousel": null,
+   "tiktok_video": 505
+  },
+  "2026-12-16b": {
+   "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
+   "youtube_short": 213,
+   "instagram_reel": 127,
+   "instagram_carousel": null,
+   "tiktok_video": 378
+  },
+  "2026-12-16": {
+   "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
+   "youtube_short": 100,
+   "instagram_reel": 126,
+   "instagram_carousel": null,
+   "tiktok_video": 406
+  },
+  "2026-12-15c": {
+   "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
+   "youtube_short": 648,
+   "instagram_reel": 116,
+   "instagram_carousel": null,
+   "tiktok_video": 211
+  },
+  "2026-12-15b": {
+   "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
+   "youtube_short": 996,
+   "instagram_reel": 122,
+   "instagram_carousel": null,
+   "tiktok_video": 348
+  },
+  "2026-12-15": {
+   "title": "GTA 6 vs GTA 5: $1.47 vs 47\u00a2 an Hour",
+   "youtube_short": 686,
+   "instagram_reel": 132,
+   "instagram_carousel": null,
+   "tiktok_video": 494
+  },
+  "2026-12-14c": {
+   "title": "Fallout New Vegas Costs You 37\u00a2 an Hour. Worth It?",
+   "youtube_short": 226,
+   "instagram_reel": 149,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-14b": {
+   "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
+   "youtube_short": 671,
+   "instagram_reel": 148,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-14": {
+   "title": "GTA 6 Day 26: It Costs You $1.45 an Hour",
+   "youtube_short": 1026,
+   "instagram_reel": 132,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-13c": {
+   "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
+   "youtube_short": 1169,
+   "instagram_reel": 122,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-13b": {
+   "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
+   "youtube_short": 288,
+   "instagram_reel": 142,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-13": {
+   "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
+   "youtube_short": 478,
+   "instagram_reel": 1419,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-12c": {
+   "title": "Monster Hunter World Costs You 17\u00a2 an Hour. Worth It?",
+   "youtube_short": 575,
+   "instagram_reel": 131,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-12b": {
+   "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
+   "youtube_short": 484,
+   "instagram_reel": 137,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-12": {
+   "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
+   "youtube_short": 142,
+   "instagram_reel": 122,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-11c": {
+   "title": "Crimson Desert Costs You 99\u00a2 an Hour. Worth It?",
+   "youtube_short": 449,
+   "instagram_reel": 144,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-11b": {
+   "title": "Days Gone Costs You $1.10 an Hour. Worth It?",
+   "youtube_short": 111,
+   "instagram_reel": 166,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-11": {
+   "title": "GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour",
+   "youtube_short": 1088,
+   "instagram_reel": 148,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-10c": {
+   "title": "Fallout 4 Costs You 71\u00a2 an Hour. Worth It?",
+   "youtube_short": 815,
+   "instagram_reel": 120,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-10b": {
+   "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
+   "youtube_short": 61,
+   "instagram_reel": 16,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-10": {
+   "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
+   "youtube_short": 251,
+   "instagram_reel": 139,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-09c": {
+   "title": "Baldur's Gate 3 Costs You 80\u00a2 an Hour. Worth It?",
+   "youtube_short": 577,
+   "instagram_reel": 133,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-09b": {
+   "title": "Kingdom Come 2 Costs You $1.07 an Hour. Worth It?",
+   "youtube_short": 1022,
+   "instagram_reel": 142,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-09": {
+   "title": "GTA 6 vs Elden Ring: $1.51 vs $1 an Hour",
+   "youtube_short": 344,
+   "instagram_reel": 125,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-08c": {
+   "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
+   "youtube_short": 74,
+   "instagram_reel": 118,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-08b": {
+   "title": "Hollow Knight Costs You 28\u00a2 an Hour. Worth It?",
+   "youtube_short": 482,
+   "instagram_reel": 134,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-08": {
+   "title": "GTA 6 vs RE Requiem: $1.52 vs $3.63 an Hour",
+   "youtube_short": 48,
+   "instagram_reel": 121,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-07c": {
+   "title": "Expedition 33 Costs You $1.63 an Hour. Worth It?",
+   "youtube_short": 737,
+   "instagram_reel": 142,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-07b": {
+   "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
+   "youtube_short": 705,
+   "instagram_reel": 141,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-07": {
+   "title": "GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour",
+   "youtube_short": 1015,
+   "instagram_reel": 123,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-06c": {
+   "title": "Resident Evil 4 Costs You 59\u00a2 an Hour. Worth It?",
+   "youtube_short": 196,
+   "instagram_reel": 129,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-06b": {
+   "title": "Dark Souls 3 Costs You 97\u00a2 an Hour. Worth It?",
+   "youtube_short": 71,
+   "instagram_reel": 122,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-06": {
+   "title": "GTA 6 Costs You $1 an Hour. Worth It?",
+   "youtube_short": 458,
+   "instagram_reel": 110,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-05c": {
+   "title": "Red Dead 2 Costs You 30\u00a2 an Hour. Worth It?",
+   "youtube_short": 1032,
+   "instagram_reel": 119,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-05b": {
+   "title": "Cyberpunk 2077 Costs You 69\u00a2 an Hour. Worth It?",
+   "youtube_short": 27,
+   "instagram_reel": 122,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-05": {
+   "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
+   "youtube_short": 446,
+   "instagram_reel": 127,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-04c": {
+   "title": "Split Fiction Costs You $2.22 an Hour. Worth It?",
+   "youtube_short": 405,
+   "instagram_reel": 135,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-04b": {
+   "title": "Pragmata Costs You $3.30 an Hour. Worth It?",
+   "youtube_short": 273,
+   "instagram_reel": 120,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-04": {
+   "title": "GTA 6 Costs You $1.52 an Hour. Worth It?",
+   "youtube_short": 1035,
+   "instagram_reel": 112,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-03c": {
+   "title": "Silent Hill 2 Costs You $1.22 an Hour. Worth It?",
+   "youtube_short": 186,
+   "instagram_reel": 100,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-03b": {
+   "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
+   "youtube_short": 699,
+   "instagram_reel": 153,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-03": {
+   "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
+   "youtube_short": 125,
+   "instagram_reel": 122,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-02c": {
+   "title": "Silksong Costs You 71\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-02b": {
+   "title": "Control Resonant Costs You $2.29 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": 118,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-02": {
+   "title": "RE Requiem Costs You $6.36 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": 51,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-01c": {
+   "title": "Outer Wilds Costs You 73\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-01b": {
+   "title": "007 First Light Costs You $2.19 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-12-01": {
+   "title": "FF7 Rebirth Costs You 15\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-30c": {
+   "title": "DOOM Eternal Costs You 68\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-30b": {
+   "title": "Disco Elysium Costs You 43\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-30": {
+   "title": "Spider-Man Costs You $1.41 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-29c": {
+   "title": "Arkham Knight Costs You 23\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-29b": {
+   "title": "It Takes Two Costs You 61\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-29": {
+   "title": "Black Friday: 4 Steam Games Under 25\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-28c": {
+   "title": "Celeste Costs You 59\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-28b": {
+   "title": "Persona 5 Royal Costs You 17\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-28": {
+   "title": "Mass Effect Trilogy: $8.99 vs Your $12 Movie",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-27c": {
+   "title": "Death Stranding Costs You 25\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-27b": {
+   "title": "Silent Hill f Costs You $1.78 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-27": {
+   "title": "Black Friday: Your $80 Buys 1 GTA 6 or 3 Games",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-26c": {
+   "title": "Hogwarts Legacy Costs You 22\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-26b": {
+   "title": "Detroit Costs You 33\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-26": {
+   "title": "GTA 5 vs GTA 6: 62\u00a2 an Hour vs $79.99",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-25c": {
+   "title": "God of War Costs You 97\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-25b": {
+   "title": "Fallout 3 Costs You 19\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-25": {
+   "title": "5 Steam Black Friday Deals Under $1 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-24c": {
+   "title": "Portal 2 Costs You $1.18 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-24b": {
+   "title": "Sekiro Costs You $2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-24": {
+   "title": "Witcher 3 vs Cyberpunk 2077: 96\u00a2 vs $2.31 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-23c": {
+   "title": "Terraria Costs You 19\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-23b": {
+   "title": "Hades Costs You $1.06 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-23": {
+   "title": "Elden Ring vs Dark Souls 3: $1 vs $1.92 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-22c": {
+   "title": "Is Skyrim Worth It in 2026? $1.14 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-22b": {
+   "title": "Witcher 3 Worth It in 2026? 96\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-22": {
+   "title": "GTA 6 Sales Numbers: Week 1 in 4 Numbers",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-21c": {
+   "title": "Stardew Valley Costs You 28\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-21b": {
+   "title": "Red Dead 2 Costs You $1.18 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-21": {
+   "title": "GTA 6 Sales: 32.5M Copies. Are You One?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-20c": {
+   "title": "Hollow Knight Costs You 56\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-20b": {
+   "title": "GTA 6 Got 8 Game Awards Nominations Before Launch",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-20": {
+   "title": "GTA 6 Sales: Est. 19M Copies. Did You Buy It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-19c": {
+   "title": "Cyberpunk 2077 Costs You $2.31 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-19b": {
+   "title": "GTA 6 vs GTA 5: You Waited 4,811 Days",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-19": {
+   "title": "GTA 6 Is Out: Your Console Runs It at 30 FPS",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-18c": {
+   "title": "Baldur's Gate 3 Costs You 82\u00a2 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-18b": {
+   "title": "GTA 6 Beat Cyberpunk's 8M Pre-Order Record?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-18": {
+   "title": "GTA 6 Unlocks Tonight: You Need 212 GB Free",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-17c": {
+   "title": "Elden Ring Costs You $1 an Hour. Worth It?",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-17b": {
+   "title": "GTA 6: Take-Two Bets $8 Billion on Your $80",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-17": {
+   "title": "Your 2013 Xbox One Can Play GTA 6 on Day One",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-16c": {
+   "title": "Rockstar Made 2 of the 5 Best-Selling Games Ever",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-16b": {
+   "title": "GTA 6 Costs You $79.99. GTA 5 Cost More",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
+  "2026-11-16": {
+   "title": "GTA 6 Might Make $1 Billion Before You Can Even Play It",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  }
+ }
+}

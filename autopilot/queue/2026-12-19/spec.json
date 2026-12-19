@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS HOGWARTS · COST PER HOUR #85",
-  "headline": "GTA 6 |$1.43/HR| VS HOGWARTS 22¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 56 h (Dekudeals 19 Dec ~00:20 UTC: main 56, +extra 89, completionist 142.5; 56 on 18 Dec) = $1.43/h (79.99/56 = 1.428). Hogwarts Legacy, Steam US appid 990080 $5.99 (90% off $59.99; appdetails cc=us 19 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 27 h (Dekudeals 27 h; Charlie Intel 26.5 h, Game Rant ~25 h) = 22¢/h (5.99/27 = 0.222). Full $59.99 = $2.22. 'hogwarts legacy vs gta 6' is a live search (keywords.py 19 Dec). Versus partners last 14 days: Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17, Witcher 3 18: Hogwarts is new (last priced alone 26 Nov). One month since GTA VI launched (19 Nov). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 B adopted (versus default), E10 last line.",
+  "tag": "GTA 6 VS HOGWARTS \u00b7 COST PER HOUR #85",
+  "headline": "GTA 6 |$1.43/HR| VS HOGWARTS 22\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar) \u00f7 HLTB main 56 h (Dekudeals 19 Dec ~00:20 UTC: main 56, +extra 89, completionist 142.5; 56 on 18 Dec) = $1.43/h (79.99/56 = 1.428). Hogwarts Legacy, Steam US appid 990080 $5.99 (90% off $59.99; appdetails cc=us 19 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 27 h (Dekudeals 27 h; Charlie Intel 26.5 h, Game Rant ~25 h) = 22\u00a2/h (5.99/27 = 0.222). Full $59.99 = $2.22. 'hogwarts legacy vs gta 6' is a live search (keywords.py 19 Dec). Versus partners last 14 days: Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17, Witcher 3 18: Hogwarts is new (last priced alone 26 Nov). One month since GTA VI launched (19 Nov). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 B adopted (versus default), E10 last line.",
   "vo": "vo/d_2026_12_19/vo.wav",
   "timelinePath": "vo/d_2026_12_19/timeline.json",
   "timeline": {
@@ -11,7 +11,78 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_19",
+    "from": 27.3,
+    "dur": 1.35,
+    "shot": 10,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 9.43,
+    "dur": 1.76,
+    "shot": 3,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 46.55,
+    "dur": 2.2,
+    "shot": 21.01,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 38.43,
+    "dur": 1.29,
+    "shot": 17,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 20.63,
+    "dur": 1.39,
+    "shot": 8.0,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 66.5,
+    "dur": 1.29,
+    "shot": 33,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 6.43,
+    "dur": 2.2,
+    "shot": 2,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 67.97,
+    "dur": 1.22,
+    "shot": 34,
+    "zoom": 1.152
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 57.97,
+    "dur": 1.22,
+    "shot": 26,
+    "zoom": 1.147
+   },
+   {
+    "src": "d_2026_12_19",
+    "from": 25.83,
+    "dur": 1.2,
+    "shot": 9,
+    "zoom": 1.147
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +92,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "22¢/HR",
+     "value": "22\u00a2/HR",
      "label": "HOGWARTS LEGACY"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +111,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
