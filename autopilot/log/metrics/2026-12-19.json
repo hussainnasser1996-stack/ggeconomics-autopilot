@@ -8,9 +8,9 @@
    "videoCount": 102
   },
   "traffic_sources": {
-   "SHORTS": 16074,
-   "YT_SEARCH": 3361,
-   "YT_OTHER_PAGE": 411,
+   "SHORTS": 16054,
+   "YT_SEARCH": 3365,
+   "YT_OTHER_PAGE": 410,
    "YT_CHANNEL": 88,
    "SUBSCRIBER": 17,
    "RELATED_VIDEO": 6,
@@ -49,7 +49,7 @@
    "b9meOvkw7yY": {
     "title": "GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 100,
+    "views": 106,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -57,7 +57,7 @@
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 305,
+    "views": 328,
     "likes": 1,
     "comments": 3,
     "dur": 12
@@ -65,7 +65,7 @@
    "ViL45prN7kI": {
     "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
     "published": "2026-12-18",
-    "views": 368,
+    "views": 468,
     "likes": 5,
     "comments": 3,
     "dur": 12
@@ -73,7 +73,7 @@
    "DwMo_OMPX9c": {
     "title": "GTA 6 vs Zelda: $1.45 vs $1.18 an Hour",
     "published": "2026-12-17",
-    "views": 625,
+    "views": 633,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -81,7 +81,7 @@
    "77hPIffIbjs": {
     "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
     "published": "2026-12-17",
-    "views": 115,
+    "views": 127,
     "likes": 2,
     "comments": 1,
     "dur": 12
@@ -89,7 +89,7 @@
    "gZpYAyeh7xg": {
     "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
     "published": "2026-12-17",
-    "views": 564,
+    "views": 577,
     "likes": 8,
     "comments": 1,
     "dur": 12
@@ -223,7 +223,7 @@
    "ZE88rHSL7cY": {
     "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
     "published": "2026-12-14",
-    "views": 677,
+    "views": 678,
     "likes": 5,
     "comments": 1,
     "dur": 12,
@@ -295,7 +295,7 @@
    "HzflDAJEjOg": {
     "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-13",
-    "views": 1175,
+    "views": 1176,
     "likes": 8,
     "comments": 1,
     "dur": 12,
@@ -1543,147 +1543,135 @@
  },
  "trending": [
   {
-   "title": "I Secretly Made a Viral Game",
-   "channel": "Dani",
-   "views": 4757834,
+   "title": "100,000 Player Minecraft War: Nether VS Overworld",
+   "channel": "Parrot",
+   "views": 3146383,
    "published": "2026-12-18"
   },
   {
-   "title": "100,000 Player Minecraft War: Nether VS Overworld",
-   "channel": "Parrot",
-   "views": 2110684,
+   "title": "I Secretly Made a Viral Game",
+   "channel": "Dani",
+   "views": 5515102,
    "published": "2026-12-18"
   },
   {
    "title": "ROBLOX THE HOB!",
    "channel": "Foltyn",
-   "views": 630762,
+   "views": 877874,
    "published": "2026-12-18"
   },
   {
    "title": "Final Life: Episode 8 - THE FINALE!",
    "channel": "Grian",
-   "views": 853429,
+   "views": 980309,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "This Might Be Game Of The Year\u2026",
+   "channel": "CaseOh",
+   "views": 430527,
    "published": "2026-12-18"
   },
   {
    "title": "Digging a Hole Until This Server Bans Me",
    "channel": "Yeah Jaron",
-   "views": 1041077,
+   "views": 1267470,
    "published": "2026-12-18"
-  },
-  {
-   "title": "This Might Be The Best Christmas Horror Game\u2026",
-   "channel": "CaseOh",
-   "views": 1435604,
-   "published": "2026-12-17"
   },
   {
    "title": "FIRST CHESS UPDATE IN 2000 YEARS",
    "channel": "GothamChess",
-   "views": 1740633,
+   "views": 2108837,
    "published": "2026-12-18"
   },
   {
    "title": "How the f*ck is this only day two??",
    "channel": "Asmongold TV  ",
-   "views": 775477,
-   "published": "2026-12-18"
-  },
-  {
-   "title": "skibidi toilet 83 (full episode)",
-   "channel": "skibidi",
-   "views": 3785138,
+   "views": 900899,
    "published": "2026-12-18"
   },
   {
    "title": "FINAL LIFE: End of an era",
    "channel": "Mumbo Jumbo",
-   "views": 390940,
+   "views": 458478,
    "published": "2026-12-18"
   },
   {
    "title": "We Played Beerio Kart... It Got Out Of Hand.",
    "channel": "Joe Bart Games",
-   "views": 392043,
+   "views": 524188,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "skibidi toilet 83 (full episode)",
+   "channel": "skibidi",
+   "views": 4194390,
    "published": "2026-12-18"
   },
   {
    "title": "I Have Big News",
    "channel": "Jynxzi",
-   "views": 762006,
+   "views": 787406,
    "published": "2026-12-19"
   },
   {
    "title": "Using //GOOGLE to Cheat in a Build Competition! (Minecraft)",
    "channel": "Cash",
-   "views": 549712,
-   "published": "2026-12-18"
-  },
-  {
-   "title": "Good Game - FINAL LIFE #8",
-   "channel": "GeminiTay",
-   "views": 277226,
+   "views": 635555,
    "published": "2026-12-18"
   },
   {
    "title": "Attempting EVERY Mega Pok\u00e9mon",
    "channel": "Jacob Alpharad",
-   "views": 179112,
+   "views": 222048,
    "published": "2026-12-18"
   },
   {
-   "title": "\ud83d\udd34LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1257500,
+   "title": "Good Game - FINAL LIFE #8",
+   "channel": "GeminiTay",
+   "views": 317010,
    "published": "2026-12-18"
   },
   {
    "title": "Escaping My Own Minecraft Prison",
    "channel": "SSundeePlus",
-   "views": 279342,
-   "published": "2026-12-18"
-  },
-  {
-   "title": "4 vs 1,000,000 Player Manhunt in GTA 5...",
-   "channel": "TechyCrew",
-   "views": 478698,
-   "published": "2026-12-18"
-  },
-  {
-   "title": "I Have To Hammer 1,000,000 Nails in Roblox...",
-   "channel": "Techys",
-   "views": 280191,
+   "views": 389543,
    "published": "2026-12-18"
   },
   {
    "title": "this jumpscare was so disrespectful i had to leave the room",
    "channel": "Kubz Scouts",
-   "views": 188148,
+   "views": 257039,
    "published": "2026-12-18"
   },
   {
-   "title": "I Added a Minecraft Ragdoll Mod...",
-   "channel": "TechyCraft",
-   "views": 399788,
+   "title": "\ud83d\udd34LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1262466,
    "published": "2026-12-18"
   },
   {
-   "title": "\ud83d\udd34VIBE CODING MY OWN GAME WITH AI | MEET RICHIE",
-   "channel": "DrDisRespect",
-   "views": 666947,
-   "published": "2026-12-19"
+   "title": "4 vs 1,000,000 Player Manhunt in GTA 5...",
+   "channel": "TechyCrew",
+   "views": 529395,
+   "published": "2026-12-18"
   },
   {
-   "title": "I'm an ALTERNATE on an ALL BOYS Block!",
-   "channel": "Aphmau",
-   "views": 144043,
+   "title": "I Have To Hammer 1,000,000 Nails in Roblox...",
+   "channel": "Techys",
+   "views": 333918,
    "published": "2026-12-18"
   },
   {
    "title": "One Last Time.. | Final Life | Finale",
    "channel": "SmallishBeans",
-   "views": 177309,
+   "views": 210487,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Final Life: A Soulmate's POV",
+   "channel": "LDShadowLady",
+   "views": 270897,
    "published": "2026-12-18"
   }
  ],
@@ -1692,144 +1680,144 @@
  ],
  "outliers": [
   [
-   98.96100306090713,
-   3809261,
-   5050,
+   114.04800183431279,
+   4389998,
+   5100,
    "Chreemeister",
    "The Worst Animal Rescue in GTA 6"
   ],
   [
-   39.70083916935168,
-   56999,
-   9430,
+   39.815599572426855,
+   57195,
+   9580,
    "DivineBhakti \ud83e\udd9a\ud83d\udcff",
    "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3\u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902#motivation #upay #viral"
   ],
   [
-   34.876952869527955,
-   7457731,
-   421000,
-   "SAHIL MAGIC BOY 3.0",
-   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
-  ],
-  [
-   25.487530747772997,
-   7700054,
+   26.708102367075245,
+   8150686,
    372000,
    "Chetvika Shorts",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   20.237214088715422,
-   4285959,
+   20.637722113508246,
+   4370781,
    184000,
    "Ryezy",
    "Rockstar Kept This Joke Going For 20 Years || #shorts #gta6"
   ],
   [
-   15.93408760337951,
-   7148172,
+   16.02301190555413,
+   7201894,
    65400,
    "DoubleJump2K",
    "not today grandma! \ud83e\udd19 #gta6"
   ],
   [
-   15.111229764972448,
-   3496317,
-   45500,
-   "Krazy4Clash",
-   "If you have a low relationship level, Jason will react to Lucia's body in this scene"
-  ],
-  [
-   13.164813420327127,
-   336247,
+   13.272051325671342,
+   338986,
    2750,
    "Tishan Gaming",
    "TAG JONATHAN FUNNY STREAM\ud83d\ude02 #shorts #trending #esports #jonathan"
   ],
   [
-   9.521804959169996,
-   4049904,
+   12.86819374761198,
+   4827887,
+   31300,
+   "Kishormagic1998",
+   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
+  ],
+  [
+   10.060506197231488,
+   2954576,
+   312000,
+   "Jimmy Cruck",
+   "Attempt 6 was\ud83e\udd23\ud83d\udd25 #gta6 #gta #gta5 #gtavi #gta6trailer #gta6news #shorts"
+  ],
+  [
+   9.75169369254394,
+   3922401,
+   12300,
+   "Miss Chameli Magic",
+   "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
+  ],
+  [
+   9.555710441699011,
+   4064325,
    76300,
    "DPEX EDITZ",
    "\ud83e\udd79\ud83d\ude13\u200bUnbelievable Ending Of Gta 6 After 13 Year... | #gta\u200b #shorts\u200b #gta5\u200b #gta6\u200b"
   ],
   [
-   8.831325265979997,
-   151032,
-   2170,
-   "ZackCS",
-   "HALO IS FINALLY BACK... #gaming #gamingshorts #shorts #gamingnews #halo"
-  ],
-  [
-   7.025273515159428,
-   2846,
+   7.032678933481803,
+   2849,
    2140,
    "Vansh video \ud83d\udcf8",
    "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947 \u092f\u0939 3 \u0915\u093e\u092e 14 ,20 ,21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u093f\u092f\u093e 3 \u0924\u093e\u0930\u0940\u0916#shorts#pardeepmishraofficial\ud83c\udf39"
   ],
   [
-   6.306051995637273,
-   3528831,
-   8220,
+   6.765668867974291,
+   3533628,
+   8230,
    "Mr Magic Star 2",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   6.1132961039525435,
-   393876,
-   214,
-   "CelebHouseDrama",
-   "Red Dead Redemption 3 Release Date Has Just Been Revealed!!"
-  ],
-  [
-   5.616041307541516,
-   4401029,
+   5.644697670796752,
+   4417251,
    2680000,
    "Mu Mu Life Diary",
    "Love lives in daily life and every trip #gta  #gta6  #shorts #kpop"
   ],
   [
-   5.4580143961890615,
-   4892444,
-   62700,
+   5.5986544459959875,
+   4992508,
+   62800,
    "Himanshu with AI",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   4.832530103164287,
-   294017,
+   5.251964206173639,
+   240967,
+   17400,
+   "Ripslon",
+   "Diese Debatte nimmt kein Ende #gta #gaming"
+  ],
+  [
+   4.969866981938564,
+   301978,
    3370,
    "DEXA ESPORTS ",
    "Saumraj's Tough Choice: Destro or Jonathan? \ud83e\udd2f #8bitThug #Saumaraj #Jonathan #BGMIcommunity"
   ],
   [
-   4.458746699920281,
-   462744,
-   8760,
-   "KiLLTeN Gaming",
-   "BIGG BOSS 20| FIR POLICE COMPLAIN AGAINST SCOUT BB FOR CALLING YUNG? #shorts"
-  ],
-  [
-   4.119874355928965,
-   6524,
+   4.615491701941042,
+   7302,
    32600,
    "cuty_pankhu",
    "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3 \u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902#pardeepmishrajitotke"
   ],
   [
-   3.4062143169905323,
-   5052,
-   5100,
-   "Digital Brahmin",
-   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0939 3 \u0915\u093e\u092e \u0964 14,20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0939 \u0924\u0940\u0928\u094b\u0902 \u0924\u093e\u0930\u0940\u0916\u0947\u0902 \u0939\u0948#short"
+   4.455091089967355,
+   468263,
+   8800,
+   "KiLLTeN Gaming",
+   "BIGG BOSS 20| FIR POLICE COMPLAIN AGAINST SCOUT BB FOR CALLING YUNG? #shorts"
   ],
   [
-   3.355109744119108,
-   4579070,
+   3.4757471648769056,
+   4843445,
    233000,
    "Gyro Edits",
    "Gta 6 Aura... \ud83d\udc80"
+  ],
+  [
+   3.387257609306992,
+   5058,
+   5100,
+   "Digital Brahmin",
+   "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0939 3 \u0915\u093e\u092e \u0964 14,20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0939 \u0924\u0940\u0928\u094b\u0902 \u0924\u093e\u0930\u0940\u0916\u0947\u0902 \u0939\u0948#short"
   ]
  ],
  "ig_graph": {
@@ -2564,42 +2552,42 @@
   },
   "2026-12-18c": {
    "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
-   "youtube_short": 368,
+   "youtube_short": 468,
    "instagram_reel": 147,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 305,
+   "youtube_short": 328,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-18": {
    "title": "GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour",
-   "youtube_short": 100,
+   "youtube_short": 106,
    "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-17c": {
    "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
-   "youtube_short": 564,
+   "youtube_short": 577,
    "instagram_reel": 157,
    "instagram_carousel": null,
    "tiktok_video": 332
   },
   "2026-12-17b": {
    "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
-   "youtube_short": 115,
+   "youtube_short": 127,
    "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": 148
   },
   "2026-12-17": {
    "title": "GTA 6 vs Zelda: $1.45 vs $1.18 an Hour",
-   "youtube_short": 625,
+   "youtube_short": 633,
    "instagram_reel": 133,
    "instagram_carousel": null,
    "tiktok_video": 108
@@ -2655,7 +2643,7 @@
   },
   "2026-12-14b": {
    "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
-   "youtube_short": 677,
+   "youtube_short": 678,
    "instagram_reel": 148,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2669,7 +2657,7 @@
   },
   "2026-12-13c": {
    "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 1175,
+   "youtube_short": 1176,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
