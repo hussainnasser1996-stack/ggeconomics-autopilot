@@ -8,6 +8,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-19c | — | — | — | — | 0 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19b | — | — | — | — | 0 | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19 | — | 138 | — | — | 138 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-18c | 286 | 147 | — | 0 | 433 | Elden Ring Costs You 65¢ an Hour. Worth It? |
@@ -56,8 +57,8 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-04b | 273 | 120 | — | — | 393 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 1035 | 112 | — | — | 1147 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | — | 100 | — | — | 100 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
-| 2026-12-03b | 699 | 153 | — | — | 852 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | 125 | 122 | — | — | 247 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03b | — | 153 | — | — | 153 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
+| 2026-12-03 | — | 122 | — | — | 122 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-02c | — | — | — | — | 0 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | — | 118 | — | — | 118 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | — | 51 | — | — | 51 | RE Requiem Costs You $6.36 an Hour. Worth It? |
@@ -113,6 +114,8 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | 0 | — | — | — | — | — | 0 | — | — | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-19 | 0 | — | — | — | — | — | 0 | — | — | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-18 | 15 | — | — | — | — | — | 0 | — | — | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-18 | 232 | — | — | — | — | — | 1 | — | — | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
@@ -161,8 +164,6 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-04 | 1035 | 84.7 | 10 | 123 | 115 | 0.5 | 5 | 0 | 0 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-04 | 273 | 71.3 | 9 | 109 | 104 | 0.25 | 2 | 0 | 0 | Pragmata Costs You $3.30 an Hour. Worth It? |
 | 2026-12-04 | 405 | 72.3 | 9 | 117 | 108 | 0.38 | 1 | 0 | 0 | Split Fiction Costs You $2.22 an Hour. Worth It? |
-| 2026-12-03 | 125 | 59.7 | 9 | 106 | 100 | 0.12 | 0 | 0 | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
-| 2026-12-03 | 699 | 73.0 | 10 | 124 | 116 | 0.37 | 1 | 0 | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
@@ -170,7 +171,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-12 | 7:24 | 4 | 6.3 | 28 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 | 2026-12-05 | 7:28 | 16 | 12.5 | 56 | 1 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 
-Traffic sources (all time): SHORTS 16650, YT_SEARCH 3554, YT_OTHER_PAGE 431, YT_CHANNEL 89, SUBSCRIBER 18, RELATED_VIDEO 6, HASHTAGS 6, NO_LINK_OTHER 3, EXT_URL 2, NOTIFICATION 2, PLAYLIST 1, SOUND_PAGE 1
+Traffic sources (all time): SHORTS 16074, YT_SEARCH 3361, YT_OTHER_PAGE 411, YT_CHANNEL 88, SUBSCRIBER 17, RELATED_VIDEO 6, HASHTAGS 6, NO_LINK_OTHER 3, EXT_URL 2, NOTIFICATION 2, PLAYLIST 1, SOUND_PAGE 1
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |

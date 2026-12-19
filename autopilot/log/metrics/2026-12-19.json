@@ -8,11 +8,11 @@
    "videoCount": 102
   },
   "traffic_sources": {
-   "SHORTS": 16650,
-   "YT_SEARCH": 3554,
-   "YT_OTHER_PAGE": 431,
-   "YT_CHANNEL": 89,
-   "SUBSCRIBER": 18,
+   "SHORTS": 16074,
+   "YT_SEARCH": 3361,
+   "YT_OTHER_PAGE": 411,
+   "YT_CHANNEL": 88,
+   "SUBSCRIBER": 17,
    "RELATED_VIDEO": 6,
    "HASHTAGS": 6,
    "NO_LINK_OTHER": 3,
@@ -22,6 +22,22 @@
    "SOUND_PAGE": 1
   },
   "videos": {
+   "Atl7z7jjwEs": {
+    "title": "Is Portal 2 Worth It in 2026? 23\u00a2 an Hour",
+    "published": "2026-12-19",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 0
+   },
+   "2olRz0DakpQ": {
+    "title": "Is Sekiro Worth It in 2026? $1 an Hour",
+    "published": "2026-12-19",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 12
+   },
    "uiLyZKoGBfs": {
     "title": "GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 an Hour",
     "published": "2026-12-19",
@@ -193,7 +209,7 @@
     "likes": 7,
     "comments": 3,
     "dur": 13,
-    "an_views": 1030,
+    "an_views": 1025,
     "avg_view_s": 23,
     "avg_view_pct": 179.5,
     "subs": 0,
@@ -229,7 +245,7 @@
     "likes": 1,
     "comments": 1,
     "dur": 12,
-    "an_views": 226,
+    "an_views": 222,
     "avg_view_s": 12,
     "avg_view_pct": 106.0,
     "subs": 0,
@@ -283,7 +299,7 @@
     "likes": 8,
     "comments": 1,
     "dur": 12,
-    "an_views": 1153,
+    "an_views": 1152,
     "avg_view_s": 8,
     "avg_view_pct": 74.6,
     "subs": 0,
@@ -800,42 +816,6 @@
     "hold_end": 30,
     "vs_similar_3s": 0.38,
     "dur_s": 13
-   },
-   "cCgiBddirV4": {
-    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
-    "published": "2026-12-03",
-    "views": 125,
-    "likes": 0,
-    "comments": 1,
-    "dur": 16,
-    "an_views": 125,
-    "avg_view_s": 9,
-    "avg_view_pct": 59.7,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 106,
-    "hold_3s": 100,
-    "hold_end": 12,
-    "vs_similar_3s": 0.12,
-    "dur_s": 16
-   },
-   "NpAYnp_3k80": {
-    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-    "published": "2026-12-03",
-    "views": 699,
-    "likes": 1,
-    "comments": 3,
-    "dur": 14,
-    "an_views": 697,
-    "avg_view_s": 10,
-    "avg_view_pct": 73.0,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 124,
-    "hold_3s": 116,
-    "hold_end": 14,
-    "vs_similar_3s": 0.37,
-    "dur_s": 14
    }
   }
  },
@@ -1565,146 +1545,146 @@
   {
    "title": "I Secretly Made a Viral Game",
    "channel": "Dani",
-   "views": 3437106,
+   "views": 3518032,
    "published": "2026-12-18"
   },
   {
    "title": "100,000 Player Minecraft War: Nether VS Overworld",
    "channel": "Parrot",
-   "views": 793551,
+   "views": 849732,
    "published": "2026-12-18"
   },
   {
    "title": "Final Life: Episode 8 - THE FINALE!",
    "channel": "Grian",
-   "views": 600274,
+   "views": 620781,
    "published": "2026-12-18"
   },
   {
    "title": "ROBLOX THE HOB!",
    "channel": "Foltyn",
-   "views": 243764,
+   "views": 263237,
    "published": "2026-12-18"
   },
   {
    "title": "This Might Be The Best Christmas Horror Game\u2026",
    "channel": "CaseOh",
-   "views": 1261141,
+   "views": 1271136,
    "published": "2026-12-17"
   },
   {
    "title": "Digging a Hole Until This Server Bans Me",
    "channel": "Yeah Jaron",
-   "views": 695866,
-   "published": "2026-12-18"
-  },
-  {
-   "title": "skibidi toilet 83 (full episode)",
-   "channel": "skibidi",
-   "views": 3026496,
+   "views": 713698,
    "published": "2026-12-18"
   },
   {
    "title": "FIRST CHESS UPDATE IN 2000 YEARS",
    "channel": "GothamChess",
-   "views": 1112018,
+   "views": 1149637,
    "published": "2026-12-18"
   },
   {
-   "title": "\ud83d\udd34LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1243270,
+   "title": "skibidi toilet 83 (full episode)",
+   "channel": "skibidi",
+   "views": 3074532,
    "published": "2026-12-18"
   },
   {
    "title": "How the f*ck is this only day two??",
    "channel": "Asmongold TV  ",
-   "views": 466234,
+   "views": 489941,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1244187,
    "published": "2026-12-18"
   },
   {
    "title": "FINAL LIFE: End of an era",
    "channel": "Mumbo Jumbo",
-   "views": 242580,
+   "views": 250838,
    "published": "2026-12-18"
   },
   {
    "title": "Using //GOOGLE to Cheat in a Build Competition! (Minecraft)",
    "channel": "Cash",
-   "views": 386270,
+   "views": 394989,
    "published": "2026-12-18"
   },
   {
    "title": "We Played Beerio Kart... It Got Out Of Hand.",
    "channel": "Joe Bart Games",
-   "views": 197862,
+   "views": 206369,
    "published": "2026-12-18"
   },
   {
    "title": "Good Game - FINAL LIFE #8",
    "channel": "GeminiTay",
-   "views": 200326,
+   "views": 204891,
    "published": "2026-12-18"
   },
   {
    "title": "Can 1 Champion beat 4 Silvers?",
    "channel": "Jynxzi",
-   "views": 1024438,
+   "views": 1029861,
    "published": "2026-12-17"
   },
   {
    "title": "Speed Chess Championship XI: #1 Magnus v. Abdusattorov With Ticket To London On The Line! QF",
    "channel": "Chess.com",
-   "views": 1260661,
+   "views": 1264687,
    "published": "2026-12-18"
   },
   {
    "title": "4 vs 1,000,000 Player Manhunt in GTA 5...",
    "channel": "TechyCrew",
-   "views": 358172,
-   "published": "2026-12-18"
-  },
-  {
-   "title": "never invite a trapper to your minecraft server",
-   "channel": "JudeLow",
-   "views": 1699536,
-   "published": "2026-12-17"
-  },
-  {
-   "title": "The Usual, Please & Creepy Games | Joe Bartolozzi",
-   "channel": "Joe Bart VODs",
-   "views": 182735,
-   "published": "2026-12-18"
-  },
-  {
-   "title": "I Added a Minecraft Ragdoll Mod...",
-   "channel": "TechyCraft",
-   "views": 315021,
+   "views": 365309,
    "published": "2026-12-18"
   },
   {
    "title": "Attempting EVERY Mega Pok\u00e9mon",
    "channel": "Jacob Alpharad",
-   "views": 85411,
+   "views": 90239,
    "published": "2026-12-18"
   },
   {
-   "title": "The Worst Pok\u00e9mon You Used",
-   "channel": "MandJTV",
-   "views": 258991,
+   "title": "never invite a trapper to your minecraft server",
+   "channel": "JudeLow",
+   "views": 1704818,
+   "published": "2026-12-17"
+  },
+  {
+   "title": "I Added a Minecraft Ragdoll Mod...",
+   "channel": "TechyCraft",
+   "views": 320423,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "The Usual, Please & Creepy Games | Joe Bartolozzi",
+   "channel": "Joe Bart VODs",
+   "views": 184308,
    "published": "2026-12-18"
   },
   {
    "title": "I Have To Hammer 1,000,000 Nails in Roblox...",
    "channel": "Techys",
-   "views": 175930,
+   "views": 182003,
    "published": "2026-12-18"
   },
   {
-   "title": "ROBLOX I Got Put on Santa's NAUGHTY List\u2026 and Sent to JAIL!",
-   "channel": "Kawaii Kunicorn",
-   "views": 155244,
-   "published": "2026-12-12"
+   "title": "The Worst Pok\u00e9mon You Used",
+   "channel": "MandJTV",
+   "views": 263402,
+   "published": "2026-12-18"
+  },
+  {
+   "title": "Escaping My Own Minecraft Prison",
+   "channel": "SSundeePlus",
+   "views": 112213,
+   "published": "2026-12-18"
   }
  ],
  "notes": [
@@ -1712,64 +1692,71 @@
  ],
  "outliers": [
   [
+   83.89841804243312,
+   2974908,
+   4720,
+   "Chreemeister",
+   "The Worst Animal Rescue in GTA 6"
+  ],
+  [
    39.59285018805467,
    56257,
-   9310,
+   9320,
    "DivineBhakti \ud83e\udd9a\ud83d\udcff",
    "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3\u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902#motivation #upay #viral"
   ],
   [
-   36.69808376127589,
-   10067914,
-   2160,
+   36.83160206587956,
+   10104544,
+   2170,
    "ELIgible",
    "GTA 6: His Wife Must See This Receipt \ud83d\udc80"
   ],
   [
-   22.15914377895355,
-   6210688,
-   3610,
-   "MimiVII",
-   "GTA 6 Jason & Lucia \u2764\ufe0f Which One Is Correct? 1 or 2? \ud83d\udc40 #shorts"
-  ],
-  [
-   21.44285463332047,
-   3903632,
+   21.449885740230815,
+   3904912,
    18200,
    "movie shorts-Ra",
    "Likes last digit = ur OREO GTA 6 edition! \ud83d\uddff"
   ],
   [
-   19.59672448811762,
-   4142290,
+   19.63385252448947,
+   4150138,
    184000,
    "Ryezy",
    "Rockstar Kept This Joke Going For 20 Years || #shorts #gta6"
   ],
   [
-   15.71780339562778,
-   7051145,
+   15.730504885066486,
+   7056843,
    65400,
    "DoubleJump2K",
    "not today grandma! \ud83e\udd19 #gta6"
   ],
   [
-   13.205933994634504,
-   334371,
+   13.206763386579043,
+   334392,
    2740,
    "Tishan Gaming",
    "TAG JONATHAN FUNNY STREAM\ud83d\ude02 #shorts #trending #esports #jonathan"
   ],
   [
-   11.695291938922097,
-   2062351,
+   11.724519521740541,
+   2067505,
    99900,
    "Jaycerr",
    "New PERFECT Bank Robbery Guide (Pro Stealth) \ud83e\udd2f\ud83d\udc40 | GTA 6"
   ],
   [
-   8.433123012991723,
-   2469809,
+   9.50887991002858,
+   4029407,
+   76200,
+   "DPEX EDITZ",
+   "\ud83e\udd79\ud83d\ude13\u200bUnbelievable Ending Of Gta 6 After 13 Year... | #gta\u200b #shorts\u200b #gta5\u200b #gta6\u200b"
+  ],
+  [
+   8.475387494437378,
+   2482187,
    312000,
    "Jimmy Cruck",
    "Attempt 6 was\ud83e\udd23\ud83d\udd25 #gta6 #gta #gta5 #gtavi #gta6trailer #gta6news #shorts"
@@ -1782,43 +1769,43 @@
    "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947 \u092f\u0939 3 \u0915\u093e\u092e 14 ,20 ,21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u093f\u092f\u093e 3 \u0924\u093e\u0930\u0940\u0916#shorts#pardeepmishraofficial\ud83c\udf39"
   ],
   [
-   5.612279085102977,
-   4375095,
+   5.614502140751936,
+   4376828,
    2680000,
    "Mu Mu Life Diary",
    "Love lives in daily life and every trip #gta  #gta6  #shorts #kpop"
   ],
   [
-   5.172908587091274,
-   236973,
-   17400,
-   "Ripslon",
-   "Diese Debatte nimmt kein Ende #gta #gaming"
-  ],
-  [
-   4.795535408484725,
-   288354,
+   4.798778399407877,
+   288549,
    3360,
    "DEXA ESPORTS ",
    "Saumraj's Tough Choice: Destro or Jonathan? \ud83e\udd2f #8bitThug #Saumaraj #Jonathan #BGMIcommunity"
   ],
   [
-   4.747042845803902,
-   5065463,
+   4.748635982075525,
+   5067163,
    143000,
    "Tashu Tutorial ",
    "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   4.4114752314935455,
-   459018,
+   4.532597741189874,
+   127313,
+   7160,
+   "Bantai Playz",
+   "ROBLOX IS GIVING EVERYONE FREE GIFTS! \ud83c\udf81\ud83e\udd2f"
+  ],
+  [
+   4.412474742240565,
+   459122,
    8730,
    "KiLLTeN Gaming",
    "BIGG BOSS 20| FIR POLICE COMPLAIN AGAINST SCOUT BB FOR CALLING YUNG? #shorts"
   ],
   [
-   3.719329009093047,
-   5879,
+   3.734512526054815,
+   5903,
    32600,
    "cuty_pankhu",
    "\u0926\u093f\u0938\u0902\u092c\u0930 \u0916\u0924\u094d\u092e \u0939\u094b\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0915\u0930 \u0932\u0947\u0902 \u092f\u0947 3 \u0915\u093e\u092e! 14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u0940 \u092f\u0947 \u0924\u093e\u0930\u0940\u0916\u0947\u0902#pardeepmishrajitotke"
@@ -1838,18 +1825,11 @@
    "14, 20 \u0914\u0930 21 \u0926\u093f\u0938\u0902\u092c\u0930 \u0915\u094b \u091c\u0930\u0942\u0930 \u0915\u0930\u0947\u0902 \u092f\u0947 \u091a\u092e\u0924\u094d\u0915\u093e\u0930\u0940 \u0909\u092a\u093e\u092f\ud83d\ude4f#pandit_pradeep_ji_mishra #shorts #mahadev #yt"
   ],
   [
-   3.087056081353412,
-   5239110,
+   3.092037456455626,
+   5247564,
    222000,
    "Zexx edits",
    "Gta 6 Aura... \ud83d\udd25"
-  ],
-  [
-   2.9460485747041996,
-   230153,
-   5890,
-   "Wondray",
-   "ABONNE TOI !!! #gta #gta6 #gtavi #gaming #wondray"
   ]
  ],
  "ig_graph": {
@@ -2561,6 +2541,13 @@
   "media_count": 90
  },
  "per_post": {
+  "2026-12-19c": {
+   "title": "Is Portal 2 Worth It in 2026? 23\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-19b": {
    "title": "Is Sekiro Worth It in 2026? $1 an Hour",
    "youtube_short": null,
@@ -2899,14 +2886,14 @@
   },
   "2026-12-03b": {
    "title": "Space Marine 2 Costs You $1.58 an Hour. Worth It?",
-   "youtube_short": 699,
+   "youtube_short": null,
    "instagram_reel": 153,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-03": {
    "title": "Dead Space Costs You 50\u00a2 an Hour. Worth It?",
-   "youtube_short": 125,
+   "youtube_short": null,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null

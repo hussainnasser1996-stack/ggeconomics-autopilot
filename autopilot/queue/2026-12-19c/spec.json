@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #83",
-  "headline": "PORTAL 2 COSTS YOU |23¢/HR|",
-  "topic": "Portal 2 (Valve). Steam US appid 620 $1.99 (80% off $9.99; appdetails cc=us 19 Dec ~00:20 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 8.5 h (Dekudeals 19 Dec: main 8.5, completionist 23; gamespan HLTB listing 8.5 h; Kotaku review ~9 h) = 23¢/h (1.99/8.5 = 0.234). Full $9.99 = $1.18 (priced 24c on 24 Nov). Completionist 23 h = 9¢. vs ~$12 / 2 h = $6/h movie. E13 arm A (control: hours endLine, no comment). B title per GROWTH 19-20 Dec (not counted in E12).",
+  "headline": "PORTAL 2 COSTS YOU |23\u00a2/HR|",
+  "topic": "Portal 2 (Valve). Steam US appid 620 $1.99 (80% off $9.99; appdetails cc=us 19 Dec ~00:20 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 8.5 h (Dekudeals 19 Dec: main 8.5, completionist 23; gamespan HLTB listing 8.5 h; Kotaku review ~9 h) = 23\u00a2/h (1.99/8.5 = 0.234). Full $9.99 = $1.18 (priced 24c on 24 Nov). Completionist 23 h = 9\u00a2. vs ~$12 / 2 h = $6/h movie. E13 arm A (control: hours endLine, no comment). B title per GROWTH 19-20 Dec (not counted in E12).",
   "vo": "vo/d_2026_12_19c/vo.wav",
   "timelinePath": "vo/d_2026_12_19c/timeline.json",
   "timeline": {
@@ -11,14 +11,63 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_19c",
+    "from": 16.17,
+    "dur": 1.42,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_19c",
+    "from": 29.57,
+    "dur": 2.2,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_19c",
+    "from": 65.23,
+    "dur": 1.22,
+    "shot": 19
+   },
+   {
+    "src": "d_2026_12_19c",
+    "from": 8.5,
+    "dur": 2.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_19c",
+    "from": 79.9,
+    "dur": 2.2,
+    "shot": 30
+   },
+   {
+    "src": "d_2026_12_19c",
+    "from": 42.63,
+    "dur": 2.2,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_19c",
+    "from": 27.97,
+    "dur": 1.42,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_19c",
+    "from": 11.17,
+    "dur": 1.2,
+    "shot": 4
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "23¢/HR",
+    "value": "23\u00a2/HR",
     "label": "Portal 2, main story",
-    "note": "$1.99 ÷ 8.5 h to beat · our math",
+    "note": "$1.99 \u00f7 8.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +75,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "23¢/HR",
+     "value": "23\u00a2/HR",
      "label": "PORTAL 2"
     },
     "b": {
@@ -35,7 +84,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: VALVE · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: VALVE \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }

@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-19c · Is Portal 2 Worth It in 2026? 23¢ an Hour · footage: Portal 2 — Portal 2 Co-op Trailer · VO similarity 1.00 · instagram_reel 6b25d7220f5247b3d5a25e7b · tiktok_video 6b25d7280f5247b3d5a26875 · due 23:00 UTC
 - 2026-12-19b · Is Sekiro Worth It in 2026? $1 an Hour · footage: Sekiro™: Shadows Die Twice - GOTY Edition — Sekiro: Shadows Die Twice - Launch Trailer · VO similarity 1.00 · instagram_reel 6b25d39e6bf2cf66f5e4a801 · tiktok_video 6b25d39f47b676a5063de2fb · due 23:00 UTC
 - 2026-12-19 · GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour · footage: gta6_official_launch.mp4 · VO similarity 1.00 · instagram_reel 6b25d0372b6ec5ec494ba71d · tiktok_video 6b25d038f769fff11517c46a · due 23:00 UTC
 - 2026-12-18c · Elden Ring Costs You 65¢ an Hour. Worth It? · footage: ELDEN RING — ELDEN RING - Rise, Tarnished | Official Launch Trailer · VO similarity 1.00 · instagram_reel 6b2485ad1944729d889c6238 · tiktok_video 6b2485ae4487d8c969115a59 · due 23:00 UTC
