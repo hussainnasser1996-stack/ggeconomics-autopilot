@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-19 12:45 UTC · took 9 s
+# Delivery check · 2026-12-19 15:09 UTC · took 7 s
 
 ## Problems
 - none
@@ -66,8 +66,8 @@ GitHub Actions minutes used this month: ~1383 (public repo: free, no cap)
 | 2026-12-19 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-19 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-19b | youtube_short | direct (own API) | 2026-12-19T14:00:00.000Z | https://www.youtube.com/shorts/2olRz0DakpQ | Is Sekiro Worth It in 2026? $1 an Hour |
-| 2026-12-19b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Sekiro Worth It in 2026? $1 an Hour |
-| 2026-12-19b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Sekiro Worth It in 2026? $1 an Hour |
+| 2026-12-19b | instagram_reel | sent | 2026-12-19T14:03:12.525Z | https://www.instagram.com/reel/DhIfuq5Qo9J/ | Is Sekiro Worth It in 2026? $1 an Hour |
+| 2026-12-19b | tiktok_video | sent | 2026-12-19T14:04:38.548Z | https://tiktok.com/@ggeconomics/video/7721015122151427336 | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19c | youtube_short | direct (own API) | 2026-12-19T12:00:00.000Z | https://www.youtube.com/shorts/Atl7z7jjwEs | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19c | instagram_reel | sent | 2026-12-19T12:03:41.835Z | https://www.instagram.com/reel/DhIR_cWKxvc/ | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19c | tiktok_video | sent | 2026-12-19T12:03:15.571Z | https://tiktok.com/@ggeconomics/video/7720984178308795669 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
