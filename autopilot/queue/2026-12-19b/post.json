@@ -1,0 +1,67 @@
+{
+ "title": "Is Sekiro Worth It in 2026? $1 an Hour",
+ "caption": "Sekiro is $29.99 in the Steam Winter Sale (50% off $59.99, until 4 Jan). HowLongToBeat players average 30 hours for the main story: $1 an hour. At full price it's $2. Go 100% (69.5 h) and it's 43 cents. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many deaths did your first run take?\n\nSources: Steam store (US price, 19 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "30 hours of Sekiro for $29.99. Half price in the Winter Sale: $1 an hour.",
+ "hashtags": [
+  "#Sekiro",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#sekirosale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Sekiro Worth It in 2026? $1 an Hour",
+   "score": 10
+  },
+  {
+   "t": "Sekiro Costs You $1 an Hour. Worth It?",
+   "score": 9
+  },
+  {
+   "t": "Sekiro Sale: 30 Hours for $29.99",
+   "score": 7
+  },
+  {
+   "t": "Sekiro vs a Movie: $1 vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "Sekiro Is Half Price. Worth It?",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Sekiro en 2026? $1 por hora"
+  },
+  "pt-BR": {
+   "title": "Sekiro vale a pena em 2026? $1 por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Sekiro في 2026؟ $1 في الساعة"
+  },
+  "hi": {
+   "title": "क्या Sekiro 2026 में लायक है? $1 प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Sekiro Worth It di 2026? $1 per Jam"
+  }
+ },
+ "keywords": [
+  "sekiro sale",
+  "sekiro is it worth it",
+  "sekiro worth buying"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "comment": "New game priced every day: tomorrow is Hades. How many hours did Sekiro take you?",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E13": "B"
+ }
+}
