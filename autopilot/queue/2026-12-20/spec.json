@@ -1,0 +1,47 @@
+{
+ "spec": {
+  "tag": "GTA 6 VS FALLOUT 4 · COST PER HOUR #88",
+  "headline": "GTA 6 |$1.43/HR| VS FALLOUT 4 18¢",
+  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 56 h (Dekudeals 20 Dec ~00:30 UTC: main 56, +extra 89, completionist 145; 56 on 18-19 Dec) = $1.43/h (79.99/56 = 1.428). Fallout 4, Steam US appid 377160 $4.99 (75% off $19.99; appdetails cc=us 20 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 28 h (Dekudeals 28 h; HLTB mirror howlongto.gametimes 27 h) = 18¢/h (4.99/28 = 0.178). Full $19.99 = 71¢ (10c). Versus partners last 14 days: Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17, Witcher 3 18, Hogwarts 19: Fallout 4 is new as a partner. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 B adopted (versus default), E10 last line.",
+  "vo": "vo/d_2026_12_20/vo.wav",
+  "timelinePath": "vo/d_2026_12_20/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.43/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "18¢/HR",
+     "label": "FALLOUT 4"
+    },
+    "note": "main story · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.43/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

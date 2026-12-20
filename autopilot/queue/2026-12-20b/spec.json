@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #87",
+  "headline": "HADES COSTS YOU |27¢/HR|",
+  "topic": "Hades (Supergiant Games). Steam US appid 1145360 $6.24 (75% off $24.99; appdetails cc=us 20 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 23.5 h (Dekudeals 20 Dec: main 23.5, +extra 48.5, completionist 95.5; HLTB mirror howlongto.gametimes 22 h; 23b read HLTB 23.6 h) = 27¢/h (6.24/23.5 = 0.266). Full $24.99 = $1.06 (23b). Completionist 95.5 h = 7¢. vs ~$12 / 2 h = $6/h movie. Promised in the 19b E13 channel comment ('tomorrow is Hades'). E13 arm A (hours endLine, no channel comment). B title per GROWTH 19-20 Dec (not counted in E12); 'is hades worth it in 2026' is the top live phrase (keywords.py 20 Dec).",
+  "vo": "vo/d_2026_12_20b/vo.wav",
+  "timelinePath": "vo/d_2026_12_20b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "27¢/HR",
+    "label": "Hades, main story",
+    "note": "$6.24 ÷ 23.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "27¢/HR",
+     "label": "HADES"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: SUPERGIANT GAMES · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}
