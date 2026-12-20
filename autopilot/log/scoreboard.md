@@ -8,15 +8,15 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-20c | 18 | 98 | — | — | 116 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
-| 2026-12-20b | 0 | — | — | — | 0 | Is Hades Worth It in 2026? 27¢ an Hour |
+| 2026-12-20c | 126 | 155 | — | — | 281 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20b | 1 | 138 | — | — | 139 | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20 | 0 | — | — | — | 0 | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-19c | 314 | 119 | — | 0 | 433 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
-| 2026-12-19b | 142 | 132 | — | 0 | 274 | Is Sekiro Worth It in 2026? $1 an Hour |
-| 2026-12-19 | 44 | 132 | — | 0 | 176 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
+| 2026-12-19c | 324 | 119 | — | 0 | 443 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-19b | 151 | 132 | — | 0 | 283 | Is Sekiro Worth It in 2026? $1 an Hour |
+| 2026-12-19 | 42 | 133 | — | 0 | 175 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-18c | 688 | 148 | — | 282 | 1118 | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18b | 522 | 130 | — | 236 | 888 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
-| 2026-12-18 | 132 | 142 | — | 102 | 376 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
+| 2026-12-18b | 573 | 130 | — | 236 | 939 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18 | 133 | 143 | — | 102 | 378 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17c | 634 | 158 | — | 415 | 1207 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17b | 140 | 127 | — | 338 | 605 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 698 | 134 | — | 384 | 1216 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
@@ -61,7 +61,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-04 | — | 112 | — | — | 112 | GTA 6 Costs You $1.52 an Hour. Worth It? |
 | 2026-12-03c | — | — | — | — | 0 | Silent Hill 2 Costs You $1.22 an Hour. Worth It? |
 | 2026-12-03b | — | — | — | — | 0 | Space Marine 2 Costs You $1.58 an Hour. Worth It? |
-| 2026-12-03 | — | 122 | — | — | 122 | Dead Space Costs You 50¢ an Hour. Worth It? |
+| 2026-12-03 | — | — | — | — | 0 | Dead Space Costs You 50¢ an Hour. Worth It? |
 | 2026-12-02c | — | — | — | — | 0 | Silksong Costs You 71¢ an Hour. Worth It? |
 | 2026-12-02b | — | — | — | — | 0 | Control Resonant Costs You $2.29 an Hour. Worth It? |
 | 2026-12-02 | — | — | — | — | 0 | RE Requiem Costs You $6.36 an Hour. Worth It? |
@@ -117,14 +117,14 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-20 | 18 | — | — | — | — | — | 0 | — | — | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
-| 2026-12-20 | 0 | — | — | — | — | — | 0 | — | — | Is Hades Worth It in 2026? 27¢ an Hour |
+| 2026-12-20 | 1 | — | — | — | — | — | 0 | — | — | Is Hades Worth It in 2026? 27¢ an Hour |
+| 2026-12-20 | 126 | — | — | — | — | — | 0 | — | — | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-19 | 44 | — | — | — | — | — | 1 | — | — | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
-| 2026-12-19 | 142 | — | — | — | — | — | 1 | — | — | Is Sekiro Worth It in 2026? $1 an Hour |
-| 2026-12-19 | 314 | — | — | — | — | — | 2 | — | — | Is Portal 2 Worth It in 2026? 23¢ an Hour |
-| 2026-12-18 | 132 | — | — | — | — | — | 1 | — | — | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-18 | 522 | — | — | — | — | — | 3 | — | — | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-19 | 42 | — | — | — | — | — | 1 | — | — | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
+| 2026-12-19 | 151 | — | — | — | — | — | 1 | — | — | Is Sekiro Worth It in 2026? $1 an Hour |
+| 2026-12-19 | 324 | — | — | — | — | — | 2 | — | — | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-18 | 133 | — | — | — | — | — | 1 | — | — | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
+| 2026-12-18 | 573 | — | — | — | — | — | 3 | — | — | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 688 | — | — | — | — | — | 7 | — | — | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-17 | 698 | 75.4 | 9 | 119 | 114 | 0.44 | 1 | 0 | 0 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 140 | 85.3 | 10 | 137 | 111 | 0.51 | 2 | 0 | 0 | The Division 2 Costs You 29¢ an Hour. Worth It? |
@@ -179,24 +179,25 @@ Traffic sources (all time): SHORTS 15503, YT_SEARCH 3365, YT_OTHER_PAGE 397, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-20 | reel | 98 | 22 | 1 | 0 | 0 | 0 | 6.8 | 53 hours on a farm for $8.99. Stardew Valley costs you 17 ce |
-| 2026-12-19 | reel | 132 | 116 | 0 | 0 | 0 | 1 | 5.4 | Hogwarts Legacy is $5.99 this week. GTA 6 is still $79.99. H |
+| 2026-12-20 | reel | 138 | 104 | 0 | 0 | 0 | 0 | 5.4 | One of the best games of the decade is $6.24 this week. Hade |
+| 2026-12-20 | reel | 155 | 122 | 1 | 0 | 0 | 0 | 6.7 | 53 hours on a farm for $8.99. Stardew Valley costs you 17 ce |
+| 2026-12-19 | reel | 133 | 118 | 0 | 0 | 0 | 1 | 5.4 | Hogwarts Legacy is $5.99 this week. GTA 6 is still $79.99. H |
 | 2026-12-19 | reel | 132 | 111 | 0 | 0 | 0 | 0 | 5.8 | 30 hours of Sekiro for $29.99. Half price in the Winter Sale |
 | 2026-12-19 | reel | 119 | 106 | 0 | 0 | 0 | 0 | 5.2 | Portal 2 costs less than a coffee this week: $1.99 for 8.5 h |
-| 2026-12-18 | reel | 142 | 118 | 0 | 0 | 0 | 0 | 6.7 | The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6 |
-| 2026-12-18 | reel | 130 | 111 | 0 | 0 | 0 | 0 | 4.7 | 75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h |
-| 2026-12-18 | reel | 148 | 109 | 0 | 0 | 0 | 0 | 6.5 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
+| 2026-12-18 | reel | 143 | 119 | 0 | 0 | 0 | 0 | 6.6 | The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6 |
+| 2026-12-18 | reel | 130 | 112 | 0 | 0 | 0 | 0 | 4.6 | 75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h |
+| 2026-12-18 | reel | 148 | 110 | 0 | 0 | 0 | 0 | 6.6 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
 | 2026-12-17 | reel | 134 | 108 | 0 | 0 | 0 | 0 | 7.3 | Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 fo |
 | 2026-12-17 | reel | 127 | 104 | 0 | 0 | 0 | 0 | 5.0 | 26 hours in a ruined Washington DC for $7.49. The Division 2 |
-| 2026-12-17 | reel | 158 | 124 | 0 | 0 | 0 | 0 | 6.5 | An alien ocean for $29.99: Subnautica costs you about $1 an  |
-| 2026-12-16 | reel | 127 | 109 | 0 | 0 | 0 | 0 | 5.7 | Day 28 of GTA 6: every story hour costs you $1.47. A movie c |
+| 2026-12-17 | reel | 158 | 125 | 0 | 0 | 0 | 0 | 6.4 | An alien ocean for $29.99: Subnautica costs you about $1 an  |
+| 2026-12-16 | reel | 127 | 110 | 0 | 0 | 0 | 0 | 5.6 | Day 28 of GTA 6: every story hour costs you $1.47. A movie c |
 | 2026-12-16 | reel | 128 | 107 | 0 | 0 | 0 | 0 | 4.7 | A trip to Rapture for $3.99: BioShock costs you 33 cents an  |
-| 2026-12-16 | reel | 115 | 99 | 0 | 0 | 0 | 0 | 3.9 | 9 hours in the Baker house for $7.99. Resident Evil 7 costs  |
+| 2026-12-16 | reel | 115 | 100 | 0 | 0 | 0 | 0 | 3.9 | 9 hours in the Baker house for $7.99. Resident Evil 7 costs  |
 | 2026-12-15 | reel | 133 | 113 | 0 | 0 | 0 | 0 | 6.8 | GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4 |
-| 2026-12-15 | reel | 123 | 103 | 1 | 0 | 0 | 0 | 5.1 | 10 hours with Lady Dimitrescu for $9.99. Resident Evil Villa |
+| 2026-12-15 | reel | 123 | 104 | 1 | 0 | 0 | 0 | 5.1 | 10 hours with Lady Dimitrescu for $9.99. Resident Evil Villa |
 | 2026-12-15 | reel | 117 | 107 | 0 | 0 | 0 | 0 | 4.2 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
-| 2026-12-15 | reel | 133 | 110 | 0 | 0 | 0 | 1 | 6.0 | GTA 6 keeps getting cheaper: 26 days in, every story hour co |
-| 2026-12-14 | reel | 149 | 126 | 0 | 0 | 0 | 0 | 6.2 | 24.5 hours of parkour and zombies for $5.99. Dying Light 2 c |
+| 2026-12-15 | reel | 133 | 111 | 0 | 0 | 0 | 1 | 6.0 | GTA 6 keeps getting cheaper: 26 days in, every story hour co |
+| 2026-12-14 | reel | 149 | 127 | 0 | 0 | 0 | 0 | 6.1 | 24.5 hours of parkour and zombies for $5.99. Dying Light 2 c |
 | 2026-12-14 | reel | 150 | 125 | 0 | 0 | 0 | 1 | 6.0 | 27 hours in the Mojave for $9.99. Fallout: New Vegas costs y |
 | 2026-12-13 | reel | 1419 | 1140 | 3 | 0 | 0 | 1 | 6.8 | GTA 6 costs $20 more than Cyberpunk 2077, but every hour of  |
 | 2026-12-13 | reel | 142 | 111 | 0 | 0 | 0 | 0 | 5.8 | 11.5 hours in Columbia for $7. BioShock Infinite costs you 6 |
@@ -228,7 +229,6 @@ Traffic sources (all time): SHORTS 15503, YT_SEARCH 3365, YT_OTHER_PAGE 397, YT_
 | 2026-12-04 | reel | 112 | 108 | 0 | 0 | 0 | 0 | 5.6 | $79.99 sounded expensive. GTA 6 works out to $1.52 an hour,  |
 | 2026-12-04 | reel | 120 | 107 | 0 | 0 | 0 | 0 | 5.0 | Capcom's Pragmata costs you $3.30 an hour on sale. Still abo |
 | 2026-12-04 | reel | 135 | 120 | 0 | 0 | 0 | 0 | 5.2 | Split Fiction for $2.22 an hour, and your co-op partner play |
-| 2026-12-03 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 5.9 | 90% off: Dead Space is $5.99, 50¢ an hour. At full price it  |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
@@ -288,4 +288,4 @@ Traffic sources (all time): SHORTS 15503, YT_SEARCH 3365, YT_OTHER_PAGE 397, YT_
 | 2026-12-15 | 232 | 211 | 1 | 0 | 0 | 3.48 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
 | 2026-12-15 | 494 | 494 | 3 | 0 | 1 | 4.8 | GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4 |
 
-Notes: REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 44 views after 24h: GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ a | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo
+Notes: REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 42 views after 24h: GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ a | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo
