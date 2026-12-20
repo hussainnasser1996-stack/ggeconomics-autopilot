@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-20c · Is Stardew Valley Worth It in 2026? 17¢ an Hour · footage: Stardew Valley — Stardew Valley Trailer 1080p · VO similarity 1.00 · instagram_reel 6b272547425e7504c46ec601 · tiktok_video 6b272548cdca2b4c2a4cb9f8 · due 23:00 UTC
 - 2026-12-20 · GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 · instagram_reel 6b272175ba690c34a10c635b · tiktok_video 6b272175ba690c34a10c638d · due 23:00 UTC
 - 2026-12-19c · Is Portal 2 Worth It in 2026? 23¢ an Hour · footage: Portal 2 — Portal 2 Co-op Trailer · VO similarity 1.00 · instagram_reel 6b25d7220f5247b3d5a25e7b · tiktok_video 6b25d7280f5247b3d5a26875 · due 23:00 UTC
 - 2026-12-19b · Is Sekiro Worth It in 2026? $1 an Hour · footage: Sekiro™: Shadows Die Twice - GOTY Edition — Sekiro: Shadows Die Twice - Launch Trailer · VO similarity 1.00 · instagram_reel 6b25d39e6bf2cf66f5e4a801 · tiktok_video 6b25d39f47b676a5063de2fb · due 23:00 UTC

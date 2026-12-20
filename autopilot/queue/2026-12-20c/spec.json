@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #86",
-  "headline": "STARDEW COSTS YOU |17¢/HR|",
-  "topic": "Stardew Valley (ConcernedApe). Steam US appid 413150 $8.99 (40% off $14.99; appdetails cc=us 20 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 53.5 h (Dekudeals 20 Dec: main 53.5, +extra 95, completionist 173; HLTB mirror howlongto.gametimes 53 h) = 17¢/h (8.99/53.5 = 0.168). Full $14.99 = 28¢ (21c Nov). Completionist 173 h = 5¢. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Terraria). B title per GROWTH 19-20 Dec (not counted in E12); 'stardew valley worth it 2026' is live (keywords.py 20 Dec).",
+  "headline": "STARDEW COSTS YOU |17\u00a2/HR|",
+  "topic": "Stardew Valley (ConcernedApe). Steam US appid 413150 $8.99 (40% off $14.99; appdetails cc=us 20 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 53.5 h (Dekudeals 20 Dec: main 53.5, +extra 95, completionist 173; HLTB mirror howlongto.gametimes 53 h) = 17\u00a2/h (8.99/53.5 = 0.168). Full $14.99 = 28\u00a2 (21c Nov). Completionist 173 h = 5\u00a2. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Terraria). B title per GROWTH 19-20 Dec (not counted in E12); 'stardew valley worth it 2026' is live (keywords.py 20 Dec).",
   "vo": "vo/d_2026_12_20c/vo.wav",
   "timelinePath": "vo/d_2026_12_20c/timeline.json",
   "timeline": {
@@ -11,14 +11,57 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_20c",
+    "from": 22.3,
+    "dur": 2.2,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_20c",
+    "from": 71.52,
+    "dur": 2.2,
+    "shot": 16.01
+   },
+   {
+    "src": "d_2026_12_20c",
+    "from": 52.37,
+    "dur": 2.2,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_20c",
+    "from": 120.17,
+    "dur": 2.2,
+    "shot": 27
+   },
+   {
+    "src": "d_2026_12_20c",
+    "from": 17.7,
+    "dur": 2.2,
+    "shot": 4
+   },
+   {
+    "src": "d_2026_12_20c",
+    "from": 67.63,
+    "dur": 2.2,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_20c",
+    "from": 64.3,
+    "dur": 1.2,
+    "shot": 14
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "17¢/HR",
+    "value": "17\u00a2/HR",
     "label": "Stardew Valley, main story",
-    "note": "$8.99 ÷ 53.5 h to beat · our math",
+    "note": "$8.99 \u00f7 53.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +69,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "17¢/HR",
+     "value": "17\u00a2/HR",
      "label": "STARDEW VALLEY"
     },
     "b": {
@@ -35,8 +78,8 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: CONCERNEDAPE · DATA: STEAM, HOWLONGTOBEAT",
-  "endLine": "NEW GAME PRICED EVERY DAY · SUBSCRIBE",
+  "credit": "GAMEPLAY: CONCERNEDAPE \u00b7 DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "NEW GAME PRICED EVERY DAY \u00b7 SUBSCRIBE",
   "noCaptions": true
  }
 }
