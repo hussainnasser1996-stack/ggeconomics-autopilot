@@ -8,14 +8,14 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-20c | 282 | 156 | — | — | 438 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20c | 367 | 156 | — | — | 523 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20b | 52 | 138 | — | — | 190 | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20 | 0 | — | — | — | 0 | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-19c | 336 | 119 | — | 0 | 455 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
-| 2026-12-19b | 173 | 132 | — | 0 | 305 | Is Sekiro Worth It in 2026? $1 an Hour |
-| 2026-12-19 | 48 | 133 | — | 0 | 181 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
+| 2026-12-19c | 344 | 119 | — | 0 | 463 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-19b | 199 | 132 | — | 0 | 331 | Is Sekiro Worth It in 2026? $1 an Hour |
+| 2026-12-19 | 50 | 133 | — | 0 | 183 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-18c | 701 | 148 | — | 282 | 1131 | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18b | 638 | 130 | — | 236 | 1004 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18b | 623 | 130 | — | 236 | 989 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 136 | 143 | — | 102 | 381 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17c | 638 | 158 | — | 415 | 1211 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17b | 140 | 127 | — | 338 | 605 | The Division 2 Costs You 29¢ an Hour. Worth It? |
@@ -118,13 +118,13 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-20 | 52 | — | — | — | — | — | 1 | — | — | Is Hades Worth It in 2026? 27¢ an Hour |
-| 2026-12-20 | 282 | — | — | — | — | — | 2 | — | — | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20 | 367 | — | — | — | — | — | 2 | — | — | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-19 | 48 | — | — | — | — | — | 1 | — | — | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
-| 2026-12-19 | 173 | — | — | — | — | — | 1 | — | — | Is Sekiro Worth It in 2026? $1 an Hour |
-| 2026-12-19 | 336 | — | — | — | — | — | 2 | — | — | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-19 | 50 | — | — | — | — | — | 1 | — | — | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
+| 2026-12-19 | 199 | — | — | — | — | — | 2 | — | — | Is Sekiro Worth It in 2026? $1 an Hour |
+| 2026-12-19 | 344 | — | — | — | — | — | 2 | — | — | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-18 | 136 | 54.3 | 7 | 110 | 100 | 0.12 | 1 | 0 | 0 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-18 | 638 | 80.3 | 9 | 120 | 112 | 0.48 | 3 | 0 | 0 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18 | 623 | 80.3 | 9 | 120 | 112 | 0.48 | 3 | 0 | 0 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 701 | 86.9 | 10 | 127 | 118 | 0.55 | 7 | 0 | 0 | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-17 | 698 | 78.0 | 10 | 121 | 117 | 0.47 | 1 | 0 | 0 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 140 | 94.3 | 11 | 145 | 121 | 0.6 | 2 | 0 | 0 | The Division 2 Costs You 29¢ an Hour. Worth It? |
@@ -288,4 +288,4 @@ Traffic sources (all time): SHORTS 16729, YT_SEARCH 3590, YT_OTHER_PAGE 460, YT_
 | 2026-12-15 | 232 | 211 | 1 | 0 | 0 | 3.48 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
 | 2026-12-15 | 494 | 494 | 3 | 0 | 1 | 4.8 | GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4 |
 
-Notes: REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 48 views after 24h: GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ a | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo
+Notes: REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo
