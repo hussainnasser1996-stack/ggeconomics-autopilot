@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-20 09:09 UTC · took 6 s
+# Delivery check · 2026-12-20 12:51 UTC · took 6 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1445 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1419 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -70,5 +70,5 @@ GitHub Actions minutes used this month: ~1445 (public repo: free, no cap)
 | 2026-12-20b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20c | youtube_short | direct (own API) | 2026-12-20T12:00:00.000Z | https://www.youtube.com/shorts/J9pX7o03HXo | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
-| 2026-12-20c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
-| 2026-12-20c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20c | instagram_reel | sent | 2026-12-20T12:04:11.088Z | https://www.instagram.com/reel/DhK24YBBvWO/ | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20c | tiktok_video | sent | 2026-12-20T12:02:36.615Z | https://tiktok.com/@ggeconomics/video/7721355108436495668 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
