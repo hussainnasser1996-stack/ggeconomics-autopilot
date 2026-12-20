@@ -161,14 +161,31 @@ if IG_TOK:
                                         "link": m.get("permalink"), "likes": m.get("like_count"), "comments": m.get("comments_count"), **ins}
     except Exception as e: out["notes"].append(f"Instagram Graph failed: {str(e)[:150]}")
 _n = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())
+_sc = lambda u: (re.search(r"/(?:reel|p|tv)/([^/?#]+)", u or "") or [None, None])[1]   # IG shortcode from a permalink
+_claimed = set()
 def ig_graph_for(q, kind):
-    """kind reel|post: the Graph media for this queue post (direct id first, else caption match)."""
+    """kind reel|post: the Graph media for this queue post, by id, never a shared caption (20 Dec CEO: the 20 Dec main,
+    not yet posted, got the 19 Dec Hogwarts Reel's 130 views because every GTA versus caption starts with the same 40 chars).
+    1) direct.instagram_reel media id  2) Buffer post id -> Buffer's externalLink -> Graph permalink (same shortcode)
+    3) else (Buffer list only holds the last 50 sent posts): caption match, only after the slot time, only media published
+       on the slot day or the day after, and never media already matched to another post."""
     b = json.load(open(q / "buffer_ids.json")); did = (b.get("direct") or {}).get("instagram_reel")
-    if kind == "reel" and did in out["ig_graph"]: return out["ig_graph"][did]
+    if kind == "reel" and did in out["ig_graph"]: _claimed.add(did); return out["ig_graph"][did]
+    bid = (b.get("ids") or {}).get("instagram_reel" if kind == "reel" else "instagram_carousel")
+    sc = _sc((out["instagram"].get(bid) or {}).get("link")) if bid else None
+    if sc:
+        for mid, m in out["ig_graph"].items():
+            if m["type"] == kind and _sc(m.get("link")) == sc: _claimed.add(mid); return m
+        return None                       # Buffer says it went out, but outside the Graph window: don't guess
+    due = b.get("due") or q.name[:10] + "T00:00:00Z"
+    if due > dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"): return None   # slot not reached yet
+    d0 = due[:10]; d1 = (dt.date.fromisoformat(d0) + dt.timedelta(days=1)).isoformat()
     pj = json.load(open(q / "post.json")) if (q / "post.json").exists() else {}
-    keys = [_n(pj.get("ig_first_line"))[:40], _n(pj.get("caption"))[:40]]
-    for m in out["ig_graph"].values():
-        if m["type"] == kind and any(k and k in _n(m["caption"]) for k in keys): return m
+    keys = [k for k in (_n(pj.get("ig_first_line"))[:40], _n(pj.get("caption"))[:40]) if k]
+    for k in keys:                        # most specific key first
+        for mid, m in out["ig_graph"].items():
+            if mid not in _claimed and m["type"] == kind and d0 <= m["sent"] <= d1 and k in _n(m["caption"]):
+                _claimed.add(mid); return m
     return None
 
 # ---------------- Per post, views split by platform (queue post → YouTube video + Buffer Instagram posts) ----------------
