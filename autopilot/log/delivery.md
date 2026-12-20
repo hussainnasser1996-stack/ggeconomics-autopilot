@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-20 03:09 UTC · took 11 s
+# Delivery check · 2026-12-20 05:38 UTC · took 7 s
 
 ## Problems
 - none
@@ -11,12 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1368 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1391 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-20b: not booked → build re-dispatched (retry 1)
-- 2026-12-20: {'video': 'iMyj5rJ4i9Q', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-20c: {'video': 'J9pX7o03HXo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-20b: {'video': 'FtKZIYt8pWE', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -68,6 +66,9 @@ GitHub Actions minutes used this month: ~1368 (public repo: free, no cap)
 | 2026-12-20 | youtube_short | direct (own API) | 2026-12-20T23:00:00.000Z | https://www.youtube.com/shorts/iMyj5rJ4i9Q | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
 | 2026-12-20 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
 | 2026-12-20 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
+| 2026-12-20b | youtube_short | direct (own API) | 2026-12-20T14:00:00.000Z | https://www.youtube.com/shorts/FtKZIYt8pWE | Is Hades Worth It in 2026? 27¢ an Hour |
+| 2026-12-20b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hades Worth It in 2026? 27¢ an Hour |
+| 2026-12-20b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20c | youtube_short | direct (own API) | 2026-12-20T12:00:00.000Z | https://www.youtube.com/shorts/J9pX7o03HXo | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
