@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS FALLOUT 4 · COST PER HOUR #88",
-  "headline": "GTA 6 |$1.43/HR| VS FALLOUT 4 18¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 56 h (Dekudeals 20 Dec ~00:30 UTC: main 56, +extra 89, completionist 145; 56 on 18-19 Dec) = $1.43/h (79.99/56 = 1.428). Fallout 4, Steam US appid 377160 $4.99 (75% off $19.99; appdetails cc=us 20 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 28 h (Dekudeals 28 h; HLTB mirror howlongto.gametimes 27 h) = 18¢/h (4.99/28 = 0.178). Full $19.99 = 71¢ (10c). Versus partners last 14 days: Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17, Witcher 3 18, Hogwarts 19: Fallout 4 is new as a partner. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 B adopted (versus default), E10 last line.",
+  "tag": "GTA 6 VS FALLOUT 4 \u00b7 COST PER HOUR #88",
+  "headline": "GTA 6 |$1.43/HR| VS FALLOUT 4 18\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar) \u00f7 HLTB main 56 h (Dekudeals 20 Dec ~00:30 UTC: main 56, +extra 89, completionist 145; 56 on 18-19 Dec) = $1.43/h (79.99/56 = 1.428). Fallout 4, Steam US appid 377160 $4.99 (75% off $19.99; appdetails cc=us 20 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 28 h (Dekudeals 28 h; HLTB mirror howlongto.gametimes 27 h) = 18\u00a2/h (4.99/28 = 0.178). Full $19.99 = 71\u00a2 (10c). Versus partners last 14 days: Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17, Witcher 3 18, Hogwarts 19: Fallout 4 is new as a partner. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 B adopted (versus default), E10 last line.",
   "vo": "vo/d_2026_12_20/vo.wav",
   "timelinePath": "vo/d_2026_12_20/timeline.json",
   "timeline": {
@@ -11,7 +11,62 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_20",
+    "from": 27.57,
+    "dur": 1.35,
+    "shot": 14
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 21.83,
+    "dur": 1.36,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 55.1,
+    "dur": 2.15,
+    "shot": 33
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 6.63,
+    "dur": 1.76,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 72.97,
+    "dur": 2.2,
+    "shot": 45
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 35.77,
+    "dur": 1.62,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 23.37,
+    "dur": 1.42,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 37.57,
+    "dur": 2.15,
+    "shot": 21
+   },
+   {
+    "src": "d_2026_12_20",
+    "from": 74.79,
+    "dur": 1.66,
+    "shot": 45
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +76,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "18¢/HR",
+     "value": "18\u00a2/HR",
      "label": "FALLOUT 4"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +95,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
