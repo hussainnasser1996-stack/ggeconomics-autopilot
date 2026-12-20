@@ -1,31 +1,25 @@
-# Delivery check · 2026-12-19 21:40 UTC · took 5 s
+# Delivery check · 2026-12-20 03:09 UTC · took 11 s
 
 ## Problems
 - none
 
 ## Old (before yesterday, past the re-book window, no alert)
-- 2026-12-14 tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-14b tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
-- 2026-12-14c tiktok_video: not booked at publish time: Buffer call failed: Buffer API allowance used up until 15 Dec 18:24 UTC: not called
+- none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
 - none
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1346 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1368 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-20b: not booked → build re-dispatched (retry 1)
+- 2026-12-20: {'video': 'iMyj5rJ4i9Q', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-20c: {'video': 'J9pX7o03HXo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-14 | youtube_short | direct (own API) | 2026-12-14T23:00:00.000Z | https://www.youtube.com/shorts/_kukmOhP0Hw | GTA 6 Day 26: It Costs You $1.45 an Hour |
-| 2026-12-14 | instagram_reel | direct (own API) | 2026-12-14T23:00:00.000Z | 18063076100655440 | GTA 6 Day 26: It Costs You $1.45 an Hour |
-| 2026-12-14b | youtube_short | direct (own API) | 2026-12-14T14:00:00.000Z | https://www.youtube.com/shorts/ZE88rHSL7cY | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
-| 2026-12-14b | instagram_reel | direct (own API) | 2026-12-14T14:00:00.000Z | 18108846563546946 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
-| 2026-12-14c | youtube_short | direct (own API) | 2026-12-14T12:00:00.000Z | https://www.youtube.com/shorts/pcLzNM-ryEw | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
-| 2026-12-14c | instagram_reel | direct (own API) | 2026-12-14T12:00:00.000Z | 17896501098449553 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-15 | youtube_short | direct (own API) | 2026-12-15T23:00:00.000Z | https://www.youtube.com/shorts/tKr_KKsC440 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-15 | instagram_reel | sent | 2026-12-15T21:17:00.956Z | https://www.instagram.com/reel/Dg--GJcoSFe/ | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-15 | tiktok_video | sent | 2026-12-15T21:15:45.071Z | https://tiktok.com/@ggeconomics/video/7719642065092496661 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
@@ -63,11 +57,17 @@ GitHub Actions minutes used this month: ~1346 (public repo: free, no cap)
 | 2026-12-18c | instagram_reel | sent | 2026-12-18T12:04:32.396Z | https://www.instagram.com/reel/DhFtVKNqX0-/ | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-18c | tiktok_video | sent | 2026-12-18T12:03:16.528Z | https://tiktok.com/@ggeconomics/video/7720613188554837266 | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-19 | youtube_short | direct (own API) | 2026-12-19T23:00:00.000Z | https://www.youtube.com/shorts/uiLyZKoGBfs | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
-| 2026-12-19 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
-| 2026-12-19 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
+| 2026-12-19 | instagram_reel | sent | 2026-12-19T23:04:35.675Z | https://www.instagram.com/reel/DhJdmqDMfuT/ | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
+| 2026-12-19 | tiktok_video | sent | 2026-12-19T23:03:28.269Z | https://tiktok.com/@ggeconomics/video/7721154185722432820 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-19b | youtube_short | direct (own API) | 2026-12-19T14:00:00.000Z | https://www.youtube.com/shorts/2olRz0DakpQ | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19b | instagram_reel | sent | 2026-12-19T14:03:12.525Z | https://www.instagram.com/reel/DhIfuq5Qo9J/ | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19b | tiktok_video | sent | 2026-12-19T14:04:38.548Z | https://tiktok.com/@ggeconomics/video/7721015122151427336 | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19c | youtube_short | direct (own API) | 2026-12-19T12:00:00.000Z | https://www.youtube.com/shorts/Atl7z7jjwEs | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19c | instagram_reel | sent | 2026-12-19T12:03:41.835Z | https://www.instagram.com/reel/DhIR_cWKxvc/ | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19c | tiktok_video | sent | 2026-12-19T12:03:15.571Z | https://tiktok.com/@ggeconomics/video/7720984178308795669 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-20 | youtube_short | direct (own API) | 2026-12-20T23:00:00.000Z | https://www.youtube.com/shorts/iMyj5rJ4i9Q | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
+| 2026-12-20 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
+| 2026-12-20 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
+| 2026-12-20c | youtube_short | direct (own API) | 2026-12-20T12:00:00.000Z | https://www.youtube.com/shorts/J9pX7o03HXo | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
