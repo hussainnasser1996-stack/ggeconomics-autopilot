@@ -126,7 +126,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-18 | 639 | — | — | — | — | — | 7 | — | — | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-17 | 688 | 75.4 | 9 | 119 | 114 | 0.44 | 1 | 0 | 0 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 139 | 85.3 | 10 | 137 | 111 | 0.51 | 2 | 0 | 0 | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17 | 632 | 88.4 | 10 | 130 | 122 | 0.55 | 9 | 0 | 0 | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17 | 634 | 88.4 | 10 | 130 | 122 | 0.55 | 9 | 0 | 0 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-16 | 100 | 62.5 | 8 | 108 | 108 | 0.24 | 0 | 0 | 0 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16 | 215 | 71.6 | 7 | 120 | 100 | 0.34 | 1 | 0 | 0 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 125 | 88.4 | 10 | 133 | 127 | 0.57 | 1 | 0 | 0 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
@@ -287,4 +287,4 @@ Traffic sources (all time): SHORTS 17089, YT_SEARCH 3558, YT_OTHER_PAGE 436, YT_
 | 2026-12-15 | 232 | 211 | 1 | 0 | 0 | 3.48 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
 | 2026-12-15 | 494 | 494 | 3 | 0 | 1 | 4.8 | GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4 |
 
-Notes: REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 16 views after 24h: GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ a | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo
+Notes: REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 36 views after 24h: GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ a | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69¢ an Hour. Wo

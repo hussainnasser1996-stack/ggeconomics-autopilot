@@ -41,9 +41,9 @@
    "uiLyZKoGBfs": {
     "title": "GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 an Hour",
     "published": "2026-12-19",
-    "views": 16,
+    "views": 36,
     "likes": 1,
-    "comments": 0,
+    "comments": 1,
     "dur": 13
    },
    "2olRz0DakpQ": {
@@ -125,7 +125,7 @@
    "gZpYAyeh7xg": {
     "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
     "published": "2026-12-17",
-    "views": 632,
+    "views": 634,
     "likes": 9,
     "comments": 1,
     "dur": 12,
@@ -215,7 +215,7 @@
    "PLVcnTGBwUo": {
     "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
     "published": "2026-12-15",
-    "views": 996,
+    "views": 997,
     "likes": 5,
     "comments": 1,
     "dur": 12,
@@ -233,7 +233,7 @@
    "GCD5Wues4jY": {
     "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
     "published": "2026-12-15",
-    "views": 659,
+    "views": 661,
     "likes": 4,
     "comments": 1,
     "dur": 12,
@@ -323,7 +323,7 @@
    "MxVHB86aaiU": {
     "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
     "published": "2026-12-13",
-    "views": 290,
+    "views": 291,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -1695,7 +1695,7 @@
   }
  ],
  "notes": [
-  "REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 16 views after 24h: GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 a | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo"
+  "REACH ALARM: tiktok 0 views: Portal 2 costs less than a coffee this w | tiktok 0 views: 30 hours of Sekiro for $29.99. Half pric | instagram 0 views: 30 hours of Sekiro for $29.99. Half pric | tiktok 0 views: Hogwarts Legacy is $5.99 this week. GTA  | instagram 0 views: Hogwarts Legacy is $5.99 this week. GTA  | youtube 36 views after 24h: GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 a | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H | youtube 16 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 27 views after 24h: Cyberpunk 2077 Costs You 69\u00a2 an Hour. Wo"
  ],
  "outliers": [
   [
@@ -2555,6 +2555,13 @@
    "instagram_carousel": null,
    "tiktok_video": null
   },
+  "2026-12-20b": {
+   "title": "Is Hades Worth It in 2026? 27\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-20": {
    "title": "GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour",
    "youtube_short": 0,
@@ -2578,7 +2585,7 @@
   },
   "2026-12-19": {
    "title": "GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 an Hour",
-   "youtube_short": 16,
+   "youtube_short": 36,
    "instagram_reel": 130,
    "instagram_carousel": null,
    "tiktok_video": 0
@@ -2606,7 +2613,7 @@
   },
   "2026-12-17c": {
    "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
-   "youtube_short": 632,
+   "youtube_short": 634,
    "instagram_reel": 157,
    "instagram_carousel": null,
    "tiktok_video": 415
@@ -2648,14 +2655,14 @@
   },
   "2026-12-15c": {
    "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
-   "youtube_short": 659,
+   "youtube_short": 661,
    "instagram_reel": 116,
    "instagram_carousel": null,
    "tiktok_video": 232
   },
   "2026-12-15b": {
    "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
-   "youtube_short": 996,
+   "youtube_short": 997,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": 348
@@ -2697,7 +2704,7 @@
   },
   "2026-12-13b": {
    "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
-   "youtube_short": 290,
+   "youtube_short": 291,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
