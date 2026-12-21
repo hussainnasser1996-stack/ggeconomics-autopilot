@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #90",
-  "headline": "TERRARIA COSTS YOU |10¢/HR|",
-  "topic": "Terraria (Re-Logic). Steam US appid 105600 $4.99 (50% off $9.99; appdetails cc=us 21 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 52 h (Dekudeals 21 Dec: main 52, completionist 206; HLTB mirror howlongto.gametimes 51 h, completionist 214) = 10¢/h (4.99/52 = 0.096). Full $9.99 = 19¢ (23c Nov read 19¢). Completionist 206 h = 2¢. vs ~$12 / 2 h = $6/h movie. Promised in the 20c E13 channel comment ('tomorrow is Terraria'). E13 arm B (subscribe end card + channel comment naming tomorrow: Red Dead 2, reserved in topics.md for 22 Dec). Title on the adopted E12 B template; 'terraria worth it 2026' is live (keywords.py 21 Dec).",
+  "headline": "TERRARIA COSTS YOU |10\u00a2/HR|",
+  "topic": "Terraria (Re-Logic). Steam US appid 105600 $4.99 (50% off $9.99; appdetails cc=us 21 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 52 h (Dekudeals 21 Dec: main 52, completionist 206; HLTB mirror howlongto.gametimes 51 h, completionist 214) = 10\u00a2/h (4.99/52 = 0.096). Full $9.99 = 19\u00a2 (23c Nov read 19\u00a2). Completionist 206 h = 2\u00a2. vs ~$12 / 2 h = $6/h movie. Promised in the 20c E13 channel comment ('tomorrow is Terraria'). E13 arm B (subscribe end card + channel comment naming tomorrow: Red Dead 2, reserved in topics.md for 22 Dec). Title on the adopted E12 B template; 'terraria worth it 2026' is live (keywords.py 21 Dec).",
   "vo": "vo/d_2026_12_21b/vo.wav",
   "timelinePath": "vo/d_2026_12_21b/timeline.json",
   "timeline": {
@@ -11,14 +11,61 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_21b",
+    "from": 50.5,
+    "dur": 2.2,
+    "shot": 12,
+    "zoom": 1.078
+   },
+   {
+    "src": "d_2026_12_21b",
+    "from": 4.3,
+    "dur": 2.2,
+    "shot": 1
+   },
+   {
+    "src": "d_2026_12_21b",
+    "from": 54.7,
+    "dur": 2.2,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_21b",
+    "from": 25.3,
+    "dur": 2.2,
+    "shot": 6,
+    "zoom": 1.249
+   },
+   {
+    "src": "d_2026_12_21b",
+    "from": 12.7,
+    "dur": 2.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_21b",
+    "from": 21.1,
+    "dur": 2.2,
+    "shot": 5,
+    "zoom": 1.36
+   },
+   {
+    "src": "d_2026_12_21b",
+    "from": 33.7,
+    "dur": 1.2,
+    "shot": 8,
+    "zoom": 1.497
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "10¢/HR",
+    "value": "10\u00a2/HR",
     "label": "Terraria, main story",
-    "note": "$4.99 ÷ 52 h to beat · our math",
+    "note": "$4.99 \u00f7 52 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +73,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "10¢/HR",
+     "value": "10\u00a2/HR",
      "label": "TERRARIA"
     },
     "b": {
@@ -35,8 +82,8 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: RE-LOGIC · DATA: STEAM, HOWLONGTOBEAT",
-  "endLine": "NEW GAME PRICED EVERY DAY · SUBSCRIBE",
+  "credit": "GAMEPLAY: RE-LOGIC \u00b7 DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "NEW GAME PRICED EVERY DAY \u00b7 SUBSCRIBE",
   "noCaptions": true
  }
 }

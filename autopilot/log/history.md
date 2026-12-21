@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-21b · Is Terraria Worth It in 2026? 10¢ an Hour · footage: Terraria — Steam screenshots · VO similarity 1.00 · instagram_reel 6b287844f2c012c1b792884f · tiktok_video 6b28784569ca630ae261f59b · due 23:00 UTC
 - 2026-12-21 · GTA 6 vs God of War: $1.43 vs 98¢ an Hour · footage: gta6_trailer_VQRLujxTm3c.mp4 · VO similarity 1.00 · instagram_reel 6b28736169ca630ae2605eec · tiktok_video 6b28736269ca630ae2605f77 · due 23:00 UTC
 - 2026-12-20b · Is Hades Worth It in 2026? 27¢ an Hour · footage: Hades II — Hades II – v1.0 Launch Trailer · VO similarity 1.00 · instagram_reel 6b274bc0c7a6e541bd098908 · tiktok_video 6b274bc1425e7504c47a5561 · due 23:00 UTC
 - 2026-12-20c · Is Stardew Valley Worth It in 2026? 17¢ an Hour · footage: Stardew Valley — Stardew Valley Trailer 1080p · VO similarity 1.00 · instagram_reel 6b272547425e7504c46ec601 · tiktok_video 6b272548cdca2b4c2a4cb9f8 · due 23:00 UTC
