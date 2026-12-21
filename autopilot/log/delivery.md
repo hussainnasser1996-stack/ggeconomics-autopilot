@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-21 03:09 UTC · took 13 s
+# Delivery check · 2026-12-21 06:17 UTC · took 6 s
 
 ## Problems
 - none
@@ -7,16 +7,14 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- none
+- 2026-12-20: 0 views 7 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1367 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1330 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-21: {'video': 'IEiuvvgE6H4', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-21b: {'video': 'tKtHaMK88N8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-21c: {'video': 'eENowluoJUE', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- none
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
