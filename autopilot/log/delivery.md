@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-21 09:09 UTC · took 6 s
+# Delivery check · 2026-12-21 15:09 UTC · took 9 s
 
 ## Problems
 - none
@@ -7,11 +7,11 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-20: 0 views 10 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-20: 0 views 16 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1167 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1137 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1167 (public repo: free, no cap)
 | 2026-12-21 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
 | 2026-12-21 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
 | 2026-12-21b | youtube_short | direct (own API) | 2026-12-21T14:00:00.000Z | https://www.youtube.com/shorts/tKtHaMK88N8 | Is Terraria Worth It in 2026? 10¢ an Hour |
-| 2026-12-21b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Terraria Worth It in 2026? 10¢ an Hour |
-| 2026-12-21b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21b | instagram_reel | sent | 2026-12-21T14:04:25.979Z | https://www.instagram.com/reel/DhNpZCMCruL/ | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21b | tiktok_video | sent | 2026-12-21T14:04:09.649Z | https://tiktok.com/@ggeconomics/video/7721757565922610452 | Is Terraria Worth It in 2026? 10¢ an Hour |
 | 2026-12-21c | youtube_short | direct (own API) | 2026-12-21T12:00:00.000Z | https://www.youtube.com/shorts/eENowluoJUE | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
-| 2026-12-21c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
-| 2026-12-21c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21c | instagram_reel | sent | 2026-12-21T12:05:26.669Z | https://www.instagram.com/reel/DhNb1VZzBBj/ | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21c | tiktok_video | sent | 2026-12-21T12:04:44.284Z | https://tiktok.com/@ggeconomics/video/7721726611892079890 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
