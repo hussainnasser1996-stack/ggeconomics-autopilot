@@ -1,0 +1,68 @@
+{
+ "title": "Is Terraria Worth It in 2026? 10¢ an Hour",
+ "caption": "Terraria is $4.99 in the Steam Winter Sale (50% off $9.99, until 4 Jan). HowLongToBeat players average 52 hours for the main story: 10 cents an hour. At full price it's 19 cents. Go 100% (206 h) and it's 2 cents. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours is your world at?\n\nSources: Steam store (US price, 21 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "52 hours of digging for $4.99. Terraria costs you 10 cents an hour this week.",
+ "hashtags": [
+  "#Terraria",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#terrariaworthit"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Terraria Worth It in 2026? 10¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Terraria Costs You 10¢ an Hour. Worth It?",
+   "score": 9
+  },
+  {
+   "t": "Terraria Is $4.99 Right Now",
+   "score": 7
+  },
+  {
+   "t": "Terraria vs a Movie: 10¢ vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "Terraria: 52 Hours for $4.99",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Terraria en 2026? 10¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Terraria vale a pena em 2026? 10¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Terraria في 2026؟ 10¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Terraria 2026 में लायक है? 10¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Terraria Worth It di 2026? 10¢ per Jam"
+  }
+ },
+ "keywords": [
+  "terraria worth it 2026",
+  "terraria why you should play",
+  "terraria vs minecraft"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "comment": "New game priced every day: tomorrow is Red Dead 2. How many hours did Terraria take you?",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B-adopted",
+  "E13": "B"
+ }
+}

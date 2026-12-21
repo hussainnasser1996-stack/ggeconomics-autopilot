@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #90",
+  "headline": "TERRARIA COSTS YOU |10¢/HR|",
+  "topic": "Terraria (Re-Logic). Steam US appid 105600 $4.99 (50% off $9.99; appdetails cc=us 21 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 52 h (Dekudeals 21 Dec: main 52, completionist 206; HLTB mirror howlongto.gametimes 51 h, completionist 214) = 10¢/h (4.99/52 = 0.096). Full $9.99 = 19¢ (23c Nov read 19¢). Completionist 206 h = 2¢. vs ~$12 / 2 h = $6/h movie. Promised in the 20c E13 channel comment ('tomorrow is Terraria'). E13 arm B (subscribe end card + channel comment naming tomorrow: Red Dead 2, reserved in topics.md for 22 Dec). Title on the adopted E12 B template; 'terraria worth it 2026' is live (keywords.py 21 Dec).",
+  "vo": "vo/d_2026_12_21b/vo.wav",
+  "timelinePath": "vo/d_2026_12_21b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "10¢/HR",
+    "label": "Terraria, main story",
+    "note": "$4.99 ÷ 52 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "10¢/HR",
+     "label": "TERRARIA"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: RE-LOGIC · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "NEW GAME PRICED EVERY DAY · SUBSCRIBE",
+  "noCaptions": true
+ }
+}

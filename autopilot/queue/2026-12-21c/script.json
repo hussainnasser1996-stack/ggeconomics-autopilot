@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_21c",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Divinity: Original Sin 2 costs you 19¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$11.24 ÷ 59 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}
