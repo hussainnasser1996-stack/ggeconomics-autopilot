@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-20 21:55 UTC · took 5 s
+# Delivery check · 2026-12-21 03:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -11,22 +11,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1383 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1367 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-21: {'video': 'IEiuvvgE6H4', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-21b: {'video': 'tKtHaMK88N8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-21c: {'video': 'eENowluoJUE', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-15 | youtube_short | direct (own API) | 2026-12-15T23:00:00.000Z | https://www.youtube.com/shorts/tKr_KKsC440 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
-| 2026-12-15 | instagram_reel | sent | 2026-12-15T21:17:00.956Z | https://www.instagram.com/reel/Dg--GJcoSFe/ | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
-| 2026-12-15 | tiktok_video | sent | 2026-12-15T21:15:45.071Z | https://tiktok.com/@ggeconomics/video/7719642065092496661 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
-| 2026-12-15b | youtube_short | direct (own API) | 2026-12-15T17:12:00.000Z | https://www.youtube.com/shorts/PLVcnTGBwUo | Resident Evil Village Costs You $1 an Hour. Worth  |
-| 2026-12-15b | instagram_reel | direct (own API) | 2026-12-15T17:12:00.000Z | 18131846071872323 | Resident Evil Village Costs You $1 an Hour. Worth  |
-| 2026-12-15b | tiktok_video | sent | 2026-12-15T22:56:45.134Z | https://tiktok.com/@ggeconomics/video/7719668112215313665 | Resident Evil Village Costs You $1 an Hour. Worth  |
-| 2026-12-15c | youtube_short | direct (own API) | 2026-12-15T12:00:00.000Z | https://www.youtube.com/shorts/GCD5Wues4jY | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
-| 2026-12-15c | instagram_reel | direct (own API) | 2026-12-15T12:00:00.000Z | 18657907483028353 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
-| 2026-12-15c | tiktok_video | sent | 2026-12-15T22:55:44.466Z | https://tiktok.com/@ggeconomics/video/7719668134080285970 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-16 | youtube_short | direct (own API) | 2026-12-16T23:00:00.000Z | https://www.youtube.com/shorts/z2ZLZhkqN2k | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16 | instagram_reel | sent | 2026-12-16T23:07:52.254Z | https://www.instagram.com/reel/DhBvUgjJOVf/ | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16 | tiktok_video | sent | 2026-12-16T23:02:52.848Z | https://tiktok.com/@ggeconomics/video/7720040990509206836 | GTA 6 Day 28: It Costs You $1.47 an Hour |
@@ -64,11 +57,20 @@ GitHub Actions minutes used this month: ~1383 (public repo: free, no cap)
 | 2026-12-19c | instagram_reel | sent | 2026-12-19T12:03:41.835Z | https://www.instagram.com/reel/DhIR_cWKxvc/ | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19c | tiktok_video | sent | 2026-12-19T12:03:15.571Z | https://tiktok.com/@ggeconomics/video/7720984178308795669 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-20 | youtube_short | direct (own API) | 2026-12-20T23:00:00.000Z | https://www.youtube.com/shorts/iMyj5rJ4i9Q | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-20 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-20 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
+| 2026-12-20 | instagram_reel | sent | 2026-12-20T23:04:24.635Z | https://www.instagram.com/reel/DhMCacMCp7K/ | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
+| 2026-12-20 | tiktok_video | sent | 2026-12-20T23:02:53.003Z | https://tiktok.com/@ggeconomics/video/7721525142639086856 | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
 | 2026-12-20b | youtube_short | direct (own API) | 2026-12-20T14:00:00.000Z | https://www.youtube.com/shorts/FtKZIYt8pWE | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20b | instagram_reel | sent | 2026-12-20T14:03:52.803Z | https://www.instagram.com/reel/DhLEhRVH_Jd/ | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20b | tiktok_video | sent | 2026-12-20T14:02:16.736Z | https://tiktok.com/@ggeconomics/video/7721386092905172276 | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20c | youtube_short | direct (own API) | 2026-12-20T12:00:00.000Z | https://www.youtube.com/shorts/J9pX7o03HXo | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20c | instagram_reel | sent | 2026-12-20T12:04:11.088Z | https://www.instagram.com/reel/DhK24YBBvWO/ | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20c | tiktok_video | sent | 2026-12-20T12:02:36.615Z | https://tiktok.com/@ggeconomics/video/7721355108436495668 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-21 | youtube_short | direct (own API) | 2026-12-21T23:00:00.000Z | https://www.youtube.com/shorts/IEiuvvgE6H4 | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
+| 2026-12-21 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
+| 2026-12-21 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
+| 2026-12-21b | youtube_short | direct (own API) | 2026-12-21T14:00:00.000Z | https://www.youtube.com/shorts/tKtHaMK88N8 | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21c | youtube_short | direct (own API) | 2026-12-21T12:00:00.000Z | https://www.youtube.com/shorts/eENowluoJUE | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |

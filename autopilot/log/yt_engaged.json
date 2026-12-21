@@ -571,11 +571,24 @@
  },
  "iMyj5rJ4i9Q": {
   "queue": "2026-12-20",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "Which one took you longer?"
  },
  "FtKZIYt8pWE": {
   "queue": "2026-12-20b",
   "captions": "skipped: music-only",
   "comment": "How many runs did your first escape take?"
+ },
+ "eENowluoJUE": {
+  "queue": "2026-12-21c",
+  "captions": "skipped: music-only"
+ },
+ "tKtHaMK88N8": {
+  "queue": "2026-12-21b",
+  "captions": "skipped: music-only"
+ },
+ "IEiuvvgE6H4": {
+  "queue": "2026-12-21",
+  "captions": "skipped: music-only"
  }
 }
