@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS GOD OF WAR · COST PER HOUR #91",
-  "headline": "GTA 6 |$1.43/HR| VS GOD OF WAR 98¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 56 h (Dekudeals 21 Dec ~00:30 UTC: main 56, completionist 148; 56 on 18-20 Dec) = $1.43/h (79.99/56 = 1.428). God of War (2018), Steam US appid 1593500 $19.99 (60% off $49.99; appdetails cc=us 21 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 20.5 h (Dekudeals 20.5 h; HLTB mirror howlongto.gametimes god-of-war-2018 21 h) = 98¢/h (19.99/20.5 = 0.975). Full $49.99 = $2.44. Versus partners last 14 days: Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17, Witcher 3 18, Hogwarts 19, Fallout 4 20: God of War is new as a partner. 'gta 6 vs god of war ragnarok' is live (keywords.py 21 Dec). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "tag": "GTA 6 VS GOD OF WAR \u00b7 COST PER HOUR #91",
+  "headline": "GTA 6 |$1.43/HR| VS GOD OF WAR 98\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar) \u00f7 HLTB main 56 h (Dekudeals 21 Dec ~00:30 UTC: main 56, completionist 148; 56 on 18-20 Dec) = $1.43/h (79.99/56 = 1.428). God of War (2018), Steam US appid 1593500 $19.99 (60% off $49.99; appdetails cc=us 21 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 20.5 h (Dekudeals 20.5 h; HLTB mirror howlongto.gametimes god-of-war-2018 21 h) = 98\u00a2/h (19.99/20.5 = 0.975). Full $49.99 = $2.44. Versus partners last 14 days: Elden Ring 9, Expedition 33 11, Cyberpunk 13, GTA 5 15, Zelda 17, Witcher 3 18, Hogwarts 19, Fallout 4 20: God of War is new as a partner. 'gta 6 vs god of war ragnarok' is live (keywords.py 21 Dec). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
   "vo": "vo/d_2026_12_21/vo.wav",
   "timelinePath": "vo/d_2026_12_21/timeline.json",
   "timeline": {
@@ -11,7 +11,71 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_21",
+    "from": 140.17,
+    "dur": 1.62,
+    "shot": 65,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 41.7,
+    "dur": 2.2,
+    "shot": 14,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 92.1,
+    "dur": 2.2,
+    "shot": 35,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 18.97,
+    "dur": 1.42,
+    "shot": 6,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 111.43,
+    "dur": 2.2,
+    "shot": 50,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 49.97,
+    "dur": 1.82,
+    "shot": 16,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 83.23,
+    "dur": 1.82,
+    "shot": 28,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 115.7,
+    "dur": 1.35,
+    "shot": 51,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_21",
+    "from": 38.5,
+    "dur": 1.2,
+    "shot": 13,
+    "zoom": 1.275
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +85,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "98¢/HR",
+     "value": "98\u00a2/HR",
      "label": "GOD OF WAR"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +104,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
