@@ -3920,5 +3920,35 @@
    "src_id": "steamshots:105600",
    "start": 33.6
   }
+ ],
+ "2026-12-21c": [
+  {
+   "src_id": "steam:256789813",
+   "start": 35.2
+  },
+  {
+   "src_id": "steam:256789813",
+   "start": 63.0
+  },
+  {
+   "src_id": "steam:256789813",
+   "start": 50.8
+  },
+  {
+   "src_id": "steam:256789813",
+   "start": 26.8
+  },
+  {
+   "src_id": "steam:256789813",
+   "start": 21.0
+  },
+  {
+   "src_id": "steam:256789813",
+   "start": 48.2
+  },
+  {
+   "src_id": "steam:256789813",
+   "start": 33.4
+  }
  ]
 }

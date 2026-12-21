@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-21c · Is Divinity OS2 Worth It in 2026? 19¢ an Hour · footage: Divinity: Original Sin 2 - Definitive Edition — The Four Relics of Rivellon · VO similarity 1.00 · instagram_reel 6b287b53e5e3a1422b3cf16e · tiktok_video 6b287b531ade8fa540d7119a · due 23:00 UTC
 - 2026-12-21b · Is Terraria Worth It in 2026? 10¢ an Hour · footage: Terraria — Steam screenshots · VO similarity 1.00 · instagram_reel 6b287844f2c012c1b792884f · tiktok_video 6b28784569ca630ae261f59b · due 23:00 UTC
 - 2026-12-21 · GTA 6 vs God of War: $1.43 vs 98¢ an Hour · footage: gta6_trailer_VQRLujxTm3c.mp4 · VO similarity 1.00 · instagram_reel 6b28736169ca630ae2605eec · tiktok_video 6b28736269ca630ae2605f77 · due 23:00 UTC
 - 2026-12-20b · Is Hades Worth It in 2026? 27¢ an Hour · footage: Hades II — Hades II – v1.0 Launch Trailer · VO similarity 1.00 · instagram_reel 6b274bc0c7a6e541bd098908 · tiktok_video 6b274bc1425e7504c47a5561 · due 23:00 UTC

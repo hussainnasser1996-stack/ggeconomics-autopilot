@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #89",
-  "headline": "DIVINITY 2 COSTS YOU |19¢/HR|",
-  "topic": "Divinity: Original Sin 2 Definitive Edition (Larian Studios, the Baldur's Gate 3 studio). Steam US appid 435150 $11.24 (75% off $44.99; appdetails cc=us 21 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 59 h (Dekudeals 21 Dec: main 59, completionist 158.5; HLTB mirror howlongto.gametimes 58 h) = 19¢/h (11.24/59 = 0.191). Full $44.99 = 76¢. Completionist 158.5 h = 7¢. vs ~$12 / 2 h = $6/h movie. E13 arm A (hours endLine, no channel comment). Title on the adopted E12 B template; 'divinity original sin 2 worth it 2026' is live (keywords.py 21 Dec).",
+  "headline": "DIVINITY 2 COSTS YOU |19\u00a2/HR|",
+  "topic": "Divinity: Original Sin 2 Definitive Edition (Larian Studios, the Baldur's Gate 3 studio). Steam US appid 435150 $11.24 (75% off $44.99; appdetails cc=us 21 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 59 h (Dekudeals 21 Dec: main 59, completionist 158.5; HLTB mirror howlongto.gametimes 58 h) = 19\u00a2/h (11.24/59 = 0.191). Full $44.99 = 76\u00a2. Completionist 158.5 h = 7\u00a2. vs ~$12 / 2 h = $6/h movie. E13 arm A (hours endLine, no channel comment). Title on the adopted E12 B template; 'divinity original sin 2 worth it 2026' is live (keywords.py 21 Dec).",
   "vo": "vo/d_2026_12_21c/vo.wav",
   "timelinePath": "vo/d_2026_12_21c/timeline.json",
   "timeline": {
@@ -11,14 +11,57 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_21c",
+    "from": 35.37,
+    "dur": 1.39,
+    "shot": 10.0
+   },
+   {
+    "src": "d_2026_12_21c",
+    "from": 63.17,
+    "dur": 1.75,
+    "shot": 17
+   },
+   {
+    "src": "d_2026_12_21c",
+    "from": 50.9,
+    "dur": 1.75,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_21c",
+    "from": 26.92,
+    "dur": 2.27,
+    "shot": 6.01
+   },
+   {
+    "src": "d_2026_12_21c",
+    "from": 21.1,
+    "dur": 3.29,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_21c",
+    "from": 48.3,
+    "dur": 2.42,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_21c",
+    "from": 33.5,
+    "dur": 1.3,
+    "shot": 9
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "19¢/HR",
+    "value": "19\u00a2/HR",
     "label": "Divinity: Original Sin 2, main story",
-    "note": "$11.24 ÷ 59 h to beat · our math",
+    "note": "$11.24 \u00f7 59 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +69,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "19¢/HR",
+     "value": "19\u00a2/HR",
      "label": "DIVINITY 2"
     },
     "b": {
@@ -35,7 +78,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: LARIAN STUDIOS · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: LARIAN STUDIOS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
