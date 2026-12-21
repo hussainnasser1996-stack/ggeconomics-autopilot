@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-21 15:09 UTC · took 9 s
+# Delivery check · 2026-12-21 16:11 UTC · took 6 s
 
 ## Problems
 - none
@@ -7,11 +7,11 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-20: 0 views 16 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-20: 0 views 17 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1137 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1138 (public repo: free, no cap)
 
 ## Actions taken
 - none

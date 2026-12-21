@@ -8,8 +8,8 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-21c | 0 | 128 | — | — | 128 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
-| 2026-12-21b | 28 | 166 | — | — | 194 | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21c | 44 | 129 | — | — | 173 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21b | 135 | 388 | — | — | 523 | Is Terraria Worth It in 2026? 10¢ an Hour |
 | 2026-12-21 | 0 | — | — | — | 0 | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
 | 2026-12-20c | 624 | 157 | — | 78 | 859 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20b | 124 | 141 | — | 77 | 342 | Is Hades Worth It in 2026? 27¢ an Hour |
@@ -18,7 +18,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-19b | 250 | 133 | — | 352 | 735 | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19 | 52 | 134 | — | 330 | 516 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-18c | 703 | 150 | — | 391 | 1244 | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18b | 672 | 131 | — | 367 | 1170 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18b | 675 | 131 | — | 367 | 1173 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 141 | 144 | — | 421 | 706 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17c | 648 | 158 | — | 418 | 1224 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17b | 143 | 128 | — | 416 | 687 | The Division 2 Costs You 29¢ an Hour. Worth It? |
@@ -120,8 +120,8 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-21 | 28 | — | — | — | — | — | 0 | — | — | Is Terraria Worth It in 2026? 10¢ an Hour |
-| 2026-12-21 | 0 | — | — | — | — | — | 0 | — | — | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21 | 135 | — | — | — | — | — | 1 | — | — | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21 | 44 | — | — | — | — | — | 0 | — | — | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
 | 2026-12-21 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
 | 2026-12-20 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
 | 2026-12-20 | 124 | — | — | — | — | — | 2 | — | — | Is Hades Worth It in 2026? 27¢ an Hour |
@@ -130,7 +130,7 @@ Followers: YouTube 22 subscribers · Instagram 1 followers
 | 2026-12-19 | 250 | — | — | — | — | — | 2 | — | — | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19 | 369 | — | — | — | — | — | 2 | — | — | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-18 | 141 | 54.3 | 7 | 110 | 100 | 0.12 | 1 | 0 | 0 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-18 | 672 | 80.3 | 9 | 120 | 112 | 0.48 | 3 | 0 | 0 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
+| 2026-12-18 | 675 | 80.3 | 9 | 120 | 112 | 0.48 | 3 | 0 | 0 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 703 | 86.9 | 10 | 127 | 118 | 0.55 | 7 | 0 | 0 | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-17 | 698 | 78.0 | 10 | 121 | 117 | 0.47 | 1 | 0 | 0 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 143 | 94.3 | 11 | 145 | 121 | 0.6 | 2 | 0 | 0 | The Division 2 Costs You 29¢ an Hour. Worth It? |
@@ -181,18 +181,18 @@ Traffic sources (all time): SHORTS 16719, YT_SEARCH 3594, YT_OTHER_PAGE 456, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-21 | reel | 166 | 104 | 0 | 0 | 0 | 0 | 6.3 | 52 hours of digging for $4.99. Terraria costs you 10 cents a |
-| 2026-12-21 | reel | 128 | 105 | 0 | 0 | 0 | 1 | 4.9 | 59 hours from the Baldur's Gate 3 studio for $11.24. Divinit |
+| 2026-12-21 | reel | 388 | 256 | 0 | 0 | 0 | 0 | 6.9 | 52 hours of digging for $4.99. Terraria costs you 10 cents a |
+| 2026-12-21 | reel | 129 | 107 | 0 | 0 | 0 | 1 | 5.0 | 59 hours from the Baldur's Gate 3 studio for $11.24. Divinit |
 | 2026-12-20 | reel | 144 | 120 | 0 | 0 | 0 | 0 | 7.4 | Fallout 4 is $4.99 this week. GTA 6 is still $79.99. Here's  |
-| 2026-12-20 | reel | 141 | 108 | 0 | 0 | 0 | 0 | 5.4 | One of the best games of the decade is $6.24 this week. Hade |
+| 2026-12-20 | reel | 141 | 109 | 0 | 0 | 0 | 0 | 5.6 | One of the best games of the decade is $6.24 this week. Hade |
 | 2026-12-20 | reel | 157 | 124 | 1 | 0 | 0 | 0 | 6.6 | 53 hours on a farm for $8.99. Stardew Valley costs you 17 ce |
 | 2026-12-19 | reel | 134 | 119 | 0 | 0 | 0 | 1 | 5.4 | Hogwarts Legacy is $5.99 this week. GTA 6 is still $79.99. H |
-| 2026-12-19 | reel | 133 | 111 | 0 | 0 | 0 | 0 | 5.8 | 30 hours of Sekiro for $29.99. Half price in the Winter Sale |
-| 2026-12-19 | reel | 120 | 106 | 0 | 0 | 0 | 0 | 5.2 | Portal 2 costs less than a coffee this week: $1.99 for 8.5 h |
+| 2026-12-19 | reel | 133 | 112 | 0 | 0 | 0 | 0 | 5.8 | 30 hours of Sekiro for $29.99. Half price in the Winter Sale |
+| 2026-12-19 | reel | 120 | 107 | 0 | 0 | 0 | 0 | 5.2 | Portal 2 costs less than a coffee this week: $1.99 for 8.5 h |
 | 2026-12-18 | reel | 144 | 120 | 0 | 0 | 0 | 0 | 6.6 | The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6 |
-| 2026-12-18 | reel | 131 | 112 | 0 | 0 | 0 | 0 | 4.6 | 75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h |
+| 2026-12-18 | reel | 131 | 113 | 0 | 0 | 0 | 0 | 4.6 | 75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h |
 | 2026-12-18 | reel | 150 | 111 | 0 | 0 | 0 | 0 | 6.5 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
-| 2026-12-17 | reel | 135 | 108 | 0 | 0 | 0 | 0 | 7.3 | Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 fo |
+| 2026-12-17 | reel | 135 | 109 | 0 | 0 | 0 | 0 | 7.2 | Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 fo |
 | 2026-12-17 | reel | 128 | 105 | 0 | 0 | 0 | 0 | 4.9 | 26 hours in a ruined Washington DC for $7.49. The Division 2 |
 | 2026-12-17 | reel | 158 | 125 | 0 | 0 | 0 | 0 | 6.4 | An alien ocean for $29.99: Subnautica costs you about $1 an  |
 | 2026-12-16 | reel | 127 | 110 | 0 | 0 | 0 | 0 | 5.6 | Day 28 of GTA 6: every story hour costs you $1.47. A movie c |
