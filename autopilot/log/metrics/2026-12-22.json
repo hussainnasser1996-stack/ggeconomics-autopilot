@@ -5,7 +5,7 @@
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
    "viewCount": 59410,
    "subscriberCount": 23,
-   "videoCount": 113
+   "videoCount": 114
   },
   "traffic_sources": {
    "SHORTS": 16528,
@@ -22,10 +22,18 @@
    "SOUND_PAGE": 1
   },
   "videos": {
+   "lMfloJCQREw": {
+    "title": "GTA 6 vs Red Dead 2: $1.42 vs 29\u00a2 an Hour",
+    "published": "2026-12-22",
+    "views": 8,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "iCKEWLgqhes": {
     "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
     "published": "2026-12-22",
-    "views": 62,
+    "views": 89,
     "likes": 0,
     "comments": 1,
     "dur": 12
@@ -38,18 +46,10 @@
     "comments": 1,
     "dur": 12
    },
-   "lMfloJCQREw": {
-    "title": "GTA 6 vs Red Dead 2: $1.42 vs 29\u00a2 an Hour",
-    "published": "2026-12-22",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "dur": 13
-   },
    "IEiuvvgE6H4": {
     "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 58,
+    "views": 70,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -57,7 +57,7 @@
    "tKtHaMK88N8": {
     "title": "Is Terraria Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 796,
+    "views": 811,
     "likes": 4,
     "comments": 1,
     "dur": 12
@@ -65,7 +65,7 @@
    "eENowluoJUE": {
     "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 516,
+    "views": 549,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -104,7 +104,7 @@
    "J9pX7o03HXo": {
     "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-20",
-    "views": 785,
+    "views": 787,
     "likes": 2,
     "comments": 3,
     "dur": 12,
@@ -135,7 +135,7 @@
    "2olRz0DakpQ": {
     "title": "Is Sekiro Worth It in 2026? $1 an Hour",
     "published": "2026-12-19",
-    "views": 307,
+    "views": 312,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -243,7 +243,7 @@
    "77hPIffIbjs": {
     "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
     "published": "2026-12-17",
-    "views": 148,
+    "views": 150,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -261,7 +261,7 @@
    "gZpYAyeh7xg": {
     "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
     "published": "2026-12-17",
-    "views": 660,
+    "views": 662,
     "likes": 9,
     "comments": 1,
     "dur": 12,
@@ -477,7 +477,7 @@
    "HzflDAJEjOg": {
     "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-13",
-    "views": 1231,
+    "views": 1233,
     "likes": 8,
     "comments": 1,
     "dur": 12,
@@ -796,7 +796,7 @@
    "o14BkxLQY-8": {
     "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
     "published": "2026-12-07",
-    "views": 706,
+    "views": 707,
     "likes": 3,
     "comments": 1,
     "dur": 13,
@@ -1566,139 +1566,139 @@
   {
    "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
    "channel": "Nintendo of America",
-   "views": 3392711,
+   "views": 3605884,
    "published": "2026-12-22"
   },
   {
    "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
    "channel": "Gamer Robot",
-   "views": 5216762,
+   "views": 5360089,
    "published": "2026-12-22"
   },
   {
    "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
    "channel": "Dream",
-   "views": 4627611,
+   "views": 4839942,
    "published": "2026-12-21"
   },
   {
    "title": "Fat Chance We Actually Beat This Game",
    "channel": "SMii7Yplus",
-   "views": 1679918,
+   "views": 1751449,
    "published": "2026-12-21"
   },
   {
    "title": "I'M A MUSHROOM | Mycelarium",
    "channel": "Markiplier",
-   "views": 2248983,
+   "views": 2350891,
    "published": "2026-12-21"
+  },
+  {
+   "title": "We Survived GILLA VR In GTA 5...",
+   "channel": "TechyCrew",
+   "views": 315538,
+   "published": "2026-12-22"
+  },
+  {
+   "title": "We Survived CAT in The HAT... (Minecraft)",
+   "channel": "TechyCraft",
+   "views": 381055,
+   "published": "2026-12-22"
   },
   {
    "title": "\ud83d\udd34LIVE | PARTY GAMES | WE'RE ALL IN | GIMMICK X JOHN X HABIBI X PANDASKILLS X PHEETUS | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1243219,
+   "views": 1257069,
    "published": "2026-12-22"
   },
   {
    "title": "I Opened The BIGGEST School in Gilla",
    "channel": "Slat",
-   "views": 1191491,
+   "views": 1248079,
    "published": "2026-12-21"
   },
   {
    "title": "Mrs Miller\u2026",
    "channel": "CaseOh",
-   "views": 623033,
+   "views": 664144,
    "published": "2026-12-21"
   },
   {
-   "title": "We Survived CAT in The HAT... (Minecraft)",
-   "channel": "TechyCraft",
-   "views": 335095,
-   "published": "2026-12-22"
-  },
-  {
-   "title": "We Survived GILLA VR In GTA 5...",
-   "channel": "TechyCrew",
-   "views": 174398,
-   "published": "2026-12-22"
-  },
-  {
-   "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
-   "channel": "GothamChess",
-   "views": 2885324,
-   "published": "2026-12-21"
-  },
-  {
-   "title": "\u3010DRAGON BALL LEGENDS\u3011 LEGENDS INFORMATION Special Edition | LEGENDS FESTIVAL 2026 - Vol.3",
-   "channel": "[Global] Bandai Namco Entertainment - Mobile Games",
-   "views": 252128,
+   "title": "I Became a TEACHER in Roblox...",
+   "channel": "More Techy",
+   "views": 252612,
    "published": "2026-12-22"
   },
   {
    "title": "I BETRAYED everyone in Total Roblox Drama",
    "channel": "Flamingo",
-   "views": 264728,
+   "views": 334077,
+   "published": "2026-12-22"
+  },
+  {
+   "title": "ROBLOX JUPITER 2011 INCIDENT..",
+   "channel": "Foltyn",
+   "views": 980740,
+   "published": "2026-12-22"
+  },
+  {
+   "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
+   "channel": "GothamChess",
+   "views": 2995381,
+   "published": "2026-12-21"
+  },
+  {
+   "title": "Which Passenger Is The Imposter?? [Metro Anomaly]",
+   "channel": "Joe Bart Games",
+   "views": 251100,
    "published": "2026-12-22"
   },
   {
    "title": "Are We Actually Good?",
    "channel": "Jynxzi Esports",
-   "views": 467107,
+   "views": 504665,
    "published": "2026-12-22"
   },
   {
-   "title": "I Became a TEACHER in Roblox...",
-   "channel": "More Techy",
-   "views": 181954,
-   "published": "2026-12-22"
-  },
-  {
-   "title": "What the hell happened to the Game Awards..",
-   "channel": "Asmongold TV  ",
-   "views": 1098045,
-   "published": "2026-12-21"
-  },
-  {
-   "title": "We Cooled Off The Entire Sun",
-   "channel": "Grizzy",
-   "views": 365625,
-   "published": "2026-12-21"
-  },
-  {
-   "title": "ROBLOX JUPITER 2011 INCIDENT..",
-   "channel": "Foltyn",
-   "views": 894029,
-   "published": "2026-12-22"
-  },
-  {
-   "title": "Which Passenger Is The Imposter?? [Metro Anomaly]",
-   "channel": "Joe Bart Games",
-   "views": 180053,
-   "published": "2026-12-22"
-  },
-  {
-   "title": "HE ATE THEM CHAPTER 3..",
-   "channel": "Tyler & Snowi",
-   "views": 767483,
+   "title": "\u3010DRAGON BALL LEGENDS\u3011 LEGENDS INFORMATION Special Edition | LEGENDS FESTIVAL 2026 - Vol.3",
+   "channel": "[Global] Bandai Namco Entertainment - Mobile Games",
+   "views": 260414,
    "published": "2026-12-22"
   },
   {
    "title": "9 Ways To Steal From a MILLIONAIRE! (Minecraft)",
    "channel": "Cash",
-   "views": 199474,
+   "views": 258352,
    "published": "2026-12-22"
+  },
+  {
+   "title": "I Became SECRET Gilla Monsters",
+   "channel": "Erik1515",
+   "views": 187808,
+   "published": "2026-12-22"
+  },
+  {
+   "title": "What the hell happened to the Game Awards..",
+   "channel": "Asmongold TV  ",
+   "views": 1133469,
+   "published": "2026-12-21"
+  },
+  {
+   "title": "We Cooled Off The Entire Sun",
+   "channel": "Grizzy",
+   "views": 388374,
+   "published": "2026-12-21"
   },
   {
    "title": "SANTA CAME TO OUR HOUSE!",
    "channel": "GOOBERS",
-   "views": 206313,
+   "views": 251572,
    "published": "2026-12-22"
   },
   {
-   "title": "The Legend of Zelda (Movie) Direct is HERE!",
-   "channel": "BeatEmUps",
-   "views": 152250,
+   "title": "HE ATE THEM CHAPTER 3..",
+   "channel": "Tyler & Snowi",
+   "views": 815793,
    "published": "2026-12-22"
   }
  ],
@@ -1707,123 +1707,123 @@
  ],
  "outliers": [
   [
-   47.658556746683395,
-   314994,
+   47.80108124065908,
+   315936,
    1390,
    "Harshvardhan Singh Shekhawat",
    "THALA \u0915\u0940 GAMING ENTRY \ud83d\udd25"
   ],
   [
-   38.75471130221235,
-   4929094,
-   21500,
-   "TiHOME",
-   "GTA 6 Developers Didn't Expect Players to Be This Creative"
-  ],
-  [
    36.74112449622027,
    57551,
-   5680,
+   5690,
    "ASTRO CHANNEL",
    "21 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u2014 \u0417\u0438\u043c\u043d\u0435\u0435 \u0441\u043e\u043b\u043d\u0446\u0435\u0441\u0442\u043e\u044f\u043d\u0438\u0435. \u041d\u0435 \u0436\u0434\u0438\u0442\u0435 \u041d\u043e\u0432\u043e\u0433\u043e \u0433\u043e\u0434\u0430! \u2728 #shorts"
   ],
   [
-   30.977643287358713,
-   10237357,
+   31.970615064906045,
+   10565510,
    384000,
    "Chetvika Shorts",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   30.14316225064561,
-   1219620,
+   30.144620447930652,
+   1219679,
    1980,
    "EthaniTic",
    "\ud83d\udea8\ud83d\udea8 BREAKING NEWS! SCOUT OP EVICTED FROM BIGG BOSS HOUSE?! \ud83d\ude31\ud83d\udc94 | FANS IN SHOCK!"
   ],
   [
-   24.07037668617733,
-   2271252,
+   25.257239947260505,
+   2383243,
    175000,
    "Brother Foller",
    "Yes Rockstar Made Two Different Cutscenes For This - GTA6"
   ],
   [
-   14.344528811483368,
-   413373,
-   2550,
+   14.394220894077161,
+   414805,
+   2560,
    "eSports Wale",
    "Scout Opens Up About Jonathan After Bigg Boss \u2764\ufe0f"
   ],
   [
-   13.656420843182971,
-   5419846,
+   13.695614876780182,
+   5435401,
    174000,
    "FLAME_EDITZ",
    "The Ending We All Wanted In GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA VI Edit || Hymn Of The Weekend || #shorts #gta5 #gta6"
   ],
   [
-   10.721509854720756,
-   19814,
+   10.733955334011085,
+   19837,
    338,
    "L\u1ecbch T\u1ed1t",
    "T\u1eed vi tu\u1ea7n m\u1edbi 21\u201327/12/2026 12 con gi\u00e1p | L\u1ecbch T\u1ed1t #Shorts"
   ],
   [
-   8.316770777413666,
-   76704,
+   8.948465428920915,
+   82530,
    4740,
    "Meteored Espa\u00f1a",
    "El tiempo en #Espa\u00f1a del 21 al 27 de diciembre: el cambio radical llegar\u00e1 por Navidad"
   ],
   [
-   8.27543531918034,
-   227378,
-   3060,
-   "Tishan Gaming",
-   "MS DHONI & JONATHAN GOOGLE PLAY ARENA LIVE\ud83e\udd75 #shorts #trending #esports #jonathan"
-  ],
-  [
-   8.212694544702178,
-   89311,
-   156,
+   8.40681394974597,
+   91422,
+   157,
    "Sixth Sense",
    "Modders Made Baby Tomas Playable in GTA 6 and He's a Menace"
   ],
   [
-   6.469242678734965,
-   56260,
-   2480,
-   "Astro Akash Choudhary",
-   "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f (21-27 Dec): \u0936\u093e\u0928\u0926\u093e\u0930 \u0936\u0941\u0930\u0941\u0906\u0924, \u092a\u0930 23-24 \u0935 \u0930\u0935\u093f\u0935\u093e\u0930 \u092c\u0921\u093c\u093e \u0905\u0932\u0930\u094d\u091f! \u26a0\ufe0f #MakarRashi #Shorts"
+   8.294049722994632,
+   227655,
+   3070,
+   "Tishan Gaming",
+   "MS DHONI & JONATHAN GOOGLE PLAY ARENA LIVE\ud83e\udd75 #shorts #trending #esports #jonathan"
   ],
   [
-   6.358338208659357,
-   2369540,
+   6.586303392837153,
+   2454495,
    471000,
    "GTA Universe YT",
    "What Happens If You Jump Off a Moving Train in Every GTA Game? #gta #gta5 #gta6"
   ],
   [
-   4.799400785994321,
-   131612,
+   6.478786708993319,
+   56343,
+   2480,
+   "Astro Akash Choudhary",
+   "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f (21-27 Dec): \u0936\u093e\u0928\u0926\u093e\u0930 \u0936\u0941\u0930\u0941\u0906\u0924, \u092a\u0930 23-24 \u0935 \u0930\u0935\u093f\u0935\u093e\u0930 \u092c\u0921\u093c\u093e \u0905\u0932\u0930\u094d\u091f! \u26a0\ufe0f #MakarRashi #Shorts"
+  ],
+  [
+   5.012327427861482,
+   137451,
    30000,
    "Thomas Pearson",
    "AI is Getting Addicted to Video Games  #news #technology #ai"
   ],
   [
-   4.576798179256853,
-   223582,
-   40500,
-   "BNG CYCLOPS",
-   "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \u2764\u200d\ud83e\ude79"
-  ],
-  [
-   4.481233629399034,
-   2621068,
+   4.55586705807168,
+   2664721,
    117000,
    "Rynex Aditz",
    "THE MOST BADASS GTA 6 ENDING \ud83d\udd25 | Gta 6 edit | #shorts #gta5 #gta #gta6"
+  ],
+  [
+   4.048388112114638,
+   94671,
+   18700,
+   "Tech_Olek\ud83c\udfae",
+   "Rockstar ma prze@#$ne przez mody w GTA 6\u2049\ufe0f#gaming #gamingnews #gta6 #rockstar #gtamods"
+  ],
+  [
+   3.4701659507103595,
+   1951079,
+   1480000,
+   "Ben Esherick",
+   "NEW GTA 6 TANK GLITCH\ud83d\ude2d"
   ],
   [
    3.4358548964916555,
@@ -1833,21 +1833,35 @@
    "\u092e\u0947\u0937 \u0930\u093e\u0936\u093f 21- 27 \u0926\u093f\u0938\u0902\u092c\u0930 2026 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932\u0964 weekly mesh rashifal"
   ],
   [
-   3.412296028714242,
-   1918542,
-   1480000,
-   "Ben Esherick",
-   "NEW GTA 6 TANK GLITCH\ud83d\ude2d"
-  ],
-  [
-   2.9343412151161243,
-   2309607,
+   2.942854793609129,
+   2316308,
    2700000,
    "Mu Mu Life Diary",
    "Do you know this feeling? #gta  #gta6  #shorts #kpop"
+  ],
+  [
+   2.890150746783137,
+   177168,
+   29800,
+   "Will Herzog",
+   "If Percy Jackson was in \u201cThe Hunger Games\u201d PART 3! Sub for more\ud83d\udde3\ufe0f#sotr #pjo #percyjackson #thg"
   ]
  ],
  "ig_graph": {
+  "17914161912600338": {
+   "sent": "2026-12-22",
+   "type": "reel",
+   "caption": "Same studio, 5x the price per hour: Red Dead 2 is $14.99 this week, GTA 6 is still $79.99.\nGTA 6 is $79.99 for a 56.5-hour main story (HowLongToBeat): $1.42 an hour. Red Dead Redemption 2 is $14.99 in the Steam Winter Sale (75% off, until 4 Jan) for 51 hours: 29 cents. At its full $59.99 it's $1.18.",
+   "link": "https://www.instagram.com/reel/DhRMI0ECYbo/",
+   "likes": 0,
+   "comments": 0,
+   "views": 54,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0
+  },
   "18060142079814244": {
    "sent": "2026-12-22",
    "type": "reel",
@@ -1855,12 +1869,12 @@
    "link": "https://www.instagram.com/reel/DhQOO4MPAIs/",
    "likes": 0,
    "comments": 0,
-   "views": 131,
-   "reach": 113,
+   "views": 132,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5157
+   "ig_reels_avg_watch_time": 5139
   },
   "18133257869287922": {
    "sent": "2026-12-22",
@@ -1902,7 +1916,7 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6422
+   "ig_reels_avg_watch_time": 6420
   },
   "18122141759172297": {
    "sent": "2026-12-21",
@@ -2533,27 +2547,13 @@
    "shares": 0,
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 4737
-  },
-  "17902472091397332": {
-   "sent": "2026-12-06",
-   "type": "reel",
-   "caption": "Resident Evil 4 for $9.99: that's 17 hours of Leon for less than two hours of a movie.\nThe Resident Evil 4 remake is $9.99 on Steam right now (75% off $39.99, until 17 Dec). HowLongToBeat players average about 17 hours for the main story: 59\u00a2 an hour. Rush it in 15 and it's still 67\u00a2. A $12 movie ti",
-   "link": "https://www.instagram.com/reel/Dgmz0LkPY2L/",
-   "likes": 1,
-   "comments": 0,
-   "views": 129,
-   "reach": 103,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6382
   }
  },
  "ig_account": {
   "username": "ggeconomics",
   "followers_count": 1,
   "follows_count": 0,
-  "media_count": 101
+  "media_count": 102
  },
  "per_post": {
   "2026-12-22c": {
@@ -2565,42 +2565,42 @@
   },
   "2026-12-22b": {
    "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
-   "youtube_short": 62,
-   "instagram_reel": 131,
+   "youtube_short": 89,
+   "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-22": {
    "title": "GTA 6 vs Red Dead 2: $1.42 vs 29\u00a2 an Hour",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 8,
+   "instagram_reel": 54,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-21c": {
    "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
-   "youtube_short": 516,
+   "youtube_short": 549,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-21b": {
    "title": "Is Terraria Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 796,
+   "youtube_short": 811,
    "instagram_reel": 1029,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-21": {
    "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
-   "youtube_short": 58,
+   "youtube_short": 70,
    "instagram_reel": 138,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-20c": {
    "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 785,
+   "youtube_short": 787,
    "instagram_reel": 157,
    "instagram_carousel": null,
    "tiktok_video": 138
@@ -2628,7 +2628,7 @@
   },
   "2026-12-19b": {
    "title": "Is Sekiro Worth It in 2026? $1 an Hour",
-   "youtube_short": 307,
+   "youtube_short": 312,
    "instagram_reel": 133,
    "instagram_carousel": null,
    "tiktok_video": 352
@@ -2663,14 +2663,14 @@
   },
   "2026-12-17c": {
    "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
-   "youtube_short": 660,
+   "youtube_short": 662,
    "instagram_reel": 158,
    "instagram_carousel": null,
    "tiktok_video": 418
   },
   "2026-12-17b": {
    "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
-   "youtube_short": 148,
+   "youtube_short": 150,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 416
@@ -2747,7 +2747,7 @@
   },
   "2026-12-13c": {
    "title": "Is AC Valhalla Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 1231,
+   "youtube_short": 1233,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2880,7 +2880,7 @@
   },
   "2026-12-07b": {
    "title": "Witcher 3 Costs You 38\u00a2 an Hour. Worth It?",
-   "youtube_short": 706,
+   "youtube_short": 707,
    "instagram_reel": 142,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2895,7 +2895,7 @@
   "2026-12-06c": {
    "title": "Resident Evil 4 Costs You 59\u00a2 an Hour. Worth It?",
    "youtube_short": null,
-   "instagram_reel": 129,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },

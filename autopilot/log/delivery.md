@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-22 21:19 UTC · took 5 s
+# Delivery check · 2026-12-22 23:32 UTC · took 7 s
 
 ## Problems
 - none
@@ -7,11 +7,11 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-20: 0 views 46 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- none
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1070 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1064 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -64,8 +64,8 @@ GitHub Actions minutes used this month: ~1070 (public repo: free, no cap)
 | 2026-12-21c | instagram_reel | sent | 2026-12-21T12:05:26.669Z | https://www.instagram.com/reel/DhNb1VZzBBj/ | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
 | 2026-12-21c | tiktok_video | sent | 2026-12-21T12:04:44.284Z | https://tiktok.com/@ggeconomics/video/7721726611892079890 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
 | 2026-12-22 | youtube_short | direct (own API) | 2026-12-22T23:00:00.000Z | https://www.youtube.com/shorts/lMfloJCQREw | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
-| 2026-12-22 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
-| 2026-12-22 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
+| 2026-12-22 | instagram_reel | sent | 2026-12-22T23:05:23.362Z | https://www.instagram.com/reel/DhRMI0ECYbo/ | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
+| 2026-12-22 | tiktok_video | sent | 2026-12-22T23:03:03.039Z | https://tiktok.com/@ggeconomics/video/7722267580840398087 | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
 | 2026-12-22b | youtube_short | direct (own API) | 2026-12-22T14:00:00.000Z | https://www.youtube.com/shorts/iCKEWLgqhes | Is Horizon Forbidden West Worth It in 2026? $1.05  |
 | 2026-12-22b | instagram_reel | sent | 2026-12-22T14:05:10.689Z | https://www.instagram.com/reel/DhQOO4MPAIs/ | Is Horizon Forbidden West Worth It in 2026? $1.05  |
 | 2026-12-22b | tiktok_video | sent | 2026-12-22T14:04:47.419Z | https://tiktok.com/@ggeconomics/video/7722128508553628948 | Is Horizon Forbidden West Worth It in 2026? $1.05  |
