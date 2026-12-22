@@ -3,9 +3,9 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 57815,
+   "viewCount": 58806,
    "subscriberCount": 23,
-   "videoCount": 111
+   "videoCount": 113
   },
   "traffic_sources": {
    "SHORTS": 15986,
@@ -22,19 +22,19 @@
    "SOUND_PAGE": 1
   },
   "videos": {
-   "iCGfWcp0lDs": {
-    "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
-    "published": "2026-12-22",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "dur": 12
-   },
    "iCKEWLgqhes": {
     "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
     "published": "2026-12-22",
-    "views": 0,
-    "likes": 0,
+    "views": 9,
+    "likes": 1,
+    "comments": 0,
+    "dur": 12
+   },
+   "iCGfWcp0lDs": {
+    "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
+    "published": "2026-12-22",
+    "views": 235,
+    "likes": 3,
     "comments": 0,
     "dur": 12
    },
@@ -49,7 +49,7 @@
    "IEiuvvgE6H4": {
     "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 48,
+    "views": 53,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -57,7 +57,7 @@
    "tKtHaMK88N8": {
     "title": "Is Terraria Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 690,
+    "views": 737,
     "likes": 4,
     "comments": 1,
     "dur": 12
@@ -65,7 +65,7 @@
    "eENowluoJUE": {
     "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 364,
+    "views": 453,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -81,7 +81,7 @@
    "FtKZIYt8pWE": {
     "title": "Is Hades Worth It in 2026? 27\u00a2 an Hour",
     "published": "2026-12-20",
-    "views": 156,
+    "views": 168,
     "likes": 2,
     "comments": 1,
     "dur": 12
@@ -89,7 +89,7 @@
    "J9pX7o03HXo": {
     "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-20",
-    "views": 755,
+    "views": 773,
     "likes": 2,
     "comments": 3,
     "dur": 12
@@ -110,7 +110,7 @@
    "2olRz0DakpQ": {
     "title": "Is Sekiro Worth It in 2026? $1 an Hour",
     "published": "2026-12-19",
-    "views": 290,
+    "views": 298,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -164,7 +164,7 @@
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 698,
+    "views": 709,
     "likes": 3,
     "comments": 5,
     "dur": 12,
@@ -218,7 +218,7 @@
    "77hPIffIbjs": {
     "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
     "published": "2026-12-17",
-    "views": 147,
+    "views": 148,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -236,7 +236,7 @@
    "gZpYAyeh7xg": {
     "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
     "published": "2026-12-17",
-    "views": 656,
+    "views": 657,
     "likes": 9,
     "comments": 1,
     "dur": 12,
@@ -272,7 +272,7 @@
    "-Kpu3RgSFA8": {
     "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
     "published": "2026-12-16",
-    "views": 223,
+    "views": 226,
     "likes": 1,
     "comments": 1,
     "dur": 11,
@@ -380,7 +380,7 @@
    "ZE88rHSL7cY": {
     "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
     "published": "2026-12-14",
-    "views": 709,
+    "views": 710,
     "likes": 5,
     "comments": 1,
     "dur": 12,
@@ -1541,294 +1541,322 @@
   {
    "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
    "channel": "Gamer Robot",
-   "views": 2401463,
+   "views": 4002825,
    "published": "2026-12-22"
   },
   {
    "title": "I'M A MUSHROOM | Mycelarium",
    "channel": "Markiplier",
-   "views": 1634090,
+   "views": 1915369,
    "published": "2026-12-21"
   },
   {
    "title": "Fat Chance We Actually Beat This Game",
    "channel": "SMii7Yplus",
-   "views": 1197342,
+   "views": 1422748,
    "published": "2026-12-21"
   },
   {
    "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
    "channel": "Dream",
-   "views": 2773395,
+   "views": 3657908,
    "published": "2026-12-21"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | PARTY GAMES | WE'RE ALL IN | GIMMICK X JOHN X HABIBI X PANDASKILLS X PHEETUS | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1188265,
+   "published": "2026-12-22"
   },
   {
    "title": "I Opened The BIGGEST School in Gilla",
    "channel": "Slat",
-   "views": 817482,
+   "views": 978457,
    "published": "2026-12-21"
   },
   {
    "title": "Mrs Miller\u2026",
    "channel": "CaseOh",
-   "views": 396303,
+   "views": 498007,
    "published": "2026-12-21"
   },
   {
    "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
    "channel": "GothamChess",
-   "views": 1822692,
+   "views": 2301201,
    "published": "2026-12-21"
   },
   {
    "title": "We Cooled Off The Entire Sun",
    "channel": "Grizzy",
-   "views": 237241,
+   "views": 299153,
    "published": "2026-12-21"
   },
   {
    "title": "What the hell happened to the Game Awards..",
    "channel": "Asmongold TV  ",
-   "views": 754071,
-   "published": "2026-12-21"
-  },
-  {
-   "title": "I TRIED to Beat a 6 FNAF game CROSS-RANDOMIZER",
-   "channel": "AstralSpiff",
-   "views": 488273,
+   "views": 938844,
    "published": "2026-12-21"
   },
   {
    "title": "Are We Actually Good?",
    "channel": "Jynxzi Esports",
-   "views": 190169,
+   "views": 318998,
    "published": "2026-12-22"
   },
   {
-   "title": "I Secretly Followed My Crush For 24 Hours...",
-   "channel": "Techy Plays",
-   "views": 378810,
+   "title": "I TRIED to Beat a 6 FNAF game CROSS-RANDOMIZER",
+   "channel": "AstralSpiff",
+   "views": 561605,
    "published": "2026-12-21"
   },
   {
-   "title": "Solving the M4TCHB0X Mystery 2",
-   "channel": "Wifies",
-   "views": 2592645,
-   "published": "2026-12-21"
+   "title": "MIGHTY MONDAY STREAM",
+   "channel": "Jynxzi",
+   "views": 714959,
+   "published": "2026-12-22"
   },
   {
    "title": "Someone has been watching me this Christmas..(awesome Christmas horror game)",
    "channel": "Kubz Scouts",
-   "views": 242650,
+   "views": 312151,
    "published": "2026-12-21"
   },
   {
    "title": "Hermitcraft 11: Episode 34 - the truth",
    "channel": "Mumbo Jumbo",
-   "views": 401081,
+   "views": 506341,
+   "published": "2026-12-21"
+  },
+  {
+   "title": "Solving the M4TCHB0X Mystery 2",
+   "channel": "Wifies",
+   "views": 2768098,
+   "published": "2026-12-21"
+  },
+  {
+   "title": "I Secretly Followed My Crush For 24 Hours...",
+   "channel": "Techy Plays",
+   "views": 429155,
    "published": "2026-12-21"
   },
   {
    "title": "HE ATE THEM CHAPTER 3..",
    "channel": "Tyler & Snowi",
-   "views": 378528,
+   "views": 560784,
    "published": "2026-12-22"
   },
   {
-   "title": "ROBLOX DON'T TRUST YOUR FRIENDS...",
-   "channel": "Techys",
-   "views": 522157,
-   "published": "2026-12-21"
-  },
-  {
-   "title": "I Modded a Phone That Controls My Friend in GTA 5...",
-   "channel": "TechyCrew",
-   "views": 531137,
-   "published": "2026-12-21"
-  },
-  {
-   "title": "Road Trip on a DINOSAUR in Minecraft!",
-   "channel": "Cash",
-   "views": 548227,
-   "published": "2026-12-21"
+   "title": "THESE GAMES NEVER HAD A CHANCE",
+   "channel": "Clooless Reacts",
+   "views": 143382,
+   "published": "2026-12-22"
   },
   {
    "title": "Dear GTA 6, We are so hooked",
    "channel": "Slushy Noobz",
-   "views": 243490,
-   "published": "2026-12-21"
-  },
-  {
-   "title": "HUNTER vs SKIN DEEP SPEEDRUNNER In Minecraft!",
-   "channel": "TechyCraft",
-   "views": 636182,
+   "views": 290742,
    "published": "2026-12-21"
   },
   {
    "title": "world's largest rubber band ball vs sharpest objects",
    "channel": "GrayStillPlays",
-   "views": 183992,
+   "views": 230775,
    "published": "2026-12-21"
   },
   {
-   "title": "Your HILARIOUS Clips...",
-   "channel": "Jynxzi",
-   "views": 1042389,
-   "published": "2026-12-20"
+   "title": "ROBLOX DON'T TRUST YOUR FRIENDS...",
+   "channel": "Techys",
+   "views": 605765,
+   "published": "2026-12-21"
   },
   {
-   "title": "THESE GAMES NEVER HAD A CHANCE",
-   "channel": "Clooless Reacts",
-   "views": 97416,
-   "published": "2026-12-22"
+   "title": "I Modded a Phone That Controls My Friend in GTA 5...",
+   "channel": "TechyCrew",
+   "views": 584665,
+   "published": "2026-12-21"
+  },
+  {
+   "title": "Road Trip on a DINOSAUR in Minecraft!",
+   "channel": "Cash",
+   "views": 629861,
+   "published": "2026-12-21"
   }
  ],
  "notes": [
-  "REACH ALARM: tiktok 0 views: 59 hours from the Baldur's Gate 3 studio | tiktok 0 views: 52 hours of digging for $4.99. Terraria  | instagram 0 views: 52 hours of digging for $4.99. Terraria  | tiktok 0 views: God of War is $19.99 this week. GTA 6 is | instagram 0 views: God of War is $19.99 this week. GTA 6 is | youtube 48 views after 24h: GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hou | youtube 0 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H"
+  "REACH ALARM: tiktok 0 views: 59 hours from the Baldur's Gate 3 studio | tiktok 0 views: 52 hours of digging for $4.99. Terraria  | instagram 0 views: 52 hours of digging for $4.99. Terraria  | tiktok 0 views: God of War is $19.99 this week. GTA 6 is | instagram 0 views: God of War is $19.99 this week. GTA 6 is | youtube 0 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H"
  ],
  "outliers": [
   [
-   42.4878137209204,
-   354389,
-   2700,
-   "Pihu Gaming News",
-   "BigBoss Rigged\u2754Audio Leaked\u203c\ufe0f Yung Dsa #shorts #viral #bigboss #gaming #scout #trending"
+   34.36317959151867,
+   5123300,
+   21600,
+   "Eka",
+   "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   30.4910265756368,
-   1218460,
-   1940,
+   30.926943989572617,
+   1219114,
+   1960,
    "EthaniTic",
    "\ud83d\udea8\ud83d\udea8 BREAKING NEWS! SCOUT OP EVICTED FROM BIGG BOSS HOUSE?! \ud83d\ude31\ud83d\udc94 | FANS IN SHOCK!"
   ],
   [
-   27.493596952100624,
-   687091,
-   5000,
+   28.39108198106864,
+   709520,
+   5020,
    "Peak Clips Gaming",
    "This Game Sells WORSE Weapons for Money\u2026"
   ],
   [
-   24.761073803720564,
-   8146371,
+   27.023453229542937,
+   8936977,
    383000,
    "Chetvika Shorts",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   15.878938616136905,
-   3017882,
-   1280,
+   26.243432439191032,
+   3345055,
+   21300,
+   "TiHOME",
+   "GTA 6 Developers Didn't Expect Players to Be This Creative"
+  ],
+  [
+   16.226836718613733,
+   3084002,
+   1300,
    "Hitu Magic Shorts",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   14.811111961395357,
-   1893972,
-   2800,
-   "@Real OrVice",
-   "in GTA 6 Jason and Lucia Are Dead\u2026 You're Playing as Their Clones.. \ud83d\ude31 #gta6 #shorts"
-  ],
-  [
-   13.285198433578032,
-   5251549,
-   174000,
-   "FLAME_EDITZ",
-   "The Ending We All Wanted In GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA VI Edit || Hymn Of The Weekend || #shorts #gta5 #gta6"
-  ],
-  [
-   12.821816577046372,
-   9780004,
-   138000,
-   "TN pixel art",
-   "Grand Theft Auto VI Paper Art! \ud83e\udd73\ud83d\ude0d\ud83c\udfa8 | Amazing GTA 6 DIY Creation! #gta6 #PaperArt #diy #ShortsFeed"
-  ],
-  [
-   11.72512369433755,
-   19608,
-   319,
-   "L\u1ecbch T\u1ed1t",
-   "T\u1eed vi tu\u1ea7n m\u1edbi 21\u201327/12/2026 12 con gi\u00e1p | L\u1ecbch T\u1ed1t #Shorts"
-  ],
-  [
-   11.327184560006176,
-   629458,
+   14.288413505692885,
+   793229,
    278000,
    "Meccha Japan",
    "When the Voice Actor Fights Their Own Voice! #shorts #drunkengoddessreflux #femmesoule"
   ],
   [
-   9.78015736776745,
-   34527,
-   18800,
-   "Jyotish Divination",
-   "\u092e\u0947\u0937 \u0930\u093e\u0936\u093f 21-27 \u0926\u093f\u0938\u0902\u092c\u0930 2026 | \u0927\u0928 \u0932\u093e\u092d, \u0915\u0930\u093f\u092f\u0930 \u0914\u0930 \u092d\u093e\u0917\u094d\u092f \u092e\u0947\u0902 \u092c\u0921\u093c\u093e \u092c\u0926\u0932\u093e\u0935 26-27 \u0926\u093f\u0938\u0902\u092c\u0930 \u0930\u0939\u0947\u0902 \u0938\u093e\u0935\u0927\u093e\u0928"
+   13.446210551088871,
+   5315196,
+   174000,
+   "FLAME_EDITZ",
+   "The Ending We All Wanted In GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA VI Edit || Hymn Of The Weekend || #shorts #gta5 #gta6"
   ],
   [
-   8.687335891101455,
-   30669,
-   18800,
-   "Jyotish Divination",
-   "\u0938\u093f\u0902\u0939 \u0930\u093e\u0936\u093f 21-27 \u0926\u093f\u0938\u0902\u092c\u0930 2026 | \u0927\u0928 \u0932\u093e\u092d, \u0906\u0924\u094d\u092e\u0935\u093f\u0936\u094d\u0935\u093e\u0938 \u0914\u0930 \u0938\u092b\u0932\u0924\u093e \u0915\u0947 \u0928\u090f \u0905\u0935\u0938\u0930, 26-27 \u0926\u093f\u0938\u0902\u092c\u0930 \u0938\u093e\u0935\u0927\u093e\u0928"
+   12.851757503601988,
+   9784450,
+   138000,
+   "TN pixel art",
+   "Grand Theft Auto VI Paper Art! \ud83e\udd73\ud83d\ude0d\ud83c\udfa8 | Amazing GTA 6 DIY Creation! #gta6 #PaperArt #diy #ShortsFeed"
   ],
   [
-   6.485647250841579,
-   53982,
-   2270,
-   "Astro Akash Choudhary",
-   "\u0915\u0928\u094d\u092f\u093e \u0930\u093e\u0936\u093f (21-27 Dec): \u0915\u093f\u0938\u094d\u092e\u0924 + \u0905\u091f\u0915\u093e \u092a\u0948\u0938\u093e, \u092a\u0930 \u0930\u0935\u093f\u0935\u093e\u0930 \u0936\u0949\u092a\u093f\u0902\u0917 \u0905\u0932\u0930\u094d\u091f! \u26a0\ufe0f #KanyaRashi #Shorts"
+   12.163228301650223,
+   19705,
+   337,
+   "L\u1ecbch T\u1ed1t",
+   "T\u1eed vi tu\u1ea7n m\u1edbi 21\u201327/12/2026 12 con gi\u00e1p | L\u1ecbch T\u1ed1t #Shorts"
   ],
   [
-   6.41848640438868,
-   53423,
-   2270,
+   11.176150578341007,
+   11181,
+   2570,
+   "AstroZodiac",
+   "Horoscop S\u0103get\u0103tor 21-27 Decembrie \u2650 #Shorts"
+  ],
+  [
+   7.013725956906615,
+   55250,
+   2410,
    "Astro Akash Choudhary",
    "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f (21-27 Dec): \u0936\u093e\u0928\u0926\u093e\u0930 \u0936\u0941\u0930\u0941\u0906\u0924, \u092a\u0930 23-24 \u0935 \u0930\u0935\u093f\u0935\u093e\u0930 \u092c\u0921\u093c\u093e \u0905\u0932\u0930\u094d\u091f! \u26a0\ufe0f #MakarRashi #Shorts"
   ],
   [
-   5.336011046860326,
-   7103195,
-   2970000,
-   "Sichuan couple",
-   "You\u2019ve been doing it wrong #gta  #gta6  #shorts"
+   6.240101987910122,
+   57371,
+   4720,
+   "Meteored Espa\u00f1a",
+   "El tiempo en #Espa\u00f1a del 21 al 27 de diciembre: el cambio radical llegar\u00e1 por Navidad"
   ],
   [
-   4.9590961496981825,
-   168638,
-   3530,
+   5.502771316541503,
+   8330,
+   3220,
+   "Astro by TarotExpert",
+   "\ud83c\udf15 ASTROLOGIA S\u0102PT\u0102M\u00c2NII 21\u201327 DECEMBRIE 2026 #astro"
+  ],
+  [
+   5.435199135607565,
+   164889,
+   32300,
+   "JamesDC",
+   "Raft Is BACK With A NEW EXPANSION! \ud83d\udea8"
+  ],
+  [
+   5.081163314993681,
+   172000,
+   3540,
    "NOT GAMEBOT",
    "Scout Follow Jonathan \u263a\ufe0f Rntx Owner Thanks Jonathan \ud83d\udc96 #jonathangaming #bgmi #shorts"
   ],
   [
-   4.490510974351667,
-   2503485,
+   4.588649240608174,
+   2560752,
    2410000,
    "DarkViperAU",
    "The Musical Road In GTA 6 #gta6 #gtavi #gtaonline"
   ],
   [
-   4.357090475234034,
-   40182,
-   4710,
-   "Meteored Espa\u00f1a",
-   "El tiempo en #Espa\u00f1a del 21 al 27 de diciembre: el cambio radical llegar\u00e1 por Navidad"
+   4.48766224812153,
+   122693,
+   30000,
+   "Thomas Pearson",
+   "AI is Getting Addicted to Video Games  #news #technology #ai"
   ],
   [
-   3.269305022650626,
-   30427,
+   3.374281228228884,
+   31404,
    7330,
    "Bhavishya Setu",
    "\u092e\u0947\u0937 \u0930\u093e\u0936\u093f 21- 27 \u0926\u093f\u0938\u0902\u092c\u0930 2026 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932\u0964 weekly mesh rashifal"
   ],
   [
-   2.887152946315175,
-   2444955,
-   23900,
-   "GTA\u7f6a\u6076\u90fd\u5e02",
-   "Ordinary days shine because of you #gta  #gta6  #shorts"
+   3.2331343174605816,
+   1817664,
+   1480000,
+   "Ben Esherick",
+   "NEW GTA 6 TANK GLITCH\ud83d\ude2d"
   ]
  ],
  "ig_graph": {
+  "18060142079814244": {
+   "sent": "2026-12-22",
+   "type": "reel",
+   "caption": "28.5 hours of robot dinosaurs for $29.99. Horizon Forbidden West costs you about a dollar an hour.\nHorizon Forbidden West Complete Edition is $29.99 in the Steam Winter Sale (50% off $59.99, until 4 Jan). HowLongToBeat players average 28.5 hours for the main story: $1.05 an hour. At full price it's ",
+   "link": "https://www.instagram.com/reel/DhQOO4MPAIs/",
+   "likes": 0,
+   "comments": 0,
+   "views": 67,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0
+  },
+  "18133257869287922": {
+   "sent": "2026-12-22",
+   "type": "reel",
+   "caption": "10.5 hours of boss fights for $13.99. Cuphead costs you $1.33 an hour, if you survive.\nCuphead is $13.99 in the Steam Winter Sale (30% off $19.99, until 4 Jan). HowLongToBeat players average 10.5 hours for the main story: $1.33 an hour. At full price it's $1.90. Go 100% (28 h) and it's 50 cents. A $",
+   "link": "https://www.instagram.com/reel/DhQAgRkFreB/",
+   "likes": 0,
+   "comments": 0,
+   "views": 148,
+   "reach": 119,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6718
+  },
   "18143635000655511": {
    "sent": "2026-12-21",
    "type": "reel",
@@ -1848,14 +1876,14 @@
    "type": "reel",
    "caption": "52 hours of digging for $4.99. Terraria costs you 10 cents an hour this week.\nTerraria is $4.99 in the Steam Winter Sale (50% off $9.99, until 4 Jan). HowLongToBeat players average 52 hours for the main story: 10 cents an hour. At full price it's 19 cents. Go 100% (206 h) and it's 2 cents. A $12 mov",
    "link": "https://www.instagram.com/reel/DhNpZCMCruL/",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
-   "views": 848,
-   "reach": 656,
+   "views": 1025,
+   "reach": 800,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6318
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6430
   },
   "18122141759172297": {
    "sent": "2026-12-21",
@@ -1892,12 +1920,12 @@
    "link": "https://www.instagram.com/reel/DhLEhRVH_Jd/",
    "likes": 0,
    "comments": 0,
-   "views": 142,
-   "reach": 110,
+   "views": 143,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5616
+   "ig_reels_avg_watch_time": 5589
   },
   "18157673836554342": {
    "sent": "2026-12-20",
@@ -2500,54 +2528,26 @@
    "shares": 0,
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 6382
-  },
-  "18652861786031488": {
-   "sent": "2026-12-05",
-   "type": "reel",
-   "caption": "GTA 6 Ultimate is $99.99. Per story hour that's $1.90, still under a third of a movie. Send this to your movie friend.\nGTA 6's Ultimate Edition is $99.99, $20 more than the $79.99 Standard. Players on HowLongToBeat average 52.5 hours for the main story: $1.90 an hour, against $1.52 for Standard. So ",
-   "link": "https://www.instagram.com/reel/DglaibiIEH3/",
-   "likes": 0,
-   "comments": 0,
-   "views": 127,
-   "reach": 111,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4514
-  },
-  "17921317725516021": {
-   "sent": "2026-12-05",
-   "type": "reel",
-   "caption": "Red Dead 2 for 30\u00a2 an hour. That's 20 hours of Arthur Morgan for the price of one movie hour.\nRed Dead Redemption 2 is $14.99 on Steam right now (75% off $59.99, until 7 Dec). The main story takes about 50.5 hours (HowLongToBeat): 30\u00a2 an hour. Go 100% (about 196 hours) and it's under 8\u00a2. A $12 movie",
-   "link": "https://www.instagram.com/reel/DgkyqiazPNc/",
-   "likes": 0,
-   "comments": 0,
-   "views": 119,
-   "reach": 101,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4806
   }
  },
  "ig_account": {
   "username": "ggeconomics",
   "followers_count": 1,
   "follows_count": 0,
-  "media_count": 99
+  "media_count": 101
  },
  "per_post": {
   "2026-12-22c": {
    "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 235,
+   "instagram_reel": 148,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-22b": {
    "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 9,
+   "instagram_reel": 67,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2560,36 +2560,36 @@
   },
   "2026-12-21c": {
    "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
-   "youtube_short": 364,
+   "youtube_short": 453,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-21b": {
    "title": "Is Terraria Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 690,
-   "instagram_reel": 848,
+   "youtube_short": 737,
+   "instagram_reel": 1025,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-21": {
    "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
-   "youtube_short": 48,
+   "youtube_short": 53,
    "instagram_reel": 138,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-20c": {
    "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 755,
+   "youtube_short": 773,
    "instagram_reel": 157,
    "instagram_carousel": null,
    "tiktok_video": 138
   },
   "2026-12-20b": {
    "title": "Is Hades Worth It in 2026? 27\u00a2 an Hour",
-   "youtube_short": 156,
-   "instagram_reel": 142,
+   "youtube_short": 168,
+   "instagram_reel": 143,
    "instagram_carousel": null,
    "tiktok_video": 88
   },
@@ -2609,7 +2609,7 @@
   },
   "2026-12-19b": {
    "title": "Is Sekiro Worth It in 2026? $1 an Hour",
-   "youtube_short": 290,
+   "youtube_short": 298,
    "instagram_reel": 133,
    "instagram_carousel": null,
    "tiktok_video": 352
@@ -2630,7 +2630,7 @@
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 698,
+   "youtube_short": 709,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 368
@@ -2644,14 +2644,14 @@
   },
   "2026-12-17c": {
    "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
-   "youtube_short": 656,
+   "youtube_short": 657,
    "instagram_reel": 158,
    "instagram_carousel": null,
    "tiktok_video": 418
   },
   "2026-12-17b": {
    "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
-   "youtube_short": 147,
+   "youtube_short": 148,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 416
@@ -2672,7 +2672,7 @@
   },
   "2026-12-16b": {
    "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
-   "youtube_short": 223,
+   "youtube_short": 226,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 381
@@ -2714,7 +2714,7 @@
   },
   "2026-12-14b": {
    "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
-   "youtube_short": 709,
+   "youtube_short": 710,
    "instagram_reel": 149,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2897,7 +2897,7 @@
   "2026-12-05c": {
    "title": "Red Dead 2 Costs You 30\u00a2 an Hour. Worth It?",
    "youtube_short": null,
-   "instagram_reel": 119,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2911,7 +2911,7 @@
   "2026-12-05": {
    "title": "GTA 6 Ultimate Costs You $1.90 an Hour. Worth It?",
    "youtube_short": null,
-   "instagram_reel": 127,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },

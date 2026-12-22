@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-22 09:09 UTC · took 6 s
+# Delivery check · 2026-12-22 14:37 UTC · took 10 s
 
 ## Problems
 - none
@@ -7,11 +7,11 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-20: 0 views 34 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-20: 0 views 40 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1140 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1125 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1140 (public repo: free, no cap)
 | 2026-12-22 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
 | 2026-12-22 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
 | 2026-12-22b | youtube_short | direct (own API) | 2026-12-22T14:00:00.000Z | https://www.youtube.com/shorts/iCKEWLgqhes | Is Horizon Forbidden West Worth It in 2026? $1.05  |
-| 2026-12-22b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Horizon Forbidden West Worth It in 2026? $1.05  |
-| 2026-12-22b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Horizon Forbidden West Worth It in 2026? $1.05  |
+| 2026-12-22b | instagram_reel | sent | 2026-12-22T14:05:10.689Z | https://www.instagram.com/reel/DhQOO4MPAIs/ | Is Horizon Forbidden West Worth It in 2026? $1.05  |
+| 2026-12-22b | tiktok_video | sent | 2026-12-22T14:04:47.419Z | https://tiktok.com/@ggeconomics/video/7722128508553628948 | Is Horizon Forbidden West Worth It in 2026? $1.05  |
 | 2026-12-22c | youtube_short | direct (own API) | 2026-12-22T12:00:00.000Z | https://www.youtube.com/shorts/iCGfWcp0lDs | Is Cuphead Worth It in 2026? $1.33 an Hour |
-| 2026-12-22c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Cuphead Worth It in 2026? $1.33 an Hour |
-| 2026-12-22c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Cuphead Worth It in 2026? $1.33 an Hour |
+| 2026-12-22c | instagram_reel | sent | 2026-12-22T12:04:54.742Z | https://www.instagram.com/reel/DhQAgRkFreB/ | Is Cuphead Worth It in 2026? $1.33 an Hour |
+| 2026-12-22c | tiktok_video | sent | 2026-12-22T12:03:13.249Z | https://tiktok.com/@ggeconomics/video/7722097466912410901 | Is Cuphead Worth It in 2026? $1.33 an Hour |
