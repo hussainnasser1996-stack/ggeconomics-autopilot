@@ -1,0 +1,47 @@
+{
+ "spec": {
+  "tag": "GTA 6 VS RED DEAD 2 · COST PER HOUR #94",
+  "headline": "GTA 6 |$1.42/HR| VS RED DEAD 2 29¢",
+  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 56.5 h (Dekudeals 22 Dec ~00:30 UTC: main 56.5, completionist 154.5; 56 on 18-21 Dec) = $1.42/h (79.99/56.5 = 1.416). Red Dead Redemption 2, Steam US appid 1174180 $14.99 (75% off $59.99; appdetails cc=us 22 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 51 h (Dekudeals 51; HLTB mirror howlongto.gametimes 50) = 29¢/h (14.99/51 = 0.294). Full $59.99 = $1.18. Rematch of the 7 Dec main (GTA 6 vs Red Dead 2, 1,015 views, best versus main); 15 days since, so the 14-day partner rule is clear. Keeps the 21b E13 comment promise ('tomorrow is Red Dead 2'). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "vo": "vo/d_2026_12_22/vo.wav",
+  "timelinePath": "vo/d_2026_12_22/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.42/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "29¢/HR",
+     "label": "RED DEAD 2"
+    },
+    "note": "main story · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.42/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

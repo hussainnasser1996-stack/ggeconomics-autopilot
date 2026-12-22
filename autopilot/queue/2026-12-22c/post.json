@@ -1,0 +1,68 @@
+{
+ "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
+ "caption": "Cuphead is $13.99 in the Steam Winter Sale (30% off $19.99, until 4 Jan). HowLongToBeat players average 10.5 hours for the main story: $1.33 an hour. At full price it's $1.90. Go 100% (28 h) and it's 50 cents. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours (and deaths) did yours take?\n\nSources: Steam store (US price, 22 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "10.5 hours of boss fights for $13.99. Cuphead costs you $1.33 an hour, if you survive.",
+ "hashtags": [
+  "#Cuphead",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#indiegames"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Cuphead Worth It in 2026? $1.33 an Hour",
+   "score": 10
+  },
+  {
+   "t": "Cuphead Costs You $1.33 an Hour. Worth It?",
+   "score": 9
+  },
+  {
+   "t": "Cuphead vs a Movie: $1.33 vs $6 an Hour",
+   "score": 7
+  },
+  {
+   "t": "Cuphead Is $13.99 Right Now",
+   "score": 6
+  },
+  {
+   "t": "Cuphead: 10.5 Hours for $13.99",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Cuphead en 2026? $1.33 por hora"
+  },
+  "pt-BR": {
+   "title": "Cuphead vale a pena em 2026? $1.33 por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Cuphead في 2026؟ $1.33 في الساعة"
+  },
+  "hi": {
+   "title": "क्या Cuphead 2026 में लायक है? $1.33 प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Cuphead Worth It di 2026? $1.33 per Jam"
+  }
+ },
+ "keywords": [
+  "cuphead is it worth it",
+  "is cuphead worth it on switch",
+  "cuphead pc controls"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "comment": "New game priced every day: tomorrow is Hogwarts Legacy. How many hours did Cuphead take you?",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B-adopted",
+  "E13": "B"
+ }
+}

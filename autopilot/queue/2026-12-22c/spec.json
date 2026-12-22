@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #92",
+  "headline": "CUPHEAD COSTS YOU |$1.33/HR|",
+  "topic": "Cuphead (Studio MDHR). Steam US appid 268910 $13.99 (30% off $19.99; appdetails cc=us 22 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 10.5 h (Dekudeals 22 Dec: main 10.5, completionist 28; HLTB mirror howlongto.gametimes 11 h, completionist 25) = $1.33/h (13.99/10.5 = 1.332). Full $19.99 = $1.90. Completionist 28 h = 50¢. Under the $1.60 ceiling. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Hogwarts Legacy, reserved in topics.md for the 23 Dec gift verdict). Persona 3 Reload dropped: main hours disagree (Dekudeals 65.5 h vs Charlie Intel citing HLTB 57 h vs guides 70-80 h). E12 adopted title.",
+  "vo": "vo/d_2026_12_22c/vo.wav",
+  "timelinePath": "vo/d_2026_12_22c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.33/HR",
+    "label": "Cuphead, main story",
+    "note": "$13.99 ÷ 10.5 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.33/HR",
+     "label": "CUPHEAD"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: STUDIO MDHR · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "NEW GAME PRICED EVERY DAY · SUBSCRIBE",
+  "noCaptions": true
+ }
+}

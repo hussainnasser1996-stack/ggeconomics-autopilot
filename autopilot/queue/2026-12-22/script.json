@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_22",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 vs Red Dead 2: $1.42 vs 29¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 56.5 hours vs $14.99 ÷ 51"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}
