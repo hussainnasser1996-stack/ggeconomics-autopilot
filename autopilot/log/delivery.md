@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-21 21:09 UTC · took 9 s
+# Delivery check · 2026-12-22 00:59 UTC · took 10 s
 
 ## Problems
 - none
@@ -7,26 +7,19 @@
 - none
 
 ## Low-reach Shorts (<20 views 6-48 h after slot; YouTube status via Data API)
-- 2026-12-20: 0 views 22 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
+- 2026-12-20: 0 views 26 h after slot · upload processed · privacy public · regionRestriction none · status normal = not being recommended
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1137 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1164 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-22: {'video': 'lMfloJCQREw', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-22b: {'video': 'iCKEWLgqhes', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-22c: {'video': 'iCGfWcp0lDs', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-16 | youtube_short | direct (own API) | 2026-12-16T23:00:00.000Z | https://www.youtube.com/shorts/z2ZLZhkqN2k | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-16 | instagram_reel | sent | 2026-12-16T23:07:52.254Z | https://www.instagram.com/reel/DhBvUgjJOVf/ | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-16 | tiktok_video | sent | 2026-12-16T23:02:52.848Z | https://tiktok.com/@ggeconomics/video/7720040990509206836 | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-16b | youtube_short | direct (own API) | 2026-12-16T14:00:00.000Z | https://www.youtube.com/shorts/-Kpu3RgSFA8 | Is BioShock Worth It in 2026? 33¢ an Hour |
-| 2026-12-16b | instagram_reel | sent | 2026-12-16T14:02:45.794Z | https://www.instagram.com/reel/DhAxXQHhltz/ | Is BioShock Worth It in 2026? 33¢ an Hour |
-| 2026-12-16b | tiktok_video | sent | 2026-12-16T14:04:01.766Z | https://tiktok.com/@ggeconomics/video/7719902022027332882 | Is BioShock Worth It in 2026? 33¢ an Hour |
-| 2026-12-16c | youtube_short | direct (own API) | 2026-12-16T12:00:00.000Z | https://www.youtube.com/shorts/Nh8-6T7jz7Q | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
-| 2026-12-16c | instagram_reel | sent | 2026-12-16T12:03:11.050Z | https://www.instagram.com/reel/DhAjrfeCCHR/ | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
-| 2026-12-16c | tiktok_video | sent | 2026-12-16T12:04:20.173Z | https://tiktok.com/@ggeconomics/video/7719871067644284178 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-17 | youtube_short | direct (own API) | 2026-12-17T23:00:00.000Z | https://www.youtube.com/shorts/DwMo_OMPX9c | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | instagram_reel | sent | 2026-12-17T23:03:02.658Z | https://www.instagram.com/reel/DhET_kmNT6B/ | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | tiktok_video | sent | 2026-12-17T23:02:28.664Z | https://tiktok.com/@ggeconomics/video/7720412005072440594 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
@@ -64,11 +57,20 @@ GitHub Actions minutes used this month: ~1137 (public repo: free, no cap)
 | 2026-12-20c | instagram_reel | sent | 2026-12-20T12:04:11.088Z | https://www.instagram.com/reel/DhK24YBBvWO/ | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20c | tiktok_video | sent | 2026-12-20T12:02:36.615Z | https://tiktok.com/@ggeconomics/video/7721355108436495668 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-21 | youtube_short | direct (own API) | 2026-12-21T23:00:00.000Z | https://www.youtube.com/shorts/IEiuvvgE6H4 | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
-| 2026-12-21 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
-| 2026-12-21 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
+| 2026-12-21 | instagram_reel | sent | 2026-12-21T23:05:36.382Z | https://www.instagram.com/reel/DhOnVDbyZAw/ | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
+| 2026-12-21 | tiktok_video | sent | 2026-12-21T23:03:05.191Z | https://tiktok.com/@ggeconomics/video/7721896472416947476 | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
 | 2026-12-21b | youtube_short | direct (own API) | 2026-12-21T14:00:00.000Z | https://www.youtube.com/shorts/tKtHaMK88N8 | Is Terraria Worth It in 2026? 10¢ an Hour |
 | 2026-12-21b | instagram_reel | sent | 2026-12-21T14:04:25.979Z | https://www.instagram.com/reel/DhNpZCMCruL/ | Is Terraria Worth It in 2026? 10¢ an Hour |
 | 2026-12-21b | tiktok_video | sent | 2026-12-21T14:04:09.649Z | https://tiktok.com/@ggeconomics/video/7721757565922610452 | Is Terraria Worth It in 2026? 10¢ an Hour |
 | 2026-12-21c | youtube_short | direct (own API) | 2026-12-21T12:00:00.000Z | https://www.youtube.com/shorts/eENowluoJUE | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
 | 2026-12-21c | instagram_reel | sent | 2026-12-21T12:05:26.669Z | https://www.instagram.com/reel/DhNb1VZzBBj/ | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
 | 2026-12-21c | tiktok_video | sent | 2026-12-21T12:04:44.284Z | https://tiktok.com/@ggeconomics/video/7721726611892079890 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-22 | youtube_short | direct (own API) | 2026-12-22T23:00:00.000Z | https://www.youtube.com/shorts/lMfloJCQREw | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
+| 2026-12-22 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
+| 2026-12-22 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
+| 2026-12-22b | youtube_short | direct (own API) | 2026-12-22T14:00:00.000Z | https://www.youtube.com/shorts/iCKEWLgqhes | Is Horizon Forbidden West Worth It in 2026? $1.05  |
+| 2026-12-22b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Horizon Forbidden West Worth It in 2026? $1.05  |
+| 2026-12-22b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Horizon Forbidden West Worth It in 2026? $1.05  |
+| 2026-12-22c | youtube_short | direct (own API) | 2026-12-22T12:00:00.000Z | https://www.youtube.com/shorts/iCGfWcp0lDs | Is Cuphead Worth It in 2026? $1.33 an Hour |
+| 2026-12-22c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Cuphead Worth It in 2026? $1.33 an Hour |
+| 2026-12-22c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Cuphead Worth It in 2026? $1.33 an Hour |
