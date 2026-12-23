@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS AC VALHALLA · COST PER HOUR #97",
-  "headline": "GTA 6 |$1.40/HR| VS VALHALLA 10¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 57 h (Dekudeals 23 Dec ~00:30 UTC: main 57, completionist 157.5; was 56.5 on 22 Dec) = $1.40/h (79.99/57 = 1.403). Assassin's Creed Valhalla, Steam US appid 2208920 $5.99 (90% off $59.99; appdetails cc=us 23 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 61.5 h (Dekudeals 61.5; HLTB mirror howlongto.gametimes 61) = 10¢/h (5.99/61.5 = 0.097). Full $59.99 = 98¢. New partner (never a versus partner); AC Valhalla 13c (10¢ at the same $5.99) is our best non-GTA Short (1,233 YouTube views). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "tag": "GTA 6 VS AC VALHALLA \u00b7 COST PER HOUR #97",
+  "headline": "GTA 6 |$1.40/HR| VS VALHALLA 10\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar) \u00f7 HLTB main 57 h (Dekudeals 23 Dec ~00:30 UTC: main 57, completionist 157.5; was 56.5 on 22 Dec) = $1.40/h (79.99/57 = 1.403). Assassin's Creed Valhalla, Steam US appid 2208920 $5.99 (90% off $59.99; appdetails cc=us 23 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 61.5 h (Dekudeals 61.5; HLTB mirror howlongto.gametimes 61) = 10\u00a2/h (5.99/61.5 = 0.097). Full $59.99 = 98\u00a2. New partner (never a versus partner); AC Valhalla 13c (10\u00a2 at the same $5.99) is our best non-GTA Short (1,233 YouTube views). vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
   "vo": "vo/d_2026_12_23/vo.wav",
   "timelinePath": "vo/d_2026_12_23/timeline.json",
   "timeline": {
@@ -11,7 +11,62 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_23",
+    "from": 27.57,
+    "dur": 1.35,
+    "shot": 14
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 6.63,
+    "dur": 1.76,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 72.97,
+    "dur": 2.2,
+    "shot": 45
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 55.1,
+    "dur": 2.15,
+    "shot": 33
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 35.77,
+    "dur": 1.62,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 21.83,
+    "dur": 1.36,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 37.57,
+    "dur": 2.15,
+    "shot": 21
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 23.37,
+    "dur": 1.42,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_23",
+    "from": 74.79,
+    "dur": 1.66,
+    "shot": 45
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +76,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "10¢/HR",
+     "value": "10\u00a2/HR",
      "label": "AC VALHALLA"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +95,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
