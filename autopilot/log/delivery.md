@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-22 23:32 UTC · took 7 s
+# Delivery check · 2026-12-23 03:09 UTC · took 10 s
 
 ## Problems
 - none
@@ -11,22 +11,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1064 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1111 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-23: {'video': 'PZo_AwS8ACM', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-23b: {'video': 'OffLIe2Yo2Y', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-23c: {'video': 'eA0-dVhBq-U', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-17 | youtube_short | direct (own API) | 2026-12-17T23:00:00.000Z | https://www.youtube.com/shorts/DwMo_OMPX9c | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
-| 2026-12-17 | instagram_reel | sent | 2026-12-17T23:03:02.658Z | https://www.instagram.com/reel/DhET_kmNT6B/ | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
-| 2026-12-17 | tiktok_video | sent | 2026-12-17T23:02:28.664Z | https://tiktok.com/@ggeconomics/video/7720412005072440594 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
-| 2026-12-17b | youtube_short | direct (own API) | 2026-12-17T14:00:00.000Z | https://www.youtube.com/shorts/77hPIffIbjs | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17b | instagram_reel | sent | 2026-12-17T14:05:10.680Z | https://www.instagram.com/reel/DhDWRyTF3VE/ | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17b | tiktok_video | sent | 2026-12-17T14:04:55.560Z | https://tiktok.com/@ggeconomics/video/7720273162054733077 | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17c | youtube_short | direct (own API) | 2026-12-17T12:00:00.000Z | https://www.youtube.com/shorts/gZpYAyeh7xg | Is Subnautica Worth It in 2026? $1.02 an Hour |
-| 2026-12-17c | instagram_reel | sent | 2026-12-17T12:03:55.091Z | https://www.instagram.com/reel/DhDIeHytArD/ | Is Subnautica Worth It in 2026? $1.02 an Hour |
-| 2026-12-17c | tiktok_video | sent | 2026-12-17T12:03:05.346Z | https://tiktok.com/@ggeconomics/video/7720242124301536564 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-18 | youtube_short | direct (own API) | 2026-12-18T23:00:00.000Z | https://www.youtube.com/shorts/b9meOvkw7yY | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-18 | instagram_reel | sent | 2026-12-18T23:03:10.851Z | https://www.instagram.com/reel/DhG4wZIlVo9/ | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-18 | tiktok_video | sent | 2026-12-18T23:02:45.727Z | https://tiktok.com/@ggeconomics/video/7720783017106590983 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
@@ -72,3 +65,12 @@ GitHub Actions minutes used this month: ~1064 (public repo: free, no cap)
 | 2026-12-22c | youtube_short | direct (own API) | 2026-12-22T12:00:00.000Z | https://www.youtube.com/shorts/iCGfWcp0lDs | Is Cuphead Worth It in 2026? $1.33 an Hour |
 | 2026-12-22c | instagram_reel | sent | 2026-12-22T12:04:54.742Z | https://www.instagram.com/reel/DhQAgRkFreB/ | Is Cuphead Worth It in 2026? $1.33 an Hour |
 | 2026-12-22c | tiktok_video | sent | 2026-12-22T12:03:13.249Z | https://tiktok.com/@ggeconomics/video/7722097466912410901 | Is Cuphead Worth It in 2026? $1.33 an Hour |
+| 2026-12-23 | youtube_short | direct (own API) | 2026-12-23T23:00:00.000Z | https://www.youtube.com/shorts/PZo_AwS8ACM | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
+| 2026-12-23 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
+| 2026-12-23 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
+| 2026-12-23b | youtube_short | direct (own API) | 2026-12-23T14:00:00.000Z | https://www.youtube.com/shorts/OffLIe2Yo2Y | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
+| 2026-12-23b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
+| 2026-12-23b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
+| 2026-12-23c | youtube_short | direct (own API) | 2026-12-23T12:00:00.000Z | https://www.youtube.com/shorts/eA0-dVhBq-U | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
+| 2026-12-23c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
+| 2026-12-23c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
