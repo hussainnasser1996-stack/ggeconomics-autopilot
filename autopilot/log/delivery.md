@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-23 21:09 UTC · took 5 s
+# Delivery check · 2026-12-23 23:30 UTC · took 7 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1080 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1078 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -64,8 +64,8 @@ GitHub Actions minutes used this month: ~1080 (public repo: free, no cap)
 | 2026-12-22c | instagram_reel | sent | 2026-12-22T12:04:54.742Z | https://www.instagram.com/reel/DhQAgRkFreB/ | Is Cuphead Worth It in 2026? $1.33 an Hour |
 | 2026-12-22c | tiktok_video | sent | 2026-12-22T12:03:13.249Z | https://tiktok.com/@ggeconomics/video/7722097466912410901 | Is Cuphead Worth It in 2026? $1.33 an Hour |
 | 2026-12-23 | youtube_short | direct (own API) | 2026-12-23T23:00:00.000Z | https://www.youtube.com/shorts/PZo_AwS8ACM | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
-| 2026-12-23 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
-| 2026-12-23 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
+| 2026-12-23 | instagram_reel | sent | 2026-12-23T23:05:53.314Z | https://www.instagram.com/reel/DhTw11SMi8d/ | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
+| 2026-12-23 | tiktok_video | sent | 2026-12-23T23:03:16.335Z | https://tiktok.com/@ggeconomics/video/7722638579607883016 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-23b | youtube_short | direct (own API) | 2026-12-23T14:00:00.000Z | https://www.youtube.com/shorts/OffLIe2Yo2Y | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
 | 2026-12-23b | instagram_reel | sent | 2026-12-23T14:04:55.612Z | https://www.instagram.com/reel/DhSy9EnMLDF/ | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
 | 2026-12-23b | tiktok_video | sent | 2026-12-23T14:03:51.767Z | https://tiktok.com/@ggeconomics/video/7722499624476495105 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
