@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-23c · Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour · footage: METAL GEAR SOLID V: THE PHANTOM PAIN — TPP Trailer · VO similarity 1.00 · instagram_reel 6b2b1f50e4cc67a486d58f19 · tiktok_video 6b2b1f50a7f3c17585a8b05a · due 23:00 UTC
 - 2026-12-23b · Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour · footage: Hogwarts Legacy — Hogwarts Legacy Launch Trailer ESRB · VO similarity 1.00 · instagram_reel 6b2b19fde4cc67a486d351c0 · tiktok_video 6b2b19fd26d3a0dbe5526847 · due 23:00 UTC
 - 2026-12-23 · GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 · instagram_reel 6b2b16fe0e2d6912ecbcdc83 · tiktok_video 6b2b16ffc966e5f43cf52d4e · due 23:00 UTC
 - 2026-12-22c · Is Cuphead Worth It in 2026? $1.33 an Hour · footage: Cuphead — Cuphead Launch Trailer · VO similarity 1.00 · instagram_reel 6b29c8e063db521ce10ea948 · tiktok_video 6b29c8e157f52dcb11e8cad2 · due 23:00 UTC
