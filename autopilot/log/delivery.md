@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-23 09:09 UTC · took 6 s
+# Delivery check · 2026-12-23 14:19 UTC · took 8 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1110 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1080 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1110 (public repo: free, no cap)
 | 2026-12-23 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-23 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-23b | youtube_short | direct (own API) | 2026-12-23T14:00:00.000Z | https://www.youtube.com/shorts/OffLIe2Yo2Y | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
+| 2026-12-23b | instagram_reel | sent | 2026-12-23T14:04:55.612Z | https://www.instagram.com/reel/DhSy9EnMLDF/ | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
+| 2026-12-23b | tiktok_video | sent | 2026-12-23T14:03:51.767Z | https://tiktok.com/@ggeconomics/video/7722499624476495105 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
 | 2026-12-23c | youtube_short | direct (own API) | 2026-12-23T12:00:00.000Z | https://www.youtube.com/shorts/eA0-dVhBq-U | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
-| 2026-12-23c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
-| 2026-12-23c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
+| 2026-12-23c | instagram_reel | sent | 2026-12-23T12:04:22.228Z | https://www.instagram.com/reel/DhSlUH9Blyo/ | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
+| 2026-12-23c | tiktok_video | sent | 2026-12-23T12:03:32.143Z | https://tiktok.com/@ggeconomics/video/7722468657170795777 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
