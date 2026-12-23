@@ -1,0 +1,68 @@
+{
+ "title": "Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour",
+ "caption": "Gift it for $5.99, they get 27 hours: Hogwarts Legacy is 90% off in the Steam Winter Sale (until 4 Jan), and HowLongToBeat players average 27 hours for the main story. That's 22 cents an hour. At full price ($59.99) it's $2.22. Go 100% (72.5 h) and it's 8 cents. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 23 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "Gift it for $5.99. They get 27 hours of Hogwarts. That's 22 cents an hour.",
+ "hashtags": [
+  "#HogwartsLegacy",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Gift Hogwarts Legacy for $5.99. They Get 27 Hours",
+   "score": 8
+  },
+  {
+   "t": "Hogwarts Legacy Costs You 22¢ an Hour. Worth It?",
+   "score": 9
+  },
+  {
+   "t": "Hogwarts Legacy Is $5.99 Right Now",
+   "score": 6
+  },
+  {
+   "t": "Hogwarts Legacy vs a Movie: 22¢ vs $6 an Hour",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Hogwarts Legacy en 2026? 22¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Hogwarts Legacy vale a pena em 2026? 22¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Hogwarts Legacy في 2026؟ 22¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Hogwarts Legacy 2026 में लायक है? 22¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Hogwarts Legacy Worth It di 2026? 22¢ per Jam"
+  }
+ },
+ "keywords": [
+  "hogwarts legacy worth it 2026",
+  "hogwarts legacy is it worth it",
+  "hogwarts legacy sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "comment": "New game priced every day: tomorrow is Final Fantasy 7 Remake. How many hours did Hogwarts take you?",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B-adopted",
+  "E13": "B"
+ }
+}
