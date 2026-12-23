@@ -8,20 +8,27 @@
    "videoCount": 114
   },
   "traffic_sources": {
-   "SHORTS": 16528,
-   "YT_SEARCH": 4174,
-   "YT_OTHER_PAGE": 468,
-   "YT_CHANNEL": 97,
-   "SUBSCRIBER": 13,
+   "SHORTS": 15937,
+   "YT_SEARCH": 3963,
+   "YT_OTHER_PAGE": 461,
+   "YT_CHANNEL": 96,
+   "SUBSCRIBER": 11,
    "EXT_URL": 4,
-   "HASHTAGS": 3,
-   "NO_LINK_OTHER": 2,
-   "RELATED_VIDEO": 2,
    "NOTIFICATION": 2,
+   "HASHTAGS": 2,
+   "NO_LINK_OTHER": 1,
    "PLAYLIST": 1,
    "SOUND_PAGE": 1
   },
   "videos": {
+   "PZo_AwS8ACM": {
+    "title": "GTA 6 vs AC Valhalla: $1.40 vs 10\u00a2 an Hour",
+    "published": "2026-12-23",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "lMfloJCQREw": {
     "title": "GTA 6 vs Red Dead 2: $1.42 vs 29\u00a2 an Hour",
     "published": "2026-12-22",
@@ -828,24 +835,6 @@
     "hold_end": 32,
     "vs_similar_3s": 0.43,
     "dur_s": 13
-   },
-   "lpJmz59riTg": {
-    "title": "GTA 6 Costs You $1 an Hour. Worth It?",
-    "published": "2026-12-06",
-    "views": 458,
-    "likes": 2,
-    "comments": 1,
-    "dur": 13,
-    "an_views": 458,
-    "avg_view_s": 9,
-    "avg_view_pct": 69.4,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 117,
-    "hold_3s": 112,
-    "hold_end": 18,
-    "vs_similar_3s": 0.3,
-    "dur_s": 13
    }
   }
  },
@@ -1563,133 +1552,133 @@
   {
    "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
    "channel": "Nintendo of America",
-   "views": 3701995,
+   "views": 3710332,
    "published": "2026-12-22"
   },
   {
    "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
    "channel": "Gamer Robot",
-   "views": 5413287,
+   "views": 5421497,
    "published": "2026-12-22"
   },
   {
    "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
    "channel": "Dream",
-   "views": 4925652,
+   "views": 4942128,
    "published": "2026-12-21"
   },
   {
    "title": "Fat Chance We Actually Beat This Game",
    "channel": "SMii7Yplus",
-   "views": 1785655,
+   "views": 1789191,
    "published": "2026-12-21"
   },
   {
    "title": "We Survived GILLA VR In GTA 5...",
    "channel": "TechyCrew",
-   "views": 366397,
+   "views": 371050,
    "published": "2026-12-22"
   },
   {
    "title": "I'M A MUSHROOM | Mycelarium",
    "channel": "Markiplier",
-   "views": 2397056,
+   "views": 2403470,
    "published": "2026-12-21"
   },
   {
    "title": "We Survived CAT in The HAT... (Minecraft)",
    "channel": "TechyCraft",
-   "views": 401878,
+   "views": 403702,
    "published": "2026-12-22"
   },
   {
    "title": "\ud83d\udd34LIVE | PARTY GAMES | WE'RE ALL IN | GIMMICK X JOHN X HABIBI X PANDASKILLS X PHEETUS | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1264773,
+   "views": 1265753,
    "published": "2026-12-22"
   },
   {
    "title": "I Opened The BIGGEST School in Gilla",
    "channel": "Slat",
-   "views": 1275051,
+   "views": 1277839,
    "published": "2026-12-21"
   },
   {
    "title": "I Became a TEACHER in Roblox...",
    "channel": "More Techy",
-   "views": 274615,
+   "views": 278169,
    "published": "2026-12-22"
   },
   {
    "title": "I BETRAYED everyone in Total Roblox Drama",
    "channel": "Flamingo",
-   "views": 363156,
+   "views": 369362,
    "published": "2026-12-22"
   },
   {
    "title": "Mrs Miller\u2026",
    "channel": "CaseOh",
-   "views": 682571,
+   "views": 686572,
    "published": "2026-12-21"
   },
   {
    "title": "Which Passenger Is The Imposter?? [Metro Anomaly]",
    "channel": "Joe Bart Games",
-   "views": 284561,
+   "views": 290653,
    "published": "2026-12-22"
   },
   {
    "title": "ROBLOX JUPITER 2011 INCIDENT..",
    "channel": "Foltyn",
-   "views": 1018906,
+   "views": 1022859,
    "published": "2026-12-22"
   },
   {
    "title": "9 Ways To Steal From a MILLIONAIRE! (Minecraft)",
    "channel": "Cash",
-   "views": 282199,
+   "views": 285069,
    "published": "2026-12-22"
   },
   {
    "title": "I Became SECRET Gilla Monsters",
    "channel": "Erik1515",
-   "views": 222097,
+   "views": 227178,
    "published": "2026-12-22"
   },
   {
    "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
    "channel": "GothamChess",
-   "views": 3038423,
+   "views": 3043108,
    "published": "2026-12-21"
   },
   {
    "title": "Did ChatGPT Just Drop A Nuke On The Video Games Industry?",
    "channel": "gameranx",
-   "views": 224229,
+   "views": 230536,
    "published": "2026-12-22"
   },
   {
    "title": "Are We Actually Good?",
    "channel": "Jynxzi Esports",
-   "views": 519438,
+   "views": 521492,
    "published": "2026-12-22"
   },
   {
    "title": "\u3010DRAGON BALL LEGENDS\u3011 LEGENDS INFORMATION Special Edition | LEGENDS FESTIVAL 2026 - Vol.3",
    "channel": "[Global] Bandai Namco Entertainment - Mobile Games",
-   "views": 263113,
+   "views": 263382,
    "published": "2026-12-22"
   },
   {
    "title": "SANTA CAME TO OUR HOUSE!",
    "channel": "GOOBERS",
-   "views": 269341,
+   "views": 272313,
    "published": "2026-12-22"
   },
   {
    "title": "What the hell happened to the Game Awards..",
    "channel": "Asmongold TV  ",
-   "views": 1150887,
+   "views": 1152786,
    "published": "2026-12-21"
   }
  ],
@@ -1698,64 +1687,64 @@
  ],
  "outliers": [
   [
-   47.82544052253815,
-   316097,
+   47.82634832186284,
+   316103,
    1390,
    "Harshvardhan Singh Shekhawat",
    "THALA \u0915\u0940 GAMING ENTRY \ud83d\udd25"
   ],
   [
-   44.860093385400546,
-   5705619,
+   45.23459718036712,
+   5753251,
    21500,
    "TiHOME",
    "GTA 6 Developers Didn't Expect Players to Be This Creative"
   ],
   [
-   36.78198272575161,
-   57615,
+   36.783259545424464,
+   57617,
    5690,
    "ASTRO CHANNEL",
    "21 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026 \u2014 \u0417\u0438\u043c\u043d\u0435\u0435 \u0441\u043e\u043b\u043d\u0446\u0435\u0441\u0442\u043e\u044f\u043d\u0438\u0435. \u041d\u0435 \u0436\u0434\u0438\u0442\u0435 \u041d\u043e\u0432\u043e\u0433\u043e \u0433\u043e\u0434\u0430! \u2728 #shorts"
   ],
   [
-   32.26958716187608,
-   10664313,
+   32.304854509934195,
+   10675968,
    384000,
    "Chetvika Shorts",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   30.145534910634836,
-   1219716,
+   30.14565848667594,
+   1219721,
    1980,
    "EthaniTic",
    "\ud83d\udea8\ud83d\udea8 BREAKING NEWS! SCOUT OP EVICTED FROM BIGG BOSS HOUSE?! \ud83d\ude31\ud83d\udc94 | FANS IN SHOCK!"
   ],
   [
-   25.718023650670915,
-   2426722,
+   25.789431930382488,
+   2433460,
    175000,
    "Brother Foller",
    "Yes Rockstar Made Two Different Cutscenes For This - GTA6"
   ],
   [
-   21.207380112300463,
-   2200495,
-   60700,
+   21.579697935562223,
+   2239127,
+   60900,
    "Crave Editz",
    "13 Years Of Peak Era Come to An End \ud83e\udd40\ud83d\ude2d | gta #shorts #gtavi #memories #sad"
   ],
   [
-   14.40407602777593,
-   415089,
+   14.405880488875706,
+   415141,
    2560,
    "eSports Wale",
    "Scout Opens Up About Jonathan After Bigg Boss \u2764\ufe0f"
   ],
   [
-   13.703942506548024,
-   5438706,
+   13.704564874037482,
+   5438953,
    174000,
    "FLAME_EDITZ",
    "The Ending We All Wanted In GTA 6 \u2764\ufe0f\u200d\ud83e\ude79\u2728 || GTA VI Edit || Hymn Of The Weekend || #shorts #gta5 #gta6"
@@ -1768,36 +1757,36 @@
    "T\u1eed vi tu\u1ea7n m\u1edbi 21\u201327/12/2026 12 con gi\u00e1p | L\u1ecbch T\u1ed1t #Shorts"
   ],
   [
-   9.453513794070005,
-   173642,
+   9.462877913191992,
+   173814,
    45000,
    "PixelViet",
    "GTA VI f\u00fcr PC vor GTA VI f\u00fcr PC?"
   ],
   [
-   9.188197127252966,
-   84741,
+   9.22549595322593,
+   85085,
    4740,
    "Meteored Espa\u00f1a",
    "El tiempo en #Espa\u00f1a del 21 al 27 de diciembre: el cambio radical llegar\u00e1 por Navidad"
   ],
   [
-   8.508977217867077,
-   92533,
-   157,
+   8.520655647256259,
+   92660,
+   158,
    "Sixth Sense",
    "Modders Made Baby Tomas Playable in GTA 6 and He's a Menace"
   ],
   [
-   8.296235675349642,
-   227715,
+   8.296308540428143,
+   227717,
    3070,
    "Tishan Gaming",
    "MS DHONI & JONATHAN GOOGLE PLAY ARENA LIVE\ud83e\udd75 #shorts #trending #esports #jonathan"
   ],
   [
-   6.6912712237437155,
-   2493613,
+   6.7006066469178025,
+   2497092,
    471000,
    "GTA Universe YT",
    "What Happens If You Jump Off a Moving Train in Every GTA Game? #gta #gta5 #gta6"
@@ -1810,29 +1799,29 @@
    "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f (21-27 Dec): \u0936\u093e\u0928\u0926\u093e\u0930 \u0936\u0941\u0930\u0941\u0906\u0924, \u092a\u0930 23-24 \u0935 \u0930\u0935\u093f\u0935\u093e\u0930 \u092c\u0921\u093c\u093e \u0905\u0932\u0930\u094d\u091f! \u26a0\ufe0f #MakarRashi #Shorts"
   ],
   [
-   5.141418079036298,
-   140991,
+   5.149440661877671,
+   141211,
    30000,
    "Thomas Pearson",
    "AI is Getting Addicted to Video Games  #news #technology #ai"
   ],
   [
-   4.573586363841348,
-   2675085,
+   4.575877358605084,
+   2676425,
    117000,
    "Rynex Aditz",
    "THE MOST BADASS GTA 6 ENDING \ud83d\udd25 | Gta 6 edit | #shorts #gta5 #gta #gta6"
   ],
   [
-   3.507064540061912,
-   1971825,
+   3.512142409173966,
+   1974680,
    1480000,
    "Ben Esherick",
    "NEW GTA 6 TANK GLITCH\ud83d\ude2d"
   ],
   [
-   3.4432479793449913,
-   32136,
+   3.443676563858228,
+   32140,
    7340,
    "Bhavishya Setu",
    "\u092e\u0947\u0937 \u0930\u093e\u0936\u093f 21- 27 \u0926\u093f\u0938\u0902\u092c\u0930 2026 \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932\u0964 weekly mesh rashifal"
@@ -2547,6 +2536,13 @@
   "media_count": 102
  },
  "per_post": {
+  "2026-12-23b": {
+   "title": "Is Hogwarts Legacy Worth It in 2026? 22\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-23": {
    "title": "GTA 6 vs AC Valhalla: $1.40 vs 10\u00a2 an Hour",
    "youtube_short": null,
@@ -2906,7 +2902,7 @@
   },
   "2026-12-06": {
    "title": "GTA 6 Costs You $1 an Hour. Worth It?",
-   "youtube_short": 458,
+   "youtube_short": null,
    "instagram_reel": 110,
    "instagram_carousel": null,
    "tiktok_video": null

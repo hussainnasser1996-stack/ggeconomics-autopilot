@@ -8,6 +8,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-23b | — | — | — | — | 0 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
 | 2026-12-23 | — | — | — | — | 0 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-22c | 468 | 151 | — | 401 | 1020 | Is Cuphead Worth It in 2026? $1.33 an Hour |
 | 2026-12-22b | 88 | 132 | — | 159 | 379 | Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour |
@@ -59,7 +60,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-07 | 1015 | 123 | — | — | 1138 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-06c | — | — | — | — | 0 | Resident Evil 4 Costs You 59¢ an Hour. Worth It? |
 | 2026-12-06b | — | 122 | — | — | 122 | Dark Souls 3 Costs You 97¢ an Hour. Worth It? |
-| 2026-12-06 | 458 | 110 | — | — | 568 | GTA 6 Costs You $1 an Hour. Worth It? |
+| 2026-12-06 | — | 110 | — | — | 110 | GTA 6 Costs You $1 an Hour. Worth It? |
 | 2026-12-05c | — | — | — | — | 0 | Red Dead 2 Costs You 30¢ an Hour. Worth It? |
 | 2026-12-05b | — | — | — | — | 0 | Cyberpunk 2077 Costs You 69¢ an Hour. Worth It? |
 | 2026-12-05 | — | — | — | — | 0 | GTA 6 Ultimate Costs You $1.90 an Hour. Worth It? |
@@ -124,6 +125,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | 0 | — | — | — | — | — | 0 | — | — | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-22 | 52 | — | — | — | — | — | 0 | — | — | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
 | 2026-12-22 | 88 | — | — | — | — | — | 0 | — | — | Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour |
 | 2026-12-22 | 468 | — | — | — | — | — | 2 | — | — | Is Cuphead Worth It in 2026? $1.33 an Hour |
@@ -173,14 +175,13 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-07 | 1015 | 64.4 | 9 | 112 | 107 | 0.23 | 7 | 0 | 0 | GTA 6 vs Red Dead 2: $1.52 vs $1.19 an Hour |
 | 2026-12-07 | 707 | 73.8 | 9 | 116 | 111 | 0.39 | 3 | 0 | 0 | Witcher 3 Costs You 38¢ an Hour. Worth It? |
 | 2026-12-07 | 737 | 77.2 | 10 | 120 | 113 | 0.43 | 2 | 0 | 0 | Expedition 33 Costs You $1.63 an Hour. Worth It? |
-| 2026-12-06 | 458 | 69.4 | 9 | 117 | 112 | 0.3 | 2 | 0 | 0 | GTA 6 Costs You $1 an Hour. Worth It? |
 
 ## YouTube long videos (weekly Top 10)
 | published | length | views | avg view % | avg view s | subs+ | likes | comments | title |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-12 | 7:24 | 5 | 6.3 | 28 | 0 | 0 | 0 | Top 10 Games on Steam This Week: Worth the Money? (Dec 2026) |
 
-Traffic sources (all time): SHORTS 16528, YT_SEARCH 4174, YT_OTHER_PAGE 468, YT_CHANNEL 97, SUBSCRIBER 13, EXT_URL 4, HASHTAGS 3, NO_LINK_OTHER 2, RELATED_VIDEO 2, NOTIFICATION 2, PLAYLIST 1, SOUND_PAGE 1
+Traffic sources (all time): SHORTS 15937, YT_SEARCH 3963, YT_OTHER_PAGE 461, YT_CHANNEL 96, SUBSCRIBER 11, EXT_URL 4, NOTIFICATION 2, HASHTAGS 2, NO_LINK_OTHER 1, PLAYLIST 1, SOUND_PAGE 1
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |

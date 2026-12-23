@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 11.1s
+music: library raving_energy.m4a (fallback: footage: speech in 24% of the best window; trailer src0: speech in 24% of the best window)
+PASS
