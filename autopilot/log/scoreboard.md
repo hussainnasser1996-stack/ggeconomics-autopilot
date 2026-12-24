@@ -1,6 +1,6 @@
 # Scoreboard (rewritten daily by analytics.py)
 
-Updated 2026-12-23. YouTube Analytics lags 1-3 days.
+Updated 2026-12-24. YouTube Analytics lags 1-3 days.
 
 Followers: YouTube 23 subscribers · Instagram 1 followers
 
@@ -8,35 +8,36 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-23c | 173 | 114 | — | — | 287 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
-| 2026-12-23b | 225 | 124 | — | — | 349 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23 | 6 | 28 | — | — | 34 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
-| 2026-12-22c | 521 | 151 | — | 401 | 1073 | Is Cuphead Worth It in 2026? $1.33 an Hour |
-| 2026-12-22b | 183 | 133 | — | 159 | 475 | Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour |
-| 2026-12-22 | 162 | 133 | — | 34 | 329 | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
-| 2026-12-21c | 744 | 131 | — | 504 | 1379 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
-| 2026-12-21b | 868 | 1029 | — | 395 | 2292 | Is Terraria Worth It in 2026? 10¢ an Hour |
-| 2026-12-21 | 78 | 138 | — | 197 | 413 | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
-| 2026-12-20c | 786 | 157 | — | 525 | 1468 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
-| 2026-12-20b | 190 | 143 | — | 221 | 554 | Is Hades Worth It in 2026? 27¢ an Hour |
+| 2026-12-24 | — | — | — | — | 0 | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
+| 2026-12-23c | 174 | 114 | — | 167 | 455 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
+| 2026-12-23b | 223 | 124 | — | 106 | 453 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
+| 2026-12-23 | 22 | 138 | — | 0 | 160 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
+| 2026-12-22c | 521 | 151 | — | 408 | 1080 | Is Cuphead Worth It in 2026? $1.33 an Hour |
+| 2026-12-22b | 184 | 133 | — | 287 | 604 | Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour |
+| 2026-12-22 | 162 | 133 | — | 212 | 507 | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
+| 2026-12-21c | 724 | 131 | — | 506 | 1361 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21b | 868 | 1029 | — | 401 | 2298 | Is Terraria Worth It in 2026? 10¢ an Hour |
+| 2026-12-21 | 78 | 138 | — | 343 | 559 | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
+| 2026-12-20c | 789 | 157 | — | 525 | 1471 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20b | 191 | 143 | — | 299 | 633 | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20 | 0 | 144 | — | 8 | 152 | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-19c | 375 | 120 | — | 388 | 883 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-19c | 375 | 120 | — | 389 | 884 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19b | 331 | 134 | — | 360 | 825 | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19 | 52 | 134 | — | 380 | 566 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
-| 2026-12-18c | 706 | 150 | — | 398 | 1254 | Elden Ring Costs You 65¢ an Hour. Worth It? |
+| 2026-12-18c | 706 | 150 | — | 400 | 1256 | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-18b | 726 | 131 | — | 374 | 1231 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 141 | 144 | — | 426 | 711 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-17c | 672 | 158 | — | 420 | 1250 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17b | 150 | 128 | — | 419 | 697 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 698 | 135 | — | 390 | 1223 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
-| 2026-12-16c | 128 | 115 | — | 509 | 752 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
+| 2026-12-16c | 128 | 115 | — | 510 | 753 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-16b | 240 | 128 | — | 381 | 749 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 101 | 127 | — | 408 | 636 | GTA 6 Day 28: It Costs You $1.47 an Hour |
-| 2026-12-15c | 672 | 117 | — | 239 | 1028 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
+| 2026-12-15c | 672 | 117 | — | — | 789 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-15b | 998 | 123 | — | 351 | 1472 | Resident Evil Village Costs You $1 an Hour. Worth It? |
-| 2026-12-15 | 691 | 133 | — | 1658 | 2482 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15 | 691 | 133 | — | — | 824 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-14c | 227 | 150 | — | — | 377 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
-| 2026-12-14b | 720 | 149 | — | — | 869 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
+| 2026-12-14b | 723 | 149 | — | — | 872 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | 1026 | 133 | — | — | 1159 | GTA 6 Day 26: It Costs You $1.45 an Hour |
 | 2026-12-13c | 1235 | 122 | — | — | 1357 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
 | 2026-12-13b | 294 | 142 | — | — | 436 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
@@ -126,18 +127,18 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 | 6 | — | — | — | — | — | 0 | — | — | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
-| 2026-12-23 | 225 | — | — | — | — | — | 0 | — | — | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23 | 173 | — | — | — | — | — | 0 | — | — | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
+| 2026-12-23 | 22 | — | — | — | — | — | 0 | — | — | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
+| 2026-12-23 | 223 | — | — | — | — | — | 0 | — | — | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
+| 2026-12-23 | 174 | — | — | — | — | — | 0 | — | — | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
 | 2026-12-22 | 162 | — | — | — | — | — | 0 | — | — | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
-| 2026-12-22 | 183 | — | — | — | — | — | 0 | — | — | Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour |
+| 2026-12-22 | 184 | — | — | — | — | — | 0 | — | — | Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour |
 | 2026-12-22 | 521 | — | — | — | — | — | 2 | — | — | Is Cuphead Worth It in 2026? $1.33 an Hour |
 | 2026-12-21 | 78 | 60.4 | 7 | 107 | 107 | 0.18 | 0 | 0 | 0 | GTA 6 vs God of War: $1.43 vs 98¢ an Hour |
 | 2026-12-21 | 868 | 99.7 | 11 | 147 | 134 | 0.63 | 4 | 0 | 1 | Is Terraria Worth It in 2026? 10¢ an Hour |
-| 2026-12-21 | 744 | 78.8 | 10 | 123 | 111 | 0.46 | 1 | 0 | 0 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
+| 2026-12-21 | 724 | 78.8 | 10 | 123 | 111 | 0.46 | 1 | 0 | 0 | Is Divinity OS2 Worth It in 2026? 19¢ an Hour |
 | 2026-12-20 | 0 | 0 | 0 | — | — | — | 0 | 0 | 0 | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-20 | 190 | 72.2 | 8 | 117 | 111 | 0.4 | 2 | 0 | 0 | Is Hades Worth It in 2026? 27¢ an Hour |
-| 2026-12-20 | 786 | 118.1 | 14 | 165 | 151 | 0.69 | 2 | 0 | 0 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
+| 2026-12-20 | 191 | 72.2 | 8 | 117 | 111 | 0.4 | 2 | 0 | 0 | Is Hades Worth It in 2026? 27¢ an Hour |
+| 2026-12-20 | 789 | 118.1 | 14 | 165 | 151 | 0.69 | 2 | 0 | 0 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-19 | 52 | 62.8 | 8 | — | — | — | 1 | 0 | 0 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-19 | 331 | 87.8 | 10 | 146 | 121 | 0.65 | 2 | 0 | 0 | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19 | 375 | 80.1 | 9 | 124 | 111 | 0.54 | 2 | 0 | 0 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
@@ -154,7 +155,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-15 | 998 | 83.1 | 9 | 126 | 117 | 0.5 | 5 | 0 | 1 | Resident Evil Village Costs You $1 an Hour. Worth It? |
 | 2026-12-15 | 672 | 72.8 | 8 | 121 | 108 | 0.41 | 4 | 0 | 1 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-14 | 1026 | 180.1 | 23 | 231 | 227 | 0.51 | 7 | 0 | 0 | GTA 6 Day 26: It Costs You $1.45 an Hour |
-| 2026-12-14 | 720 | 472.4 | 56 | 525 | 515 | 0.69 | 5 | 0 | 1 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
+| 2026-12-14 | 723 | 472.4 | 56 | 525 | 515 | 0.69 | 5 | 0 | 1 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | 227 | 105.9 | 12 | 147 | 138 | 0.66 | 1 | 0 | 0 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-13 | 480 | 76.3 | 9 | 118 | 116 | 0.43 | 4 | 0 | 0 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-13 | 294 | 84.2 | 10 | 123 | 120 | 0.55 | 2 | 0 | 0 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
@@ -187,9 +188,9 @@ Traffic sources (all time): SHORTS 16809, YT_SEARCH 4619, YT_OTHER_PAGE 490, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 | reel | 28 | 0 | 0 | 0 | 0 | 0 | 0.0 | $5.99 gets you a longer story than $79.99: AC Valhalla is 61 |
+| 2026-12-23 | reel | 138 | 105 | 0 | 0 | 0 | 0 | 8.4 | $5.99 gets you a longer story than $79.99: AC Valhalla is 61 |
 | 2026-12-23 | reel | 124 | 109 | 0 | 0 | 0 | 0 | 5.1 | Gift it for $5.99. They get 27 hours of Hogwarts. That's 22  |
-| 2026-12-23 | reel | 114 | 106 | 1 | 0 | 0 | 0 | 4.1 | Gift it for $17.99. They get 45 hours of Metal Gear. That's  |
+| 2026-12-23 | reel | 114 | 107 | 1 | 0 | 0 | 0 | 4.1 | Gift it for $17.99. They get 45 hours of Metal Gear. That's  |
 | 2026-12-22 | reel | 133 | 106 | 1 | 0 | 0 | 0 | 6.9 | Same studio, 5x the price per hour: Red Dead 2 is $14.99 thi |
 | 2026-12-22 | reel | 133 | 115 | 0 | 0 | 0 | 0 | 5.2 | 28.5 hours of robot dinosaurs for $29.99. Horizon Forbidden  |
 | 2026-12-22 | reel | 151 | 121 | 0 | 0 | 0 | 0 | 6.7 | 10.5 hours of boss fights for $13.99. Cuphead costs you $1.3 |
@@ -241,11 +242,14 @@ Traffic sources (all time): SHORTS 16809, YT_SEARCH 4619, YT_OTHER_PAGE 490, YT_
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-22 | 147 | 118 | 0 | 0 | 0 | 0 | — | 6.73 | 10.5 hours of boss fights for $13.99. Cuphead costs you $1.3 |
-| 2026-12-22 | — | — | — | — | — | — | — | — | 28.5 hours of robot dinosaurs for $29.99. Horizon Forbidden  |
-| 2026-12-22 | — | — | — | — | — | — | — | — | Same studio, 5x the price per hour: Red Dead 2 is $14.99 thi |
+| 2026-12-23 | 113 | 104 | 1 | 0 | 0 | 0 | — | 4.13 | Gift it for $17.99. They get 45 hours of Metal Gear. That's  |
+| 2026-12-23 | — | — | — | — | — | — | — | — | Gift it for $5.99. They get 27 hours of Hogwarts. That's 22  |
+| 2026-12-23 | — | — | — | — | — | — | — | — | $5.99 gets you a longer story than $79.99: AC Valhalla is 61 |
+| 2026-12-22 | 151 | 121 | 0 | 0 | 0 | 0 | — | 6.71 | 10.5 hours of boss fights for $13.99. Cuphead costs you $1.3 |
+| 2026-12-22 | 132 | 114 | 0 | 0 | 0 | 0 | — | 5.14 | 28.5 hours of robot dinosaurs for $29.99. Horizon Forbidden  |
+| 2026-12-22 | 133 | 106 | 1 | 0 | 0 | 0 | — | 6.93 | Same studio, 5x the price per hour: Red Dead 2 is $14.99 thi |
 | 2026-12-21 | 131 | 108 | 0 | 0 | 0 | 1 | — | 5.02 | 59 hours from the Baldur's Gate 3 studio for $11.24. Divinit |
-| 2026-12-21 | 1006 | 782 | 1 | 0 | 0 | 0 | — | 6.41 | 52 hours of digging for $4.99. Terraria costs you 10 cents a |
+| 2026-12-21 | 1029 | 803 | 1 | 0 | 0 | 0 | — | 6.42 | 52 hours of digging for $4.99. Terraria costs you 10 cents a |
 | 2026-12-21 | 138 | 114 | 0 | 0 | 0 | 0 | — | 6.58 | God of War is $19.99 this week. GTA 6 is still $79.99. Here' |
 | 2026-12-20 | 143 | 111 | 0 | 0 | 0 | 0 | — | 5.59 | One of the best games of the decade is $6.24 this week. Hade |
 | 2026-12-20 | 157 | 124 | 1 | 0 | 0 | 0 | — | 6.62 | 53 hours on a farm for $8.99. Stardew Valley costs you 17 ce |
@@ -263,37 +267,34 @@ Traffic sources (all time): SHORTS 16809, YT_SEARCH 4619, YT_OTHER_PAGE 490, YT_
 | 2026-12-16 | 115 | 100 | 0 | 0 | 0 | 0 | — | 3.88 | 9 hours in the Baker house for $7.99. Resident Evil 7 costs  |
 | 2026-12-16 | 128 | 107 | 0 | 0 | 0 | 0 | — | 4.73 | A trip to Rapture for $3.99: BioShock costs you 33 cents an  |
 | 2026-12-16 | 127 | 110 | 0 | 0 | 0 | 0 | — | 5.63 | Day 28 of GTA 6: every story hour costs you $1.47. A movie c |
-| 2026-12-15 | 133 | 113 | 0 | 0 | 0 | 0 | — | 6.84 | GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4 |
-| 2026-12-14 | 149 | 127 | 0 | 0 | 0 | 0 | — | 6.12 | 24.5 hours of parkour and zombies for $5.99. Dying Light 2 c |
-| 2026-12-15 | 133 | 111 | 0 | 0 | 0 | 1 | — | 5.99 | GTA 6 keeps getting cheaper: 26 days in, every story hour co |
-| 2026-12-15 | 117 | 107 | 0 | 0 | 0 | 0 | — | 4.22 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
 
 ## TikTok
 | sent | views | reach | likes | comments | shares | avg watch s | post |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | 401 | 0 | 0 | 0 | 1 | 6.81 | 10.5 hours of boss fights for $13.99. Cuphead costs you $1.3 |
-| 2026-12-22 | 159 | 0 | 0 | 0 | 0 | 3.61 | 28.5 hours of robot dinosaurs for $29.99. Horizon Forbidden  |
-| 2026-12-22 | 34 | 0 | 0 | 0 | 0 | 3.59 | Same studio, 5x the price per hour: Red Dead 2 is $14.99 thi |
-| 2026-12-21 | 504 | 0 | 1 | 0 | 0 | 3.7 | 59 hours from the Baldur's Gate 3 studio for $11.24. Divinit |
-| 2026-12-21 | 395 | 0 | 3 | 1 | 0 | 4.08 | 52 hours of digging for $4.99. Terraria costs you 10 cents a |
-| 2026-12-21 | 197 | 0 | 0 | 0 | 0 | 4.26 | God of War is $19.99 this week. GTA 6 is still $79.99. Here' |
-| 2026-12-20 | 221 | 86 | 1 | 0 | 0 | 2.83 | One of the best games of the decade is $6.24 this week. Hade |
-| 2026-12-20 | 525 | 128 | 3 | 0 | 0 | 4.45 | 53 hours on a farm for $8.99. Stardew Valley costs you 17 ce |
-| 2026-12-20 | 8 | 1 | 0 | 0 | 0 | 3.26 | Fallout 4 is $4.99 this week. GTA 6 is still $79.99. Here's  |
-| 2026-12-19 | 388 | 382 | 3 | 0 | 0 | 3.72 | Portal 2 costs less than a coffee this week: $1.99 for 8.5 h |
-| 2026-12-19 | 360 | 352 | 1 | 0 | 1 | 5.27 | 30 hours of Sekiro for $29.99. Half price in the Winter Sale |
-| 2026-12-19 | 380 | 375 | 1 | 0 | 0 | 3.93 | Hogwarts Legacy is $5.99 this week. GTA 6 is still $79.99. H |
-| 2026-12-18 | 398 | 392 | 2 | 2 | 0 | 4.02 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
-| 2026-12-18 | 374 | 368 | 1 | 0 | 0 | 3.96 | 75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h |
-| 2026-12-18 | 426 | 403 | 1 | 0 | 0 | 3.78 | The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6 |
+| 2026-12-23 | 167 | 0 | 1 | 0 | 0 | 2.18 | Gift it for $17.99. They get 45 hours of Metal Gear. That's  |
+| 2026-12-23 | 106 | 0 | 0 | 0 | 0 | 2.26 | Gift it for $5.99. They get 27 hours of Hogwarts. That's 22  |
+| 2026-12-23 | 0 | 0 | 0 | 0 | 0 | 0 | $5.99 gets you a longer story than $79.99: AC Valhalla is 61 |
+| 2026-12-22 | 408 | 0 | 0 | 0 | 1 | 6.85 | 10.5 hours of boss fights for $13.99. Cuphead costs you $1.3 |
+| 2026-12-22 | 287 | 0 | 2 | 0 | 0 | 3.61 | 28.5 hours of robot dinosaurs for $29.99. Horizon Forbidden  |
+| 2026-12-22 | 212 | 0 | 0 | 0 | 0 | 3.67 | Same studio, 5x the price per hour: Red Dead 2 is $14.99 thi |
+| 2026-12-21 | 506 | 158 | 1 | 0 | 0 | 3.69 | 59 hours from the Baldur's Gate 3 studio for $11.24. Divinit |
+| 2026-12-21 | 401 | 199 | 3 | 1 | 0 | 4.1 | 52 hours of digging for $4.99. Terraria costs you 10 cents a |
+| 2026-12-21 | 343 | 23 | 0 | 0 | 0 | 4.67 | God of War is $19.99 this week. GTA 6 is still $79.99. Here' |
+| 2026-12-20 | 299 | 216 | 1 | 0 | 0 | 2.78 | One of the best games of the decade is $6.24 this week. Hade |
+| 2026-12-20 | 525 | 516 | 3 | 0 | 0 | 4.45 | 53 hours on a farm for $8.99. Stardew Valley costs you 17 ce |
+| 2026-12-20 | 8 | 3 | 0 | 0 | 0 | 3.26 | Fallout 4 is $4.99 this week. GTA 6 is still $79.99. Here's  |
+| 2026-12-19 | 389 | 384 | 3 | 0 | 0 | 3.72 | Portal 2 costs less than a coffee this week: $1.99 for 8.5 h |
+| 2026-12-19 | 360 | 353 | 1 | 0 | 1 | 5.27 | 30 hours of Sekiro for $29.99. Half price in the Winter Sale |
+| 2026-12-19 | 380 | 376 | 1 | 0 | 0 | 3.93 | Hogwarts Legacy is $5.99 this week. GTA 6 is still $79.99. H |
+| 2026-12-18 | 400 | 396 | 2 | 2 | 0 | 4 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
+| 2026-12-18 | 374 | 370 | 1 | 0 | 0 | 3.96 | 75 hours of Baldur's Gate 3 for $38.99. That's 52 cents an h |
+| 2026-12-18 | 426 | 404 | 1 | 0 | 0 | 3.78 | The Witcher 3 gives you 52 hours for $19.99 this week. GTA 6 |
 | 2026-12-17 | 420 | 418 | 1 | 0 | 0 | 4.22 | An alien ocean for $29.99: Subnautica costs you about $1 an  |
 | 2026-12-17 | 419 | 416 | 1 | 0 | 0 | 3.43 | 26 hours in a ruined Washington DC for $7.49. The Division 2 |
 | 2026-12-17 | 390 | 387 | 1 | 0 | 0 | 4.76 | Zelda gives you 59.5 hours for $69.99. GTA 6 gives you 55 fo |
-| 2026-12-16 | 509 | 509 | 3 | 0 | 1 | 3.69 | 9 hours in the Baker house for $7.99. Resident Evil 7 costs  |
+| 2026-12-16 | 510 | 509 | 3 | 0 | 1 | 3.69 | 9 hours in the Baker house for $7.99. Resident Evil 7 costs  |
 | 2026-12-16 | 381 | 381 | 5 | 0 | 0 | 3.82 | A trip to Rapture for $3.99: BioShock costs you 33 cents an  |
 | 2026-12-16 | 408 | 407 | 1 | 0 | 1 | 4.46 | Day 28 of GTA 6: every story hour costs you $1.47. A movie c |
-| 2026-12-15 | 351 | 350 | 3 | 0 | 0 | 3.59 | 10 hours with Lady Dimitrescu for $9.99. Resident Evil Villa |
-| 2026-12-15 | 239 | 239 | 1 | 0 | 0 | 3.5 | 45 hours of Ancient Greece for $11.99. AC Odyssey costs you  |
-| 2026-12-15 | 1658 | 1638 | 5 | 0 | 1 | 5.16 | GTA 5 costs you 47 cents an hour this week. GTA 6 costs $1.4 |
+| 2026-12-15 | 351 | 351 | 3 | 0 | 0 | 2.78 | 10 hours with Lady Dimitrescu for $9.99. Resident Evil Villa |
 
-Notes: REACH ALARM: instagram 0 views: 28.5 hours of robot dinosaurs for $29.99 | instagram 0 views: Same studio, 5x the price per hour: Red  | youtube 0 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H
+Notes: REACH ALARM: instagram 0 views: Gift it for $5.99. They get 27 hours of  | tiktok 0 views: $5.99 gets you a longer story than $79.9 | instagram 0 views: $5.99 gets you a longer story than $79.9 | youtube 22 views after 24h: GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Ho | youtube 0 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H

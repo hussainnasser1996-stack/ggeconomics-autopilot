@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS STARDEW · COST PER HOUR #100",
-  "headline": "GTA 6 |$1.40/HR| VS STARDEW 17¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 57 h (Dekudeals 24 Dec ~00:30 UTC: main 57, completionist 158.5; unchanged from 23 Dec, so no Day-N trigger) = $1.40/h (79.99/57 = 1.403). Stardew Valley, Steam US appid 413150 $8.99 (40% off $14.99; appdetails cc=us 24 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 53.5 h (Dekudeals 53.5; HLTB mirror howlongto.gametimes 53) = 17¢/h (8.99/53.5 = 0.168). Full $14.99 = 28¢. New partner (never a versus partner); 20c Stardew 786 YouTube views, one of the cheapest-verdict b/c leaders. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "tag": "GTA 6 VS STARDEW \u00b7 COST PER HOUR #100",
+  "headline": "GTA 6 |$1.40/HR| VS STARDEW 17\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar) \u00f7 HLTB main 57 h (Dekudeals 24 Dec ~00:30 UTC: main 57, completionist 158.5; unchanged from 23 Dec, so no Day-N trigger) = $1.40/h (79.99/57 = 1.403). Stardew Valley, Steam US appid 413150 $8.99 (40% off $14.99; appdetails cc=us 24 Dec; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 53.5 h (Dekudeals 53.5; HLTB mirror howlongto.gametimes 53) = 17\u00a2/h (8.99/53.5 = 0.168). Full $14.99 = 28\u00a2. New partner (never a versus partner); 20c Stardew 786 YouTube views, one of the cheapest-verdict b/c leaders. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
   "vo": "vo/d_2026_12_24/vo.wav",
   "timelinePath": "vo/d_2026_12_24/timeline.json",
   "timeline": {
@@ -11,7 +11,71 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_24",
+    "from": 96.23,
+    "dur": 1.36,
+    "shot": 36,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 41.7,
+    "dur": 2.2,
+    "shot": 14,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 92.1,
+    "dur": 2.2,
+    "shot": 35,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 18.97,
+    "dur": 1.42,
+    "shot": 6,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 141.97,
+    "dur": 1.68,
+    "shot": 66,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 49.97,
+    "dur": 1.82,
+    "shot": 16,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 117.23,
+    "dur": 1.56,
+    "shot": 52,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 83.23,
+    "dur": 1.82,
+    "shot": 28,
+    "zoom": 1.275
+   },
+   {
+    "src": "d_2026_12_24",
+    "from": 13.77,
+    "dur": 1.2,
+    "shot": 5,
+    "zoom": 1.275
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +85,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "17¢/HR",
+     "value": "17\u00a2/HR",
      "label": "STARDEW VALLEY"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +104,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
