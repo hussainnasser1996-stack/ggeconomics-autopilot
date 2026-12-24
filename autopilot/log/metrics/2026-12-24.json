@@ -8,14 +8,14 @@
    "videoCount": 119
   },
   "traffic_sources": {
-   "SHORTS": 15367,
-   "YT_SEARCH": 4428,
-   "YT_OTHER_PAGE": 454,
-   "YT_CHANNEL": 63,
-   "SUBSCRIBER": 12,
-   "EXT_URL": 4,
+   "SHORTS": 16172,
+   "YT_SEARCH": 4857,
+   "YT_OTHER_PAGE": 476,
+   "YT_CHANNEL": 66,
+   "SUBSCRIBER": 15,
+   "EXT_URL": 5,
+   "HASHTAGS": 3,
    "NOTIFICATION": 2,
-   "HASHTAGS": 2,
    "NO_LINK_OTHER": 1,
    "SOUND_PAGE": 1
   },
@@ -74,7 +74,17 @@
     "views": 162,
     "likes": 0,
     "comments": 1,
-    "dur": 13
+    "dur": 13,
+    "an_views": 83,
+    "avg_view_s": 9,
+    "avg_view_pct": 76.5,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 126,
+    "hold_3s": 111,
+    "hold_end": 37,
+    "vs_similar_3s": 0.49,
+    "dur_s": 13
    },
    "iCKEWLgqhes": {
     "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
@@ -82,7 +92,17 @@
     "views": 206,
     "likes": 0,
     "comments": 1,
-    "dur": 12
+    "dur": 12,
+    "an_views": 137,
+    "avg_view_s": 10,
+    "avg_view_pct": 85.1,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 124,
+    "hold_3s": 114,
+    "hold_end": 43,
+    "vs_similar_3s": 0.53,
+    "dur_s": 12
    },
    "iCGfWcp0lDs": {
     "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
@@ -90,7 +110,17 @@
     "views": 533,
     "likes": 2,
     "comments": 1,
-    "dur": 12
+    "dur": 12,
+    "an_views": 495,
+    "avg_view_s": 9,
+    "avg_view_pct": 79.3,
+    "subs": 0,
+    "shares": 0,
+    "hold_1s": 124,
+    "hold_3s": 111,
+    "hold_end": 38,
+    "vs_similar_3s": 0.43,
+    "dur_s": 12
    },
    "IEiuvvgE6H4": {
     "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
@@ -99,14 +129,14 @@
     "likes": 0,
     "comments": 1,
     "dur": 13,
-    "an_views": 49,
+    "an_views": 75,
     "avg_view_s": 7,
-    "avg_view_pct": 60.4,
+    "avg_view_pct": 59.4,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 107,
-    "hold_3s": 107,
-    "hold_end": 14,
+    "hold_1s": 111,
+    "hold_3s": 106,
+    "hold_end": 17,
     "vs_similar_3s": 0.18,
     "dur_s": 13
    },
@@ -117,15 +147,15 @@
     "likes": 4,
     "comments": 1,
     "dur": 12,
-    "an_views": 706,
+    "an_views": 844,
     "avg_view_s": 11,
-    "avg_view_pct": 99.7,
+    "avg_view_pct": 94.8,
     "subs": 1,
     "shares": 0,
-    "hold_1s": 147,
-    "hold_3s": 134,
-    "hold_end": 52,
-    "vs_similar_3s": 0.63,
+    "hold_1s": 142,
+    "hold_3s": 130,
+    "hold_end": 47,
+    "vs_similar_3s": 0.6,
     "dur_s": 12
    },
    "eENowluoJUE": {
@@ -135,15 +165,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 13,
-    "an_views": 409,
+    "an_views": 638,
     "avg_view_s": 10,
-    "avg_view_pct": 78.8,
+    "avg_view_pct": 80.2,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 123,
+    "hold_1s": 124,
     "hold_3s": 111,
-    "hold_end": 21,
-    "vs_similar_3s": 0.46,
+    "hold_end": 24,
+    "vs_similar_3s": 0.47,
     "dur_s": 13
    },
    "iMyj5rJ4i9Q": {
@@ -166,15 +196,15 @@
     "likes": 2,
     "comments": 1,
     "dur": 12,
-    "an_views": 162,
-    "avg_view_s": 8,
-    "avg_view_pct": 72.2,
+    "an_views": 181,
+    "avg_view_s": 9,
+    "avg_view_pct": 75.7,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 117,
-    "hold_3s": 111,
-    "hold_end": 30,
-    "vs_similar_3s": 0.4,
+    "hold_1s": 122,
+    "hold_3s": 114,
+    "hold_end": 34,
+    "vs_similar_3s": 0.48,
     "dur_s": 12
    },
    "J9pX7o03HXo": {
@@ -184,14 +214,14 @@
     "likes": 2,
     "comments": 3,
     "dur": 12,
-    "an_views": 768,
+    "an_views": 790,
     "avg_view_s": 14,
-    "avg_view_pct": 118.1,
+    "avg_view_pct": 117.4,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 165,
-    "hold_3s": 151,
-    "hold_end": 80,
+    "hold_1s": 164,
+    "hold_3s": 150,
+    "hold_end": 79,
     "vs_similar_3s": 0.69,
     "dur_s": 12
    },
@@ -215,15 +245,15 @@
     "likes": 2,
     "comments": 1,
     "dur": 12,
-    "an_views": 291,
+    "an_views": 322,
     "avg_view_s": 10,
-    "avg_view_pct": 87.8,
+    "avg_view_pct": 90.0,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 146,
-    "hold_3s": 121,
-    "hold_end": 54,
-    "vs_similar_3s": 0.65,
+    "hold_1s": 149,
+    "hold_3s": 122,
+    "hold_end": 59,
+    "vs_similar_3s": 0.69,
     "dur_s": 12
    },
    "Atl7z7jjwEs": {
@@ -233,7 +263,7 @@
     "likes": 2,
     "comments": 2,
     "dur": 12,
-    "an_views": 372,
+    "an_views": 375,
     "avg_view_s": 9,
     "avg_view_pct": 80.9,
     "subs": 0,
@@ -269,15 +299,15 @@
     "likes": 3,
     "comments": 5,
     "dur": 12,
-    "an_views": 700,
+    "an_views": 723,
     "avg_view_s": 10,
-    "avg_view_pct": 83.6,
+    "avg_view_pct": 85.9,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 122,
-    "hold_3s": 112,
-    "hold_end": 44,
-    "vs_similar_3s": 0.51,
+    "hold_1s": 124,
+    "hold_3s": 114,
+    "hold_end": 46,
+    "vs_similar_3s": 0.54,
     "dur_s": 12
    },
    "ViL45prN7kI": {
@@ -323,15 +353,15 @@
     "likes": 2,
     "comments": 1,
     "dur": 12,
-    "an_views": 147,
+    "an_views": 150,
     "avg_view_s": 11,
-    "avg_view_pct": 97.5,
+    "avg_view_pct": 99.5,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 152,
-    "hold_3s": 130,
-    "hold_end": 57,
-    "vs_similar_3s": 0.65,
+    "hold_1s": 154,
+    "hold_3s": 132,
+    "hold_end": 59,
+    "vs_similar_3s": 0.66,
     "dur_s": 12
    },
    "gZpYAyeh7xg": {
@@ -341,7 +371,7 @@
     "likes": 9,
     "comments": 1,
     "dur": 12,
-    "an_views": 656,
+    "an_views": 667,
     "avg_view_s": 10,
     "avg_view_pct": 87.2,
     "subs": 0,
@@ -377,15 +407,15 @@
     "likes": 1,
     "comments": 1,
     "dur": 11,
-    "an_views": 223,
+    "an_views": 238,
     "avg_view_s": 7,
-    "avg_view_pct": 69.5,
+    "avg_view_pct": 70.3,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 118,
-    "hold_3s": 98,
-    "hold_end": 32,
-    "vs_similar_3s": 0.35,
+    "hold_1s": 121,
+    "hold_3s": 99,
+    "hold_end": 34,
+    "vs_similar_3s": 0.38,
     "dur_s": 11
    },
    "Nh8-6T7jz7Q": {
@@ -413,7 +443,7 @@
     "likes": 4,
     "comments": 1,
     "dur": 13,
-    "an_views": 689,
+    "an_views": 690,
     "avg_view_s": 8,
     "avg_view_pct": 68.3,
     "subs": 0,
@@ -431,7 +461,7 @@
     "likes": 5,
     "comments": 1,
     "dur": 12,
-    "an_views": 997,
+    "an_views": 998,
     "avg_view_s": 9,
     "avg_view_pct": 83.1,
     "subs": 1,
@@ -449,15 +479,15 @@
     "likes": 4,
     "comments": 1,
     "dur": 12,
-    "an_views": 666,
+    "an_views": 669,
     "avg_view_s": 8,
-    "avg_view_pct": 72.8,
+    "avg_view_pct": 73.1,
     "subs": 1,
     "shares": 0,
-    "hold_1s": 121,
-    "hold_3s": 108,
+    "hold_1s": 122,
+    "hold_3s": 109,
     "hold_end": 34,
-    "vs_similar_3s": 0.41,
+    "vs_similar_3s": 0.42,
     "dur_s": 12
    },
    "_kukmOhP0Hw": {
@@ -485,14 +515,14 @@
     "likes": 5,
     "comments": 1,
     "dur": 12,
-    "an_views": 710,
+    "an_views": 714,
     "avg_view_s": 56,
-    "avg_view_pct": 472.4,
+    "avg_view_pct": 470.5,
     "subs": 1,
     "shares": 0,
-    "hold_1s": 525,
-    "hold_3s": 515,
-    "hold_end": 445,
+    "hold_1s": 523,
+    "hold_3s": 513,
+    "hold_end": 443,
     "vs_similar_3s": 0.69,
     "dur_s": 12
    },
@@ -557,15 +587,15 @@
     "likes": 8,
     "comments": 1,
     "dur": 12,
-    "an_views": 1231,
+    "an_views": 1234,
     "avg_view_s": 8,
-    "avg_view_pct": 73.6,
+    "avg_view_pct": 73.9,
     "subs": 0,
     "shares": 0,
-    "hold_1s": 115,
+    "hold_1s": 116,
     "hold_3s": 102,
-    "hold_end": 36,
-    "vs_similar_3s": 0.42,
+    "hold_end": 37,
+    "vs_similar_3s": 0.43,
     "dur_s": 12
    },
    "-YQBgfr4vyk": {
@@ -624,9 +654,9 @@
     "likes": 1,
     "comments": 1,
     "dur": 12,
-    "an_views": 576,
+    "an_views": 578,
     "avg_view_s": 9,
-    "avg_view_pct": 81.6,
+    "avg_view_pct": 81.5,
     "subs": 0,
     "shares": 0,
     "hold_1s": 127,
@@ -1530,146 +1560,146 @@
   {
    "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
    "channel": "Brawl Stars",
-   "views": 6818132,
+   "views": 7449570,
    "published": "2026-12-24"
   },
   {
    "title": "Chasing My Monkey Friends Around as a Monkey",
    "channel": "SMii7Y",
-   "views": 1851080,
+   "views": 1929559,
    "published": "2026-12-23"
   },
   {
    "title": "\ud83d\udd34LIVE | GOOSE GOOSE DUCK | cloakzy, Jay3, H20Delirious, Pandaskills, Doublelift + MORE | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1341546,
+   "views": 1358370,
    "published": "2026-12-24"
-  },
-  {
-   "title": "Ruining a youtuber SMP with an AI Data Center",
-   "channel": "JudeLow",
-   "views": 2155799,
-   "published": "2026-12-23"
   },
   {
    "title": "Silent Night? Not a Chance. | Clashmas Lights",
    "channel": "Clash Royale",
-   "views": 390492,
+   "views": 559304,
    "published": "2026-12-24"
   },
   {
    "title": "I Became a NINJA to RESCUE GIRLS in Minecraft..",
    "channel": "Cash",
-   "views": 195079,
+   "views": 283421,
    "published": "2026-12-24"
   },
   {
    "title": "We Survived a HURRICANE in GTA 5...",
    "channel": "TechyCrew",
-   "views": 253507,
+   "views": 330722,
    "published": "2026-12-24"
   },
   {
-   "title": "SIDEMEN AMONG US DOOMSDAY",
-   "channel": "MoreSidemen",
-   "views": 2071557,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "Stockfish Has Fallen. Chess is Finished.",
-   "channel": "GothamChess",
-   "views": 2652171,
+   "title": "Ruining a youtuber SMP with an AI Data Center",
+   "channel": "JudeLow",
+   "views": 2266337,
    "published": "2026-12-23"
   },
   {
    "title": "Becoming an ELEMENTAL HYDRA on One Chunk...",
    "channel": "TechyCraft",
-   "views": 245463,
+   "views": 296942,
    "published": "2026-12-24"
   },
   {
-   "title": "Goo Goo GaGa",
-   "channel": "CaseOh",
-   "views": 741110,
+   "title": "Hermitcraft 11: Episode 31 - THE EGG QUARTERS!",
+   "channel": "Grian",
+   "views": 144528,
+   "published": "2026-12-24"
+  },
+  {
+   "title": "SIDEMEN AMONG US DOOMSDAY",
+   "channel": "MoreSidemen",
+   "views": 2203710,
    "published": "2026-12-23"
   },
   {
-   "title": "WILD WEDNESDAY STREAM",
-   "channel": "Jynxzi",
-   "views": 915789,
+   "title": "The Most EVIL App \ud83d\udc80 (Talking John Dog)",
+   "channel": "Inferno Jae",
+   "views": 188180,
    "published": "2026-12-24"
   },
   {
    "title": "It All Comes Down to This (Grand Finals)",
    "channel": "Jynxzi Esports",
-   "views": 269805,
+   "views": 316629,
    "published": "2026-12-24"
   },
   {
-   "title": "The Most EVIL App \ud83d\udc80 (Talking John Dog)",
-   "channel": "Inferno Jae",
-   "views": 156008,
-   "published": "2026-12-24"
+   "title": "Stockfish Has Fallen. Chess is Finished.",
+   "channel": "GothamChess",
+   "views": 2793585,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "Goo Goo GaGa",
+   "channel": "CaseOh",
+   "views": 804174,
+   "published": "2026-12-23"
   },
   {
    "title": "Catching ALL 1,026* Pok\u00e9mon in Cobblemon",
    "channel": "Jacob Alpharad",
-   "views": 680513,
+   "views": 709847,
    "published": "2026-12-23"
+  },
+  {
+   "title": "WILD WEDNESDAY STREAM",
+   "channel": "Jynxzi",
+   "views": 921862,
+   "published": "2026-12-24"
+  },
+  {
+   "title": "Do NOT Download \"Talking John Dog\" App...",
+   "channel": "Techy Plays",
+   "views": 175876,
+   "published": "2026-12-24"
   },
   {
    "title": "Scrap Scrap & Backyard Baseball Multiplayer | Joe Bartolozzi",
    "channel": "Joe Bart VODs",
-   "views": 223651,
+   "views": 239271,
+   "published": "2026-12-24"
+  },
+  {
+   "title": "We Ate The BIGGEST Pizza in Roblox...",
+   "channel": "Techys",
+   "views": 250143,
    "published": "2026-12-24"
   },
   {
    "title": "The Wheel of MUT Christmas Special! Wheel of MUT! Ep. #26",
    "channel": "MMG",
-   "views": 372846,
+   "views": 396140,
    "published": "2026-12-23"
+  },
+  {
+   "title": "I Got Possessed in Minecraft",
+   "channel": "ManePear",
+   "views": 705482,
+   "published": "2026-12-24"
   },
   {
    "title": "Grand Death Auto",
    "channel": "EmpLemon",
-   "views": 714375,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "Do NOT Download \"Talking John Dog\" App...",
-   "channel": "Techy Plays",
-   "views": 124816,
-   "published": "2026-12-24"
-  },
-  {
-   "title": "HE ATE THEM CHAPTER 3...",
-   "channel": "Techys",
-   "views": 790252,
+   "views": 740775,
    "published": "2026-12-23"
   },
   {
    "title": "THE YEAR SANTA WAS NAUGHTY..",
    "channel": "Tyler & Snowi",
-   "views": 611580,
+   "views": 646568,
    "published": "2026-12-24"
   },
   {
-   "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
-   "channel": "Hay Day",
-   "views": 4153721,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "Gilla TikToks Have Gone TOO FAR...",
-   "channel": "Slat",
-   "views": 580905,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-   "channel": "Team Cherry",
-   "views": 4819786,
-   "published": "2026-12-23"
+   "title": "I Opened a ZOO in Gilla",
+   "channel": "Sapphirez",
+   "views": 200043,
+   "published": "2026-12-24"
   }
  ],
  "notes": [
@@ -1677,144 +1707,144 @@
  ],
  "outliers": [
   [
-   366.42236623779127,
-   416184,
+   369.36826633599344,
+   418763,
    23400,
    "SKYZONEYT ",
    "BGMI Esports New Update \ud83d\udd25 Scout, Jonathan & MS Dhoni \ud83d\ude31 | BGMI Latest News"
   ],
   [
-   105.84223762686074,
-   3641349,
-   32700,
+   108.94741112257343,
+   3748178,
+   32900,
    "HabitBurst",
    "THIS IS WHAT GTA 7 WILL LOOK LIKE! #games #gta #gta6 #gaming"
   ],
   [
-   43.64361134233447,
-   3379661,
-   4140,
+   44.94326250045808,
+   3480303,
+   4240,
    "Altera_Official",
    "THIS SHOULD BE GTA 6 ENDING \ud83e\udd79\ud83e\udef6\ud83c\udffb | #gta6 #gta5 #gtavi #gtav #gtasa #gtavicesity #edits #jasonduval"
   ],
   [
-   32.4852352421796,
-   17691692,
+   32.65778897512095,
+   17785666,
    386000,
    "Arif Magic Reveal",
    "Boom Clap Trend | VICE CITY |GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   22.244002112908202,
-   19820095,
-   70800,
+   22.284120807774705,
+   19855842,
+   71000,
    "Sichuan boy",
    "Has this ever happened to you #gta#gta6#shorts"
   ],
   [
-   19.783938990650157,
-   14701,
-   6620,
+   20.08068567790612,
+   14914,
+   6640,
    "Hor\u00f3scopo em Dia",
    "OS 5 SIGNOS QUE MAIS BRILHAR\u00c3O ESSA SEMANA DE 21 A 27 DE DEZEMBRO. #previsoes"
   ],
   [
-   18.771598486805274,
-   19048730,
+   19.182927890476254,
+   19466132,
    317000,
    "OnActress",
    "Flower In A Hurricane \u2013 GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed"
   ],
   [
-   15.428787914188831,
-   1278990,
-   8410,
+   15.849168371607304,
+   1313838,
+   8420,
    "Canvas Plays",
    "From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay"
   ],
   [
-   11.092186317373358,
-   6344010,
+   14.908299558640653,
+   5040427,
+   387000,
+   "Chetvika Shorts",
+   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
+  ],
+  [
+   13.781783084361894,
+   4659557,
+   387000,
+   "Chetvika Shorts",
+   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
+  ],
+  [
+   11.170064043096067,
+   6388551,
    10100,
    "Arif Magic Reveal 2",
    "Boom Clap Trend | VICE CITY |GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   10.476621503339091,
-   360433,
-   32700,
+   10.694767578705553,
+   367938,
+   32900,
    "HabitBurst",
    "THE BEST NEWS FOR PLAYSTATION OWNERS! #games #playstation #ps5 #ps4"
   ],
   [
-   7.550091242734299,
-   3097704,
+   7.783213444563076,
+   3193351,
    140000,
    "DragonsDream",
    "I found GTA 7 protagonist in GTA 6"
   ],
   [
-   5.705018110604509,
-   3144483,
-   144000,
-   "Su Fe",
-   "He even dumped his girlfriend just to play GTA 6!"
-  ],
-  [
-   4.330891989183766,
-   608299,
+   4.392000171086357,
+   616882,
    43800,
    "flimtum edit",
    "RAISTAR FACE REVEAL ANNOUNCEMENT IN MYTHPAT & GAMERFLEET STREAM! \ud83d\ude31\ud83d\udd25 #gamerfleet #mythpat #raistar"
   ],
   [
-   3.613419909009877,
-   3210058,
-   62500,
-   "ZiRare",
-   "Free GTA6 Ottoman Glitch\ud83d\ude2d\u270c\ud83c\udffd#ytshorts #funny #prank #gta6 #ps5"
+   3.2878526740599994,
+   1380,
+   2620,
+   "\u0410\u0441\u0442\u0440\u043e\u043b\u043e\u0433 \u041d\u0430\u0442\u0430\u0448\u0430 \u0427\u0430\u043f\u0430\u043b\u0430",
+   "\u2600\ufe0f\ud83c\udf15 \u041d\u0435\u0434\u0435\u043b\u044f \u0411\u043e\u043b\u044c\u0448\u043e\u0433\u043e \u041f\u0435\u0440\u0435\u0445\u043e\u0434\u0430 21-27 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026\u0433. #\u0410\u0441\u0442\u0440\u043e\u043b\u043e\u0433 #\u0410\u0441\u0442\u0440\u043e\u043b\u043e\u0433\u0438\u044f #\u0433\u043e\u0440\u043e\u0441\u043a\u043e\u043f #astrology"
   ],
   [
-   3.1678880122959665,
-   7990,
+   3.173042273142005,
+   8003,
    1300,
    "Fizastro",
    "\u015eimdi Kimin S\u0131ras\u0131? A\u015fk, Para, Kavu\u015fma ve S\u00fcrpriz! \u2728 21\u201327 Aral\u0131k 2026 #Shorts"
   ],
   [
-   3.127678308021348,
-   373202,
+   3.137156832162087,
+   374333,
    72500,
    "WatchingWatcher",
    "FORSAKEN JUST FIRED ONE OF THEIR MOST IMPORTANT CONTRIBUTORS?  #roblox #forsaken #forsakenroblox"
   ],
   [
-   2.805847873321967,
-   2853,
+   2.882377428817966,
+   5816132,
+   14900,
+   "Halima Akter Chumki",
+   "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
+  ],
+  [
+   2.791095781453818,
+   2838,
    2620,
    "AstroZodiac",
    "Tarot Fecioar\u0103 21-27 Decembrie \u264d #Shorts"
   ],
   [
-   2.7724803628688663,
-   5594379,
-   13700,
-   "Halima Akter Chumki",
-   "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   2.675244871464068,
-   221768,
-   8410,
-   "Canvas Plays",
-   "From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay"
-  ],
-  [
-   2.4739382730480397,
-   7682,
-   89600,
-   "Javier Aragon ASTR\u00d3LOGO HOLISTICO",
-   "SAGITARIO \u2650\ufe0f Prep\u00e1rate: Luna Llena del 24 de Dic (21-27 Diciembre)"
+   2.784211471915348,
+   2831,
+   2620,
+   "AstroZodiac",
+   "Karma Taur 21-27 Decembrie \u2649 #Shorts"
   ]
  ],
  "ig_graph": {
@@ -1839,12 +1869,12 @@
    "link": "https://www.instagram.com/reel/DhVKHU2BYOH/",
    "likes": 0,
    "comments": 0,
-   "views": 125,
-   "reach": 102,
+   "views": 126,
+   "reach": 103,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5267
+   "ig_reels_avg_watch_time": 5274
   },
   "18169613557501206": {
    "sent": "2026-12-23",
@@ -2529,7 +2559,7 @@
   "2026-12-24c": {
    "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
    "youtube_short": 145,
-   "instagram_reel": 125,
+   "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": null
   },
