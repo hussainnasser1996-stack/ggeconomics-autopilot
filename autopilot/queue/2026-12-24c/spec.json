@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #98",
-  "headline": "GIFT ORI AND THE WILL OF THE WISPS: |62¢/HR|",
-  "topic": "Christmas Eve gift verdict #2 (CONTROL focus 23-25 Dec). Ori and the Will of the Wisps (Moon Studios / Xbox Game Studios), Steam US appid 1057090 $7.49 (75% off $29.99; appdetails cc=us 24 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 12 h (Dekudeals 24 Dec 12; HLTB mirror howlongto.gametimes 13) = 62¢/h (7.49/12 = 0.624). Full $29.99 = $2.50. Never priced before. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Ghost of Tsushima DC, reserved in topics.md for 25 Dec). E12 adopted title.",
+  "headline": "GIFT ORI AND THE WILL OF THE WISPS: |62\u00a2/HR|",
+  "topic": "Christmas Eve gift verdict #2 (CONTROL focus 23-25 Dec). Ori and the Will of the Wisps (Moon Studios / Xbox Game Studios), Steam US appid 1057090 $7.49 (75% off $29.99; appdetails cc=us 24 Dec ~00:30 UTC; IStoreBrowseService discount ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 12 h (Dekudeals 24 Dec 12; HLTB mirror howlongto.gametimes 13) = 62\u00a2/h (7.49/12 = 0.624). Full $29.99 = $2.50. Never priced before. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Ghost of Tsushima DC, reserved in topics.md for 25 Dec). E12 adopted title.",
   "vo": "vo/d_2026_12_24c/vo.wav",
   "timelinePath": "vo/d_2026_12_24c/timeline.json",
   "timeline": {
@@ -11,14 +11,77 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_24c",
+    "from": 45.1,
+    "dur": 1.55,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 31.17,
+    "dur": 1.55,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 25.97,
+    "dur": 1.55,
+    "shot": 5,
+    "zoom": 1.095
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 29.43,
+    "dur": 1.56,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 38.1,
+    "dur": 1.62,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 34.63,
+    "dur": 1.56,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 27.7,
+    "dur": 1.55,
+    "shot": 6
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 36.37,
+    "dur": 1.55,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 39.9,
+    "dur": 1.49,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_24c",
+    "from": 41.57,
+    "dur": 1.2,
+    "shot": 14.0,
+    "zoom": 1.147
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "62¢/HR",
+    "value": "62\u00a2/HR",
     "label": "Ori and the Will of the Wisps, main story",
-    "note": "$7.49 ÷ 12 h to beat · our math",
+    "note": "$7.49 \u00f7 12 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +89,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "62¢/HR",
+     "value": "62\u00a2/HR",
      "label": "ORI"
     },
     "b": {
@@ -35,8 +98,8 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: XBOX GAME STUDIOS · DATA: STEAM, HOWLONGTOBEAT",
-  "endLine": "NEW GAME PRICED EVERY DAY · SUBSCRIBE",
+  "credit": "GAMEPLAY: XBOX GAME STUDIOS \u00b7 DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "NEW GAME PRICED EVERY DAY \u00b7 SUBSCRIBE",
   "noCaptions": true
  }
 }
