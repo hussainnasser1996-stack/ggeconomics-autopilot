@@ -376,3 +376,4 @@
 - 2026-12-24T02:25Z no open failures
 - 2026-12-24T04:25Z no open failures
 - 2026-12-24T06:25Z no open failures
+- 2026-12-24T08:34Z entry delivery--2026-12-24b (NOT BOOKED, runs 51473447833, 51497824187): cause = FF7 Remake Intergrade has one Steam trailer (ESRB_EN 4 clean), 5 screenshots (5 clean), DLC = 5 soundtracks only; steammix (5 Dec) needed 2+ trailers, so nothing reached 6. Same family as 12-01c/12-03c/12-05c, new hole: one-trailer game with few stills. Fix = mix appends the stills reel untrimmed + stills_from so autopick uses stills rules for that part (branch eng/2026-12-24-fix-onetrailer @3af0930); local re-run: trailers combined 10 clean. Result: gate 51546536350 running; rebuild 2026-12-24b after merge (slot 14:00 UTC).
