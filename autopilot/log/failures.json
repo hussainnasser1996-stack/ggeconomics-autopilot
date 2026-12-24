@@ -280,5 +280,21 @@
   "fix": "root cause: monitor.py never re-booked a TikTok whose slot had passed (old rule 'Buffer only takes future times'), so TikToks missed during the Buffer pause (lifted 15 Dec 18:24 UTC) stayed failed although publish.py --rebook posts at now+5 min. monitor now re-books late TikToks inside RETRY_H (12 h); publish.py --rebook also keeps a slot still ahead (it sent the 2026-12-15 Reel/TikTok at 21:14 instead of 23:00). branch eng/2026-12-15-fix-tiktok @cc6cc04; monitor.yml is dispatched after the gate merges to re-book this TikTok inside its 12 h window",
   "resolved": "2026-12-15T22:50Z",
   "resolved_by": "monitor: no longer reported"
+ },
+ {
+  "id": "delivery--2026-12-24b: NOT BOOKED after a retry (build failed)",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "",
+  "job": "2026-12-24b: NOT BOOKED after a retry (build failed)",
+  "opened": "2026-12-24T06:42Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-24T06:42Z",
+    "error": "2026-12-24b: NOT BOOKED after a retry (build failed)"
+   }
+  ]
  }
 ]
