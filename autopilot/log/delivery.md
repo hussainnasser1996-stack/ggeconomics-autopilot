@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-24 09:09 UTC · took 7 s
+# Delivery check · 2026-12-24 15:09 UTC · took 9 s
 
 ## Problems
 - none
@@ -11,10 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1026 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1041 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-24b: not booked yet, a build is running/queued → checked again next run
+- 2026-12-24b: {'video': '_DrH_4-sdhU', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'en', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -66,6 +66,9 @@ GitHub Actions minutes used this month: ~1026 (public repo: free, no cap)
 | 2026-12-24 | youtube_short | direct (own API) | 2026-12-24T23:00:00.000Z | https://www.youtube.com/shorts/U2WwI4XBRdA | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
 | 2026-12-24 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
 | 2026-12-24 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
+| 2026-12-24b | youtube_short | direct (own API) | 2026-12-24T14:00:00.000Z | https://www.youtube.com/shorts/_DrH_4-sdhU | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an |
+| 2026-12-24b | instagram_reel | sent | 2026-12-24T14:02:39.800Z | https://www.instagram.com/reel/DhVXrdVKrP7/ | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an |
+| 2026-12-24b | tiktok_video | sent | 2026-12-24T14:02:49.284Z | https://tiktok.com/@ggeconomics/video/7722870482428611861 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an |
 | 2026-12-24c | youtube_short | direct (own API) | 2026-12-24T12:00:00.000Z | https://www.youtube.com/shorts/SrcVTI--Fc8 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |
-| 2026-12-24c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |
-| 2026-12-24c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |
+| 2026-12-24c | instagram_reel | sent | 2026-12-24T12:05:34.738Z | https://www.instagram.com/reel/DhVKHU2BYOH/ | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |
+| 2026-12-24c | tiktok_video | sent | 2026-12-24T12:04:02.525Z | https://tiktok.com/@ggeconomics/video/7722839686615452980 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |

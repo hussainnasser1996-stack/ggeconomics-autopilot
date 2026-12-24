@@ -626,10 +626,16 @@
  },
  "SrcVTI--Fc8": {
   "queue": "2026-12-24c",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "New game priced every day: tomorrow is Ghost of Tsushima. How many hours did Ori take you?"
  },
  "U2WwI4XBRdA": {
   "queue": "2026-12-24",
+  "captions": "skipped: music-only"
+ },
+ "_DrH_4-sdhU": {
+  "queue": "2026-12-24b",
+  "comment": "How many hours did yours take?",
   "captions": "skipped: music-only"
  }
 }

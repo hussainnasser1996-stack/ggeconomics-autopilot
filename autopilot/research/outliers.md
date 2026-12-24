@@ -2,23 +2,23 @@
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 360.3x | 399,256 | 23,400 | SKYZONEYT  | BGMI Esports New Update 🔥 Scout, Jonathan & MS Dhoni 😱 | BGMI Latest News |
-| 36.9x | 897,029 | 411 | GTA6 C | The wildest things said on GTA 6 radio 💀 #gta5 #gtav #gaming |
-| 32.3x | 17,165,583 | 386,000 | Arif Magic Reveal | Boom Clap Trend | VICE CITY |GTA 6 GAMEPLAY #shorts #viral |
-| 30.1x | 2,888,213 | 175,000 | Brother Foller | Yes Rockstar Made Two Different Cutscenes For This - GTA6 |
-| 21.7x | 19,468,766 | 68,500 | Sichuan boy | Has this ever happened to you #gta#gta6#shorts |
-| 18.0x | 13,283 | 6,600 | Horóscopo em Dia | OS 5 SIGNOS QUE MAIS BRILHARÃO ESSA SEMANA DE 21 A 27 DE DEZEMBRO. #previsoes |
-| 14.6x | 14,752,338 | 316,000 | OnActress | Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed |
-| 14.6x | 13,068,364 | 68,500 | Sichuan boy | Has this ever happened to you #gta#gta6#shorts |
-| 13.9x | 1,144,523 | 8,290 | Canvas Plays | From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay |
-| 12.5x | 9,876 | 1,690 | Jaipur Jyotishi | वृषभराशि 21-27दिसंबर2026। साप्ताहिक राशिफल #weeklyrashifal #astrology #horoscope #jyotish #vrishabh |
-| 11.3x | 106,058 | 4,770 | Meteored España | El tiempo en #España del 21 al 27 de diciembre: el cambio radical llegará por Navidad |
-| 10.4x | 5,748,472 | 10,000 | Arif Magic Reveal 2 | Boom Clap Trend | VICE CITY |GTA 6 GAMEPLAY #shorts #viral |
-| 9.6x | 299,266 | 30,200 | HabitBurst | THE BEST NEWS FOR PLAYSTATION OWNERS! #games #playstation #ps5 #ps4 |
-| 6.7x | 6,818 | 2,610 | AstroZodiac | Tarot Taur 21-27 Decembrie ♉ #Shorts |
-| 6.4x | 2,623,253 | 140,000 | DragonsDream | I found GTA 7 protagonist in GTA 6 |
-| 5.3x | 139,870 | 4,020 | SATYA_VISION | MS Dhoni BGMI ఆడితే ఇలా ఉంటుంది 🔥 Jonathan కి సర్‌ప్రైజ్! #shorts |
-| 4.8x | 2,843,011 | 118,000 | Rynex Aditz | THE MOST BADASS GTA 6 ENDING 🔥 | Gta 6 edit | #shorts #gta5 #gta #gta6 |
-| 4.5x | 4,085,115 | 51,600 | SAHIL WIZ | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
-| 3.7x | 3,192,383 | 62,300 | ZiRare | Free GTA6 Ottoman Glitch😭✌🏽#ytshorts #funny #prank #gta6 #ps5 |
-| 3.6x | 505,008 | 43,500 | flimtum edit | RAISTAR FACE REVEAL ANNOUNCEMENT IN MYTHPAT & GAMERFLEET STREAM! 😱🔥 #gamerfleet #mythpat #raistar |
+| 369.7x | 408,936 | 23,400 | SKYZONEYT  | BGMI Esports New Update 🔥 Scout, Jonathan & MS Dhoni 😱 | BGMI Latest News |
+| 46.7x | 3,186,609 | 3,890 | Altera_Official | THIS SHOULD BE GTA 6 ENDING 🥹🫶🏻 | #gta6 #gta5 #gtavi #gtav #gtasa #gtavicesity #edits #jasonduval |
+| 33.0x | 17,536,905 | 386,000 | Arif Magic Reveal | Boom Clap Trend | VICE CITY |GTA 6 GAMEPLAY #shorts #viral |
+| 22.1x | 19,712,265 | 69,600 | Sichuan boy | Has this ever happened to you #gta#gta6#shorts |
+| 19.0x | 14,145 | 6,610 | Horóscopo em Dia | OS 5 SIGNOS QUE MAIS BRILHARÃO ESSA SEMANA DE 21 A 27 DE DEZEMBRO. #previsoes |
+| 17.4x | 17,663,833 | 316,000 | OnActress | Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed |
+| 14.9x | 1,213,722 | 8,350 | Canvas Plays | From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay |
+| 12.5x | 4,236,320 | 387,000 | Chetvika Shorts | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
+| 11.5x | 107,843 | 4,770 | Meteored España | El tiempo en #España del 21 al 27 de diciembre: el cambio radical llegará por Navidad |
+| 10.9x | 340,321 | 31,800 | HabitBurst | THE BEST NEWS FOR PLAYSTATION OWNERS! #games #playstation #ps5 #ps4 |
+| 10.7x | 6,110,712 | 10,100 | Arif Magic Reveal 2 | Boom Clap Trend | VICE CITY |GTA 6 GAMEPLAY #shorts #viral |
+| 7.0x | 2,870,169 | 140,000 | DragonsDream | I found GTA 7 protagonist in GTA 6 |
+| 5.6x | 3,110,891 | 143,000 | Su Fe | He even dumped his girlfriend just to play GTA 6! |
+| 4.1x | 570,231 | 43,700 | flimtum edit | RAISTAR FACE REVEAL ANNOUNCEMENT IN MYTHPAT & GAMERFLEET STREAM! 😱🔥 #gamerfleet #mythpat #raistar |
+| 3.7x | 404,140 | 429,000 | BAT GAMING Cricket | ශ්‍රී ලංකා-ඉන්දියා දෙවන තරගය| Sri Lanka Vs India 2nd T20I | Score & Commentary|12/24 |
+| 3.6x | 3,202,098 | 62,400 | ZiRare | Free GTA6 Ottoman Glitch😭✌🏽#ytshorts #funny #prank #gta6 #ps5 |
+| 3.3x | 4,642,176 | 12,400 | Halima Akter Chumki | Boom Clap Trend  😱 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
+| 3.1x | 7,820 | 1,300 | Fizastro | Şimdi Kimin Sırası? Aşk, Para, Kavuşma ve Sürpriz! ✨ 21–27 Aralık 2026 #Shorts |
+| 3.0x | 160,388 | 267,000 | Slag | SO kommst DU in die GRÖßTE Bank in GTA 6! |
+| 2.7x | 2,760 | 2,610 | AstroZodiac | Tarot Fecioară 21-27 Decembrie ♍ #Shorts |
