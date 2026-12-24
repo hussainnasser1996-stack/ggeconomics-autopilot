@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-23 23:30 UTC · took 7 s
+# Delivery check · 2026-12-24 03:09 UTC · took 12 s
 
 ## Problems
 - none
@@ -11,22 +11,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1078 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1095 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-24b: not booked → build re-dispatched (retry 1)
+- 2026-12-24: {'video': 'U2WwI4XBRdA', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-24c: {'video': 'SrcVTI--Fc8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-18 | youtube_short | direct (own API) | 2026-12-18T23:00:00.000Z | https://www.youtube.com/shorts/b9meOvkw7yY | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-18 | instagram_reel | sent | 2026-12-18T23:03:10.851Z | https://www.instagram.com/reel/DhG4wZIlVo9/ | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-18 | tiktok_video | sent | 2026-12-18T23:02:45.727Z | https://tiktok.com/@ggeconomics/video/7720783017106590983 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-18b | youtube_short | direct (own API) | 2026-12-18T14:00:00.000Z | https://www.youtube.com/shorts/qcuD163Q9Zk | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
-| 2026-12-18b | instagram_reel | sent | 2026-12-18T14:04:18.482Z | https://www.instagram.com/reel/DhF7AstlZ4T/ | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
-| 2026-12-18b | tiktok_video | sent | 2026-12-18T14:04:27.214Z | https://tiktok.com/@ggeconomics/video/7720644159228529928 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
-| 2026-12-18c | youtube_short | direct (own API) | 2026-12-18T12:00:00.000Z | https://www.youtube.com/shorts/ViL45prN7kI | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18c | instagram_reel | sent | 2026-12-18T12:04:32.396Z | https://www.instagram.com/reel/DhFtVKNqX0-/ | Elden Ring Costs You 65¢ an Hour. Worth It? |
-| 2026-12-18c | tiktok_video | sent | 2026-12-18T12:03:16.528Z | https://tiktok.com/@ggeconomics/video/7720613188554837266 | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-19 | youtube_short | direct (own API) | 2026-12-19T23:00:00.000Z | https://www.youtube.com/shorts/uiLyZKoGBfs | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-19 | instagram_reel | sent | 2026-12-19T23:04:35.675Z | https://www.instagram.com/reel/DhJdmqDMfuT/ | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-19 | tiktok_video | sent | 2026-12-19T23:03:28.269Z | https://tiktok.com/@ggeconomics/video/7721154185722432820 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
@@ -72,3 +65,9 @@ GitHub Actions minutes used this month: ~1078 (public repo: free, no cap)
 | 2026-12-23c | youtube_short | direct (own API) | 2026-12-23T12:00:00.000Z | https://www.youtube.com/shorts/eA0-dVhBq-U | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
 | 2026-12-23c | instagram_reel | sent | 2026-12-23T12:04:22.228Z | https://www.instagram.com/reel/DhSlUH9Blyo/ | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
 | 2026-12-23c | tiktok_video | sent | 2026-12-23T12:03:32.143Z | https://tiktok.com/@ggeconomics/video/7722468657170795777 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
+| 2026-12-24 | youtube_short | direct (own API) | 2026-12-24T23:00:00.000Z | https://www.youtube.com/shorts/U2WwI4XBRdA | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
+| 2026-12-24 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
+| 2026-12-24 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
+| 2026-12-24c | youtube_short | direct (own API) | 2026-12-24T12:00:00.000Z | https://www.youtube.com/shorts/SrcVTI--Fc8 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |
+| 2026-12-24c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |
+| 2026-12-24c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Ori Will of the Wisps Worth It in 2026? 62¢ an  |

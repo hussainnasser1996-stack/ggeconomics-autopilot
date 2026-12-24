@@ -20,6 +20,14 @@
    "SOUND_PAGE": 1
   },
   "videos": {
+   "SrcVTI--Fc8": {
+    "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
+    "published": "2026-12-24",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "U2WwI4XBRdA": {
     "title": "GTA 6 vs Stardew Valley: $1.40 vs 17\u00a2 an Hour",
     "published": "2026-12-24",
@@ -31,7 +39,7 @@
    "PZo_AwS8ACM": {
     "title": "GTA 6 vs AC Valhalla: $1.40 vs 10\u00a2 an Hour",
     "published": "2026-12-23",
-    "views": 33,
+    "views": 68,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -39,7 +47,7 @@
    "OffLIe2Yo2Y": {
     "title": "Is Hogwarts Legacy Worth It in 2026? 22\u00a2 an Hour",
     "published": "2026-12-23",
-    "views": 223,
+    "views": 257,
     "likes": 0,
     "comments": 1,
     "dur": 12
@@ -47,8 +55,8 @@
    "eA0-dVhBq-U": {
     "title": "Is Metal Gear Solid V Worth It in 2026? 40\u00a2 an Hour",
     "published": "2026-12-23",
-    "views": 179,
-    "likes": 0,
+    "views": 203,
+    "likes": 1,
     "comments": 1,
     "dur": 12
    },
@@ -63,7 +71,7 @@
    "iCKEWLgqhes": {
     "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
     "published": "2026-12-22",
-    "views": 186,
+    "views": 187,
     "likes": 0,
     "comments": 1,
     "dur": 12
@@ -71,7 +79,7 @@
    "iCGfWcp0lDs": {
     "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
     "published": "2026-12-22",
-    "views": 512,
+    "views": 525,
     "likes": 2,
     "comments": 1,
     "dur": 12
@@ -79,7 +87,7 @@
    "IEiuvvgE6H4": {
     "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 78,
+    "views": 81,
     "likes": 0,
     "comments": 1,
     "dur": 13,
@@ -115,7 +123,7 @@
    "eENowluoJUE": {
     "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 751,
+    "views": 765,
     "likes": 1,
     "comments": 1,
     "dur": 13,
@@ -146,7 +154,7 @@
    "FtKZIYt8pWE": {
     "title": "Is Hades Worth It in 2026? 27\u00a2 an Hour",
     "published": "2026-12-20",
-    "views": 192,
+    "views": 197,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -195,7 +203,7 @@
    "2olRz0DakpQ": {
     "title": "Is Sekiro Worth It in 2026? $1 an Hour",
     "published": "2026-12-19",
-    "views": 331,
+    "views": 334,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -249,7 +257,7 @@
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 727,
+    "views": 728,
     "likes": 3,
     "comments": 5,
     "dur": 12,
@@ -303,7 +311,7 @@
    "77hPIffIbjs": {
     "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
     "published": "2026-12-17",
-    "views": 150,
+    "views": 151,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -815,24 +823,6 @@
     "hold_3s": 115,
     "hold_end": 29,
     "vs_similar_3s": 0.44,
-    "dur_s": 13
-   },
-   "zMRSff-H6Q0": {
-    "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
-    "published": "2026-12-08",
-    "views": 74,
-    "likes": 1,
-    "comments": 1,
-    "dur": 13,
-    "an_views": 74,
-    "avg_view_s": 8,
-    "avg_view_pct": 63.7,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 116,
-    "hold_3s": 112,
-    "hold_end": 16,
-    "vs_similar_3s": 0.27,
     "dur_s": 13
    }
   }
@@ -1550,282 +1540,282 @@
   {
    "title": "Chasing My Monkey Friends Around as a Monkey",
    "channel": "SMii7Y",
-   "views": 529261,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
-   "channel": "Hay Day",
-   "views": 2557030,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-   "channel": "Team Cherry",
-   "views": 3911903,
+   "views": 850559,
    "published": "2026-12-23"
   },
   {
    "title": "Ruining a youtuber SMP with an AI Data Center",
    "channel": "JudeLow",
-   "views": 641065,
+   "views": 909144,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
+   "channel": "Hay Day",
+   "views": 2807388,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+   "channel": "Team Cherry",
+   "views": 4052021,
    "published": "2026-12-23"
   },
   {
    "title": "HE ATE THEM CHAPTER 3...",
    "channel": "Techys",
-   "views": 434924,
+   "views": 511562,
    "published": "2026-12-23"
   },
   {
    "title": "Using NATURAL DISASTERS to Cheat in a Build Competition! (Minecraft)",
    "channel": "Cash",
-   "views": 449066,
+   "views": 519991,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "Stockfish Has Fallen. Chess is Finished.",
+   "channel": "GothamChess",
+   "views": 985358,
    "published": "2026-12-23"
   },
   {
    "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
    "channel": "Nintendo of America",
-   "views": 4272029,
+   "views": 4287636,
    "published": "2026-12-22"
-  },
-  {
-   "title": "The Backrooms Threshold\u2026",
-   "channel": "CaseOh",
-   "views": 813183,
-   "published": "2026-12-22"
-  },
-  {
-   "title": "Stockfish Has Fallen. Chess is Finished.",
-   "channel": "GothamChess",
-   "views": 577212,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | TESTICULAR-TASTIC PARTY GAMES | GOOSE GOOSE DUCK | Delirious x John x Winnie | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1268443,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "Gilla TikToks Have Gone TOO FAR...",
-   "channel": "Slat",
-   "views": 191647,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "GTA 6 is a FAILURE (review)",
-   "channel": "FLEEKAZOID",
-   "views": 438323,
-   "published": "2026-12-23"
   },
   {
    "title": "SIDEMEN AMONG US DOOMSDAY",
    "channel": "MoreSidemen",
-   "views": 392904,
+   "views": 705141,
    "published": "2026-12-23"
   },
   {
-   "title": "Catching ALL 1,026* Pok\u00e9mon in Cobblemon",
-   "channel": "Jacob Alpharad",
-   "views": 204458,
-   "published": "2026-12-23"
+   "title": "The Backrooms Threshold\u2026",
+   "channel": "CaseOh",
+   "views": 851676,
+   "published": "2026-12-22"
   },
   {
-   "title": "The Masks took me in CHINA! (The Movie)",
-   "channel": "Xenost ",
-   "views": 983572,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
-   "channel": "Techy Plays",
-   "views": 404167,
-   "published": "2026-12-23"
-  },
-  {
-   "title": "How Ragdolls Act When You Leave..",
-   "channel": "fiveuy",
-   "views": 379811,
+   "title": "Gilla TikToks Have Gone TOO FAR...",
+   "channel": "Slat",
+   "views": 235902,
    "published": "2026-12-23"
   },
   {
    "title": "Grand Death Auto",
    "channel": "EmpLemon",
-   "views": 124727,
+   "views": 271681,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "Catching ALL 1,026* Pok\u00e9mon in Cobblemon",
+   "channel": "Jacob Alpharad",
+   "views": 278579,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | TESTICULAR-TASTIC PARTY GAMES | GOOSE GOOSE DUCK | Delirious x John x Winnie | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1291326,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "GTA 6 is a FAILURE (review)",
+   "channel": "FLEEKAZOID",
+   "views": 545111,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "The Wheel of MUT Christmas Special! Wheel of MUT! Ep. #26",
+   "channel": "MMG",
+   "views": 100932,
    "published": "2026-12-23"
   },
   {
    "title": "How the f*ck did AI make THIS??",
    "channel": "Asmongold TV  ",
-   "views": 513058,
+   "views": 724837,
    "published": "2026-12-23"
   },
   {
-   "title": "ROBLOX DON'T STOP DRIVING..",
-   "channel": "Foltyn",
-   "views": 734964,
+   "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
+   "channel": "Techy Plays",
+   "views": 460158,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "How Ragdolls Act When You Leave..",
+   "channel": "fiveuy",
+   "views": 478126,
+   "published": "2026-12-23"
+  },
+  {
+   "title": "The Masks took me in CHINA! (The Movie)",
+   "channel": "Xenost ",
+   "views": 1088026,
    "published": "2026-12-23"
   },
   {
    "title": "Gilla, But Every Death My Arms Get LONGER",
    "channel": "Erik1515",
-   "views": 273087,
+   "views": 307057,
    "published": "2026-12-23"
   },
   {
-   "title": "I will fulfill every promise I\u2019ve made.",
-   "channel": "DougDougDoug",
-   "views": 629813,
+   "title": "ROBLOX DON'T STOP DRIVING..",
+   "channel": "Foltyn",
+   "views": 788452,
    "published": "2026-12-23"
   },
   {
-   "title": "Murder Drones is dropping into Fortnite!",
-   "channel": "Fortnite",
-   "views": 433802,
+   "title": "SANTA DOESN'T KNOCK... Roblox Story!",
+   "channel": "ItsFunneh",
+   "views": 176715,
    "published": "2026-12-23"
   }
  ],
  "notes": [
-  "REACH ALARM: instagram 0 views: Gift it for $5.99. They get 27 hours of  | tiktok 0 views: $5.99 gets you a longer story than $79.9 | instagram 0 views: $5.99 gets you a longer story than $79.9 | youtube 33 views after 24h: GTA 6 vs AC Valhalla: $1.40 vs 10\u00a2 an Ho | youtube 0 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H"
+  "REACH ALARM: instagram 0 views: Gift it for $5.99. They get 27 hours of  | tiktok 0 views: $5.99 gets you a longer story than $79.9 | instagram 0 views: $5.99 gets you a longer story than $79.9 | youtube 0 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour | youtube 5 views after 24h: Top 10 Games on Steam This Week: Worth t | youtube 48 views after 24h: GTA 6 vs RE Requiem: $1.52 vs $3.63 an H"
  ],
  "outliers": [
   [
-   424.67309208212566,
-   388371,
+   427.17690003516896,
+   389940,
    23400,
    "SKYZONEYT ",
    "BGMI Esports New Update \ud83d\udd25 Scout, Jonathan & MS Dhoni \ud83d\ude31 | BGMI Latest News"
   ],
   [
-   47.26796927120426,
-   324304,
-   1400,
-   "Harshvardhan Singh Shekhawat",
-   "THALA \u0915\u0940 GAMING ENTRY \ud83d\udd25"
+   55.005361468251756,
+   2672997,
+   3470,
+   "Altera_Official",
+   "THIS SHOULD BE GTA 6 ENDING \ud83e\udd79\ud83e\udef6\ud83c\udffb | #gta6 #gta5 #gtavi #gtav #gtasa #gtavicesity #edits #jasonduval"
   ],
   [
-   46.266800125570526,
-   3049587,
+   48.986366826408755,
+   3228842,
    11400,
    "KR FAMILY MAGIC ",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   44.535971386898616,
-   382241,
-   2770,
-   "Pihu Gaming News",
-   "BigBoss Rigged\u2754Audio Leaked\u203c\ufe0f Yung Dsa #shorts #viral #bigboss #gaming #scout #trending"
+   47.7098610141735,
+   324696,
+   1400,
+   "Harshvardhan Singh Shekhawat",
+   "THALA \u0915\u0940 GAMING ENTRY \ud83d\udd25"
   ],
   [
-   34.34743711368985,
-   17895612,
-   18300,
-   "Miss Chameli Magic",
-   "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   34.03777223528694,
-   16526762,
+   34.45715938204148,
+   16730392,
    386000,
    "Arif Magic Reveal",
    "Boom Clap Trend | VICE CITY |GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   31.030090895110238,
-   4882368,
-   45600,
+   31.034825773291654,
+   4883113,
+   45700,
    "Moon Palace Stories",
    "#gta6"
   ],
   [
-   29.301037638682207,
-   2797337,
+   29.631103339394176,
+   2828848,
    175000,
    "Brother Foller",
    "Yes Rockstar Made Two Different Cutscenes For This - GTA6"
   ],
   [
-   22.189242418219344,
-   19091855,
-   67800,
+   22.291878322834716,
+   19180164,
+   68000,
    "Sichuan boy",
    "Has this ever happened to you #gta#gta6#shorts"
   ],
   [
-   14.582417755024007,
-   428347,
+   14.590009448579396,
+   428570,
    2610,
    "eSports Wale",
    "Scout Opens Up About Jonathan After Bigg Boss \u2764\ufe0f"
   ],
   [
-   12.579745501567967,
-   1006611,
-   8200,
+   13.175658505197738,
+   1054295,
+   8220,
    "Canvas Plays",
    "From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay"
   ],
   [
-   11.162858989316156,
-   104058,
+   11.259514085025991,
+   104959,
    4760,
    "Meteored Espa\u00f1a",
    "El tiempo en #Espa\u00f1a del 21 al 27 de diciembre: el cambio radical llegar\u00e1 por Navidad"
   ],
   [
-   10.773611041742207,
-   198546,
-   45100,
+   10.847733676713547,
+   199912,
+   45000,
    "PixelViet",
    "GTA VI f\u00fcr PC vor GTA VI f\u00fcr PC?"
   ],
   [
-   8.617591518489878,
-   222365,
-   28600,
+   9.421083637091504,
+   243098,
+   28900,
    "HabitBurst",
    "THE BEST NEWS FOR PLAYSTATION OWNERS! #games #playstation #ps5 #ps4"
   ],
   [
-   5.550584730641924,
-   2269228,
+   5.888334084251066,
+   2407309,
    140000,
    "DragonsDream",
    "I found GTA 7 protagonist in GTA 6"
   ],
   [
-   5.33002799395873,
-   139682,
+   5.358220059522997,
+   139697,
    4010,
    "SATYA_VISION",
    "MS Dhoni BGMI \u0c06\u0c21\u0c3f\u0c24\u0c47 \u0c07\u0c32\u0c3e \u0c09\u0c02\u0c1f\u0c41\u0c02\u0c26\u0c3f \ud83d\udd25 Jonathan \u0c15\u0c3f \u0c38\u0c30\u0c4d\u200c\u0c2a\u0c4d\u0c30\u0c48\u0c1c\u0c4d! #shorts"
   ],
   [
-   4.750399427680802,
-   2800760,
+   4.773943142406675,
+   2814641,
    118000,
    "Rynex Aditz",
    "THE MOST BADASS GTA 6 ENDING \ud83d\udd25 | Gta 6 edit | #shorts #gta5 #gta #gta6"
   ],
   [
-   4.014342767699339,
-   143370,
-   3620,
+   4.0303714882501085,
+   143624,
+   3630,
    "NOT GAMEBOT",
    "Lolzzz Met With Team Apex Gaming New Line Up \ud83e\udd75 #jonathangaming #lolzzzgaming #bgmi #shorts"
   ],
   [
-   3.4360040910403282,
-   7632,
+   3.6701573644005316,
+   3179478,
+   62200,
+   "ZiRare",
+   "Free GTA6 Ottoman Glitch\ud83d\ude2d\u270c\ud83c\udffd#ytshorts #funny #prank #gta6 #ps5"
+  ],
+  [
+   3.439155562297834,
+   7639,
    714,
    "Vedic Astrology-The Wheel of Time",
    "\u092e\u0915\u0930 \u0930\u093e\u0936\u093f \u0938\u093e\u092a\u094d\u0924\u093e\u0939\u093f\u0915 \u0930\u093e\u0936\u093f\u092b\u0932 21\u201327 \u0926\u093f\u0938\u0902\u092c\u0930 2026 \u0936\u0928\u093f \u0926\u0947\u0902\u0917\u0947 \u0938\u093e\u0939\u0938  #astrology #horoscope #shorts #capricorn"
   ],
   [
-   3.1683718816482616,
-   2491151,
+   3.1910998517813667,
+   2509021,
    2710000,
    "Mu Mu Life Diary",
    "Do you know this feeling? #gta  #gta6  #shorts #kpop"
@@ -2542,49 +2532,49 @@
  "per_post": {
   "2026-12-24c": {
    "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-24": {
    "title": "GTA 6 vs Stardew Valley: $1.40 vs 17\u00a2 an Hour",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-23c": {
    "title": "Is Metal Gear Solid V Worth It in 2026? 40\u00a2 an Hour",
-   "youtube_short": 179,
+   "youtube_short": 203,
    "instagram_reel": 114,
    "instagram_carousel": null,
    "tiktok_video": 167
   },
   "2026-12-23b": {
    "title": "Is Hogwarts Legacy Worth It in 2026? 22\u00a2 an Hour",
-   "youtube_short": 223,
+   "youtube_short": 257,
    "instagram_reel": 124,
    "instagram_carousel": null,
    "tiktok_video": 106
   },
   "2026-12-23": {
    "title": "GTA 6 vs AC Valhalla: $1.40 vs 10\u00a2 an Hour",
-   "youtube_short": 33,
+   "youtube_short": 68,
    "instagram_reel": 138,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-22c": {
    "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
-   "youtube_short": 512,
+   "youtube_short": 525,
    "instagram_reel": 151,
    "instagram_carousel": null,
    "tiktok_video": 408
   },
   "2026-12-22b": {
    "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
-   "youtube_short": 186,
+   "youtube_short": 187,
    "instagram_reel": 133,
    "instagram_carousel": null,
    "tiktok_video": 287
@@ -2598,7 +2588,7 @@
   },
   "2026-12-21c": {
    "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
-   "youtube_short": 751,
+   "youtube_short": 765,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 506
@@ -2612,7 +2602,7 @@
   },
   "2026-12-21": {
    "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
-   "youtube_short": 78,
+   "youtube_short": 81,
    "instagram_reel": 138,
    "instagram_carousel": null,
    "tiktok_video": 343
@@ -2626,7 +2616,7 @@
   },
   "2026-12-20b": {
    "title": "Is Hades Worth It in 2026? 27\u00a2 an Hour",
-   "youtube_short": 192,
+   "youtube_short": 197,
    "instagram_reel": 143,
    "instagram_carousel": null,
    "tiktok_video": 299
@@ -2647,7 +2637,7 @@
   },
   "2026-12-19b": {
    "title": "Is Sekiro Worth It in 2026? $1 an Hour",
-   "youtube_short": 331,
+   "youtube_short": 334,
    "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": 360
@@ -2668,7 +2658,7 @@
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 727,
+   "youtube_short": 728,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 374
@@ -2689,7 +2679,7 @@
   },
   "2026-12-17b": {
    "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
-   "youtube_short": 150,
+   "youtube_short": 151,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 419
@@ -2871,7 +2861,7 @@
   },
   "2026-12-08c": {
    "title": "Phantom Blade Zero Costs You $1.94 an Hour. Worth It?",
-   "youtube_short": 74,
+   "youtube_short": null,
    "instagram_reel": 118,
    "instagram_carousel": null,
    "tiktok_video": null
