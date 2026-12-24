@@ -9,6 +9,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
 | 2026-12-24c | 0 | — | — | — | 0 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an Hour |
+| 2026-12-24b | — | — | — | — | 0 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an Hour |
 | 2026-12-24 | 0 | — | — | — | 0 | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
 | 2026-12-23c | 238 | 115 | — | 167 | 520 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
 | 2026-12-23b | 275 | 124 | — | 106 | 505 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
