@@ -165,7 +165,10 @@ cands = []
 STILLS = str(src.get("id", "")).startswith("steamshots:")
 # a trailer mix (resolve_footage.mix, 5 Dec) already had each trailer's first 7% / last 12% cut before joining
 MIX = str(src.get("id", "")).startswith("steammix:")
+# a mix may end with the game's stills reel (24 Dec, FF7 Remake: one trailer): shots from stills_from on get the stills rules
+SF = src.get("stills_from") if MIX else None
 for s0 in shots:
+    STILLS = str(src.get("id", "")).startswith("steamshots:") or (SF is not None and s0["start"] >= SF - 0.3)
     if not (STILLS or MIX) and (s0["start"] < total * 0.07 or s0["end"] > total * 0.88): continue
     if s0["dur"] < 1.35 or not ((18 if STILLS else 28) <= s0["bright"] <= 225) or s0["sharp"] < 120: continue
     # grey logo slates / frozen holds. Not for stills (3 Dec: Silent Hill 2's fog stills are sat 17-18 and the reel's slow
