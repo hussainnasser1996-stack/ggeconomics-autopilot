@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-25 09:09 UTC · took 7 s
+# Delivery check · 2026-12-25 15:09 UTC · took 9 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~952 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1141 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~952 (public repo: free, no cap)
 | 2026-12-25 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
 | 2026-12-25 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
 | 2026-12-25b | youtube_short | direct (own API) | 2026-12-25T14:00:00.000Z | https://www.youtube.com/shorts/BJfiMedm5bo | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
-| 2026-12-25b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
-| 2026-12-25b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
+| 2026-12-25b | instagram_reel | sent | 2026-12-25T14:05:18.807Z | https://www.instagram.com/reel/DhX8qX6yq13/ | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
+| 2026-12-25b | tiktok_video | sent | 2026-12-25T14:03:53.092Z | https://tiktok.com/@ggeconomics/video/7723241763527249172 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
 | 2026-12-25c | youtube_short | direct (own API) | 2026-12-25T12:00:00.000Z | https://www.youtube.com/shorts/8lMn8HLZaSI | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
-| 2026-12-25c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
-| 2026-12-25c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
+| 2026-12-25c | instagram_reel | sent | 2026-12-25T12:03:42.010Z | https://www.instagram.com/reel/DhXu0oXqfXB/ | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
+| 2026-12-25c | tiktok_video | sent | 2026-12-25T12:03:06.112Z | https://tiktok.com/@ggeconomics/video/7723210677770325269 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
