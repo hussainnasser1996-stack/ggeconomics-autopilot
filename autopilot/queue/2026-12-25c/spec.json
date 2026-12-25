@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #101",
+  "headline": "GIFT CYBERPUNK 2077: |69¢/HR|",
+  "topic": "Christmas Day gift verdict #2 (CONTROL focus 23-25 Dec). Cyberpunk 2077, Steam US appid 1091500 $17.99 (70% off $59.99; appdetails cc=us 25 Dec ~00:30 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 26 h (Dekudeals 25 Dec: main 26, completionist 109; HLTB mirror howlongto.gametimes 25) = 69¢/h (17.99/26 = 0.692). Full $59.99 = $2.31 (19c Nov). Last single verdict 5b Dec (20 days). vs ~$12 / 2 h = $6/h movie. E13 arm A (hours endLine, no channel comment). E12 adopted title.",
+  "vo": "vo/d_2026_12_25c/vo.wav",
+  "timelinePath": "vo/d_2026_12_25c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "69¢/HR",
+    "label": "Cyberpunk 2077, main story",
+    "note": "$17.99 ÷ 26 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "69¢/HR",
+     "label": "CYBERPUNK"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: CD PROJEKT RED · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #102",
+  "headline": "GIFT GHOST OF TSUSHIMA: |$1.20/HR|",
+  "topic": "Christmas Day gift verdict (CONTROL focus 23-25 Dec); keeps the 24c E13 comment promise ('tomorrow is Ghost of Tsushima'). Ghost of Tsushima DIRECTOR'S CUT, Steam US appid 2215430 $29.99 (50% off $59.99; appdetails cc=us 25 Dec ~00:30 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 25 h (Dekudeals 25 Dec 25; TechRadar citing HowLongToBeat ~25 h; GameSpot ~20, GamesRadar 20-25) = $1.20/h (29.99/25 = 1.1996). Full $59.99 = $2.40. Under the $1.60 ceiling. vs ~$12 / 2 h = $6/h movie. E13 arm B (subscribe end card + channel comment naming tomorrow: Disco Elysium, reserved in topics.md for 26 Dec). E12 adopted title.",
+  "vo": "vo/d_2026_12_25b/vo.wav",
+  "timelinePath": "vo/d_2026_12_25b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$1.20/HR",
+    "label": "Ghost of Tsushima, main story",
+    "note": "$29.99 ÷ 25 h to beat · our math",
+    "color": "#D4FF3A"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.20/HR",
+     "label": "GHOST"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: SONY INTERACTIVE ENTERTAINMENT · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "NEW GAME PRICED EVERY DAY · SUBSCRIBE",
+  "noCaptions": true
+ }
+}

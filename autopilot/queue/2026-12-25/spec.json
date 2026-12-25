@@ -1,0 +1,47 @@
+{
+ "spec": {
+  "tag": "GTA 6 VS TERRARIA · COST PER HOUR #103",
+  "headline": "GTA 6 |$1.40/HR| VS TERRARIA 10¢",
+  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 57 h (Dekudeals 25 Dec ~00:30 UTC: main 57, completionist 162; unchanged, no Day-N trigger) = $1.40/h (79.99/57 = 1.403). Terraria, Steam US appid 105600 $4.99 (50% off $9.99; appdetails cc=us 25 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 52 h (Dekudeals 52; HLTB mirror howlongto.gametimes 51) = 10¢/h (4.99/52 = 0.096). Full $9.99 = 19¢. New partner (never a versus partner); 21b Terraria 870 YouTube + 1,029 IG Reel, our best Reel since 13 Dec. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "vo": "vo/d_2026_12_25/vo.wav",
+  "timelinePath": "vo/d_2026_12_25/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.40/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "10¢/HR",
+     "label": "TERRARIA"
+    },
+    "note": "main story · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.40/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}
