@@ -1708,5 +1708,50 @@
    "id",
    "pt-BR"
   ]
+ },
+ "2026-12-25": {
+  "video": "z-djRXwldUA",
+  "series": "gta6",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "library",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
+ },
+ "2026-12-25b": {
+  "video": "BJfiMedm5bo",
+  "series": "cost_per_hour",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "game",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
+ },
+ "2026-12-25c": {
+  "video": "8lMn8HLZaSI",
+  "series": "cost_per_hour",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "game",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
  }
 }

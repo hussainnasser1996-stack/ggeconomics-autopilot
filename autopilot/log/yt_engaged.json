@@ -631,11 +631,24 @@
  },
  "U2WwI4XBRdA": {
   "queue": "2026-12-24",
-  "captions": "skipped: music-only"
+  "captions": "skipped: music-only",
+  "comment": "Which one ate more of your hours?"
  },
  "_DrH_4-sdhU": {
   "queue": "2026-12-24b",
   "comment": "How many hours did yours take?",
+  "captions": "skipped: music-only"
+ },
+ "BJfiMedm5bo": {
+  "queue": "2026-12-25b",
+  "captions": "skipped: music-only"
+ },
+ "8lMn8HLZaSI": {
+  "queue": "2026-12-25c",
+  "captions": "skipped: music-only"
+ },
+ "z-djRXwldUA": {
+  "queue": "2026-12-25",
   "captions": "skipped: music-only"
  }
 }
