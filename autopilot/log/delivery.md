@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-25 03:09 UTC · took 12 s
+# Delivery check · 2026-12-25 06:56 UTC · took 6 s
 
 ## Problems
 - none
@@ -11,12 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~981 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~972 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-25: {'video': 'z-djRXwldUA', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-25b: {'video': 'BJfiMedm5bo', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-25c: {'video': '8lMn8HLZaSI', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- none
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
