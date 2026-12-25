@@ -1,0 +1,4 @@
+duration 441.8 s
+loudness -13.2 LUFS
+black runs 0
+PASS
