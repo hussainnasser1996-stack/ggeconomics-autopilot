@@ -5,7 +5,7 @@ footage.json: {"candidates": [{"source": "steam", "game": "<Steam search term>",
                "credit": "GAMEPLAY: <PUBLISHER>"}
 Tries each candidate in order (YouTube is blocked from cloud runners, so it is never tried here).
 Final fallback: the newest library file. Writes queue/D/footage_resolved.json {tag, id, label, credit}."""
-import sys, json, subprocess, urllib.request, urllib.parse
+import sys, re, json, subprocess, urllib.request, urllib.parse
 from pathlib import Path
 GN = Path(__file__).resolve().parents[2]; D = sys.argv[1]; Q = GN / "autopilot/queue" / D
 spec = json.load(open(Q / "footage.json")) if (Q / "footage.json").exists() else {"candidates": []}
@@ -19,7 +19,14 @@ BAD = ("pegi", "esrb", "online", "dlc", "update", "season", "expansion", "pack",
 GOOD = ("launch", "gameplay", "official", "trailer", "story", "reveal")
 def steam(c):
     """all trailers of the best-matching Steam app, most promising first"""
-    items = get("https://store.steampowered.com/api/storesearch/?cc=us&l=en&term=" + urllib.parse.quote(c["game"]))["items"][:3]
+    # 26 Dec: Steam's store search returns 0 items when the term has a standalone " - " (it reads it as an operator):
+    # "Disco Elysium - The Final Cut" (its exact store name) found nothing, so 26b failed twice in 0.5 s ("no footage
+    # source worked"). Try the term as given, then without standalone dashes, then the title before " - " / ":".
+    g = c["game"].strip(); terms = [g, re.sub(r"\s+[-\u2013\u2014]+\s+", " ", g).strip(), re.split(r"\s+[-\u2013\u2014]+\s+|:\s", g)[0].strip()]
+    items = []
+    for t in dict.fromkeys(x for x in terms if x):
+        items = get("https://store.steampowered.com/api/storesearch/?cc=us&l=en&term=" + urllib.parse.quote(t))["items"][:3]
+        if items: break
     for it in items:
         d = get(f"https://store.steampowered.com/api/appdetails?appids={it['id']}&filters=movies&cc=us&l=english").get(str(it["id"]), {})
         movies = [m for m in ((d.get("data") or {}).get("movies") or []) if m.get("hls_h264")]
