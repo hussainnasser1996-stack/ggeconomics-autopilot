@@ -1,0 +1,47 @@
+{
+ "spec": {
+  "tag": "GTA 6 VS PORTAL 2 · COST PER HOUR #106",
+  "headline": "GTA 6 |$1.40/HR| VS PORTAL 2 23¢",
+  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 57 h (Dekudeals 26 Dec ~00:30 UTC: main 57, completionist 162.5; unchanged, no Day-N trigger) = $1.40/h (79.99/57 = 1.403). Portal 2, Steam US appid 620 $1.99 (80% off $9.99; appdetails cc=us 26 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 8.5 h (Dekudeals 8.5; HLTB mirror howlongto.gametimes 8) = 23¢/h (1.99/8.5 = 0.234). Full $9.99 = $1.18. Partner never a versus partner (19c Portal 2 377 YouTube, 0.54 at 3 s); clears the 14-day rule. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "vo": "vo/d_2026_12_26/vo.wav",
+  "timelinePath": "vo/d_2026_12_26/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "pair",
+    "line": "hook",
+    "a": {
+     "value": "$1.40/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "23¢/HR",
+     "label": "PORTAL 2"
+    },
+    "note": "main story · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "$1.40/HR",
+     "label": "GTA 6"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true
+ }
+}

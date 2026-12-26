@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_26c",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "$20 gift card? Persona 5 Royal is 17¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$17.99 ÷ 103 hours to beat"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}

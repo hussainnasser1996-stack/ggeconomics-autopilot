@@ -1,0 +1,25 @@
+{
+ "id": "d_2026_12_26",
+ "voice": "am_liam",
+ "speed": 1.25,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "GTA 6 vs Portal 2: $1.40 vs 23¢ an hour"
+  },
+  {
+   "id": "math",
+   "text": "$79.99 ÷ 57 hours vs $1.99 ÷ 8.5"
+  },
+  {
+   "id": "movie",
+   "text": "A movie ticket costs $6 an hour"
+  },
+  {
+   "id": "out",
+   "text": "How many hours did yours take?"
+  }
+ ]
+}

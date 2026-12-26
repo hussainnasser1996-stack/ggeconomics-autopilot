@@ -1,0 +1,68 @@
+{
+ "title": "Is Persona 5 Royal Worth It in 2026? 17¢ an Hour",
+ "caption": "Got a $20 gift card? Persona 5 Royal is $17.99 in the Steam Winter Sale (70% off, until 4 Jan), and HowLongToBeat players average about 103 hours for the main story. That's 17 cents an hour. At full price ($59.99) it's 58 cents. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 26 Dec), HowLongToBeat (mirror; SVG)",
+ "ig_first_line": "Got a $20 gift card? $17.99 buys 103 hours of Persona 5 Royal. That's 17¢ an hour.",
+ "hashtags": [
+  "#Persona5Royal",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Persona 5 Royal Worth It in 2026? 17¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Persona 5 Royal Costs You 17¢ an Hour. Worth It?",
+   "score": 8
+  },
+  {
+   "t": "Got a $20 Gift Card? Persona 5 Royal: 103 Hours",
+   "score": 8
+  },
+  {
+   "t": "Persona 5 Royal Is 70% Off Right Now",
+   "score": 5
+  },
+  {
+   "t": "Persona 5 Royal vs a Movie: 17¢ vs $6",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Persona 5 Royal en 2026? 17¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Persona 5 Royal vale a pena em 2026? 17¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Persona 5 Royal في 2026؟ 17¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Persona 5 Royal 2026 में लायक है? 17¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Persona 5 Royal Worth It di 2026? 17¢ per Jam"
+  }
+ },
+ "keywords": [
+  "persona 5 royal is it worth it",
+  "persona 5 royal price",
+  "persona 5 royal playthrough"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "comment": "New game priced every day: tomorrow is Batman: Arkham Knight. How many hours did Persona 5 Royal take you?",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B-adopted",
+  "E13": "B"
+ }
+}

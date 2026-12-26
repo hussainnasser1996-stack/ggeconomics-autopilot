@@ -1,0 +1,67 @@
+{
+ "title": "Is Disco Elysium Worth It in 2026? 17¢ an Hour",
+ "caption": "Disco Elysium: The Final Cut is $3.99 in the Steam Winter Sale (90% off, until 4 Jan), and HowLongToBeat players average 23.5 hours for the main story. That's 17 cents an hour. At full price ($39.99) it's $1.70. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 26 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "$3.99 left on a gift card? That's 23 hours of Disco Elysium: 17¢ an hour.",
+ "hashtags": [
+  "#DiscoElysium",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Disco Elysium Worth It in 2026? 17¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Disco Elysium Costs You 17¢ an Hour. Worth It?",
+   "score": 8
+  },
+  {
+   "t": "Disco Elysium Is $3.99 Right Now",
+   "score": 5
+  },
+  {
+   "t": "Disco Elysium vs a Movie: 17¢ vs $6",
+   "score": 7
+  },
+  {
+   "t": "$3.99 Gets You 23 Hours of Disco Elysium",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Disco Elysium en 2026? 17¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Disco Elysium vale a pena em 2026? 17¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Disco Elysium في 2026؟ 17¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Disco Elysium 2026 में लायक है? 17¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Disco Elysium Worth It di 2026? 17¢ per Jam"
+  }
+ },
+ "keywords": [
+  "disco elysium is it worth it",
+  "disco elysium why you should play",
+  "disco elysium price"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B-adopted",
+  "E13": "A"
+ }
+}
