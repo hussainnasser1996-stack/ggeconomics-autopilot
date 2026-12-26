@@ -8,6 +8,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-26c | — | — | — | — | 0 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-26 | — | — | — | — | 0 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-25c | 194 | 132 | — | 144 | 470 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
 | 2026-12-25b | 86 | 120 | — | 38 | 244 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
@@ -194,7 +195,7 @@ Traffic sources (all time): SHORTS 13922, YT_SEARCH 5125, YT_OTHER_PAGE 353, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-25 | reel | 122 | 106 | 0 | 0 | 0 | 0 | 5.1 | $4.99 of digging lasts almost as long as $79.99 of Vice City |
+| 2026-12-25 | reel | 122 | 106 | 0 | 0 | 0 | 0 | 5.2 | $4.99 of digging lasts almost as long as $79.99 of Vice City |
 | 2026-12-25 | reel | 120 | 103 | 0 | 0 | 0 | 0 | 5.2 | Gift it for $29.99. They get 25 hours as a samurai. That's $ |
 | 2026-12-25 | reel | 132 | 107 | 0 | 0 | 0 | 0 | 5.8 | Gift it for $17.99. They get 26 hours in Night City. That's  |
 | 2026-12-24 | reel | 129 | 112 | 0 | 0 | 0 | 0 | 6.4 | $8.99 of farming lasts almost as long as $79.99 of Vice City |
