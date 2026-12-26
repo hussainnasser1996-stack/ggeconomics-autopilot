@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS PORTAL 2 · COST PER HOUR #106",
-  "headline": "GTA 6 |$1.40/HR| VS PORTAL 2 23¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 57 h (Dekudeals 26 Dec ~00:30 UTC: main 57, completionist 162.5; unchanged, no Day-N trigger) = $1.40/h (79.99/57 = 1.403). Portal 2, Steam US appid 620 $1.99 (80% off $9.99; appdetails cc=us 26 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 8.5 h (Dekudeals 8.5; HLTB mirror howlongto.gametimes 8) = 23¢/h (1.99/8.5 = 0.234). Full $9.99 = $1.18. Partner never a versus partner (19c Portal 2 377 YouTube, 0.54 at 3 s); clears the 14-day rule. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "tag": "GTA 6 VS PORTAL 2 \u00b7 COST PER HOUR #106",
+  "headline": "GTA 6 |$1.40/HR| VS PORTAL 2 23\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar) \u00f7 HLTB main 57 h (Dekudeals 26 Dec ~00:30 UTC: main 57, completionist 162.5; unchanged, no Day-N trigger) = $1.40/h (79.99/57 = 1.403). Portal 2, Steam US appid 620 $1.99 (80% off $9.99; appdetails cc=us 26 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 8.5 h (Dekudeals 8.5; HLTB mirror howlongto.gametimes 8) = 23\u00a2/h (1.99/8.5 = 0.234). Full $9.99 = $1.18. Partner never a versus partner (19c Portal 2 377 YouTube, 0.54 at 3 s); clears the 14-day rule. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
   "vo": "vo/d_2026_12_26/vo.wav",
   "timelinePath": "vo/d_2026_12_26/timeline.json",
   "timeline": {
@@ -11,7 +11,56 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_26",
+    "from": 16.17,
+    "dur": 1.42,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_26",
+    "from": 65.23,
+    "dur": 1.22,
+    "shot": 19
+   },
+   {
+    "src": "d_2026_12_26",
+    "from": 8.5,
+    "dur": 2.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_26",
+    "from": 79.9,
+    "dur": 2.2,
+    "shot": 30
+   },
+   {
+    "src": "d_2026_12_26",
+    "from": 29.57,
+    "dur": 2.2,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_26",
+    "from": 82.57,
+    "dur": 2.2,
+    "shot": 31
+   },
+   {
+    "src": "d_2026_12_26",
+    "from": 42.63,
+    "dur": 2.2,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_26",
+    "from": 27.97,
+    "dur": 1.29,
+    "shot": 11
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +70,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "23¢/HR",
+     "value": "23\u00a2/HR",
      "label": "PORTAL 2"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +89,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }

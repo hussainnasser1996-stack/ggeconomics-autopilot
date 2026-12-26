@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-26 · GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour · footage: Portal 2 — Portal 2 Co-op Trailer · VO similarity 1.00 · instagram_reel 6b2f0b1b3b7750b7eac54478 · tiktok_video 6b2f0b1c6a8dfd2bf7ff3b8f · due 23:00 UTC
 - 2026-12-25b · Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour · footage: Ghost of Tsushima DIRECTOR'S CUT — Launch Trailer (EN-US) · VO similarity 1.00 · instagram_reel 6b2dbf6fb153ef714df75f50 · tiktok_video 6b2dbf706a8dfd2bf79289ea · due 23:00 UTC
 - 2026-12-25c · Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour · footage: Cyberpunk 2077 — Cyberpunk 2077: Ultimate Edition — City of Dreams · VO similarity 1.00 · instagram_reel 6b2dbd039150bd720a0bb532 · tiktok_video 6b2dbd036a8dfd2bf791e093 · due 23:00 UTC
 - 2026-12-25 · GTA 6 vs Terraria: $1.40 vs 10¢ an Hour · footage: gta6_official_launch.mp4 · VO similarity 1.00 · instagram_reel 6b2db8c39150bd720a0a660b · tiktok_video 6b2db8c39150bd720a0a660d · due 23:00 UTC
