@@ -299,5 +299,21 @@
   "fix": "root cause: FF7 Remake Intergrade has ONE Steam trailer (ESRB_EN, 4 clean shots), only 5 store screenshots (5 clean) and only soundtrack DLC (5 music apps, nothing to pad the stills reel), so no source reached the 6 gate and the 5 Dec steammix needed 2+ trailers (runs 51473447833, 51497824187). The mix now appends the game's stills reel (untrimmed) after its trailers and passes stills_from so autopick applies its stills rules there. Local re-run: trailers combined = 10 clean. branch eng/2026-12-24-fix-onetrailer @3af0930; rebuild 2026-12-24b after the gate merges (slot 14:00 UTC, stale after 02:00 UTC 25 Dec)",
   "resolved": "2026-12-24T09:09Z",
   "resolved_by": "monitor: no longer reported"
+ },
+ {
+  "id": "delivery--2026-12-26b: NOT BOOKED after a retry (build failed)",
+  "workflow": "GG Economics delivery (monitor findings)",
+  "target": "",
+  "job": "2026-12-26b: NOT BOOKED after a retry (build failed)",
+  "opened": "2026-12-26T06:37Z",
+  "status": "open",
+  "kind": "delivery",
+  "runs": [
+   {
+    "run": "monitor",
+    "at": "2026-12-26T06:37Z",
+    "error": "2026-12-26b: NOT BOOKED after a retry (build failed)"
+   }
+  ]
  }
 ]

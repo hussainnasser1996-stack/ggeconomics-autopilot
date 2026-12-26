@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-26 03:09 UTC · took 11 s
+# Delivery check · 2026-12-26 06:37 UTC · took 6 s
 
 ## Problems
-- none
+- 2026-12-26b: NOT BOOKED after a retry (build failed)
 
 ## Old (before yesterday, past the re-book window, no alert)
 - none
@@ -11,12 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1133 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1128 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-26b: not booked → build re-dispatched (retry 1)
-- 2026-12-26: {'video': '2y1TlmMFcas', 'series': 'gta6', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-26c: {'video': 'm98Go6cuJZE', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- none
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
