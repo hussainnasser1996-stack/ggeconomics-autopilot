@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-26 13:44 UTC · took 11 s
+# Delivery check · 2026-12-26 15:09 UTC · took 7 s
 
 ## Problems
 - none
@@ -11,10 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1190 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1191 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-26b: {'video': 'jtZlqYUcr50', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- none
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1190 (public repo: free, no cap)
 | 2026-12-26 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-26 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-26b | youtube_short | direct (own API) | 2026-12-26T14:00:00.000Z | https://www.youtube.com/shorts/jtZlqYUcr50 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
-| 2026-12-26b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
-| 2026-12-26b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
+| 2026-12-26b | instagram_reel | sent | 2026-12-26T14:05:00.950Z | https://www.instagram.com/reel/DhahWSNqyuJ/ | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
+| 2026-12-26b | tiktok_video | sent | 2026-12-26T14:04:22.062Z | https://tiktok.com/@ggeconomics/video/7723612475370867986 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
 | 2026-12-26c | youtube_short | direct (own API) | 2026-12-26T12:00:00.000Z | https://www.youtube.com/shorts/m98Go6cuJZE | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-26c | instagram_reel | sent | 2026-12-26T12:03:56.580Z | https://www.instagram.com/reel/DhaTntawC0z/ | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-26c | tiktok_video | sent | 2026-12-26T12:03:08.032Z | https://tiktok.com/@ggeconomics/video/7723581798189501716 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
