@@ -401,3 +401,4 @@
 - 2026-12-26T02:25Z no open failures
 - 2026-12-26T04:25Z no open failures
 - 2026-12-26T06:25Z no open failures
+- 2026-12-26T08:26Z entry delivery--2026-12-26b (NOT BOOKED, runs 51871419961, 51888414690): cause = footage.json game 'Disco Elysium - The Final Cut' (exact Steam name) gets 0 items from Steam storesearch, which treats a standalone ' - ' as an operator; steam() returned [] and resolve_footage exited 'no footage source worked' in 0.5 s with no candidate error. New cause (not the clean-shot family). Fix = steam() retries without standalone dashes, then the title before ' - '/':' (branch eng/2026-12-26-fix-search @27a25fd); local check: finds 632470 with Launch/Date Announce/Hardcore trailers; RDR2 + FF7R unchanged. Result: waiting on eng gate; rebuild 2026-12-26b after merge (slot 14:00 UTC).

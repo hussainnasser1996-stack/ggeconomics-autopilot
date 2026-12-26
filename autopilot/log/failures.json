@@ -306,7 +306,7 @@
   "target": "",
   "job": "2026-12-26b: NOT BOOKED after a retry (build failed)",
   "opened": "2026-12-26T06:37Z",
-  "status": "open",
+  "status": "fixing",
   "kind": "delivery",
   "runs": [
    {
@@ -314,6 +314,7 @@
     "at": "2026-12-26T06:37Z",
     "error": "2026-12-26b: NOT BOOKED after a retry (build failed)"
    }
-  ]
+  ],
+  "fix": "root cause: footage.json asks Steam for 'Disco Elysium - The Final Cut' (its exact store name), but Steam storesearch returns 0 items when the term has a standalone ' - ', so steam() returned no options and resolve_footage exited 'no footage source worked' in 0.5 s (runs 51871419961, 51888414690). steam() now retries without standalone dashes, then with the title before ' - '/':' (verified: finds appid 632470 with 3 trailers incl. Launch). branch eng/2026-12-26-fix-search @27a25fd; rebuild 2026-12-26b after the gate merges (slot 14:00 UTC, stale after 02:00 UTC 27 Dec)"
  }
 ]
