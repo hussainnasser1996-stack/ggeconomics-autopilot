@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #105",
-  "headline": "DISCO ELYSIUM: |17¢/HR|",
-  "topic": "Keeps the 25b E13 comment promise ('tomorrow is Disco Elysium'). Disco Elysium - The Final Cut, Steam US appid 632470 $3.99 (90% off $39.99; appdetails cc=us 26 Dec ~00:30 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 23.5 h (Dekudeals 26 Dec 23.5; HLTB mirror 21 on 24 Dec = 19¢, ~10% apart, caption names Dekudeals/HLTB) = 17¢/h (3.99/23.5 = 0.170). Full $39.99 = $1.70. vs ~$12 / 2 h = $6/h movie. E13 arm A (endLine = hours question, no comment). E12 adopted title.",
+  "headline": "DISCO ELYSIUM: |17\u00a2/HR|",
+  "topic": "Keeps the 25b E13 comment promise ('tomorrow is Disco Elysium'). Disco Elysium - The Final Cut, Steam US appid 632470 $3.99 (90% off $39.99; appdetails cc=us 26 Dec ~00:30 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 23.5 h (Dekudeals 26 Dec 23.5; HLTB mirror 21 on 24 Dec = 19\u00a2, ~10% apart, caption names Dekudeals/HLTB) = 17\u00a2/h (3.99/23.5 = 0.170). Full $39.99 = $1.70. vs ~$12 / 2 h = $6/h movie. E13 arm A (endLine = hours question, no comment). E12 adopted title.",
   "vo": "vo/d_2026_12_26b/vo.wav",
   "timelinePath": "vo/d_2026_12_26b/timeline.json",
   "timeline": {
@@ -11,14 +11,69 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_26b",
+    "from": 60.65,
+    "dur": 1.2,
+    "shot": 30.01
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 28.1,
+    "dur": 1.62,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 112.9,
+    "dur": 1.59,
+    "shot": 60.0
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 91.17,
+    "dur": 1.95,
+    "shot": 46
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 29.9,
+    "dur": 1.55,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 53.1,
+    "dur": 1.99,
+    "shot": 27.0
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 91.47,
+    "dur": 1.65,
+    "shot": 46
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 53.4,
+    "dur": 1.69,
+    "shot": 27.0
+   },
+   {
+    "src": "d_2026_12_26b",
+    "from": 28.4,
+    "dur": 1.32,
+    "shot": 9
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "17¢/HR",
+    "value": "17\u00a2/HR",
     "label": "Disco Elysium, main story",
-    "note": "$3.99 ÷ 23.5 h to beat · our math",
+    "note": "$3.99 \u00f7 23.5 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +81,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "17¢/HR",
+     "value": "17\u00a2/HR",
      "label": "DISCO"
     },
     "b": {
@@ -35,7 +90,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ZA/UM · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ZA/UM \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }

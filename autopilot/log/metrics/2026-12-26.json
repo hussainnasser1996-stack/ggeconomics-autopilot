@@ -21,6 +21,14 @@
    "RELATED_VIDEO": 0
   },
   "videos": {
+   "jtZlqYUcr50": {
+    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
+    "published": "2026-12-26",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 12
+   },
    "m98Go6cuJZE": {
     "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
@@ -40,7 +48,7 @@
    "z-djRXwldUA": {
     "title": "GTA 6 vs Terraria: $1.40 vs 10\u00a2 an Hour",
     "published": "2026-12-25",
-    "views": 71,
+    "views": 73,
     "likes": 0,
     "comments": 1,
     "dur": 13
@@ -58,7 +66,7 @@
     "published": "2026-12-25",
     "views": 277,
     "likes": 0,
-    "comments": 2,
+    "comments": 3,
     "dur": 12
    },
    "U2WwI4XBRdA": {
@@ -232,7 +240,7 @@
    "eENowluoJUE": {
     "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 816,
+    "views": 817,
     "likes": 1,
     "comments": 1,
     "dur": 13,
@@ -366,7 +374,7 @@
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 774,
+    "views": 776,
     "likes": 3,
     "comments": 5,
     "dur": 12,
@@ -528,7 +536,7 @@
    "PLVcnTGBwUo": {
     "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
     "published": "2026-12-15",
-    "views": 998,
+    "views": 999,
     "likes": 5,
     "comments": 1,
     "dur": 12,
@@ -807,24 +815,6 @@
     "hold_end": 9,
     "vs_similar_3s": 0.29,
     "dur_s": 16
-   },
-   "LNX-iHJW9bQ": {
-    "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
-    "published": "2026-12-10",
-    "views": 62,
-    "likes": 0,
-    "comments": 1,
-    "dur": 13,
-    "an_views": 62,
-    "avg_view_s": 8,
-    "avg_view_pct": 67.8,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 108,
-    "hold_3s": 100,
-    "hold_end": 25,
-    "vs_similar_3s": 0.22,
-    "dur_s": 13
    }
   }
  },
@@ -2538,6 +2528,13 @@
    "instagram_carousel": null,
    "tiktok_video": null
   },
+  "2026-12-26b": {
+   "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-26": {
    "title": "GTA 6 vs Portal 2: $1.40 vs 23\u00a2 an Hour",
    "youtube_short": 0,
@@ -2561,7 +2558,7 @@
   },
   "2026-12-25": {
    "title": "GTA 6 vs Terraria: $1.40 vs 10\u00a2 an Hour",
-   "youtube_short": 71,
+   "youtube_short": 73,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": 0
@@ -2631,7 +2628,7 @@
   },
   "2026-12-21c": {
    "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
-   "youtube_short": 816,
+   "youtube_short": 817,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 510
@@ -2701,7 +2698,7 @@
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 774,
+   "youtube_short": 776,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 375
@@ -2764,7 +2761,7 @@
   },
   "2026-12-15b": {
    "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
-   "youtube_short": 998,
+   "youtube_short": 999,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2869,7 +2866,7 @@
   },
   "2026-12-10b": {
    "title": "The Last of Us 2 Costs You $2.17 an Hour. Worth It?",
-   "youtube_short": 62,
+   "youtube_short": null,
    "instagram_reel": 16,
    "instagram_carousel": null,
    "tiktok_video": null

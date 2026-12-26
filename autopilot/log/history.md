@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-26b · Is Disco Elysium Worth It in 2026? 17¢ an Hour · footage: Disco Elysium - The Final Cut — Disco Elysium - Date Announce and Features Trailer · VO similarity 1.00 · instagram_reel 6b2f84bd1190b2fe84f56c5e · tiktok_video 6b2f84bd6a8dfd2bf725951e · due 23:00 UTC
 - 2026-12-26c · Is Persona 5 Royal Worth It in 2026? 17¢ an Hour · footage: Persona 5 Royal — Launch Trailer (Unrated) · VO similarity 1.00 · instagram_reel 6b2f0ec920526577bb91d1c2 · tiktok_video 6b2f0ec99150bd720a784638 · due 23:00 UTC
 - 2026-12-26 · GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour · footage: Portal 2 — Portal 2 Co-op Trailer · VO similarity 1.00 · instagram_reel 6b2f0b1b3b7750b7eac54478 · tiktok_video 6b2f0b1c6a8dfd2bf7ff3b8f · due 23:00 UTC
 - 2026-12-25b · Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour · footage: Ghost of Tsushima DIRECTOR'S CUT — Launch Trailer (EN-US) · VO similarity 1.00 · instagram_reel 6b2dbf6fb153ef714df75f50 · tiktok_video 6b2dbf706a8dfd2bf79289ea · due 23:00 UTC
