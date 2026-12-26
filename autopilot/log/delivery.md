@@ -1,7 +1,7 @@
-# Delivery check · 2026-12-26 06:37 UTC · took 6 s
+# Delivery check · 2026-12-26 09:09 UTC · took 5 s
 
 ## Problems
-- 2026-12-26b: NOT BOOKED after a retry (build failed)
+- none
 
 ## Old (before yesterday, past the re-book window, no alert)
 - none
@@ -11,10 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1128 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1167 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-26b: not booked yet, a build is running/queued → checked again next run
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
