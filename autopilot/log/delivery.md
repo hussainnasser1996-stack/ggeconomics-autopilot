@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-27 15:02 UTC · took 17 s
+# Delivery check · 2026-12-27 15:09 UTC · took 5 s
 
 ## Problems
 - none
@@ -11,14 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1300 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1299 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-28b instagram_reel: re-booked after publish-time failure: rebooked instagram_reel {'id': '6b312897099bea9d03102938', 'dueAt': '2026-12-28T14:00:00.000Z'}
-- 2026-12-28b tiktok_video: re-booked after publish-time failure: rebooked tiktok_video {'id': '6b31289ad0309689438e1c6b', 'dueAt': '2026-12-28T14:00:00.000Z'}
 - 2026-12-28c: not booked yet, a build is running/queued → checked again next run
-- 2026-12-28: {'video': 'Pl4Sjnui7mI', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
-- 2026-12-28b: {'video': 'DB5eidnCtp8', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -80,3 +76,5 @@ GitHub Actions minutes used this month: ~1300 (public repo: free, no cap)
 | 2026-12-28 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28b | youtube_short | direct (own API) | 2026-12-28T14:00:00.000Z | https://www.youtube.com/shorts/DB5eidnCtp8 | How Much Did The Witcher 3 Cost to Make? Guess |
+| 2026-12-28b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Witcher 3 Cost to Make? Guess |
+| 2026-12-28b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Witcher 3 Cost to Make? Guess |
