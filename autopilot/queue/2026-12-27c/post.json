@@ -1,0 +1,67 @@
+{
+ "title": "Is Borderlands 2 Worth It in 2026? 7¢ an Hour",
+ "caption": "Got a $20 gift card? Borderlands 2 is $1.99 in the Steam Winter Sale (90% off, until 4 Jan), and HowLongToBeat players average about 30 hours for the main story. That's 7 cents an hour, the cheapest hour we've priced. At full price ($19.99) it's 67 cents. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 27 Dec), HowLongToBeat via Dekudeals; SVG",
+ "ig_first_line": "$1.99 for 30 hours of Borderlands 2. That's 7¢ an hour, cheaper than anything else we've priced.",
+ "hashtags": [
+  "#Borderlands2",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Borderlands 2 Worth It in 2026? 7¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Borderlands 2 Costs You 7¢ an Hour. Worth It?",
+   "score": 8
+  },
+  {
+   "t": "Got a $20 Gift Card? Borderlands 2 Is $1.99",
+   "score": 8
+  },
+  {
+   "t": "Borderlands 2 Is 90% Off Right Now",
+   "score": 5
+  },
+  {
+   "t": "Borderlands 2 vs a Movie: 7¢ vs $6",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Borderlands 2 en 2026? 7¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Borderlands 2 vale a pena em 2026? 7¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Borderlands 2 في 2026؟ 7¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Borderlands 2 2026 में लायक है? 7¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Borderlands 2 Worth It di 2026? 7¢ per Jam"
+  }
+ },
+ "keywords": [
+  "borderlands 2 worth it",
+  "borderlands 2 worth it 2026",
+  "steam winter sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B-adopted",
+  "E13": "A"
+ }
+}

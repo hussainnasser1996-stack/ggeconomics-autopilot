@@ -1,0 +1,68 @@
+{
+ "title": "Is Arkham Knight Worth It in 2026? 23¢ an Hour",
+ "caption": "Got a $20 gift card? Batman: Arkham Knight is $3.99 in the Steam Winter Sale (80% off, until 4 Jan), and HowLongToBeat players average about 17 hours for the main story. That's 23 cents an hour. At full price ($19.99) it's $1.18. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 27 Dec), HowLongToBeat via Dekudeals",
+ "ig_first_line": "Got a $20 gift card? $3.99 of it buys 17 hours as Batman. That's 23¢ an hour.",
+ "hashtags": [
+  "#ArkhamKnight",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Arkham Knight Worth It in 2026? 23¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Arkham Knight Costs You 23¢ an Hour. Worth It?",
+   "score": 8
+  },
+  {
+   "t": "Got a $20 Gift Card? Arkham Knight Is $3.99",
+   "score": 8
+  },
+  {
+   "t": "Batman: Arkham Knight Is 80% Off Right Now",
+   "score": 5
+  },
+  {
+   "t": "Arkham Knight vs a Movie: 23¢ vs $6",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Arkham Knight en 2026? 23¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Arkham Knight vale a pena em 2026? 23¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Arkham Knight في 2026؟ 23¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Arkham Knight 2026 में लायक है? 23¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Arkham Knight Worth It di 2026? 23¢ per Jam"
+  }
+ },
+ "keywords": [
+  "batman arkham knight is it worth it",
+  "arkham knight worth it 2026",
+  "steam winter sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "comment": "New game priced every day: tomorrow is Assassin's Creed Origins. How many hours did Arkham Knight take you?",
+ "experiment": {
+  "E9": "control",
+  "E10": "B-adopted",
+  "E12": "B-adopted",
+  "E13": "B"
+ }
+}
