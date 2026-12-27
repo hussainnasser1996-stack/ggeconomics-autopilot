@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-27 15:09 UTC · took 5 s
+# Delivery check · 2026-12-27 21:09 UTC · took 8 s
 
 ## Problems
 - none
@@ -11,10 +11,10 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1299 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1603 (public repo: free, no cap)
 
 ## Actions taken
-- 2026-12-28c: not booked yet, a build is running/queued → checked again next run
+- 2026-12-28c: {'video': '6MGOMDzCeh8', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
@@ -72,9 +72,12 @@ GitHub Actions minutes used this month: ~1299 (public repo: free, no cap)
 | 2026-12-27c | youtube_short | direct (own API) | 2026-12-27T12:00:00.000Z | https://www.youtube.com/shorts/r_uCsFNjl7o | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-27c | instagram_reel | sent | 2026-12-27T12:03:34.884Z | https://www.instagram.com/reel/Dhc4a5khI2-/ | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-27c | tiktok_video | sent | 2026-12-27T12:03:54.015Z | https://tiktok.com/@ggeconomics/video/7723952655592082689 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
-| 2026-12-28 | youtube_short | direct (own API) | 2026-12-28T23:00:00.000Z | https://www.youtube.com/shorts/Pl4Sjnui7mI | Every Dark Souls Game Costs You $164.96 |
+| 2026-12-28 | youtube_short | direct (own API) | 2026-12-28T23:00:00.000Z | https://www.youtube.com/shorts/eHjIdDe1654 | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28b | youtube_short | direct (own API) | 2026-12-28T14:00:00.000Z | https://www.youtube.com/shorts/DB5eidnCtp8 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Witcher 3 Cost to Make? Guess |
+| 2026-12-28c | youtube_short | direct (own API) | 2026-12-28T12:00:00.000Z | https://www.youtube.com/shorts/6MGOMDzCeh8 | Is AC Origins Worth It in 2026? 30¢ an Hour |
+| 2026-12-28c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is AC Origins Worth It in 2026? 30¢ an Hour |
+| 2026-12-28c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is AC Origins Worth It in 2026? 30¢ an Hour |
