@@ -6,6 +6,9 @@ in Buffer for 23:00 UTC. Your job ends at `git push`. Never print or commit a se
 
 Target date D = the date in the prompt (UTC). Paths are relative to the repo root.
 
+**Already prepared?** If a slot of D already has `script.json` or `buffer_ids.json` in its queue folder, that post is finished: do not rewrite, rename or
+rebuild it. Write only the missing slots. If all of them exist, do the review step (section 1), push only the logs, and stop. (28 Dec was written early on 27 Dec.)
+
 **Volume:** write `posts_per_day` posts for D (CONTROL.md; 3 from 21 Nov on, CEO decision in GROWTH.md). The main post lives in
 `autopilot/queue/D/` (23:00 UTC, the strongest story, carousel on carousel days). Extra posts live in `autopilot/queue/Db/`
 (14:00 UTC from 30 Nov, CEO 29 Nov; was 17:30) and `autopilot/queue/Dc/` (12:00 UTC), each with `"publish_time_utc"` set to the slot in CONTROL.md `extra_slots_utc` (b = first, c = second; today "14:00" / "12:00") in its post.json, the
