@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-27 · GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 · instagram_reel 6b305bc108ffecf39eb2b788 · tiktok_video 6b305bc23b7750b7ea3ad239 · due 23:00 UTC
 - 2026-12-26b · Is Disco Elysium Worth It in 2026? 17¢ an Hour · footage: Disco Elysium - The Final Cut — Disco Elysium - Date Announce and Features Trailer · VO similarity 1.00 · instagram_reel 6b2f84bd1190b2fe84f56c5e · tiktok_video 6b2f84bd6a8dfd2bf725951e · due 23:00 UTC
 - 2026-12-26c · Is Persona 5 Royal Worth It in 2026? 17¢ an Hour · footage: Persona 5 Royal — Launch Trailer (Unrated) · VO similarity 1.00 · instagram_reel 6b2f0ec920526577bb91d1c2 · tiktok_video 6b2f0ec99150bd720a784638 · due 23:00 UTC
 - 2026-12-26 · GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour · footage: Portal 2 — Portal 2 Co-op Trailer · VO similarity 1.00 · instagram_reel 6b2f0b1b3b7750b7eac54478 · tiktok_video 6b2f0b1c6a8dfd2bf7ff3b8f · due 23:00 UTC

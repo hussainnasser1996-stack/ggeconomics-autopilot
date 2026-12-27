@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "GTA 6 VS DEATH STRANDING · COST PER HOUR #109",
-  "headline": "GTA 6 |$1.39/HR| VS DEATH STRANDING 26¢",
-  "topic": "GTA VI Standard $79.99 (Rockstar) ÷ HLTB main 57.5 h (Dekudeals 27 Dec ~00:30 UTC: main 57½, completionist 166; was 57, so $1.40 → $1.39; 60 h Day-N trigger not reached) = $1.39/h (79.99/57.5 = 1.391). Death Stranding Director's Cut, Steam US appid 1850570 $9.99 (75% off $39.99; appdetails cc=us 27 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 38 h (Dekudeals DC page 38; HLTB mirror howlongto.gametimes Death Stranding 40 = 25¢) = 26¢/h (9.99/38 = 0.263). Full $39.99 = $1.05. Never a versus partner (27c Nov priced it); clears the 14-day rule. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
+  "tag": "GTA 6 VS DEATH STRANDING \u00b7 COST PER HOUR #109",
+  "headline": "GTA 6 |$1.39/HR| VS DEATH STRANDING 26\u00a2",
+  "topic": "GTA VI Standard $79.99 (Rockstar) \u00f7 HLTB main 57.5 h (Dekudeals 27 Dec ~00:30 UTC: main 57\u00bd, completionist 166; was 57, so $1.40 \u2192 $1.39; 60 h Day-N trigger not reached) = $1.39/h (79.99/57.5 = 1.391). Death Stranding Director's Cut, Steam US appid 1850570 $9.99 (75% off $39.99; appdetails cc=us 27 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 38 h (Dekudeals DC page 38; HLTB mirror howlongto.gametimes Death Stranding 40 = 25\u00a2) = 26\u00a2/h (9.99/38 = 0.263). Full $39.99 = $1.05. Never a versus partner (27c Nov priced it); clears the 14-day rule. vs ~$12 / 2 h = $6/h movie. E9 GTA main, E11 versus default, E10 last line.",
   "vo": "vo/d_2026_12_27/vo.wav",
   "timelinePath": "vo/d_2026_12_27/timeline.json",
   "timeline": {
@@ -11,7 +11,62 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_27",
+    "from": 27.57,
+    "dur": 1.35,
+    "shot": 14
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 55.1,
+    "dur": 2.15,
+    "shot": 33
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 35.77,
+    "dur": 1.62,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 72.97,
+    "dur": 2.2,
+    "shot": 45
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 6.63,
+    "dur": 1.76,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 21.83,
+    "dur": 1.36,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 37.57,
+    "dur": 2.15,
+    "shot": 21
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 23.37,
+    "dur": 1.42,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_27",
+    "from": 74.79,
+    "dur": 1.66,
+    "shot": 45
+   }
+  ],
   "cards": [
    {
     "kind": "pair",
@@ -21,10 +76,10 @@
      "label": "GTA 6"
     },
     "b": {
-     "value": "26¢/HR",
+     "value": "26\u00a2/HR",
      "label": "DEATH STRANDING"
     },
-    "note": "main story · our math"
+    "note": "main story \u00b7 our math"
    },
    {
     "kind": "pair",
@@ -40,7 +95,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: ROCKSTAR GAMES · DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }
