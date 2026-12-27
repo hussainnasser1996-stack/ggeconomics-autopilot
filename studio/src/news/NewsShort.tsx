@@ -2,12 +2,16 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 import { BRAND, C, CRT, DISPLAY, Mark, MONO, SANS, useScale, RGBSplit } from "../brand";
 import { Card, CardView } from "./Cards";
+import { MathScene, mathRows } from "./MathScene";
 
 export type Clip = { src: string; from: number; dur: number; zoom?: number; x?: number };
 export type Timeline = { duration: number; lines: { id: string; start: number; end: number }[]; words: { w: string; s: number; e: number }[] };
 export type ShortSpec = {
   tag: string; topic: string; vo: string; timeline: Timeline; clips: Clip[]; cards: Card[];
   credit: string; endLine: string; endCard?: boolean; noBed?: boolean; noCaptions?: boolean; hideBroll?: boolean; headline?: string; sfxOn?: Record<string, string>; layout?: "full" | "feed";
+  /** originality layer (27 Dec): line id drawn as a full-frame scene of our own; default "math" on versus posts
+   *  (hook card is a pair), false = off */
+  mathScene?: string | false;
 };
 
 // 20 Nov review: the 1.8 s black end card was where people swiped, and it broke the Shorts loop. Default now = no end
@@ -174,9 +178,17 @@ export const NewsShort: React.FC<{ spec: ShortSpec }> = ({ spec }) => {
   // The middle of the frame stays clear gameplay.
   if (spec.headline) L.capY += 120 * u;
   const lineById = Object.fromEntries(spec.timeline.lines.map((l) => [l.id, l]));
+  const msId = spec.mathScene === false ? null
+    : spec.mathScene ?? (spec.cards[0]?.kind === "pair" && spec.cards[0].line === "hook" && lineById["math"] ? "math" : null);
+  const msLine: any = msId ? lineById[msId] : null;
+  const msRows = msLine ? mathRows(spec.cards, String(msLine.text ?? "")) : [];
+  const ms = msLine && msRows.length ? { from: Math.round(msLine.start * fps) - 4, d: Math.round(msLine.end * fps) - Math.round(msLine.start * fps) + 12 } : null;
   return (
     <AbsoluteFill style={{ background: C.ink }}>
       {!spec.hideBroll && <Broll clips={spec.clips} />}
+      {ms && <Sequence from={ms.from} durationInFrames={ms.d}>
+        <MathScene rows={msRows} d={ms.d} padL={L.padL} padR={L.padR} top={compact ? height * 0.24 : height * 0.25} u={u} />
+      </Sequence>}
       {/* legibility gradients */}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(7,7,11,0.75) 0%, rgba(7,7,11,0.0) 26%, rgba(7,7,11,0.0) 58%, rgba(7,7,11,0.8) 100%)" }} />
       <Audio src={staticFile(spec.vo)} />
@@ -184,7 +196,7 @@ export const NewsShort: React.FC<{ spec: ShortSpec }> = ({ spec }) => {
       {/* cards, keyed to VO lines */}
       {(spec.noCaptions
         ? [...spec.cards, ...spec.timeline.lines.filter((l) => !spec.cards.some((c) => c.line === l.id))
-            .map((l: any) => ({ kind: "text", line: l.id, text: String(l.text ?? ""), color: /\?$/.test(String(l.text ?? "").trim()) ? C.lime : undefined } as Card))]
+            .filter((l) => !(ms && l.id === msId)).map((l: any) => ({ kind: "text", line: l.id, text: String(l.text ?? ""), color: /\?$/.test(String(l.text ?? "").trim()) ? C.lime : undefined } as Card))]
             .sort((a, b) => (lineById[a.line]?.start ?? 0) - (lineById[b.line]?.start ?? 0))
         : spec.cards).map((c, i) => {
         const l = lineById[c.line]; if (!l) return null;
