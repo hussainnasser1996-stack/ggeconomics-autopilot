@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #110",
-  "headline": "AC ORIGINS IN THE SALE: |30¢/HR|",
-  "topic": "E15 COST slot (promised in the 27b comment). Assassin's Creed Origins, Steam US appid 582160: $8.99 (85% off $59.99; appdetails cc=us 27 Dec 14:30 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, so E8 n/a) ÷ HLTB main ~30 h (Dekudeals 30; Epicdope 30, CyberPost ~30; topics.md) = 30¢/h (8.99/30 = 0.2997). Full $59.99 = $2.00/h. vs ~$12 / 2 h = $6/h movie.",
+  "headline": "AC ORIGINS IN THE SALE: |30\u00a2/HR|",
+  "topic": "E15 COST slot (promised in the 27b comment). Assassin's Creed Origins, Steam US appid 582160: $8.99 (85% off $59.99; appdetails cc=us 27 Dec 14:30 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, so E8 n/a) \u00f7 HLTB main ~30 h (Dekudeals 30; Epicdope 30, CyberPost ~30; topics.md) = 30\u00a2/h (8.99/30 = 0.2997). Full $59.99 = $2.00/h. vs ~$12 / 2 h = $6/h movie.",
   "vo": "vo/d_2026_12_28c/vo.wav",
   "timelinePath": "vo/d_2026_12_28c/timeline.json",
   "timeline": {
@@ -11,21 +11,70 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_28c",
+    "from": 100.45,
+    "dur": 1.24,
+    "shot": 41.02
+   },
+   {
+    "src": "d_2026_12_28c",
+    "from": 55.23,
+    "dur": 2.2,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_28c",
+    "from": 23.17,
+    "dur": 2.2,
+    "shot": 3.0
+   },
+   {
+    "src": "d_2026_12_28c",
+    "from": 78.7,
+    "dur": 2.2,
+    "shot": 24
+   },
+   {
+    "src": "d_2026_12_28c",
+    "from": 53.23,
+    "dur": 1.82,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_28c",
+    "from": 26.62,
+    "dur": 2.2,
+    "shot": 3.01
+   },
+   {
+    "src": "d_2026_12_28c",
+    "from": 104.03,
+    "dur": 1.49,
+    "shot": 43.0
+   },
+   {
+    "src": "d_2026_12_28c",
+    "from": 107.23,
+    "dur": 1.2,
+    "shot": 45
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "30¢/HR",
+    "value": "30\u00a2/HR",
     "label": "AC Origins, main story",
-    "note": "$8.99 ÷ 30 h to beat · our math"
+    "note": "$8.99 \u00f7 30 h to beat \u00b7 our math"
    },
    {
     "kind": "pair",
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "30¢/HR",
+     "value": "30\u00a2/HR",
      "label": "AC ORIGINS"
     },
     "b": {
@@ -34,7 +83,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: UBISOFT · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: UBISOFT \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true,
   "look": "cost"

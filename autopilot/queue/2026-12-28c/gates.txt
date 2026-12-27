@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 11.8s
+music: library killers.m4a (fallback: footage: speech in 83% of the best window; trailer src0: speech in 83% of the best window)
+PASS

@@ -308,4 +308,4 @@ Traffic sources (all time): SHORTS 11824, YT_SEARCH 5311, YT_OTHER_PAGE 328, YT_
 | 2026-12-19 | 381 | 381 | 1 | 0 | 0 | 3.92 | Hogwarts Legacy is $5.99 this week. GTA 6 is still $79.99. H |
 | 2026-12-18 | 404 | 403 | 2 | 2 | 0 | 3.13 | 60 hours in the Lands Between for $38.99. Elden Ring costs y |
 
-Notes: REACH ALARM: tiktok 0 views: $1.99 for Portal 2 vs $79.99 for GTA 6.  | youtube 41 views after 24h: GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour | youtube 2 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour | youtube 6 views after 24h: Top 10 Games on Steam This Week: Worth t
+Notes: REACH ALARM: tiktok 0 views: $1.99 for Portal 2 vs $79.99 for GTA 6.  | youtube 38 views after 24h: GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour | youtube 2 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour | youtube 6 views after 24h: Top 10 Games on Steam This Week: Worth t

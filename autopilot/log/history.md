@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-28c · Is AC Origins Worth It in 2026? 30¢ an Hour · footage: Assassin's Creed® Origins — Launch ESRB · VO similarity 1.00 · instagram_reel 6b312b20d0309689438f2643 · tiktok_video 6b312b20463a1e36786cdd22 · due 23:00 UTC
 - 2026-12-28b · How Much Did The Witcher 3 Cost to Make? Guess · footage: The Witcher 3: Wild Hunt — Remastered — The Witcher 3: Wild Hunt — Remastered | Official Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-28 · Every Dark Souls Game Costs You $164.96 · footage: DARK SOULS™ III — DS3 _ The Movie (EN-ESRB) · VO similarity 1.00 · instagram_reel 6b3124624276e63d638f46d2 · tiktok_video 6b312463becfa982017d5194 · due 23:00 UTC
 - 2026-12-27c · Is Borderlands 2 Worth It in 2026? 7¢ an Hour · footage: Borderlands 2 — Borderlands 2: Game of the Year - Celebration Trailer · VO similarity 1.00 · instagram_reel 6b3060f56a8dfd2bf7773419 · tiktok_video 6b3060f5eecc05c0d3bf02cd · due 23:00 UTC
