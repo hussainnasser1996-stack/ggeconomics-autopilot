@@ -25,6 +25,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 4
         run: python3 autopilot/scripts/analytics.py
+      - name: Market check (owner's rule 27 Dec; once a day, before the brain's 00:15 run)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 autopilot/scripts/market.py
       - name: YouTube question comment + captions (narrated only)
         continue-on-error: true
         timeout-minutes: 4
