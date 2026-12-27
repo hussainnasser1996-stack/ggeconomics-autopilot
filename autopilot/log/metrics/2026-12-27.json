@@ -8,19 +8,27 @@
    "videoCount": 126
   },
   "traffic_sources": {
-   "SHORTS": 14437,
-   "YT_SEARCH": 5578,
-   "YT_OTHER_PAGE": 370,
-   "YT_CHANNEL": 43,
-   "SUBSCRIBER": 14,
+   "SHORTS": 13352,
+   "YT_SEARCH": 5464,
+   "YT_OTHER_PAGE": 349,
+   "YT_CHANNEL": 41,
+   "SUBSCRIBER": 13,
    "EXT_URL": 7,
    "NO_LINK_OTHER": 3,
-   "HASHTAGS": 3,
    "NOTIFICATION": 2,
+   "HASHTAGS": 2,
    "SOUND_PAGE": 1,
    "RELATED_VIDEO": 0
   },
   "videos": {
+   "5WDlSb7ZMQQ": {
+    "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
+    "published": "2026-12-27",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 13
+   },
    "2y1TlmMFcas": {
     "title": "GTA 6 vs Portal 2: $1.40 vs 23\u00a2 an Hour",
     "published": "2026-12-26",
@@ -40,7 +48,7 @@
    "m98Go6cuJZE": {
     "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 223,
+    "views": 246,
     "likes": 3,
     "comments": 1,
     "dur": 13
@@ -319,7 +327,7 @@
    "J9pX7o03HXo": {
     "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-20",
-    "views": 807,
+    "views": 808,
     "likes": 2,
     "comments": 3,
     "dur": 12,
@@ -827,24 +835,6 @@
     "hold_end": 28,
     "vs_similar_3s": 0.42,
     "dur_s": 12
-   },
-   "ERBIsXkgGvw": {
-    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
-    "published": "2026-12-10",
-    "views": 251,
-    "likes": 0,
-    "comments": 1,
-    "dur": 16,
-    "an_views": 251,
-    "avg_view_s": 9,
-    "avg_view_pct": 59.5,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 113,
-    "hold_3s": 113,
-    "hold_end": 9,
-    "vs_similar_3s": 0.29,
-    "dur_s": 16
    }
   }
  },
@@ -1579,140 +1569,140 @@
   {
    "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
    "channel": "Brawl Stars",
-   "views": 7378804,
+   "views": 7415768,
    "published": "2026-12-26"
   },
   {
    "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
    "channel": "Clash Royale",
-   "views": 755719,
+   "views": 762290,
    "published": "2026-12-26"
   },
   {
    "title": "This Pokemon Tournament Forces You To Use ONE Type",
    "channel": "WolfeyVGC",
-   "views": 428315,
+   "views": 441072,
    "published": "2026-12-26"
   },
   {
    "title": "Krillion But Every Plankton = Punishment",
    "channel": "Joe Bart Games",
-   "views": 2691339,
+   "views": 2699397,
    "published": "2026-12-25"
   },
   {
    "title": "ROBLOX THE HOB CHAPTER 2...",
    "channel": "Techys",
-   "views": 334637,
+   "views": 339424,
    "published": "2026-12-26"
   },
   {
    "title": "ONE NINJA Trapped On A GIRLS ONLY Island!",
    "channel": "Cash",
-   "views": 352848,
+   "views": 357264,
    "published": "2026-12-26"
   },
   {
    "title": "I Got A Truck Driving Job\u2026",
    "channel": "CaseOh",
-   "views": 889780,
+   "views": 893085,
    "published": "2026-12-25"
   },
   {
    "title": "Pretending to be a Fake Hacker, then HACKING MY FRIENDS...",
    "channel": "TechyCraft",
-   "views": 339108,
+   "views": 341010,
    "published": "2026-12-26"
   },
   {
    "title": "they remember you\u2026",
    "channel": "More Techy",
-   "views": 239609,
+   "views": 242233,
    "published": "2026-12-26"
   },
   {
    "title": "HE ATE THEM CHAPTER 4.. (FANMADE)",
    "channel": "steak",
-   "views": 346446,
+   "views": 359793,
    "published": "2026-12-26"
   },
   {
    "title": "1000 Hunters vs Minecraft's Best Trappers",
    "channel": "Karl",
-   "views": 809167,
+   "views": 830842,
    "published": "2026-12-26"
   },
   {
    "title": "Playing as an ELEMENTAL FAMILY in GTA 5...",
    "channel": "TechyCrew",
-   "views": 342131,
+   "views": 346044,
    "published": "2026-12-26"
   },
   {
    "title": "ROBLOX THINK FAST...",
    "channel": "Techy Plays",
-   "views": 239785,
+   "views": 243457,
    "published": "2026-12-26"
   },
   {
    "title": "Living SCARY ENTITIES Life For 24 Hours In Minecraft\u2026",
    "channel": "PrestonPlayz",
-   "views": 163134,
-   "published": "2026-12-26"
-  },
-  {
-   "title": "Gilla VR with VIEWERS!",
-   "channel": "brdy",
-   "views": 1188801,
+   "views": 165874,
    "published": "2026-12-26"
   },
   {
    "title": "My Guests Ruined This Video",
    "channel": "Magic The Noah",
-   "views": 302909,
+   "views": 308244,
+   "published": "2026-12-26"
+  },
+  {
+   "title": "Gilla VR with VIEWERS!",
+   "channel": "brdy",
+   "views": 1188834,
    "published": "2026-12-26"
   },
   {
    "title": "WORLD CHESS CHAMPIONSHIP DRAMA",
    "channel": "GothamChess",
-   "views": 493412,
+   "views": 516610,
    "published": "2026-12-26"
   },
   {
    "title": "7 Days DOG Sitting With Moody! (Roblox)",
    "channel": "Cutie The Bunny",
-   "views": 1139301,
+   "views": 1144368,
    "published": "2026-12-19"
   },
   {
    "title": "How did we end up in this situation again? [SMii7Y VOD]",
    "channel": "SMii7Yminus",
-   "views": 181583,
+   "views": 182255,
    "published": "2026-12-26"
   },
   {
    "title": "i\u2019m traumatized.",
    "channel": "LaurenZside",
-   "views": 190829,
+   "views": 193355,
    "published": "2026-12-26"
   },
   {
    "title": "Busting 33 Myths in Roblox Realistic Ragdoll",
    "channel": "DJHatesGames",
-   "views": 211425,
+   "views": 215459,
    "published": "2026-12-26"
   },
   {
    "title": "I 400%'d Cult Of The Lamb. It was BRUTAL.",
    "channel": "Seanie Dew",
-   "views": 99802,
+   "views": 106668,
    "published": "2026-12-26"
   },
   {
-   "title": "I Opened The ULTIMATE School in Gilla",
-   "channel": "Slat",
-   "views": 478481,
-   "published": "2026-12-25"
+   "title": "The Last Tower! Hermitcraft 11 - Episode 32",
+   "channel": "GeminiTay",
+   "views": 187062,
+   "published": "2026-12-26"
   }
  ],
  "notes": [
@@ -1720,137 +1710,137 @@
  ],
  "outliers": [
   [
-   61.19518580913674,
-   2887731,
-   73200,
+   61.26450301797014,
+   2891002,
+   73300,
    "WHITE MOON",
    "Roblox or GTA 6?"
   ],
   [
-   58.12205157612968,
-   5990833,
+   58.14741216335018,
+   5993447,
    15100,
    "ZynTalk",
    "GTA 6 Christmas Gift Challenge! \ud83c\udf84\ud83c\udf81 \ud83d\udc99 Blue Heart vs \u2764\ufe0f Red Heart | Lucia & Jason Duval \ud83d\udd25 #gta6 #short"
   ],
   [
-   55.188031840255775,
-   15416040,
+   55.47050819867124,
+   15494946,
    618000,
    "MrPC2.0",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   54.21626628387208,
-   3288746,
+   54.25027564711984,
+   3290809,
    27400,
    "Art Academy ",
    "Jason correct face |GTA 6 #art #shorts #gta #gta6 #"
   ],
   [
-   38.780556298271215,
-   270022,
+   38.80482807617971,
+   270191,
    728,
    "GAMEBOT NEWS",
    "Saumay Reflex On Jonathan \ud83e\udd76 #spowergaming # #bgmi #godlike #shorts"
   ],
   [
-   18.443878493819867,
-   4074089,
+   18.449818071620914,
+   4075401,
    4910,
    "US ANIL 622",
    "\ud83d\udd25 Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral #magic"
   ],
   [
-   18.07147878886299,
-   3041713,
+   18.09523771801793,
+   3045712,
    3370,
    "Airohs",
    "GTA 6 - Robbing then Going INCOGNITO Inside the Bank (184k) #gta6 #fyp #discover #gaming #foryou"
   ],
   [
-   13.523125446346578,
-   7045321,
+   13.611704120490453,
+   7091469,
    194000,
    "Gator_mk",
    "I feel genuinely sorry for this NPC \ud83d\ude2d"
   ],
   [
-   13.200017338710383,
-   3353573,
+   13.219229469959725,
+   3358454,
    8660,
    "JonnyVC",
    "Lucia Serving after a Crash in GTA 6 be Like : \ud83d\ude2d\ud83d\ude4f\ud83c\udffc | #gta6 #jasonduval #luciacaminos"
   ],
   [
-   8.036126192213633,
-   319841,
+   8.040146252777333,
+   320001,
    35700,
    "HabitBurst",
    "THE BEST GTA 6 NEWS JUST DROPPED! #games #gta #gta6 #ps5"
   ],
   [
-   7.65749636641449,
-   13518,
+   7.664860433048858,
+   13531,
    74,
    "Rakamla D\u00fcnya",
    "Haftal\u0131k Se\u00e7im Anketi \u00d6zeti | 21-27 Aral\u0131k 2026"
   ],
   [
-   7.051433173872353,
-   397964,
+   7.054108708366063,
+   398115,
    83100,
    "Nilkul gamer official",
    "\ud83e\udd79SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget"
   ],
   [
-   6.966833940678984,
-   7144,
+   6.967809141398563,
+   7145,
    2660,
    "AstroZodiac",
    "Karma Scorpion 21-27 Decembrie \u264f #Shorts"
   ],
   [
-   6.924980315647587,
-   4849631,
+   6.931547410024801,
+   4854230,
    1570000,
    "Rickster2344",
    "STOP Snooping on Christmas #gaming #gta6"
   ],
   [
-   6.071145884716185,
-   3458286,
+   6.071296860819979,
+   3458372,
    75600,
    "Revenge Army",
    "\u0917\u094b\u0924\u093e\u0916\u094b\u0930 \u0915\u093e \u0916\u094c\u092b\u0928\u093e\u0915 \u0930\u0939\u0938\u094d\u092f\ud83d\ude31 #gta6"
   ],
   [
-   3.9193339839142367,
-   1225925,
+   3.9208238055888938,
+   1226391,
    27200,
    "fermerwho",
    "\ud83d\ude2e THE KILLER'S SIZE REALLY AFFECTS GAMEPLAY in FORSAKEN! | #forsaken #roblox"
   ],
   [
-   3.8977639882676263,
-   940097,
+   3.899505362695023,
+   940517,
    23600,
    "PolyGenesis",
    "Game Gta 6 Hampir Kalah, Sama Game Android Ini"
   ],
   [
-   3.27763248574338,
-   282082,
+   3.6139982410806573,
+   3409532,
+   378000,
+   "AMIT GAMING YT",
+   "chhote sheru ka Aura \ud83d\udc80 #sheru #bhai #ai #video #and #freefire #viral #trending #shorts #subscribe"
+  ],
+  [
+   3.2820594891575223,
+   282463,
    8800,
    "Canvas Plays",
    "From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay"
-  ],
-  [
-   3.26705071331615,
-   166265,
-   1500,
-   "TopNotch BGMI",
-   "Robin ANGRY on SouL vs GodL vs TAG KIE Ranking! \ud83d\ude21\ud83d\udd25 #bgmi #teamsoul  #jonathan #shorts"
   ],
   [
    3.2502442901254676,
@@ -2569,6 +2559,13 @@
   "media_count": 114
  },
  "per_post": {
+  "2026-12-27b": {
+   "title": "Is Arkham Knight Worth It in 2026? 23\u00a2 an Hour",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-27": {
    "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
    "youtube_short": null,
@@ -2578,7 +2575,7 @@
   },
   "2026-12-26c": {
    "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 223,
+   "youtube_short": 246,
    "instagram_reel": 145,
    "instagram_carousel": null,
    "tiktok_video": 177
@@ -2704,7 +2701,7 @@
   },
   "2026-12-20c": {
    "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 807,
+   "youtube_short": 808,
    "instagram_reel": 157,
    "instagram_carousel": null,
    "tiktok_video": 526
@@ -2928,7 +2925,7 @@
   },
   "2026-12-10": {
    "title": "GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour",
-   "youtube_short": 251,
+   "youtube_short": null,
    "instagram_reel": 140,
    "instagram_carousel": null,
    "tiktok_video": null
