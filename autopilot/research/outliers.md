@@ -2,23 +2,23 @@
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 77.2x | 21,777,497 | 620,000 | MrPC2.0 | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
-| 65.1x | 3,086,283 | 73,300 | WHITE MOON | Roblox or GTA 6? |
-| 58.7x | 6,206,120 | 15,200 | ZynTalk | GTA 6 Christmas Gift Challenge! 🎄🎁 💙 Blue Heart vs ❤️ Red Heart | Lucia & Jason Duval 🔥 #gta6 #short |
-| 38.8x | 278,917 | 729 | GAMEBOT NEWS | Saumay Reflex On Jonathan 🥶 #spowergaming # #bgmi #godlike #shorts |
-| 18.3x | 4,141,804 | 4,920 | US ANIL 622 | 🔥 Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral #magic |
-| 18.1x | 3,226,690 | 3,610 | Airohs | GTA 6 - Robbing then Going INCOGNITO Inside the Bank (184k) #gta6 #fyp #discover #gaming #foryou |
-| 17.5x | 3,632,820 | 8,800 | SHADYOOO18 | GTA 6 Challenge : Throwing Basketball at NPC’s Day 5 #gta #gta6 #gtavi |
-| 15.8x | 8,333,253 | 194,000 | Gator_mk | I feel genuinely sorry for this NPC 😭 |
-| 13.3x | 3,539,626 | 8,730 | JonnyVC | Lucia Serving after a Crash in GTA 6 be Like : 😭🙏🏼 | #gta6 #jasonduval #luciacaminos |
-| 12.8x | 496,583 | 1,080 | AgentBacon | BREAKING NEWS: FISCH "INFESTED" WITH LARPERS! | Fisch #roblox #fisch |
-| 10.9x | 689,746 | 9,790 | Sagar Is Live | Scout Gifts Kashvi🔥 #scout #youtubeshorts #kaashvi |
-| 8.2x | 7,058,272 | 20,600 | Zod Edits | GTA 6 Aura...🥶 |
-| 7.6x | 434,204 | 84,000 | Nilkul gamer official | 🥹SUBSCRIBE 100K🥺2027👍Target |
-| 7.1x | 4,993,586 | 1,570,000 | Rickster2344 | STOP Snooping on Christmas #gaming #gta6 |
-| 4.3x | 68,060 | 563,000 | Gyan Darshan.  | Luck Door Opening in 3 Days! Libra Astrology (Dec 26–28) #Libra #TulaRashi #AacharyabyRitu #rashifal |
-| 3.3x | 289,539 | 8,810 | Canvas Plays | From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay |
-| 3.2x | 24,091 | 21,700 | Astro Peeyush | मकर राशि: विपरीत राजयोग का समय! 28 दिसंबर–3 जनवरी 2027 #shorts #makarrashi |
-| 3.2x | 2,479,427 | 2,720,000 | Mu Mu Life Diary | Do you know this feeling? #gta  #gta6  #shorts #kpop |
-| 2.4x | 5,409,119 | 5,000,000 | gta2025 | si nos agachamos durante un mes en todos los #gta6 |
-| 2.0x | 791,588 | 1,640,000 | Neon Man Shorts | I got Newsbaited! 😭💀 #shorts |
+| 92.2x | 26,018,031 | 622,000 | MrPC2.0 | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
+| 46.2x | 3,566,534 | 28,100 | Art Academy  | Jason correct face |GTA 6 #art #shorts #gta #gta6 # |
+| 41.1x | 3,531,121 | 6,840 |  Ravi Magic 18 | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
+| 18.4x | 3,814,060 | 8,980 | SHADYOOO18 | GTA 6 Challenge : Throwing Basketball at NPC’s Day 5 #gta #gta6 #gtavi |
+| 13.7x | 127,473 | 1,770 | معلومة على الخريطة | لعبتك المفضلة من أي دولة جاءت؟ 🎮 GTA وPUBG وFree Fire وPES |
+| 13.7x | 3,637,095 | 8,770 | JonnyVC | Lucia Serving after a Crash in GTA 6 be Like : 😭🙏🏼 | #gta6 #jasonduval #luciacaminos |
+| 13.0x | 504,015 | 1,110 | AgentBacon | BREAKING NEWS: FISCH "INFESTED" WITH LARPERS! | Fisch #roblox #fisch |
+| 11.2x | 709,821 | 9,820 | Sagar Is Live | Scout Gifts Kashvi🔥 #scout #youtubeshorts #kaashvi |
+| 10.2x | 143,079 | 83,600 | Sk0l | Gilla's NEW "Brute" Monster SUCKS... |
+| 8.2x | 7,076,629 | 20,600 | Zod Edits | GTA 6 Aura...🥶 |
+| 7.9x | 452,901 | 84,500 | Nilkul gamer official | 🥹SUBSCRIBE 100K🥺2027👍Target |
+| 7.2x | 5,026,236 | 1,570,000 | Rickster2344 | STOP Snooping on Christmas #gaming #gta6 |
+| 7.0x | 136,842 | 62,900 | KOTO CHANNEL | Des Africains recrutés pour jouer aux jeux vidéo à la place de joueurs chinois |
+| 5.7x | 14,950 | 2,630 | ਸਿੱਖ ਗੁਰੂਪੁਰਬ ਚੈਨਲ | 🙏 ੧੩ ਪੋਹ - 28 ਦਸੰਬਰ 🙏ਸਵੇਰੇ 11:00 ਵਜੇ ਇਹ ਜ਼ਰੂਰ ਕਰਿਓਧੰਨ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦੇ13Poh Sahibzade Waheguru simran |
+| 5.5x | 2,568,682 | 28,100 | GageIsFunnyTV | Free GTA 6🕹️ Vase Method🌹 *Still Works*😭#youtubeshorts #ytshorts #funny #gta #foryou #fyp |
+| 4.9x | 51,186 | 1,570 | The Unseen 95 | 28 Dec Raat 11:20 PM! Chand ke Paas Laal Mars 🌕🔴 (No Telescope Needed)#shorts#space |
+| 3.4x | 293,953 | 8,830 | Canvas Plays | From the updated Villager News Add-on #minecraft #minecraftmemes #memes #gaming #gameplay |
+| 3.2x | 2,801,173 | 42,200 | Nonz | You're the one who's broke😭 #gta6 #grandtheftauto6 #gta6memes #gaming #explore #ytshorts |
+| 3.2x | 2,497,982 | 2,720,000 | Mu Mu Life Diary | Do you know this feeling? #gta  #gta6  #shorts #kpop |
+| 3.1x | 2,120,799 | 14,900 | Vice City Dispatch | My GRANDMA Bought Me The WRONG GTA 6 🎁 |
