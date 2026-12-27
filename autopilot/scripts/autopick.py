@@ -242,12 +242,31 @@ while t < need and picked:                                # still short: reuse t
 # hook first: the single highest-scoring shot opens the video
 info = {x["id"]: x for x in cands}
 bright = [c for c in picked if info.get(c["shot"], {}).get("lum", 0) >= 60]   # the hook frame must read instantly
-best = max(bright or picked, key=lambda c: info[c["shot"]]["score"] if c["shot"] in info else 0)
+def clear(c):
+    """27 Dec: 'bright' also let a shot open the video that white smoke swallowed (79% pure white), followed by one a black wing
+    covered (77% black). Share of the vertical crop's clear band that is blown out / crushed at the clip's WORST moment;
+    good shots measured under 0.3 on both."""
+    if "clear" not in c:
+        w = b = 0.0
+        for i in range(7):
+            f = frame(c["from"] + 0.05 + max(0.1, c["dur"] - 0.15) * i / 6)
+            if f is None: continue
+            h, wd = f.shape[:2]; half = int(h * 9 / 32); m = f[int(h * .3):int(h * .65), max(0, wd // 2 - half):wd // 2 + half]
+            w = max(w, float((m.min(2) >= 240).mean())); b = max(b, float((m.max(2) <= 24).mean()))
+        c["clear"] = w <= 0.35 and b <= 0.45
+    return c["clear"]
+score = lambda c: info[c["shot"]]["score"] if c["shot"] in info else 0
+best = max([c for c in bright if clear(c)] or [c for c in picked if clear(c)] or bright or picked, key=score)
 picked.remove(best); picked.insert(0, best)
 for i in range(1, len(picked) - 1):                       # no neighbouring shot ids back to back
     if abs(picked[i]["shot"] - picked[i - 1]["shot"]) <= 1:
         j = next((k for k in range(i + 1, len(picked)) if abs(picked[k]["shot"] - picked[i - 1]["shot"]) > 1), None)
         if j: picked[i], picked[j] = picked[j], picked[i]
+if len(picked) > 2 and not clear(picked[1]):              # the second shot is still inside the first 3 seconds
+    j = next((k for k in range(2, len(picked)) if clear(picked[k]) and abs(picked[k]["shot"] - picked[0]["shot"]) > 1), None)
+    if j: picked[1], picked[j] = picked[j], picked[1]
+print("opening shots clear:", [clear(c) for c in picked[:2]])
+for c in picked: c.pop("clear", None)
 
 sp = json.load(open(Q / "spec.json")); sp["spec"]["clips"] = picked
 json.dump(sp, open(Q / "spec.json", "w"), indent=1)

@@ -183,6 +183,10 @@ for name, inp in jobs:
     if k in existing: ids[name] = existing[k]; print(f"{name}: already scheduled in Buffer as {existing[k]} (not booked again)"); continue
     try: res = gql(MUT, {"i": inp})["createPost"]
     except (Exception, SystemExit) as e: failed[name] = f"Buffer call failed: {e}"[:300]; print(failed[name]); continue
+    if "could not be read from its URL" in (res.get("message") or ""):   # 27 Dec, 28b: Buffer asked before the CDN had the file everywhere
+        import time; time.sleep(60)
+        try: res = gql(MUT, {"i": inp})["createPost"]
+        except (Exception, SystemExit) as e: failed[name] = f"Buffer call failed: {e}"[:300]; print(failed[name]); continue
     if res["__typename"] == "PostActionSuccess": ids[name] = res["post"]["id"]; continue
     msg = res.get("message") or res["__typename"]; print(f"Buffer rejected {name}: {msg}")
     failed[name] = msg
