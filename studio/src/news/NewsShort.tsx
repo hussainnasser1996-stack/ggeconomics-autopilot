@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 import { BRAND, C, CRT, DISPLAY, Mark, MONO, SANS, useScale, RGBSplit } from "../brand";
-import { Card, CardView } from "./Cards";
+import { Accent, Card, CardView } from "./Cards";
 import { MathScene, mathRows } from "./MathScene";
 
 export type Clip = { src: string; from: number; dur: number; zoom?: number; x?: number };
@@ -14,6 +14,8 @@ export type ShortSpec = {
   mathScene?: string | false;
   /** 27 Dec format mix: each format has its own signal colour (default lime = cost per hour) */
   accent?: string;
+  /** 27 Dec: cut style + colour grade per format, so two formats never feel like the same video */
+  look?: Look;
 };
 
 // 20 Nov review: the 1.8 s black end card was where people swiped, and it broke the Shorts loop. Default now = no end
@@ -22,8 +24,17 @@ export const END = 54; // frames of end card after VO (only with spec.endCard)
 export const TAIL = 8;
 export const shortFrames = (s: ShortSpec, fps = 30) => Math.ceil(s.timeline.duration * fps) + (s.endCard ? END : TAIL);
 
-/** Full-bleed B-roll: cover-crop any source, slow push-in, hard cuts with a 2-frame flash */
-export const Broll: React.FC<{ clips: Clip[] }> = ({ clips }) => {
+export type Look = "cost" | "guess" | "receipt" | "story" | "thennow";
+const GRADE: Record<Look, string> = {
+  cost: "saturate(1.08) contrast(1.05)", guess: "saturate(1.32) contrast(1.06) brightness(1.04)",
+  receipt: "saturate(0.9) contrast(1.05) sepia(0.18)", story: "saturate(0.82) contrast(1.16) brightness(0.95)",
+  thennow: "saturate(1.15) contrast(1.05)",
+};
+const OLD = "grayscale(0.75) sepia(0.6) contrast(0.95) brightness(1.02)";
+
+/** Full-bleed B-roll: cover-crop any source; the look sets how a shot enters, how it moves and its grade.
+ *  `nowAt` (thennow only) = the frame where the old-film grade switches to full colour. */
+export const Broll: React.FC<{ clips: Clip[]; look?: Look; nowAt?: number }> = ({ clips, look = "cost", nowAt = 0 }) => {
   const { fps, width, height } = useVideoConfig();
   let at = 0;
   return (
@@ -32,7 +43,7 @@ export const Broll: React.FC<{ clips: Clip[] }> = ({ clips }) => {
         const from = Math.round(at * fps), d = Math.round(c.dur * fps); at += c.dur;
         return (
           <Sequence key={i} from={from} durationInFrames={d}>
-            <ClipLayer c={c} d={d} w={width} h={height} />
+            <ClipLayer c={c} d={d} w={width} h={height} look={look} first={i === 0} old={look === "thennow" ? nowAt - from : 0} />
           </Sequence>
         );
       })}
@@ -40,11 +51,17 @@ export const Broll: React.FC<{ clips: Clip[] }> = ({ clips }) => {
   );
 };
 
-const ClipLayer: React.FC<{ c: Clip; d: number; w: number; h: number }> = ({ c, d, w, h }) => {
+const ClipLayer: React.FC<{ c: Clip; d: number; w: number; h: number; look: Look; first: boolean; old: number }> = ({ c, d, w, h, look, first, old }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const push = interpolate(f, [0, d], [1, 1.03], { easing: Easing.inOut(Easing.sin) }) * (c.zoom ?? 1);
-  const flash = interpolate(f, [0, 2], [0.35, 0], { extrapolateRight: "clamp" });
+  const inn = first ? 1 : interpolate(f, [0, 6], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const drift = interpolate(f, [0, d], [1, look === "story" ? 1.1 : 1.03], { easing: Easing.inOut(Easing.sin) });
+  const punch = look === "receipt" || look === "guess" ? 1 + 0.14 * (1 - inn) : 1;      // shot lands with a small zoom-out
+  const whip = look === "guess" ? (1 - inn) * 0.1 * w : 0;                              // and a short sideways whip
+  const push = drift * punch * (c.zoom ?? 1);
+  const flash = look === "cost" || (look === "thennow" && f >= old && f < old + 5) ? interpolate(f - (look === "cost" ? 0 : old), [0, look === "cost" ? 2 : 5], [look === "cost" ? 0.35 : 0.9, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
+  const dip = look === "story" && !first ? 1 - interpolate(f, [0, 5], [0.45, 1], { extrapolateRight: "clamp" }) : 0;
+  const grade = look === "thennow" && f < old ? OLD : GRADE[look];
   // source is 16:9; cover the frame
   const srcAR = 16 / 9, dstAR = w / h;
   const vw = dstAR < srcAR ? h * srcAR : w, vh = dstAR < srcAR ? h : w / srcAR;
@@ -53,8 +70,10 @@ const ClipLayer: React.FC<{ c: Clip; d: number; w: number; h: number }> = ({ c, 
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
       <OffthreadVideo
         src={staticFile(`footage/${c.src}.mp4`)} startFrom={Math.round(c.from * fps)} muted
-        style={{ position: "absolute", width: vw, height: vh, left: (w - vw) / 2 - xShift, top: (h - vh) / 2, transform: `scale(${push})`, filter: "saturate(1.08) contrast(1.05)" }}
+        style={{ position: "absolute", width: vw, height: vh, left: (w - vw) / 2 - xShift, top: (h - vh) / 2, transform: `translateX(${whip}px) scale(${push})`, filter: grade }}
       />
+      {look === "story" && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 42%, transparent 45%, rgba(0,0,0,0.55) 100%)" }} />}
+      <AbsoluteFill style={{ background: "#000", opacity: dip }} />
       <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
     </AbsoluteFill>
   );
@@ -62,6 +81,7 @@ const ClipLayer: React.FC<{ c: Clip; d: number; w: number; h: number }> = ({ c, 
 
 /** Word-by-word captions, chunks of up to 3 words, active word lime */
 export const Captions: React.FC<{ words: Timeline["words"]; y: number; padL?: number; padR?: number }> = ({ words, y, padL, padR }) => {
+  const accent = React.useContext(Accent);
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { u } = useScale();
@@ -93,7 +113,7 @@ export const Captions: React.FC<{ words: Timeline["words"]; y: number; padL?: nu
           <span key={i} style={{
             fontFamily: SANS, fontWeight: 900, fontSize: 88 * u, textTransform: "uppercase", letterSpacing: -1 * u,
             color: active ? C.ink : on ? C.white : "rgba(255,255,255,0.45)",
-            background: active ? C.lime : "transparent", padding: `0 ${10 * u}px`, borderRadius: 10 * u,
+            background: active ? accent : "transparent", padding: `0 ${10 * u}px`, borderRadius: 10 * u,
             WebkitTextStroke: active ? "none" : `${2 * u}px rgba(0,0,0,0.6)`,
             textShadow: active ? "none" : `0 ${4 * u}px ${18 * u}px rgba(0,0,0,0.9)`,
           }}>{w.w}</span>
@@ -186,8 +206,8 @@ export const NewsShort: React.FC<{ spec: ShortSpec }> = ({ spec }) => {
   const msRows = msLine ? mathRows(spec.cards, String(msLine.text ?? "")) : [];
   const ms = msLine && msRows.length ? { from: Math.round(msLine.start * fps) - 4, d: Math.round(msLine.end * fps) - Math.round(msLine.start * fps) + 12 } : null;
   return (
-    <AbsoluteFill style={{ background: C.ink }}>
-      {!spec.hideBroll && <Broll clips={spec.clips} />}
+    <Accent.Provider value={spec.accent ?? C.lime}><AbsoluteFill style={{ background: C.ink }}>
+      {!spec.hideBroll && <Broll clips={spec.clips} look={spec.look} nowAt={lineById["now"] ? Math.round(lineById["now"].start * fps) - 3 : 0} />}
       {ms && <Sequence from={ms.from} durationInFrames={ms.d}>
         <MathScene rows={msRows} d={ms.d} padL={L.padL} padR={L.padR} top={compact ? height * 0.24 : height * 0.25} u={u} />
       </Sequence>}
@@ -226,7 +246,7 @@ export const NewsShort: React.FC<{ spec: ShortSpec }> = ({ spec }) => {
         <EndCard line={spec.endLine} />
       </Sequence>}
       <CRT strength={0.5} />
-    </AbsoluteFill>
+    </AbsoluteFill></Accent.Provider>
   );
 };
 

@@ -36,6 +36,8 @@
 - 26 Dec: the Claude subscription lapsed for a short time. The 14:02 slot tick and 14:25 fixer got "payment is past due" and did nothing; the 12:25 and 16:25 runs were fine. No post was lost (all 9 deliveries of 26 Dec are live).
 - 17 new CC-BY tracks in 4 moods (quiz, lounge, retro, story): until now every library track was epic/rock.
 - Fixed: build.yml merged any eng/* branch that touched autopilot/queue/ into main before the engineering gate had tested it.
+- Tools refreshed 27 Dec: Remotion 4.0.290 → 4.0.551. Each format has its own cut style and colour grade (spec `look`). Narration slowed 1.25 → 1.0 (231 → 195 words a minute; measured winners 159-209).
+- Tools checked and not adopted: HyperFrames (Remotion alternative; would mean rewriting every template), Phonon 31M voice (Apache 2.0, CPU; sample sent to the owner, his choice).
 - Judge on 14 Jan with E15's rule.
 
 ## 2026-12-27 · weekly CEO review (week 21-27 Dec)

@@ -14,6 +14,9 @@ export type Card =
   /** 27 Dec, RECEIPT format: a till receipt that prints one more row per line; `show` = rows visible on this line */
   | { kind: "receipt"; line: string; title: string; rows: { label: string; value: string }[]; show?: number; total?: { label: string; value: string }; note?: string };
 
+/** The format's colour, set once in NewsShort */
+export const Accent = React.createContext<string>(C.lime);
+
 /** Enter: snappy spring up + blur-in; exit handled by parent via `exitAt` */
 const useEnter = (local: number, delay = 0) => {
   const { fps } = useVideoConfig();
@@ -39,12 +42,13 @@ const Panel: React.FC<{ children: React.ReactNode; u: number; out: number }> = (
 );
 
 export const CardView: React.FC<{ card: Card; local: number; dur: number; u: number }> = ({ card, local, dur, u }) => {
+  const accent = React.useContext(Accent);
   const out = interpolate(local, [dur - 6, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const e0 = useEnter(local, 0);
   const { fps } = useVideoConfig();
 
   if (card.kind === "big") {
-    const col = card.color ?? C.lime;
+    const col = card.color ?? accent;
     let shown = card.value;
     if (card.countTo !== undefined) {
       const p = interpolate(local, [0, 22], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
@@ -73,7 +77,7 @@ export const CardView: React.FC<{ card: Card; local: number; dur: number; u: num
         <div style={{ display: "flex", gap: 34 * u, alignItems: "flex-end" }}>
           {[card.a, card.b].map((x, i) => (
             <div key={i} style={{ ...useEnter(local, i * 7).style, display: "flex", flexDirection: "column", alignItems: "center" }}>
-              <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: (i ? 76 : 98) * u, color: i ? C.cyan : C.lime, lineHeight: 1 }}>{x.value}</div>
+              <div style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: (i ? 76 : 98) * u, color: i ? C.white : accent, lineHeight: 1 }}>{x.value}</div>
               <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26 * u, color: C.white, marginTop: 12 * u, letterSpacing: 3 * u }}>{x.label}</div>
             </div>
           ))}
@@ -162,9 +166,9 @@ export const CardView: React.FC<{ card: Card; local: number; dur: number; u: num
   if (card.kind === "quote") {
     return (
       <Panel u={u} out={out}>
-        <div style={{ ...e0.style, fontFamily: DISPLAY, fontWeight: 900, fontSize: 140 * u, color: C.lime, lineHeight: 0.6, height: 70 * u }}>“</div>
+        <div style={{ ...e0.style, fontFamily: DISPLAY, fontWeight: 900, fontSize: 140 * u, color: accent, lineHeight: 0.6, height: 70 * u }}>“</div>
         <div style={{ ...useEnter(local, 3).style, fontFamily: SANS, fontWeight: 800, fontSize: 56 * u, color: C.white, textAlign: "center", lineHeight: 1.18, maxWidth: 820 * u }}>{card.text}</div>
-        <div style={{ ...useEnter(local, 10).style, fontFamily: MONO, fontWeight: 700, fontSize: 26 * u, color: C.lime, marginTop: 26 * u, letterSpacing: 2 * u }}>— {card.who}</div>
+        <div style={{ ...useEnter(local, 10).style, fontFamily: MONO, fontWeight: 700, fontSize: 26 * u, color: accent, marginTop: 26 * u, letterSpacing: 2 * u }}>— {card.who}</div>
         <Note text={card.note} local={local} u={u} />
       </Panel>
     );
