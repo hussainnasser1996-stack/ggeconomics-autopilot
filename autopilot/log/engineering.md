@@ -42,3 +42,4 @@
 - 2026-12-26: merged eng/2026-12-26-fix-search after a passing dry build
 - 2026-12-27: merged eng/2026-12-27 after a passing dry build
 - 2026-12-27: merged eng/2026-12-27-mix after a passing dry build
+- 2026-12-27: merged eng/2026-12-27-formats after a passing dry build
