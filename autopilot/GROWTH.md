@@ -31,9 +31,27 @@ or EXTEND once with a reason. "Too early" is not allowed once an experiment has 
 Measure from scoreboard.md (YouTube retention lands 2-3 days late) and log/metrics/<date>.json. Record each post's variant in
 post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 
+### E15 · THE FORMAT MIX (owner, 27 Dec: "everything is repetitive"). Starts 28 Dec. Decide 12 Jan.
+**This overrides every older rule about formats, slots and GTA mains in BRAIN.md, CONTROL.md and learned.md. E14 is withdrawn before it started.**
+- Why: every post since 28 Nov was the same video (price ÷ hours, 4 lines, lime card). Single-game cost-per-hour, median lifetime YouTube views by ISO week: 1,270 (w47), 332, 206, 537, 528, 424 (w52); GTA versus mains 0-228 in the last week. Subs 0.12 per 1,000 views. The rules optimised inside one template and never tested leaving it. YouTube's monetisation policy also rules out content that "appears to be produced using a template" (support.google.com/youtube/answer/1311392).
+- Three formats, one of each per day, each with its own look (BRAIN format menu): **COST** (lime) · **GUESS** (cyan quiz) · **RECEIPT** (amber, till receipt).
+- Rotate the slots so the hour cannot decide the result (3-day cycle from 28 Dec):
+  | day | 12:00 (c) | 14:00 (b) | 23:00 (main) |
+  |---|---|---|---|
+  | 28, 31 Dec, 3, 6, 9 Jan | COST | GUESS | RECEIPT |
+  | 29 Dec, 1, 4, 7, 10 Jan | GUESS | RECEIPT | COST |
+  | 30 Dec, 2, 5, 8 Jan | RECEIPT | COST | GUESS |
+- Hard cap, whatever the numbers say: **never more than 1 cost-per-hour post a day.** `autopilot/scripts/variety.py D` must print PASS before the push. A real gaming money story of the day (official number, price change) may replace GUESS or RECEIPT: post.json `"format": "news"`.
+- No versus posts. GTA VI: at most 1 post a day, in any format, and only with a fact we have not used; no GTA post is required.
+- Record post.json `"format": "cost"|"guess"|"receipt"|"news"` and `"experiment": {"E15": "<format>"}`.
+- Metric: per format, median 48 h YouTube views, then subs+ and comments per 1,000 views. Sample about 14 posts each; no early verdict before 8 mature posts per format.
+- Rule (12 Jan): a new format STAYS if its median is >= 0.8x COST's, or its subs or comments per 1,000 are >= 2x COST's. Otherwise replace it with a NEW format (never with more COST). If COST is last, it drops to every second day.
+- Honest baseline: ranked lists and head-to-heads lost in November, and the early news posts (median 812, 16-27 Nov) ran in GTA launch week, so none of this is proven yet. That is why it is a test.
+
 ### E13 · Subscriber conversion on b/c (end card + channel comment). Starts 19 Dec. Decide 31 Dec.
 - Why (CEO 13 Dec, log/ceo.md): views went +93% (8,588 vs 5,370 week on week) while subs per 1,000 fell to 0.19. The goal is subscribers, and every test so far optimised views or comments.
 - B: spec.json `endLine` = "NEW GAME PRICED EVERY DAY · SUBSCRIBE", and post.json `"comment"` opens with "New game priced every day: tomorrow is <next game>." (then the hours question). The spoken/last on-screen line stays "How many hours did yours take?" (E10). A: unchanged (endLine = the hours question, no `comment`). Caveat: the Data API cannot pin, so the comment is the channel's first comment, unpinned.
+- 27 Dec: sample complete, alternation ENDS (E15 took the slots); decide 31 Dec on 7-day subs as planned. If B wins, use its end card on COST posts only.
 - Alternate b/c per day: 19 Dec b B, c A; 20 Dec b A, c B; and so on. Mains (GTA) sit out. Record `"experiment": {"E13": "A"|"B"}`.
 - Metric: subs+ per 1,000 YouTube views at 7 days (scoreboard YouTube "subs+"), guard: 48 h views and comments per 1,000. Sample: 6 posts per arm (19-24 Dec).
 - Rule: ADOPT B if its subs per 1,000 are >= 2x A's and its median 48 h views are not lower by > 20%. KILL B if B <= A. Otherwise extend once with 4 more per arm.

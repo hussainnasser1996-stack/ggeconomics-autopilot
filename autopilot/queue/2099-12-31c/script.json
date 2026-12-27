@@ -7,23 +7,28 @@
  "lines": [
   {
    "id": "hook",
-   "text": "GTA 6 runs at 30 FPS"
+   "text": "Guess what this game cost"
   },
   {
-   "id": "all",
-   "text": "on every console"
+   "id": "pick",
+   "text": "Lock in your answer",
+   "secs": 3
   },
   {
-   "id": "pro",
-   "text": "PS5 Pro included"
+   "id": "reveal",
+   "text": "It cost $59.99"
   },
   {
-   "id": "gta5",
-   "text": "GTA 5 ran at 30 too"
+   "id": "r1",
+   "text": "Then one add-on"
+  },
+  {
+   "id": "r2",
+   "text": "Add it all up"
   },
   {
    "id": "q",
-   "text": "Is that a problem?"
+   "text": "Did you get it right?"
   }
  ]
 }

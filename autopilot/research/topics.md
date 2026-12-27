@@ -1,5 +1,20 @@
 # Topic bank (ranked; the routine takes the top open one)
 
+## E15 bank, added 27 Dec (GUESS and RECEIPT; verify every number on the day, pick any open one)
+- [guess] What did The Last of Us Part II cost to make? $220M (Sony filing in the FTC v. Microsoft case, June 2023: VGC, GameSpot, Axios). Use: 2026-12-28..2027-01-31. Status: open
+- [guess] What did Horizon Forbidden West cost to make? $212M (same filing). Not within 5 days of the one above. Use: 2027-01-02..2027-01-31. Status: open
+- [guess] What did CD Projekt spend fixing and expanding Cyberpunk 2077 after launch? About $125M is reported; find CD Projekt's own figure first. Use: 2026-12-29..2027-01-31. Status: open
+- [guess] What did Microsoft pay for Minecraft (Mojang, 2014)? Microsoft's press release. Use: 2026-12-28..2027-01-31. Status: open
+- [guess] How many copies has a famous game sold (Terraria, Stardew Valley, Witcher 3, Elden Ring)? Publisher's own latest figure only. Use: 2026-12-28..2027-01-31. Status: open
+- [guess] A 1990s or 2000s game's launch price in today's money (BLS CPI calculator + a period price source). Use: 2026-12-28..2027-01-31. Status: open
+- [guess] How many people made Stardew Valley / how long did it take? (developer interviews; the odd-number-out quiz). Use: 2026-12-28..2027-01-31. Status: open
+- [receipt] The Sims 4 with every pack at full price (Steam `dlc` list, cc=us). Use: 2026-12-28..2027-01-31. Status: open
+- [receipt] A Paradox game with every DLC: Europa Universalis IV, Crusader Kings III, Stellaris or Cities: Skylines (one per post). Use: 2026-12-28..2027-01-31. Status: open
+- [receipt] Euro Truck Simulator 2 with every map DLC. Use: 2026-12-28..2027-01-31. Status: open
+- [receipt] Every mainline game of a series on Steam today (Dark Souls, Resident Evil, Assassin's Creed, Borderlands), sale total vs full total while the Winter Sale runs. Use: 2026-12-28..2027-01-04. Status: open
+- [receipt] A PS5 or Switch 2 plus one new game plus a year of online: the real first-year bill (official store prices). Use: 2026-12-28..2027-01-31. Status: open
+- [receipt] Dead by Daylight, Destiny 2 or Monster Hunter World with every expansion or cosmetic pack. Use: 2026-12-28..2027-01-31. Status: open
+
 - [wallet] You can play GTA 6 on an Xbox One: Xbox Cloud Gaming streams it to Xbox One and Series X|S from 1 AM ET launch day (TNW, 10 Nov). Hook: "You might not need a new console for GTA 6." Re-verify on Microsoft's own post. Use: 2026-11-17. Status: used 2026-11-17
 - [wallet] Standard $79.99 vs Ultimate $99.99: what the extra $20 buys you (research the Ultimate contents from Rockstar's store page; search summaries list 5 vehicles, 4 weapon variants, cosmetics, shops, a garage, 1 side mission, unverified). Moved off 11-18: wallet ran 11-17, no two pillars in a row. Use: 2026-11-21..2026-11-24. Status: used 2026-12-05 (main: Ultimate $99.99 ÷ 52.5 h = $1.90/h vs Standard $1.52; contents only named in the caption)
 - [wallet] Will GTA 6 run well on YOUR console? 30 fps target on PS5 and Xbox Series; PS5 Pro adds PSSR + ray-traced shadows (TNW). Use: 2026-11-19 (launch day). Status: used 2026-11-19

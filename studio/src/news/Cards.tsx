@@ -8,7 +8,11 @@ export type Card =
   | { kind: "bars"; line: string; title: string; bars: { label: string; lo: number; hi?: number; color: string; text: string }[]; unit: string; note?: string }
   | { kind: "quote"; line: string; text: string; who: string; note?: string }
   | { kind: "date"; line: string; big: string; small: string; note?: string }
-  | { kind: "text"; line: string; text: string; color?: string };
+  | { kind: "text"; line: string; text: string; color?: string }
+  /** 27 Dec, GUESS format: 2-3 options. `answer` (0-based) set = the reveal; `timer` = a bar that runs down over the line */
+  | { kind: "quiz"; line: string; options: string[]; answer?: number; timer?: boolean; note?: string }
+  /** 27 Dec, RECEIPT format: a till receipt that prints one more row per line; `show` = rows visible on this line */
+  | { kind: "receipt"; line: string; title: string; rows: { label: string; value: string }[]; show?: number; total?: { label: string; value: string }; note?: string };
 
 /** Enter: snappy spring up + blur-in; exit handled by parent via `exitAt` */
 const useEnter = (local: number, delay = 0) => {
@@ -100,6 +104,59 @@ export const CardView: React.FC<{ card: Card; local: number; dur: number; u: num
         </div>
         <Note text={card.note} local={local} u={u} />
       </Panel>
+    );
+  }
+  if (card.kind === "quiz") {
+    const revealed = card.answer !== undefined;
+    const left = interpolate(local, [4, dur - 8], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    const longest = Math.max(...card.options.map((o) => o.length));
+    const fs = Math.min(84, 640 / (0.78 * longest)) * u;
+    return (
+      <Panel u={u} out={out}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 16 * u, width: 820 * u }}>
+          {card.options.map((o, i) => {
+            const hit = revealed && i === card.answer;
+            return (
+              <div key={i} style={{ display: "flex", alignItems: "center", gap: 26 * u, padding: `${14 * u}px ${24 * u}px`, borderRadius: 18 * u,
+                background: hit ? C.cyan : C.ink2, border: `${2 * u}px solid ${hit ? C.cyan : C.line}`, opacity: revealed && !hit ? 0.35 : 1,
+                transform: `scale(${hit ? 1 + 0.04 * e0.s : 1})` }}>
+                <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: 40 * u, color: hit ? C.ink : C.cyan }}>{"ABC"[i]}</span>
+                <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: fs, lineHeight: 1.05, color: hit ? C.ink : C.white, whiteSpace: "nowrap" }}>{o}</span>
+              </div>
+            );
+          })}
+        </div>
+        {card.timer && <div style={{ width: 820 * u, height: 14 * u, marginTop: 24 * u, background: C.ink2, borderRadius: 99, overflow: "hidden" }}>
+          <div style={{ width: `${left * 100}%`, height: "100%", background: C.cyan }} />
+        </div>}
+        <Note text={card.note} local={local} u={u} />
+      </Panel>
+    );
+  }
+  if (card.kind === "receipt") {
+    const n = card.show ?? card.rows.length;
+    const paper = "#F1EEE4", inkOnPaper = "#17171C";
+    const row = (r: { label: string; value: string }, last: boolean, key: string, total = false) => {
+      const g = last ? interpolate(local, [3, 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1;
+      return (
+        <div key={key} style={{ display: "flex", justifyContent: "space-between", gap: 30 * u, alignItems: "baseline", opacity: g, transform: `translateY(${(1 - g) * -14 * u}px)`,
+          ...(total ? { borderTop: `${4 * u}px dashed ${inkOnPaper}`, paddingTop: 14 * u, marginTop: 6 * u } : {}) }}>
+          <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: (total ? 44 : 36) * u, whiteSpace: "nowrap" }}>{r.label}</span>
+          <span style={{ fontFamily: total ? DISPLAY : MONO, fontWeight: total ? 900 : 700, fontSize: (total ? 66 : 42) * u, whiteSpace: "nowrap" }}>{r.value}</span>
+        </div>
+      );
+    };
+    const teeth = `conic-gradient(from -45deg at bottom, transparent, #000 1deg 89deg, transparent 90deg) 50% / ${28 * u}px 100%`;
+    return (
+      <div style={{ opacity: out, filter: `drop-shadow(0 ${24 * u}px ${50 * u}px rgba(0,0,0,0.6))` }}>
+        <div style={{ width: 860 * u, background: paper, color: inkOnPaper, padding: `${30 * u}px ${44 * u}px ${46 * u}px`, display: "flex", flexDirection: "column", gap: 14 * u,
+          WebkitMask: teeth, mask: teeth }}>
+          <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30 * u, letterSpacing: 3 * u, textAlign: "center", borderBottom: `${4 * u}px dashed ${inkOnPaper}`, paddingBottom: 14 * u }}>{card.title}</div>
+          {card.rows.slice(0, n).map((r, i) => row(r, i === n - 1 && !card.total, `r${i}`))}
+          {card.total && row(card.total, true, "t", true)}
+          {card.note && <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 24 * u, textAlign: "center", opacity: 0.75, whiteSpace: "pre-line" }}>{card.note}</div>}
+        </div>
+      </div>
     );
   }
   if (card.kind === "quote") {

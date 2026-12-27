@@ -12,6 +12,8 @@ export type ShortSpec = {
   /** originality layer (27 Dec): line id drawn as a full-frame scene of our own; default "math" on versus posts
    *  (hook card is a pair), false = off */
   mathScene?: string | false;
+  /** 27 Dec format mix: each format has its own signal colour (default lime = cost per hour) */
+  accent?: string;
 };
 
 // 20 Nov review: the 1.8 s black end card was where people swiped, and it broke the Shorts loop. Default now = no end
@@ -114,13 +116,13 @@ const TopBar: React.FC<{ spec: ShortSpec; total: number; padL?: number; padR?: n
   const tagFs = Math.min(26 * u, tagRoom / (0.68 * Math.max(1, spec.tag.length)));
   return (
     <>
-      <div style={{ position: "absolute", top: 0, left: 0, height: 8 * u, width: `${p * 100}%`, background: C.lime, boxShadow: `0 0 ${16 * u}px ${C.lime}` }} />
+      <div style={{ position: "absolute", top: 0, left: 0, height: 8 * u, width: `${p * 100}%`, background: spec.accent ?? C.lime, boxShadow: `0 0 ${16 * u}px ${spec.accent ?? C.lime}` }} />
       <div style={{ position: "absolute", top: 120 * u, left: padL, right: padR, display: "flex", justifyContent: "center", gap: 14 * u, alignItems: "center" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 12 * u, background: "rgba(7,7,11,0.8)", padding: `${10 * u}px ${18 * u}px`, borderRadius: 12 * u, border: `${2 * u}px solid ${C.line}` }}>
           <Mark size={30 * u} />
           <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 26 * u, color: C.white, letterSpacing: 1 * u, whiteSpace: "nowrap" }}>{BRAND.name}</span>
         </div>
-        <div style={{ display: "flex", alignItems: "center", gap: 10 * u, background: C.lime, padding: `${10 * u}px ${18 * u}px`, borderRadius: 12 * u }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 10 * u, background: spec.accent ?? C.lime, padding: `${10 * u}px ${18 * u}px`, borderRadius: 12 * u }}>
           <div style={{ width: 12 * u, height: 12 * u, borderRadius: 99, background: C.coral, opacity: blink ? 1 : 0.25 }} />
           <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: tagFs, color: C.ink, letterSpacing: tagFs * 2 / 26, whiteSpace: "nowrap" }}>{spec.tag}</span>
         </div>
@@ -130,7 +132,7 @@ const TopBar: React.FC<{ spec: ShortSpec; total: number; padL?: number; padR?: n
 };
 
 /** Persistent headline (the topic, readable from frame 0 to the end) — benchmark: every top news Short does this */
-const Headline: React.FC<{ text: string; top: number; padL: number; padR: number; voEnd: number }> = ({ text, top, padL, padR, voEnd }) => {
+const Headline: React.FC<{ text: string; top: number; padL: number; padR: number; voEnd: number; accent?: string }> = ({ text, top, padL, padR, voEnd, accent = C.lime }) => {
   const f = useCurrentFrame();
   const { u } = useScale();
   const o = interpolate(f, [voEnd - 8, voEnd], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -138,7 +140,7 @@ const Headline: React.FC<{ text: string; top: number; padL: number; padR: number
     <div style={{ position: "absolute", top, left: padL + 40 * u, right: padR + 40 * u, textAlign: "center", opacity: o }}>
       <span style={{ fontFamily: DISPLAY, fontWeight: 900, fontSize: 54 * u, lineHeight: 1.12, color: C.white, letterSpacing: -1 * u,
         background: "rgba(7,7,11,0.82)", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone", padding: `${4 * u}px ${16 * u}px`, borderRadius: 10 * u }}>
-        {text.split("|").map((t, i) => <span key={i} style={{ color: i % 2 ? C.lime : C.white }}>{t}</span>)}
+        {text.split("|").map((t, i) => <span key={i} style={{ color: i % 2 ? accent : C.white }}>{t}</span>)}
       </span>
     </div>
   );
@@ -196,13 +198,15 @@ export const NewsShort: React.FC<{ spec: ShortSpec }> = ({ spec }) => {
       {/* cards, keyed to VO lines */}
       {(spec.noCaptions
         ? [...spec.cards, ...spec.timeline.lines.filter((l) => !spec.cards.some((c) => c.line === l.id))
-            .filter((l) => !(ms && l.id === msId)).map((l: any) => ({ kind: "text", line: l.id, text: String(l.text ?? ""), color: /\?$/.test(String(l.text ?? "").trim()) ? C.lime : undefined } as Card))]
+            .filter((l) => !(ms && l.id === msId)).map((l: any) => ({ kind: "text", line: l.id, text: String(l.text ?? ""), color: /\?$/.test(String(l.text ?? "").trim()) ? spec.accent ?? C.lime : undefined } as Card))]
             .sort((a, b) => (lineById[a.line]?.start ?? 0) - (lineById[b.line]?.start ?? 0))
-        : spec.cards).map((c, i) => {
+        : spec.cards).map((c, i, all) => {
         const l = lineById[c.line]; if (!l) return null;
         const isFirst = i === 0;
         const from = isFirst ? -14 : Math.round(l.start * fps) - 3;               // hook card already on screen at frame 0
-        const d = Math.round(l.end * fps) - from + 10;
+        // 27 Dec: the old card stayed up ~8 frames behind the next one (two texts on top of each other)
+        const next = lineById[all[i + 1]?.line];
+        const d = Math.min(Math.round(l.end * fps) + 10, next && next.start > l.start ? Math.round(next.start * fps) - 3 : Infinity) - from;
         return (
           <Sequence key={i} from={from} durationInFrames={d}>
             {/* no whoosh on text changes: Husain 17 Nov, it sounds AI-made */}
@@ -212,7 +216,7 @@ export const NewsShort: React.FC<{ spec: ShortSpec }> = ({ spec }) => {
           </Sequence>
         );
       })}
-      {spec.headline && <Headline text={spec.headline} top={205 * u} padL={L.padL} padR={L.padR} voEnd={spec.endCard ? voEnd : 1e9} />}
+      {spec.headline && <Headline text={spec.headline} top={205 * u} padL={L.padL} padR={L.padR} voEnd={spec.endCard ? voEnd : 1e9} accent={spec.accent} />}
       {/* music-only "edit" format: nobody speaks, so no word-by-word captions (Husain 17 Nov) */}
       {!spec.noCaptions && <Captions words={spec.timeline.words} y={L.capY} padL={L.padL} padR={L.padR} />}
       <TopBar spec={spec} total={total} padR={L.padR} padL={L.padL} />

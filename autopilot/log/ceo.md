@@ -30,6 +30,12 @@
 4. Saliency 9:16 reframe (OpenCV spectral-residual + MediaPipe faces) instead of centre crop; smooth the crop path.
 5. Chatterbox Turbo voice trial vs Kokoro: adopt only if a 30 s VO renders < 3 min on the runner AND gates VO similarity ≥ 0.9.
 
+## 2026-12-27 · OWNER DIRECTION: change the strategy, the channel is repetitive
+- E15 (GROWTH.md) replaces decision 1 (E14) of today's weekly review: from 28 Dec each day has one COST, one GUESS and one RECEIPT post, with rotating slots. Cost per hour is capped at 1 a day for good.
+- Engineering in the same branch (eng/2026-12-27-mix): `quiz` and `receipt` cards, `accent` colour per format, `secs` for a line's length, a gate against showing the quiz answer early, variety.py, and a fix for two cards overlapping for ~8 frames at every line change.
+- 26 Dec: the Claude subscription lapsed for a short time. The 14:02 slot tick and 14:25 fixer got "payment is past due" and did nothing; the 12:25 and 16:25 runs were fine. No post was lost (all 9 deliveries of 26 Dec are live).
+- Judge on 12 Jan with E15's rule.
+
 ## 2026-12-27 · weekly CEO review (week 21-27 Dec)
 
 **What happened (evidence: metrics/2026-12-20.json + 2026-12-27.json, scoreboard.md 27 Dec, delivery.md 26 Dec 22:24, review.md 21-27 Dec, weekly.md 21-27 Dec, yt_done.json)**

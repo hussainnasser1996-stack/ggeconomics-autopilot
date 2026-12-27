@@ -19,7 +19,7 @@ is retried 24 h (direct Graph API if Buffer fails); TikTok 12 h. Judge decisions
   people who didn't swipe, and sends are Instagram's strongest signal for reaching non-followers.
 - Re-tune times after 30 days of our own analytics (published "best time" studies contradict each other).
 
-## Formats (rotate; the format menu in BRAIN.md)
+## Formats (27 Dec: one COST, one GUESS, one RECEIPT a day, see E15 in GROWTH.md; the list below is the older menu)
 1. Daily series: "GTA VI: Day N after launch", "N days to <launch>". Reason to subscribe.
 2. Cost per hour verdict: price ÷ hours to beat vs a movie. Our own number.
 3. Ranked 5 → 1 with #1 held to the end. Feeds "viewed vs swiped away".

@@ -34,6 +34,14 @@ def strings(o):
 txt = " ".join(strings(json.load(open(Q / "script.json")))) + " " + (" ".join(strings(json.load(open(Q / "spec.json")))) if (Q / "spec.json").exists() else "")
 counts = {int(n) if n.isdigit() else WN[n] for n in re.findall(r"\b(\d+|one|two|three|four|five|six|seven|a)\s+days?\s+(?:to go|to gta|until|left|away|out)\b", txt.lower())}
 if len(counts) > 1: bad.append(f"countdown disagrees with itself: {sorted(counts)} days")
+# 27 Dec, GUESS format: the answer may not be readable before the reveal (headline stays on screen from frame 0)
+sp = json.load(open(Q / "spec.json"))["spec"] if (Q / "spec.json").exists() else {}
+rv = next((c for c in sp.get("cards", []) if c.get("kind") == "quiz" and c.get("answer") is not None), None)
+if rv:
+    ans = rv["options"][rv["answer"]].lower(); L = json.load(open(Q / "script.json"))["lines"]; ids = [l["id"] for l in L]
+    pj = json.load(open(Q / "post.json")) if (Q / "post.json").exists() else {}
+    seen = [sp.get("headline", ""), sp.get("tag", ""), pj.get("title", ""), pj.get("ig_first_line", "")] + [l["text"] for l in L[:ids.index(rv["line"])]]
+    if any(re.search(r"(?<![\w.])" + re.escape(ans) + r"(?![\w])", re.sub(r"[|]", "", x).lower()) for x in seen): bad.append(f"quiz answer '{ans}' shown before the reveal")
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(Q / "short.mp4")], capture_output=True, text=True).stdout or 0)
 if not (10 if edit else 15) <= dur <= 40: bad.append(f"duration {dur:.1f}s outside 15-40")
 # not a gate: which music bed went in, and why a requested game track fell back (6 Dec CEO request 2)

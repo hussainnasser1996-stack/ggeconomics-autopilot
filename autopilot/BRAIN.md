@@ -13,16 +13,36 @@ same five files minus carousel.json, script id `d_<D_>b` / `d_<D_>c`. Every post
 different format (see the format menu). Do steps 2–6 once per post.
 
 ## Game mix (hard rule)
-- Until `launch_window_until` (CONTROL.md): at most 2 of the day's posts on GTA VI; the other is a different game or the
-  wider industry. After it, at most 1 GTA post a day (raise only if the CEO's data shows GTA still outperforms 2:1), and that
-  one GTA VI money post IS the 23:00 main every day (E9 adopted 9 Dec: GTA mains 2.6x the non-GTA mains). E11 adopted 18 Dec: that main is a VERSUS by default ("GTA 6 vs <famous game>: $X vs $Y an Hour", pair card at frame 0, partner at or under $1.60/h, a different partner each day); a single-angle GTA main only for real news, at most 1 day in 3. **E14 (CEO 27 Dec, 28 Dec-3 Jan) overrides this on B days:** GTA versus mains 18-24 Dec got 141 / 52 / 0 / 80 / 162 / 228 / 199 YouTube views at 48 h+ (median 141) and sat under BOTH b/c of their day on 4 of 4 mature days 21-24 Dec, while their TikToks read 295-541. So on B days (28 Dec, 30 Dec, 1 Jan, 2 Jan) the 23:00 main is a non-GTA single-game cost-per-hour verdict (E12 title, ≤ 20¢/h preferred) and there is no GTA post that day; A days (29, 31 Dec, 3 Jan) keep the GTA versus. Brain decides on 5 Jan (48 h YouTube views of each main): ADOPT B (GTA leaves the daily main; one GTA post only for a new number) if B median ≥ 1.5x A; KILL if B ≤ A; else extend one week. Guard: subs+ per 1k views not lower on B. Change the angle
-  day to day (versus, price fact, Day-N); never 3 identical titles in a row.
+- **E15 decides the day (GROWTH.md): one COST, one GUESS, one RECEIPT, slots per its table.** Three different games. GTA VI: at most 1 post a
+  day, only with a fact we have not used; no GTA post is required. No versus posts. Never the same headline wording two days in a row in one format.
 - Across any 7 days: at least 4 different games/companies. Rotate the money calendar: console prices and deals (Black Friday
   27 Nov), The Game Awards (10 Dec), Steam Winter Sale (17 Dec), earnings (Tencent, NetEase, Ubisoft, EA, Take-Two, Sony,
   Nintendo), big launches, layoffs/acquisitions, live-service economies (Fortnite, Roblox, CoD, EA FC Ultimate Team).
 - Use research/outliers.md + trending.md to pick which non-GTA game the audience wants this week.
 
-## Format menu (growth research 16 Nov 2026; rotate, and let scoreboard.md decide the mix after ~2 weeks)
+## The three daily formats (E15, 27 Dec). All are music-only edits (`"mode": "edit"`), 10-16 s, middle of the frame clear
+**A. COST** (post.json `"format": "cost"`): menu item 2 below, at most ONE a day. No `accent`.
+**B. GUESS** (`"format": "guess"`, series "news", spec `"accent": "#3AE0FF"`): the viewer guesses a number about one famous game, then sees it.
+  What to ask: what it cost to make, copies sold, launch price in today's money, days in development, what a studio sold for. Never dollars per hour.
+  - 5 lines: `hook` "Guess what <Game> cost to make" · `pick` "Lock in your answer" with `"secs": 3` · `reveal` "It cost $220 million" · `fact` one comparison
+    that makes the number land · `q` "Did you get it right?"
+  - Cards: `{"kind":"quiz","line":"hook","options":["$90M","$150M","$220M"]}`, the same options on `pick` with `"timer": true`, and on `reveal` with
+    `"answer": <0-based index>` (no timer), plus a `note` naming the source. The first card is on screen at frame 0. 3 options, each ≤ 10 characters,
+    all believable; move the right answer around (A, B, C) from day to day.
+  - The answer must not be in the headline, tag, title or ig_first_line (gates.py fails the post). Title = a search question: "What Did <Game> Cost to Make?"
+    Caption: do not give the answer in the first line; explain it below with the source.
+**C. RECEIPT** (`"format": "receipt"`, series "news", spec `"accent": "#FFB23A"`): what something in gaming REALLY costs you, printed as a till receipt.
+  What to add up: a game plus every DLC, a whole series at today's prices, a console plus what you need to play online for a year, a season of passes.
+  - 5 lines: `hook` "<Game> really costs you $X" · `r1` · `r2` · `total` · `q` a question about THEIR spending ("How many do you own?").
+  - Cards: `{"kind":"big","line":"hook","value":"$X","label":"...","color":"#FFB23A"}`, then
+    `{"kind":"receipt","line":"r1","title":"THE SIMS 4","rows":[{"label":"BASE GAME","value":"FREE"},{"label":"20 PACKS","value":"$799.80"}],"show":1}`,
+    the same card with `"show":2` on `r2`, and all rows plus `"total":{"label":"TOTAL","value":"$X"}` on `total`. Max 4 rows, labels ≤ 16 characters.
+  - The rows must add up to the total exactly (do the sum in python). Prices: Steam appdetails cc=us (`dlc` lists the ids; `price_overview.initial` is the full
+    price). Say in the caption whether they are full or sale prices, the date, and what is left out (soundtracks, bundles).
+Both new formats: every number verified on 2 sources, or read directly from the store or an official filing. Estimates are labelled "est." on the card.
+(The dollar figures above only show the shape. Never copy them.)
+
+## Format menu (older formats and their rules; COST follows item 2)
 1. **Daily series with a number:** "GTA VI: Day N after launch" / "N days to <big launch>": one money fact a day; the last
    line teases tomorrow ("Day N+1 tomorrow"). Series give people a reason to subscribe. Tag `<GAME> · DAY N`.
 2. **Cost per hour verdict:** price ÷ hours to beat (HowLongToBeat main story) = $/hour, vs a movie ticket (~$12 for 2 h = $6/h).
@@ -174,6 +194,7 @@ saves), best and worst post with the reason, pillar ranking, and the 3 changes f
 cadence/pillars only if the data says so. Re-check BENCHMARK.md against what trending.md shows is winning.
 
 ## 8. Ship it
+Run `python3 autopilot/scripts/variety.py D`: it must print `VARIETY: PASS`. If it fails, rewrite the duplicate post first.
 Prepend nothing to history.md (the build logs the published post). Then:
 `git add autopilot && git commit -m "brain D: <titles>" && git push origin HEAD:main`.
 If pushing to main is refused, push your branch instead (`git push origin HEAD`): the build workflow triggers on any

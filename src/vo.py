@@ -8,7 +8,7 @@ if spec.get("mode") == "edit":
     # written as a silent track + a synthetic word timeline so the same renderer/captions work unchanged.
     SR = 24000; t = 0.25; lines = []; words = []
     for ln in spec["lines"]:
-        ws = ln["text"].split(); d = min(3.2, max(1.4, 0.38 * len(ws)))
+        ws = ln["text"].split(); d = min(4.0, max(1.4, float(ln["secs"]))) if ln.get("secs") else min(3.2, max(1.4, 0.38 * len(ws)))   # secs: quiz countdown lines
         lines.append({"id": ln["id"], "text": ln["text"], "start": round(t, 3), "end": round(t + d, 3)})
         for k, w in enumerate(ws): words.append({"w": w, "s": round(t + d * k / len(ws), 3), "e": round(t + d * (k + 1) / len(ws), 3)})
         t += d + 0.15

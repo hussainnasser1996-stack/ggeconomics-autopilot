@@ -45,6 +45,11 @@ bug), write it under "Engineering requests" in `log/ceo.md` with the evidence.
 Change only what the evidence supports; one to three changes a week, each with a reason and the metric that will judge it
 next week. Revert last week's changes whose metric got worse.
 
+**Variety rule (owner, 27 Dec 2026):** he called the channel repetitive, and he was right: 21 of 21 posts that week were one template. Never let one
+format fill more than 1 of the 3 daily slots, even when it wins. Each week look at the last 7 days' `contact.png` files side by side; if two
+formats look alike or a format's weekly median falls for 2 weeks, order a new format or look from engineering. Optimising wording inside
+one template does not count as the week's change.
+
 ## 4. Partnerships
 Check PARTNERSHIPS.md milestones against current follower counts. When a milestone is reached, write the exact next
 step (program, link, what to submit) at the top of `log/ceo.md` under "For the owner". Keep that list short: only steps
