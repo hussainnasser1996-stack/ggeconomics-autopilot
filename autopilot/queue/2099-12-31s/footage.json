@@ -1,0 +1,21 @@
+{
+ "combine": true,
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "Dark Souls III",
+   "prefer": "pre-order"
+  },
+  {
+   "source": "steam",
+   "game": "Dark Souls Remastered",
+   "prefer": "launch"
+  },
+  {
+   "source": "steam",
+   "game": "Dark Souls II: Scholar of the First Sin",
+   "prefer": "launch"
+  }
+ ],
+ "credit": "GAMEPLAY: BANDAI NAMCO / FROMSOFTWARE"
+}

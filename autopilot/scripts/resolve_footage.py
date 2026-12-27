@@ -14,7 +14,7 @@ get = lambda u: json.loads(urllib.request.urlopen(urllib.request.Request(u, head
 used = json.load(open(GN / "autopilot/log/used_shots.json")) if (GN / "autopilot/log/used_shots.json").exists() else {}
 recent_src = [u["src_id"] for d in sorted(used)[-3:] for u in used[d][:1]]
 
-BAD = ("pegi", "esrb", "online", "dlc", "update", "season", "expansion", "pack", "bundle", "usk", " de ", "soundtrack",
+BAD = ("pegi", "esrb", "online", "dlc", "update", "season", "expansion", "pack", "bundle", "usk", " de ", "soundtrack", "the movie",
        "(kr)", "(jp)", "(de)", "(fr)", "(es)", "(br)", "(ru)", "(cn)", " kr ", " jp ")
 GOOD = ("launch", "gameplay", "official", "trailer", "story", "reveal")
 def steam(c):
@@ -137,6 +137,25 @@ def usable():
 best = None   # (clean shots, option): a trailer with 10+ clean shots is taken at once; otherwise keep the richest
 seen = set()
 game_topic = any(c.get("source") == "steam" for c in spec.get("candidates", []))
+if spec.get("combine"):
+    # 27 Dec: a post about a whole series shows every game in it: one trailer per candidate, joined. The Dark Souls receipt had
+    # 5 + 6 + 4 clean shots per trailer, so a joke "The Movie" trailer won alone, with repeats and a giant "FIGHT" card.
+    parts, ids, first = [], [], None
+    for c in spec["candidates"]:
+        try:
+            r = next(o for o in steam(c) if o["id"].startswith("steam:")); first = first or r
+            subprocess.run(["python3", "autopilot/scripts/fetch_footage.py", r["label"], tag, "--url", r["url"]], cwd=GN, check=True, stdout=subprocess.DEVNULL)
+            k = GN / "work/mix/series"; k.mkdir(parents=True, exist_ok=True); kp = k / f"{len(parts)}.mp4"
+            subprocess.run(["cp", str(GN / f"work/dl/{tag}.mp4"), str(kp)], check=True); parts.append(kp); ids.append(r["id"].split(":")[1])
+        except Exception as e: print(f"series part {c} failed: {e}", file=sys.stderr)
+    if len(parts) >= 2:
+        try:
+            r = {"id": "steammix:" + "+".join(ids), "label": first["label"].split(" — ")[0] + " — series combined", "appid": first["appid"]}
+            r["url"], r["stills_from"] = mix("series_" + tag, parts, None)
+            subprocess.run(["python3", "autopilot/scripts/fetch_footage.py", r["label"], tag, "--url", r["url"]], cwd=GN, check=True, stdout=subprocess.DEVNULL)
+            n = clean(r); print(f"{r['label']}: {n} clean shots (rough {usable()})")
+            if n >= 6: best = (n, r); spec["candidates"] = []
+        except Exception as e: print(f"series mix failed: {e}", file=sys.stderr)
 for c in spec.get("candidates", []) + [{"source": "library", "generic": True}]:
     if c.get("generic") and best and best[0] >= 6: break        # the brain's own picks are good enough
     if c.get("generic") and game_topic: break                    # never another game's footage on a Steam game's Short
