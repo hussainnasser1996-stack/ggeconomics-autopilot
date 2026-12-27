@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #107",
-  "headline": "$20 GIFT CARD? BORDERLANDS 2 |7¢/HR|",
-  "topic": "CONTROL focus 26-27 Dec: 'Got a $20 gift card?' one game under $20. Borderlands 2, Steam US appid 49520 $1.99 (90% off $19.99; appdetails cc=us 27 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) ÷ HLTB main 30 h (Dekudeals 27 Dec 30, completionist 130; SVG citing How Long to Beat ~30 h) = 7¢/h (1.99/30 = 0.066), the cheapest rate we have posted. Full $19.99 = 67¢. Never priced before. vs ~$12 / 2 h = $6/h movie. E13 arm A (hours question end card, no comment). E12 adopted title.",
+  "headline": "$20 GIFT CARD? BORDERLANDS 2 |7\u00a2/HR|",
+  "topic": "CONTROL focus 26-27 Dec: 'Got a $20 gift card?' one game under $20. Borderlands 2, Steam US appid 49520 $1.99 (90% off $19.99; appdetails cc=us 27 Dec; Winter Sale ends 4 Jan 2027 18:00 UTC, E8 n/a) \u00f7 HLTB main 30 h (Dekudeals 27 Dec 30, completionist 130; SVG citing How Long to Beat ~30 h) = 7\u00a2/h (1.99/30 = 0.066), the cheapest rate we have posted. Full $19.99 = 67\u00a2. Never priced before. vs ~$12 / 2 h = $6/h movie. E13 arm A (hours question end card, no comment). E12 adopted title.",
   "vo": "vo/d_2026_12_27c/vo.wav",
   "timelinePath": "vo/d_2026_12_27c/timeline.json",
   "timeline": {
@@ -11,14 +11,64 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_27c",
+    "from": 96.88,
+    "dur": 2.2,
+    "shot": 49.01
+   },
+   {
+    "src": "d_2026_12_27c",
+    "from": 21.23,
+    "dur": 1.49,
+    "shot": 13.0,
+    "zoom": 1.078
+   },
+   {
+    "src": "d_2026_12_27c",
+    "from": 122.1,
+    "dur": 2.2,
+    "shot": 62
+   },
+   {
+    "src": "d_2026_12_27c",
+    "from": 52.37,
+    "dur": 2.15,
+    "shot": 26
+   },
+   {
+    "src": "d_2026_12_27c",
+    "from": 70.5,
+    "dur": 1.22,
+    "shot": 35
+   },
+   {
+    "src": "d_2026_12_27c",
+    "from": 18.97,
+    "dur": 2.08,
+    "shot": 12
+   },
+   {
+    "src": "d_2026_12_27c",
+    "from": 92.5,
+    "dur": 2.2,
+    "shot": 47
+   },
+   {
+    "src": "d_2026_12_27c",
+    "from": 60.3,
+    "dur": 1.2,
+    "shot": 30
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "7¢/HR",
+    "value": "7\u00a2/HR",
     "label": "Borderlands 2, main story",
-    "note": "$1.99 ÷ 30 h to beat · our math",
+    "note": "$1.99 \u00f7 30 h to beat \u00b7 our math",
     "color": "#D4FF3A"
    },
    {
@@ -26,7 +76,7 @@
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "7¢/HR",
+     "value": "7\u00a2/HR",
      "label": "BORDERLANDS 2"
     },
     "b": {
@@ -35,7 +85,7 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: 2K / GEARBOX · DATA: STEAM, HOWLONGTOBEAT",
+  "credit": "GAMEPLAY: 2K / GEARBOX \u00b7 DATA: STEAM, HOWLONGTOBEAT",
   "endLine": "HOW MANY HOURS DID YOURS TAKE?",
   "noCaptions": true
  }

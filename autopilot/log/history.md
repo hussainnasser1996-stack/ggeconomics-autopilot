@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-27c · Is Borderlands 2 Worth It in 2026? 7¢ an Hour · footage: Borderlands 2 — Borderlands 2: Game of the Year - Celebration Trailer · VO similarity 1.00 · instagram_reel 6b3060f56a8dfd2bf7773419 · tiktok_video 6b3060f5eecc05c0d3bf02cd · due 23:00 UTC
 - 2026-12-27b · Is Arkham Knight Worth It in 2026? 23¢ an Hour · footage: Batman™: Arkham Knight — Full Trailer · VO similarity 1.00 · instagram_reel 6b305eb237f76de5f0b29081 · tiktok_video 6b305eb23b7750b7ea3bc30c · due 23:00 UTC
 - 2026-12-27 · GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour · footage: gta6_trailer_QdBZY2fkU-0.mp4 · VO similarity 1.00 · instagram_reel 6b305bc108ffecf39eb2b788 · tiktok_video 6b305bc23b7750b7ea3ad239 · due 23:00 UTC
 - 2026-12-26b · Is Disco Elysium Worth It in 2026? 17¢ an Hour · footage: Disco Elysium - The Final Cut — Disco Elysium - Date Announce and Features Trailer · VO similarity 1.00 · instagram_reel 6b2f84bd1190b2fe84f56c5e · tiktok_video 6b2f84bd6a8dfd2bf725951e · due 23:00 UTC
