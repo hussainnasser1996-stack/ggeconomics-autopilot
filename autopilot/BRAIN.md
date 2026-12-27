@@ -31,6 +31,7 @@ different format (see the format menu). Do steps 2–6 once per post.
 | receipt | narrated | "#FFB23A" amber | "library" + "lounge" | 2.2 | 18-28 s |
 | story | narrated | "#FF6B4A" orange | "library" + "story" | 3.0 | 28-38 s |
 | thennow | none (`"mode": "edit"`) | "#B58CFF" violet | "library" + "retro" | 2.0 | 12-16 s |
+Never put `"color"` on a card, and never copy a spec from an older post: cards take the format's `accent` by themselves.
 Also set spec `"look"` to the format name ("cost", "guess", "receipt", "story", "thennow"): it sets the cut style and colour grade. For thennow the footage
 plays in old-film tones until the line with id `now`, then turns to full colour, so that id must be exactly `now`.
 `series`: "cost_per_hour" for cost, "news" for the others ("gta6" if it is about GTA). Narrated = no `mode` field; step 3's voice rules apply, except the
