@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-28 · Every Dark Souls Game Costs You $164.96 · footage: DARK SOULS™ III — series combined · VO similarity 1.00 · instagram_reel 6b3143747b4f623d9283ee43 · tiktok_video 6b314374cd21efd262a54967 · due 23:00 UTC
 - 2026-12-28c · Is AC Origins Worth It in 2026? 30¢ an Hour · footage: Assassin's Creed® Origins — Launch ESRB · VO similarity 1.00 · instagram_reel 6b312b20d0309689438f2643 · tiktok_video 6b312b20463a1e36786cdd22 · due 23:00 UTC
 - 2026-12-28b · How Much Did The Witcher 3 Cost to Make? Guess · footage: The Witcher 3: Wild Hunt — Remastered — The Witcher 3: Wild Hunt — Remastered | Official Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-28 · Every Dark Souls Game Costs You $164.96 · footage: DARK SOULS™ III — DS3 _ The Movie (EN-ESRB) · VO similarity 1.00 · instagram_reel 6b3124624276e63d638f46d2 · tiktok_video 6b312463becfa982017d5194 · due 23:00 UTC

@@ -1,5 +1,5 @@
 {
- "duration": 22.699,
+ "duration": 22.696,
  "lines": [
   {
    "id": "hook",
@@ -11,31 +11,31 @@
    "id": "r1",
    "text": "Dark Souls Remastered: thirty-nine ninety-nine.",
    "start": 4.426,
-   "end": 7.054
+   "end": 7.057
   },
   {
    "id": "r2",
    "text": "Dark Souls 2, Scholar of the First Sin: another thirty-nine ninety-nine.",
-   "start": 7.174,
-   "end": 11.177
+   "start": 7.177,
+   "end": 11.18
   },
   {
    "id": "r3",
    "text": "Dark Souls 3 itself: fifty-nine ninety-nine.",
-   "start": 11.297,
-   "end": 14.111
+   "start": 11.3,
+   "end": 14.108
   },
   {
    "id": "total",
    "text": "Add its season pass, and you're at one sixty-four ninety-six. None of it is cheaper in this Steam sale.",
-   "start": 14.231,
-   "end": 19.499
+   "start": 14.228,
+   "end": 19.497
   },
   {
    "id": "q",
    "text": "So what's the most you've ever spent on one series?",
-   "start": 19.619,
-   "end": 22.079
+   "start": 19.617,
+   "end": 22.076
   }
  ],
  "words": [
@@ -52,11 +52,11 @@
   {
    "w": "Three",
    "s": 0.8,
-   "e": 1.18
+   "e": 1.2
   },
   {
    "w": "is",
-   "s": 1.18,
+   "s": 1.2,
    "e": 1.38
   },
   {
@@ -112,26 +112,26 @@
   {
    "w": "Souls",
    "s": 4.68,
-   "e": 4.92
+   "e": 4.94
   },
   {
    "w": "Remastered:",
-   "s": 4.92,
+   "s": 4.94,
    "e": 5.6
   },
   {
    "w": "thirty-nine",
    "s": 5.6,
-   "e": 6.19
+   "e": 6.21
   },
   {
    "w": "ninety-nine.",
-   "s": 6.19,
-   "e": 6.78
+   "s": 6.21,
+   "e": 6.82
   },
   {
    "w": "Dark",
-   "s": 6.78,
+   "s": 6.82,
    "e": 7.42
   },
   {
@@ -142,11 +142,11 @@
   {
    "w": "Two,",
    "s": 7.66,
-   "e": 8.04
+   "e": 8.06
   },
   {
    "w": "Scholar",
-   "s": 8.2,
+   "s": 8.18,
    "e": 8.38
   },
   {
@@ -171,17 +171,17 @@
   },
   {
    "w": "another",
-   "s": 9.72,
-   "e": 9.8
+   "s": 9.74,
+   "e": 9.82
   },
   {
    "w": "thirty-nine",
-   "s": 9.8,
-   "e": 10.4
+   "s": 9.82,
+   "e": 10.41
   },
   {
    "w": "ninety-nine.",
-   "s": 10.4,
+   "s": 10.41,
    "e": 11.0
   },
   {
@@ -206,17 +206,17 @@
   },
   {
    "w": "fifty-nine",
-   "s": 12.8,
+   "s": 12.82,
    "e": 13.37
   },
   {
    "w": "ninety-nine.",
    "s": 13.37,
-   "e": 13.94
+   "e": 13.92
   },
   {
    "w": "Add",
-   "s": 13.94,
+   "s": 13.92,
    "e": 14.4
   },
   {
@@ -266,12 +266,12 @@
   },
   {
    "w": "None",
-   "s": 17.64,
-   "e": 17.72
+   "s": 17.66,
+   "e": 17.7
   },
   {
    "w": "of",
-   "s": 17.72,
+   "s": 17.7,
    "e": 17.84
   },
   {
@@ -307,11 +307,11 @@
   {
    "w": "sale.",
    "s": 18.98,
-   "e": 19.3
+   "e": 19.32
   },
   {
    "w": "So",
-   "s": 19.66,
+   "s": 19.68,
    "e": 19.76
   },
   {
