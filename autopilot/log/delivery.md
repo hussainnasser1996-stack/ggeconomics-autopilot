@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-27 13:57 UTC · took 8 s
+# Delivery check · 2026-12-27 14:19 UTC · took 7 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1217 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1268 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1217 (public repo: free, no cap)
 | 2026-12-27 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-27 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-27b | youtube_short | direct (own API) | 2026-12-27T14:00:00.000Z | https://www.youtube.com/shorts/xsa-KgRBa6k | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
-| 2026-12-27b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
-| 2026-12-27b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
+| 2026-12-27b | instagram_reel | sent | 2026-12-27T14:04:44.038Z | https://www.instagram.com/reel/DhdGKuihg-4/ | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
+| 2026-12-27b | tiktok_video | sent | 2026-12-27T14:04:54.894Z | https://tiktok.com/@ggeconomics/video/7723983692367990034 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
 | 2026-12-27c | youtube_short | direct (own API) | 2026-12-27T12:00:00.000Z | https://www.youtube.com/shorts/r_uCsFNjl7o | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-27c | instagram_reel | sent | 2026-12-27T12:03:34.884Z | https://www.instagram.com/reel/Dhc4a5khI2-/ | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-27c | tiktok_video | sent | 2026-12-27T12:03:54.015Z | https://tiktok.com/@ggeconomics/video/7723952655592082689 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
