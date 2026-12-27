@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-28b · How Much Did The Witcher 3 Cost to Make? Guess · footage: The Witcher 3: Wild Hunt — Remastered — The Witcher 3: Wild Hunt — Remastered | Official Launch Trailer · VO similarity 1.00 ·  · due 23:00 UTC
 - 2026-12-28 · Every Dark Souls Game Costs You $164.96 · footage: DARK SOULS™ III — DS3 _ The Movie (EN-ESRB) · VO similarity 1.00 · instagram_reel 6b3124624276e63d638f46d2 · tiktok_video 6b312463becfa982017d5194 · due 23:00 UTC
 - 2026-12-27c · Is Borderlands 2 Worth It in 2026? 7¢ an Hour · footage: Borderlands 2 — Borderlands 2: Game of the Year - Celebration Trailer · VO similarity 1.00 · instagram_reel 6b3060f56a8dfd2bf7773419 · tiktok_video 6b3060f5eecc05c0d3bf02cd · due 23:00 UTC
 - 2026-12-27b · Is Arkham Knight Worth It in 2026? 23¢ an Hour · footage: Batman™: Arkham Knight — Full Trailer · VO similarity 1.00 · instagram_reel 6b305eb237f76de5f0b29081 · tiktok_video 6b305eb23b7750b7ea3bc30c · due 23:00 UTC

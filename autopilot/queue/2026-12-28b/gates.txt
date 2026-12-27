@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 14.2s
+music: library quirky_dog.m4a (fallback: no footage record)
+PASS

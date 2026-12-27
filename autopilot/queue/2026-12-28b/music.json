@@ -1,0 +1,8 @@
+{
+ "file": "quirky_dog.m4a",
+ "path": "assets/music/lib/quiz/quirky_dog.m4a",
+ "start": 16.05,
+ "credit": "Music: \"Quirky Dog\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+ "game": false,
+ "fallback": "no footage record"
+}
