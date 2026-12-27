@@ -1,0 +1,67 @@
+{
+ "title": "Every Dark Souls Game Costs You $164.96",
+ "caption": "Every Dark Souls on Steam at full US price (27 Dec): Remastered $39.99, II: Scholar of the First Sin $39.99, III $59.99, plus the III Season Pass $24.99. Total $164.96, and none of it is discounted in the Winter Sale. Left out: Demon's Souls (PS5 only) and Elden Ring.\nWhat's the most you've spent on one series?\n\nSources: Steam store (US prices, 27 Dec)",
+ "ig_first_line": "Dark Souls 3 is $59.99. The whole series with DLC is $164.96, and the Steam sale takes $0 off.",
+ "hashtags": [
+  "#DarkSouls",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#darksouls3"
+ ],
+ "title_candidates": [
+  {
+   "t": "Every Dark Souls Game Costs You $164.96",
+   "score": 9
+  },
+  {
+   "t": "Dark Souls Trilogy Price: The Full Receipt",
+   "score": 7
+  },
+  {
+   "t": "What Every Dark Souls Really Costs",
+   "score": 7
+  },
+  {
+   "t": "Dark Souls Isn't in the Steam Sale. Here's the Bill",
+   "score": 6
+  },
+  {
+   "t": "$164.96 for Every Dark Souls Game",
+   "score": 8
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Todos los Dark Souls te cuestan $164.96"
+  },
+  "pt-BR": {
+   "title": "Todos os Dark Souls custam $164.96"
+  },
+  "ar": {
+   "title": "كل ألعاب Dark Souls تكلفك $164.96"
+  },
+  "hi": {
+   "title": "हर Dark Souls गेम की कीमत $164.96"
+  },
+  "id": {
+   "title": "Semua Game Dark Souls Seharga $164.96"
+  }
+ },
+ "keywords": [
+  "dark souls trilogy price",
+  "dark souls 3 price",
+  "dark souls steam sale"
+ ],
+ "hook_style": "number",
+ "series": "news",
+ "format": "receipt",
+ "music": "library",
+ "music_mood": "lounge",
+ "carousel": false,
+ "market_ref": "marktilbury: Cost vs Price: Nutella Jar (19M; GROWTH E15 market read 27 Dec): the cost builds up on screen line by line",
+ "experiment": {
+  "E15": "receipt"
+ },
+ "publish_time_utc": "23:00"
+}

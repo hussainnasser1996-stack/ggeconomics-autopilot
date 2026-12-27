@@ -1,0 +1,35 @@
+{
+ "id": "d_2099_12_31s",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Dark Souls 3 is sixty dollars. So what does every Dark Souls cost?",
+   "say": "Dark Souls Three is sixty dollars. So what does every Dark Souls cost?"
+  },
+  {
+   "id": "r1",
+   "text": "Dark Souls Remastered: thirty-nine ninety-nine."
+  },
+  {
+   "id": "r2",
+   "text": "Dark Souls 2, Scholar of the First Sin: another thirty-nine ninety-nine.",
+   "say": "Dark Souls Two, Scholar of the First Sin: another thirty-nine ninety-nine."
+  },
+  {
+   "id": "r3",
+   "text": "Dark Souls 3 itself: fifty-nine ninety-nine.",
+   "say": "Dark Souls Three itself: fifty-nine ninety-nine."
+  },
+  {
+   "id": "total",
+   "text": "Add its season pass, and you're at one sixty-four ninety-six. None of it is cheaper in this Steam sale."
+  },
+  {
+   "id": "q",
+   "text": "So what's the most you've ever spent on one series?"
+  }
+ ]
+}

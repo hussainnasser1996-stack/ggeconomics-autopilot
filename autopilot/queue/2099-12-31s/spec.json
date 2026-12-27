@@ -1,0 +1,131 @@
+{
+ "spec": {
+  "tag": "THE REAL PRICE",
+  "headline": "EVERY DARK SOULS GAME: |THE FULL BILL|",
+  "topic": "E15 RECEIPT slot. Steam appdetails cc=us 27 Dec 14:30 UTC, price_overview.initial (final the same, 0% off in the Winter Sale): Dark Souls Remastered 570940 $39.99; Dark Souls II SotFS 335300 $39.99; Dark Souls III 374320 $59.99; DS3 Season Pass 442010 $24.99 (Ashes of Ariandel + The Ringed City, $14.99 each separately). Sum 164.96 (checked in python). Left out: Demon's Souls (PS5 only), Elden Ring.",
+  "vo": "vo/d_2099_12_31s/vo.wav",
+  "timelinePath": "vo/d_2099_12_31s/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$59.99",
+    "label": "Dark Souls III on Steam",
+    "note": "Steam US, 27 Dec"
+   },
+   {
+    "kind": "receipt",
+    "line": "r1",
+    "title": "EVERY DARK SOULS",
+    "rows": [
+     {
+      "label": "DARK SOULS REM.",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS II",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS III",
+      "value": "$59.99"
+     },
+     {
+      "label": "DS3 SEASON PASS",
+      "value": "$24.99"
+     }
+    ],
+    "show": 1
+   },
+   {
+    "kind": "receipt",
+    "line": "r2",
+    "title": "EVERY DARK SOULS",
+    "rows": [
+     {
+      "label": "DARK SOULS REM.",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS II",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS III",
+      "value": "$59.99"
+     },
+     {
+      "label": "DS3 SEASON PASS",
+      "value": "$24.99"
+     }
+    ],
+    "show": 2
+   },
+   {
+    "kind": "receipt",
+    "line": "r3",
+    "title": "EVERY DARK SOULS",
+    "rows": [
+     {
+      "label": "DARK SOULS REM.",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS II",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS III",
+      "value": "$59.99"
+     },
+     {
+      "label": "DS3 SEASON PASS",
+      "value": "$24.99"
+     }
+    ],
+    "show": 3
+   },
+   {
+    "kind": "receipt",
+    "line": "total",
+    "title": "EVERY DARK SOULS",
+    "rows": [
+     {
+      "label": "DARK SOULS REM.",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS II",
+      "value": "$39.99"
+     },
+     {
+      "label": "DARK SOULS III",
+      "value": "$59.99"
+     },
+     {
+      "label": "DS3 SEASON PASS",
+      "value": "$24.99"
+     }
+    ],
+    "total": {
+     "label": "TOTAL",
+     "value": "$164.96"
+    },
+    "note": "Steam US full prices, 27 Dec · 0% off in the Winter Sale"
+   }
+  ],
+  "credit": "GAMEPLAY: BANDAI NAMCO / FROMSOFTWARE · DATA: STEAM",
+  "endLine": "WHAT'S THE MOST YOU'VE SPENT ON ONE SERIES?",
+  "accent": "#FFB23A",
+  "pace": 2.2,
+  "look": "receipt",
+  "noCaptions": false
+ }
+}

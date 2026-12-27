@@ -51,6 +51,7 @@ series; a console plus a year of online; or where the money from one $70 game go
   `total` · `q` a question about THEIR spending.
 - Cards: `{"kind":"big","line":"hook",...}`, then `{"kind":"receipt","line":"r1","title":"THE SIMS 4","rows":[{"label":"BASE GAME","value":"FREE"},...],"show":1}`,
   `"show":2` on `r2`, `"show":3` on `r3`, and all rows plus `"total":{"label":"TOTAL","value":"$X"}` on `total`. Max 4 rows, labels ≤ 16 characters.
+- A receipt or then-vs-now about several games: put `"combine": true` in footage.json and list each game as its own steam candidate, so every game is on screen.
 - The rows must add up to the total exactly (do the sum in python). Prices: Steam appdetails cc=us (`dlc` = ids, `price_overview.initial` = full price). The
   caption says full or sale price, the date, and what is left out.
 **STORY**: one true money story from games, told like How Money Works or Zack D. Films: a person or company, a decision, what it cost or made, a twist.
