@@ -1843,5 +1843,35 @@
    "id",
    "pt-BR"
   ]
+ },
+ "2026-12-28": {
+  "video": "Pl4Sjnui7mI",
+  "series": "news",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "library",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
+ },
+ "2026-12-28b": {
+  "video": "DB5eidnCtp8",
+  "series": "news",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "library",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
  }
 }
