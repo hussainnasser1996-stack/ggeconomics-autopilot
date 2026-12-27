@@ -46,3 +46,4 @@
 - 2026-12-27: merged eng/2026-12-27-remotion after a passing dry build
 - 2026-12-27: merged eng/2026-12-27-series after a passing dry build
 - 2026-12-27: merged eng/2026-12-27-opening after a passing dry build
+- 2026-12-27: merged eng/2026-12-27-ytwait after a passing dry build
