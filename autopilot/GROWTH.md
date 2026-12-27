@@ -31,22 +31,29 @@ or EXTEND once with a reason. "Too early" is not allowed once an experiment has 
 Measure from scoreboard.md (YouTube retention lands 2-3 days late) and log/metrics/<date>.json. Record each post's variant in
 post.json `"experiment": {"E1": "A"}` so analytics can be joined later.
 
-### E15 · THE FORMAT MIX (owner, 27 Dec: "everything is repetitive"). Starts 28 Dec. Decide 12 Jan.
-**This overrides every older rule about formats, slots and GTA mains in BRAIN.md, CONTROL.md and learned.md. E14 is withdrawn before it started.**
-- Why: every post since 28 Nov was the same video (price ÷ hours, 4 lines, lime card). Single-game cost-per-hour, median lifetime YouTube views by ISO week: 1,270 (w47), 332, 206, 537, 528, 424 (w52); GTA versus mains 0-228 in the last week. Subs 0.12 per 1,000 views. The rules optimised inside one template and never tested leaving it. YouTube's monetisation policy also rules out content that "appears to be produced using a template" (support.google.com/youtube/answer/1311392).
-- Three formats, one of each per day, each with its own look (BRAIN format menu): **COST** (lime) · **GUESS** (cyan quiz) · **RECEIPT** (amber, till receipt).
-- Rotate the slots so the hour cannot decide the result (3-day cycle from 28 Dec):
+### E15 · FIVE FORMATS (owner, 27 Dec: "everything is one format; it has to be dynamic; learn from the best; never assume"). Starts 28 Dec. Decide 14 Jan.
+**This overrides every older rule about formats, slots, narration and GTA mains in BRAIN.md, CONTROL.md, STRATEGY.md and learned.md. E14 is withdrawn before it started.**
+- Our side: 21 of 21 posts last week were one template (price ÷ hours, 4 silent lines, lime card, trailer music). Single-game cost per hour, median lifetime YouTube views by ISO week: 1,270 (w47), 332, 206, 537, 528, 424 (w52). Subs 0.12 per 1,000 views. YouTube's monetisation policy also rules out content that "appears to be produced using a template" (support.google.com/youtube/answer/1311392).
+- The market, read 27 Dec (last ~48 Shorts per channel, views from the channel pages; 8 winners downloaded and measured):
+  - Money told as a STORY: How Money Works median 117K, but "How This Vandal Made $200 Million by Spray Painting An Office Building" 5.4M. Extra Credits (game industry money) median 308K, "Nintendo's Confusing Price Hike" 2.7M. Zack D. Films ("How..." / "Why...") median 3.6M.
+  - THEN VS NOW prices: Mark Tilbury "1990 VS 2026 McDonald's Prices" 20M against a 3M median. "Money in GTA 5 vs GTA 6" 4.5M and 3.9M.
+  - A cost that BUILDS on screen: Tilbury "Cost vs Price: Nutella Jar" 19M (a jar fills up as each ingredient's cost is added).
+  - GUESS / choose: Dexerto "Guess the NBA Moment" 334K against a 13K median.
+  - All 8 measured winners have a VOICE (159-209 words a minute), run 27-175 s and open on a person, a question or a surprising price. None is a silent text edit.
+- Caveat: our own 7 narrated news posts (16-19 Nov) held viewers worse than edits (3 s vs similar 0.18-0.39 against about 0.5). They read facts over a trailer, with no story. The STORY rules in BRAIN fix that; the data decides.
+- One format per post, 5-day cycle; each format gets every slot once:
   | day | 12:00 (c) | 14:00 (b) | 23:00 (main) |
   |---|---|---|---|
-  | 28, 31 Dec, 3, 6, 9 Jan | COST | GUESS | RECEIPT |
-  | 29 Dec, 1, 4, 7, 10 Jan | GUESS | RECEIPT | COST |
-  | 30 Dec, 2, 5, 8 Jan | RECEIPT | COST | GUESS |
-- Hard cap, whatever the numbers say: **never more than 1 cost-per-hour post a day.** `autopilot/scripts/variety.py D` must print PASS before the push. A real gaming money story of the day (official number, price change) may replace GUESS or RECEIPT: post.json `"format": "news"`.
-- No versus posts. GTA VI: at most 1 post a day, in any format, and only with a fact we have not used; no GTA post is required.
-- Record post.json `"format": "cost"|"guess"|"receipt"|"news"` and `"experiment": {"E15": "<format>"}`.
-- Metric: per format, median 48 h YouTube views, then subs+ and comments per 1,000 views. Sample about 14 posts each; no early verdict before 8 mature posts per format.
-- Rule (12 Jan): a new format STAYS if its median is >= 0.8x COST's, or its subs or comments per 1,000 are >= 2x COST's. Otherwise replace it with a NEW format (never with more COST). If COST is last, it drops to every second day.
-- Honest baseline: ranked lists and head-to-heads lost in November, and the early news posts (median 812, 16-27 Nov) ran in GTA launch week, so none of this is proven yet. That is why it is a test.
+  | 28 Dec, 2, 7 Jan | COST | GUESS | RECEIPT |
+  | 29 Dec, 3, 8 Jan | STORY | THENNOW | COST |
+  | 30 Dec, 4, 9 Jan | GUESS | RECEIPT | STORY |
+  | 31 Dec, 5, 10 Jan | THENNOW | COST | GUESS |
+  | 1, 6, 11 Jan | RECEIPT | STORY | THENNOW |
+- Hard caps, whatever the numbers say: never the same format twice in a day, never more than 1 cost-per-hour post a day. `variety.py D` must print PASS before the push. A real gaming money story of the day may replace any slot except COST (`"format": "news"`, STORY structure).
+- No GTA 6 versus posts. GTA VI: at most 1 post a day, in any format, only with a fact we have not used.
+- post.json: `"format": "cost"|"guess"|"receipt"|"story"|"thennow"|"news"`, `"experiment": {"E15": "<format>"}`, `"market_ref": "<channel: title (views)>"`.
+- Metric: per format, median 48 h YouTube views, then subs+ and comments per 1,000 views. 9 posts per format. No verdict before 6 mature posts per format.
+- Rule (14 Jan): rank the five. The bottom format is REPLACED by a new one taken from research/market.md (never by more COST). The top format gets 1 slot every day. Repeat every 2 weeks, so the mix keeps moving.
 
 ### E13 · Subscriber conversion on b/c (end card + channel comment). Starts 19 Dec. Decide 31 Dec.
 - Why (CEO 13 Dec, log/ceo.md): views went +93% (8,588 vs 5,370 week on week) while subs per 1,000 fell to 0.19. The goal is subscribers, and every test so far optimised views or comments.

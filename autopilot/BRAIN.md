@@ -13,34 +13,57 @@ same five files minus carousel.json, script id `d_<D_>b` / `d_<D_>c`. Every post
 different format (see the format menu). Do steps 2–6 once per post.
 
 ## Game mix (hard rule)
-- **E15 decides the day (GROWTH.md): one COST, one GUESS, one RECEIPT, slots per its table.** Three different games. GTA VI: at most 1 post a
-  day, only with a fact we have not used; no GTA post is required. No versus posts. Never the same headline wording two days in a row in one format.
+- **E15 decides the day (GROWTH.md): 3 posts, 3 different formats, slots per its table.** Three different games. GTA VI: at most 1 post a day, only
+  with a fact we have not used; no GTA post is required. No GTA versus posts. Never the same headline wording twice in a week.
+- **Check the market first, every day (owner's hard rule, 27 Dec: "never assume").** Read `research/market.md` (best channels, refreshed daily) and
+  `research/outliers.md` before choosing topics. Each post takes its idea or structure from something that is winning there now, and names it in post.json
+  `"market_ref"`. Borrow the structure, never the words, footage or title. If market.md is older than 48 h, say so on top of review.md.
 - Across any 7 days: at least 4 different games/companies. Rotate the money calendar: console prices and deals (Black Friday
   27 Nov), The Game Awards (10 Dec), Steam Winter Sale (17 Dec), earnings (Tencent, NetEase, Ubisoft, EA, Take-Two, Sony,
   Nintendo), big launches, layoffs/acquisitions, live-service economies (Fortnite, Roblox, CoD, EA FC Ultimate Team).
 - Use research/outliers.md + trending.md to pick which non-GTA game the audience wants this week.
 
-## The three daily formats (E15, 27 Dec). All are music-only edits (`"mode": "edit"`), 10-16 s, middle of the frame clear
-**A. COST** (post.json `"format": "cost"`): menu item 2 below, at most ONE a day. No `accent`.
-**B. GUESS** (`"format": "guess"`, series "news", spec `"accent": "#3AE0FF"`): the viewer guesses a number about one famous game, then sees it.
-  What to ask: what it cost to make, copies sold, launch price in today's money, days in development, what a studio sold for. Never dollars per hour.
-  - 5 lines: `hook` "Guess what <Game> cost to make" · `pick` "Lock in your answer" with `"secs": 3` · `reveal` "It cost $220 million" · `fact` one comparison
-    that makes the number land · `q` "Did you get it right?"
-  - Cards: `{"kind":"quiz","line":"hook","options":["$90M","$150M","$220M"]}`, the same options on `pick` with `"timer": true`, and on `reveal` with
-    `"answer": <0-based index>` (no timer), plus a `note` naming the source. The first card is on screen at frame 0. 3 options, each ≤ 10 characters,
-    all believable; move the right answer around (A, B, C) from day to day.
-  - The answer must not be in the headline, tag, title or ig_first_line (gates.py fails the post). Title = a search question: "What Did <Game> Cost to Make?"
-    Caption: do not give the answer in the first line; explain it below with the source.
-**C. RECEIPT** (`"format": "receipt"`, series "news", spec `"accent": "#FFB23A"`): what something in gaming REALLY costs you, printed as a till receipt.
-  What to add up: a game plus every DLC, a whole series at today's prices, a console plus what you need to play online for a year, a season of passes.
-  - 5 lines: `hook` "<Game> really costs you $X" · `r1` · `r2` · `total` · `q` a question about THEIR spending ("How many do you own?").
-  - Cards: `{"kind":"big","line":"hook","value":"$X","label":"...","color":"#FFB23A"}`, then
-    `{"kind":"receipt","line":"r1","title":"THE SIMS 4","rows":[{"label":"BASE GAME","value":"FREE"},{"label":"20 PACKS","value":"$799.80"}],"show":1}`,
-    the same card with `"show":2` on `r2`, and all rows plus `"total":{"label":"TOTAL","value":"$X"}` on `total`. Max 4 rows, labels ≤ 16 characters.
-  - The rows must add up to the total exactly (do the sum in python). Prices: Steam appdetails cc=us (`dlc` lists the ids; `price_overview.initial` is the full
-    price). Say in the caption whether they are full or sale prices, the date, and what is left out (soundtracks, bundles).
-Both new formats: every number verified on 2 sources, or read directly from the store or an official filing. Estimates are labelled "est." on the card.
-(The dollar figures above only show the shape. Never copy them.)
+## The five formats (E15, 27 Dec). Each has its OWN structure, colour, music and pace. The middle of the frame stays clear
+| format | voice | spec `accent` | post.json `music` + `music_mood` | spec `pace` | length |
+|---|---|---|---|---|---|
+| cost | none (`"mode": "edit"`) | leave out (lime) | "game" | leave out | 10-13 s |
+| guess | none (`"mode": "edit"`) | "#3AE0FF" cyan | "library" + "quiz" | 1.6 | 11-15 s |
+| receipt | narrated | "#FFB23A" amber | "library" + "lounge" | 2.2 | 18-28 s |
+| story | narrated | "#FF6B4A" orange | "library" + "story" | 3.0 | 28-38 s |
+| thennow | none (`"mode": "edit"`) | "#B58CFF" violet | "library" + "retro" | 2.0 | 12-16 s |
+`series`: "cost_per_hour" for cost, "news" for the others ("gta6" if it is about GTA). Narrated = no `mode` field; step 3's voice rules apply, except the
+sign-off: do NOT end on "That's the game. GG.", end on the line that loops into the hook or on the question. Never `endCard`.
+
+**COST**: menu item 2 below.
+**GUESS**: the viewer guesses a number about one famous game, then sees it: what it cost to make, copies sold, launch price in today's money, years in
+development, what a studio sold for. Never dollars per hour.
+- Lines: `hook` "Guess what <Game> cost to make" · `pick` "Lock in your answer" with `"secs": 3` · `reveal` "It cost $X" · `fact` one comparison that makes
+  the number land · `q` "Did you get it right?"
+- Cards: `{"kind":"quiz","line":"hook","options":["$A","$B","$C"]}`; the same options on `pick` with `"timer": true`; on `reveal` with `"answer": <0-based
+  index>` and a `note` naming the source. 3 believable options, ≤ 10 characters each. Move the right answer around from post to post.
+- The answer must not be in the headline, tag, title or ig_first_line (gates.py fails the post). Title = the question people search.
+**RECEIPT**: what something in gaming REALLY costs, building up line by line as a till receipt (Tilbury's Nutella jar). A game plus every DLC; a whole
+series; a console plus a year of online; or where the money from one $70 game goes (only with a named source for the split).
+- Lines (narrated): `hook` the everyday price and the doubt ("The Sims 4 is free. So why do some players spend a thousand dollars?") · `r1` · `r2` · `r3` ·
+  `total` · `q` a question about THEIR spending.
+- Cards: `{"kind":"big","line":"hook",...}`, then `{"kind":"receipt","line":"r1","title":"THE SIMS 4","rows":[{"label":"BASE GAME","value":"FREE"},...],"show":1}`,
+  `"show":2` on `r2`, `"show":3` on `r3`, and all rows plus `"total":{"label":"TOTAL","value":"$X"}` on `total`. Max 4 rows, labels ≤ 16 characters.
+- The rows must add up to the total exactly (do the sum in python). Prices: Steam appdetails cc=us (`dlc` = ids, `price_overview.initial` = full price). The
+  caption says full or sale price, the date, and what is left out.
+**STORY**: one true money story from games, told like How Money Works or Zack D. Films: a person or company, a decision, what it cost or made, a twist.
+- Lines (narrated, 80-115 words, 7-9 short lines): `hook` = who + the surprising number, as a story and not a headline ("One man spent four years alone on a
+  farming game.") · set-up · the risk or problem · "but" · the turn · the number · what happened next · last line loops back or asks one real question.
+- Every line must make the viewer need the next one: use "but", "so", "then", "except". Never a list of facts. One idea per line, ≤ 14 words.
+- Cards only where a number or date lands (3-4 in all): `date`, `big`, `quote` (a real quote, exact words, named), `pair`. Word captions carry the rest.
+- Title: "How <person/company> <did the surprising thing>" or "Why <game> <surprising thing>". True, no clickbait.
+**THENNOW**: the same thing priced or sold in two years (Tilbury 1990 vs 2026): a new game in 1996 vs 2026, a console at launch vs now, a series' first game vs
+its latest, money inside a game in the old one vs the new one.
+- Lines: `hook` "<Thing> in <old year>: $X" · `now` "In 2026: $Y" · `real` the old price in today's money (BLS CPI) · `twist` who really got the better deal ·
+  `q` "Which year would you pick?"
+- Cards: `{"kind":"date","line":"hook","small":"1996","big":"$59.99","note":"..."}`, the same shape on `now`, `pair` or `bars` on `real`.
+**All formats:** every number on 2 sources, or read directly from the store, a filing or the company. Label estimates "est." on the card. A story about real
+people sticks to published facts from named outlets: no guessing at motives, nothing private. Numbers above only show the shape; never copy them.
+**Before pushing, read the 3 posts side by side:** if a viewer would think two of them are the same video with a different game, rewrite one.
 
 ## Format menu (older formats and their rules; COST follows item 2)
 1. **Daily series with a number:** "GTA VI: Day N after launch" / "N days to <big launch>": one money fact a day; the last
@@ -194,7 +217,7 @@ saves), best and worst post with the reason, pillar ranking, and the 3 changes f
 cadence/pillars only if the data says so. Re-check BENCHMARK.md against what trending.md shows is winning.
 
 ## 8. Ship it
-Run `python3 autopilot/scripts/variety.py D`: it must print `VARIETY: PASS`. If it fails, rewrite the duplicate post first.
+Run `python3 autopilot/scripts/variety.py D`: it must print `VARIETY: PASS`. If it fails, fix what it names first.
 Prepend nothing to history.md (the build logs the published post). Then:
 `git add autopilot && git commit -m "brain D: <titles>" && git push origin HEAD:main`.
 If pushing to main is refused, push your branch instead (`git push origin HEAD`): the build workflow triggers on any

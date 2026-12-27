@@ -8,5 +8,7 @@
   "#Xbox",
   "#XboxCloudGaming"
  ],
- "carousel": true
+ "carousel": true,
+ "music": "library",
+ "music_mood": "story"
 }

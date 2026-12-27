@@ -13,4 +13,7 @@ today = {q.name: fmt(q) for q in days if q.name[:10] == D}
 print("today:", today); print("last 21:", dict(collections.Counter(fmt(q) for q in [x for x in days if x.name[:10] <= D][-21:])))
 dup = [f for f, n in collections.Counter(today.values()).items() if n > 1]
 if dup: print(f"VARIETY: FAIL, format used twice on {D}: {dup}. Rewrite one of them."); sys.exit(1)
+new = [q for q in days if q.name[:10] == D and D >= "2026-12-28"]
+noref = [q.name for q in new if not (json.loads((q / "post.json").read_text()).get("market_ref") or "").strip()]
+if noref: print(f"VARIETY: FAIL, no market_ref (which row of research/market.md or outliers.md this idea or structure comes from): {noref}"); sys.exit(1)
 print("VARIETY: PASS")

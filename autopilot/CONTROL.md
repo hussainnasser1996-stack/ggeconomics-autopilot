@@ -9,7 +9,7 @@ extra_slots_utc: ["14:00", "12:00"]   # CEO 29 Nov: b 17:30→14:00 (slot rotati
 # 30 Nov: changing a slot hour above? Also change the cron hours in .github/workflows/slot.yml (eng branch), or Instagram posts for the new slot wait up to 6 h for the monitor.
 carousel_days: []   # CEO 30 Nov: E4 killed (every delivered carousel reach 0-1); was [Mon, Wed, Fri]
 longform_day: Sun           # phase 2: needs the new channel's YouTube API token
-focus_this_week: "28 Dec-10 Jan: E15 FORMAT MIX (owner, 27 Dec; GROWTH.md). One COST, one GUESS, one RECEIPT a day, slots per the E15 table. E14 withdrawn. COST topics already promised or dated: 28 Dec AC Origins; 30 Dec cheapest hour of 2026; 2 Jan Steam Awards Hall of Fame winner; prefer ≤ 20¢/h. Steam sale ends 4 Jan 18:00 UTC: E8 deadline line only on the 3 Jan COST post."   # owner 27 Dec
+focus_this_week: "28 Dec-11 Jan: E15 FIVE FORMATS (owner, 27 Dec; GROWTH.md): cost, guess, receipt, story, thennow; 3 different ones a day, slots per the E15 table. E14 withdrawn. COST topics already promised or dated: 28 Dec AC Origins; 31 Dec cheapest hour of 2026; 2 Jan Steam Awards Hall of Fame winner; prefer ≤ 20¢/h. Steam sale ends 4 Jan 18:00 UTC: E8 deadline line only on the 3 Jan COST post."   # owner 27 Dec
 launch_window_until: 2026-11-23   # posts_per_day is raised to 3 until this date
 skip_dates: []
 max_short_seconds: 35
