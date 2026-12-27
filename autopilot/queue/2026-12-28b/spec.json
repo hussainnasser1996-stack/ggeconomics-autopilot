@@ -1,0 +1,61 @@
+{
+ "spec": {
+  "tag": "GUESS THE BUDGET",
+  "headline": "WHAT DID THE WITCHER 3 |COST TO MAKE?|",
+  "topic": "E15 GUESS slot. The Witcher 3 total cost 306M PLN (~$81M) incl. marketing, CD Projekt CEO Adam Kicinski, 2015 briefing (PC Gamer, GameSpot, GamingBolt). Sales: over 65 million copies (CD Projekt Q1 2026 report; KitGuru, PC Gamer); 60M as of 28 May 2025 (CD Projekt). Answer index 2 (dry test used 1).",
+  "vo": "vo/d_2026_12_28b/vo.wav",
+  "timelinePath": "vo/d_2026_12_28b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "quiz",
+    "line": "hook",
+    "options": [
+     "$15M",
+     "$40M",
+     "$81M"
+    ]
+   },
+   {
+    "kind": "quiz",
+    "line": "pick",
+    "options": [
+     "$15M",
+     "$40M",
+     "$81M"
+    ],
+    "timer": true
+   },
+   {
+    "kind": "quiz",
+    "line": "reveal",
+    "options": [
+     "$15M",
+     "$40M",
+     "$81M"
+    ],
+    "answer": 2,
+    "note": "306M zloty incl. marketing · CD Projekt, 2015"
+   },
+   {
+    "kind": "big",
+    "line": "fact",
+    "value": "65M+",
+    "label": "copies sold",
+    "note": "CD Projekt, 2026"
+   }
+  ],
+  "credit": "GAMEPLAY: CD PROJEKT RED · DATA: CD PROJEKT, PC GAMER, KITGURU",
+  "endLine": "DID YOU GET IT RIGHT?",
+  "accent": "#3AE0FF",
+  "pace": 1.6,
+  "look": "guess",
+  "noCaptions": true
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "d_2026_12_28b",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Guess what The Witcher 3 cost to make"
+  },
+  {
+   "id": "pick",
+   "text": "Lock in your answer",
+   "secs": 3
+  },
+  {
+   "id": "reveal",
+   "text": "It cost $81M, marketing included"
+  },
+  {
+   "id": "fact",
+   "text": "Then it sold over 65 million copies"
+  },
+  {
+   "id": "q",
+   "text": "Did you get it right?"
+  }
+ ]
+}

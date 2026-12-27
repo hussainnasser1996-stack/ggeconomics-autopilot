@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #110",
+  "headline": "AC ORIGINS IN THE SALE: |30¢/HR|",
+  "topic": "E15 COST slot (promised in the 27b comment). Assassin's Creed Origins, Steam US appid 582160: $8.99 (85% off $59.99; appdetails cc=us 27 Dec 14:30 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, so E8 n/a) ÷ HLTB main ~30 h (Dekudeals 30; Epicdope 30, CyberPost ~30; topics.md) = 30¢/h (8.99/30 = 0.2997). Full $59.99 = $2.00/h. vs ~$12 / 2 h = $6/h movie.",
+  "vo": "vo/d_2026_12_28c/vo.wav",
+  "timelinePath": "vo/d_2026_12_28c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "30¢/HR",
+    "label": "AC Origins, main story",
+    "note": "$8.99 ÷ 30 h to beat · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "30¢/HR",
+     "label": "AC ORIGINS"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: UBISOFT · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true,
+  "look": "cost"
+ }
+}

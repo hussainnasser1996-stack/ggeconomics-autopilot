@@ -1,0 +1,67 @@
+{
+ "title": "How Much Did The Witcher 3 Cost to Make? Guess",
+ "caption": "CD Projekt said The Witcher 3 cost 306 million zloty to make, about $81 million with marketing included (2015). It has since sold over 65 million copies.\nWhat was your guess?\n\nSources: CD Projekt (2015 briefing, Q1 2026 report); PC Gamer; GameSpot; KitGuru",
+ "ig_first_line": "One of the best RPGs ever made. Guess what it cost CD Projekt before you look.",
+ "hashtags": [
+  "#Witcher3",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#gamebudget"
+ ],
+ "title_candidates": [
+  {
+   "t": "How Much Did The Witcher 3 Cost to Make? Guess",
+   "score": 9
+  },
+  {
+   "t": "Guess The Witcher 3's Budget",
+   "score": 7
+  },
+  {
+   "t": "Witcher 3 Budget: Can You Guess It?",
+   "score": 7
+  },
+  {
+   "t": "What The Witcher 3 Really Cost to Make",
+   "score": 7
+  },
+  {
+   "t": "Guess What This RPG Cost to Make",
+   "score": 5
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Cuánto costó hacer The Witcher 3? Adivina"
+  },
+  "pt-BR": {
+   "title": "Quanto custou fazer The Witcher 3? Adivinhe"
+  },
+  "ar": {
+   "title": "كم كلفت صناعة The Witcher 3؟ خمّن"
+  },
+  "hi": {
+   "title": "The Witcher 3 बनाने में कितना खर्च हुआ? अंदाज़ा लगाओ"
+  },
+  "id": {
+   "title": "Berapa Biaya Membuat The Witcher 3? Tebak"
+  }
+ },
+ "keywords": [
+  "witcher 3 budget",
+  "how much did the witcher 3 cost to make",
+  "witcher 3 sales"
+ ],
+ "hook_style": "question",
+ "series": "news",
+ "format": "guess",
+ "music": "library",
+ "music_mood": "quiz",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "market_ref": "Dexerto: Guess the NBA Moment (334K vs 13K channel median; GROWTH E15 market read 27 Dec)",
+ "experiment": {
+  "E15": "guess"
+ }
+}
