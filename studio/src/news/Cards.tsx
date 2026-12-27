@@ -31,9 +31,10 @@ const Note: React.FC<{ text?: string; local: number; u: number }> = ({ text, loc
     </div>
   ) : null;
 
+/** 27 Dec: no backdropFilter here. Headless Chrome dropped the whole card on some frames (flicker), old and new Remotion alike */
 const Panel: React.FC<{ children: React.ReactNode; u: number; out: number }> = ({ children, u, out }) => (
   <div style={{
-    background: "rgba(7,7,11,0.78)", backdropFilter: "blur(14px)", border: `${2 * u}px solid ${C.line}`,
+    background: "rgba(7,7,11,0.86)", border: `${2 * u}px solid ${C.line}`,
     borderRadius: 26 * u, padding: `${38 * u}px ${44 * u}px`, display: "flex", flexDirection: "column", alignItems: "center",
     boxShadow: `0 ${30 * u}px ${80 * u}px rgba(0,0,0,0.55)`, opacity: out, transform: `scale(${0.96 + 0.04 * out})`,
   }}>

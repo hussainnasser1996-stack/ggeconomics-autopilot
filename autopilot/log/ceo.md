@@ -38,6 +38,7 @@
 - Fixed: build.yml merged any eng/* branch that touched autopilot/queue/ into main before the engineering gate had tested it.
 - Tools refreshed 27 Dec: Remotion 4.0.290 → 4.0.551. Each format has its own cut style and colour grade (spec `look`). Narration slowed 1.25 → 1.0 (231 → 195 words a minute; measured winners 159-209).
 - Tools checked and not adopted: HyperFrames (Remotion alternative; would mean rewriting every template), Phonon 31M voice (Apache 2.0, CPU; sample sent to the owner, his choice).
+- Fixed: number cards could vanish on some frames (backdrop blur in headless Chrome; reproduced locally on old and new Remotion, gone without the blur). Never use backdropFilter in the studio.
 - Judge on 14 Jan with E15's rule.
 
 ## 2026-12-27 · weekly CEO review (week 21-27 Dec)
