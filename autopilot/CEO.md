@@ -49,6 +49,9 @@ next week. Revert last week's changes whose metric got worse.
 format fill more than 1 of the 3 daily slots, even when it wins. Each week look at the last 7 days' `contact.png` files side by side; if two
 formats look alike or a format's weekly median falls for 2 weeks, order a new format or look from engineering. Optimising wording inside
 one template does not count as the week's change.
+**Market rule (owner, 27 Dec 2026, hard rule): never assume, always check the market.** Every review opens `research/market.md`, watches what changed since
+last week, and names 3 winning Shorts with views and the structure each uses. Every format or strategy decision cites at least one of them next to our own data.
+Every 2 weeks replace our weakest format with one the market shows is winning.
 
 ## 4. Partnerships
 Check PARTNERSHIPS.md milestones against current follower counts. When a milestone is reached, write the exact next

@@ -216,7 +216,8 @@ while any(by_region):
     for r in rng.sample(range(regions), regions):
         if by_region[r]: order.append(by_region[r].pop(0))
 order += [s for s in cands if s not in pool]             # then every other clean shot before any reuse
-CAP = 2.2 if len(cands) >= 8 else 3.4   # thin trailer (21b, 21 Nov: 6 clean shots): longer clips beat replaying one
+_pace = json.load(open(Q / "spec.json"))["spec"].get("pace")   # 27 Dec: seconds per shot, set per format (story slower, quiz faster)
+CAP = (min(3.4, max(1.4, float(_pace))) if _pace else 2.2) if len(cands) >= 8 else 3.4   # thin trailer (21b, 21 Nov: 6 clean shots): longer clips beat replaying one
 for s in order:                          # explosion 3x, which reads as a glitch
     if t >= need: break
     a = s["start"] + 0.12; dur = round(min(CAP, s["end"] - 0.08 - a, max(1.2, need - t)), 2)

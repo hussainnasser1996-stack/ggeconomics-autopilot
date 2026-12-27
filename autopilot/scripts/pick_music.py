@@ -12,8 +12,18 @@ recent = []
 for q in sorted((GN / "autopilot/queue").iterdir(), reverse=True):
     if q.name != D and (q / "music.json").exists(): recent.append(json.load(open(q / "music.json"))["file"])
     if len(recent) >= 4: break
-pool = [f for f in lib if Path(f).name not in recent] or lib
 post = json.load(open(Q / "post.json")) if (Q / "post.json").exists() else {}
+# 27 Dec (owner: "different music"): every library track was the same epic/rock mood. post.json music_mood = quiz | lounge | retro | story
+mood = sorted(glob.glob(str(GN / f"assets/music/lib/{post.get('music_mood') or '_'}/*.m4a")))
+lib = mood or lib
+if mood:   # a mood has 4-5 tracks: skip the 3 used last IN THIS MOOD
+    names = {Path(f).name for f in mood}; recent = []
+    for q in sorted((GN / "autopilot/queue").iterdir(), reverse=True):
+        if q.name != D and not (q / "dry").exists() and (q / "music.json").exists():
+            n = json.load(open(q / "music.json"))["file"]
+            if n in names: recent.append(n)
+        if len(recent) >= min(3, len(mood) - 1): break
+pool = [f for f in lib if Path(f).name not in recent] or lib
 fr = json.load(open(Q / "footage_resolved.json")) if (Q / "footage_resolved.json").exists() else {}
 is_edit = (Q / "script.json").exists() and json.load(open(Q / "script.json")).get("mode") == "edit"
 GAME = bool((post.get("music") == "game" or (is_edit and post.get("music") != "library")) and fr)   # edits default to the game's soundtrack
