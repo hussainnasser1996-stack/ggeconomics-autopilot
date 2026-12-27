@@ -1,7 +1,7 @@
 {
  "spec": {
-  "tag": "GTA VI \u00b7 YOUR WALLET",
-  "headline": "YOUR |2013\u00a0XBOX\u00a0ONE| CAN PLAY GTA 6",
+  "tag": "GTA VI · YOUR WALLET",
+  "headline": "YOUR |2013 XBOX ONE| CAN PLAY GTA 6",
   "topic": "GTA 6 streams to Xbox One via Xbox Cloud Gaming at launch",
   "vo": "vo/d_2099_12_31/vo.wav",
   "timelinePath": "vo/d_2099_12_31/timeline.json",
@@ -18,7 +18,7 @@
     "line": "hook",
     "value": "2013",
     "label": "your Xbox One, on day one",
-    "note": "via Xbox Cloud Gaming \u00b7 Rockstar, 10 Nov",
+    "note": "via Xbox Cloud Gaming · Rockstar, 10 Nov",
     "color": "#D4FF3A"
    },
    {
@@ -51,18 +51,21 @@
      "value": "+ CLOUD",
      "label": "GAME PASS OR PAID HOURS"
     },
-    "note": "Rockstar pricing \u00b7 Xbox Cloud Gaming terms"
+    "note": "Rockstar pricing · Xbox Cloud Gaming terms"
    },
    {
     "kind": "big",
     "line": "hours",
     "value": "5 HRS",
     "label": "cloud a month on Game Pass Essential",
-    "note": "Premium 10 \u00b7 Ultimate 15 (Digital Trends)",
+    "note": "Premium 10 · Ultimate 15 (Digital Trends)",
     "color": "#D4FF3A"
    }
   ],
-  "credit": "FOOTAGE: ROCKSTAR GAMES \u00b7 DATA: ROCKSTAR, XBOX, DEXERTO, DIGITAL TRENDS",
-  "endLine": "LAUNCH WEEK \u00b7 FOLLOW FOR DAY ONE"
+  "credit": "FOOTAGE: ROCKSTAR GAMES · DATA: ROCKSTAR, XBOX, DEXERTO, DIGITAL TRENDS",
+  "endLine": "LAUNCH WEEK · FOLLOW FOR DAY ONE",
+  "look": "story",
+  "accent": "#FF6B4A",
+  "pace": 3.0
  }
 }

@@ -31,6 +31,8 @@ different format (see the format menu). Do steps 2–6 once per post.
 | receipt | narrated | "#FFB23A" amber | "library" + "lounge" | 2.2 | 18-28 s |
 | story | narrated | "#FF6B4A" orange | "library" + "story" | 3.0 | 28-38 s |
 | thennow | none (`"mode": "edit"`) | "#B58CFF" violet | "library" + "retro" | 2.0 | 12-16 s |
+Also set spec `"look"` to the format name ("cost", "guess", "receipt", "story", "thennow"): it sets the cut style and colour grade. For thennow the footage
+plays in old-film tones until the line with id `now`, then turns to full colour, so that id must be exactly `now`.
 `series`: "cost_per_hour" for cost, "news" for the others ("gta6" if it is about GTA). Narrated = no `mode` field; step 3's voice rules apply, except the
 sign-off: do NOT end on "That's the game. GG.", end on the line that loops into the hook or on the question. Never `endCard`.
 
@@ -147,8 +149,9 @@ they carry other creators' voices and burned-in text).
   (dated `Use:` windows, the hook, what to verify) for the coming week: launches, earnings dates, price changes, events.
 
 ## 3. Script → `autopilot/queue/D/script.json`
-`{"id": "d_<D with dashes → underscores>", "voice": "am_liam", "speed": 1.25, "gap": 0.12, "lines": [{"id": "hook", "text": "..."}, ...]}`
-4–6 lines, 20–28 s spoken (~55–90 words at this speed). Line 1 = the hook WITH the number, under 12 words, about the viewer
+`{"id": "d_<D with dashes → underscores>", "voice": "am_liam", "speed": 1.0, "gap": 0.12, "lines": [{"id": "hook", "text": "..."}, ...]}`
+Speed stays 1.0 (about 195 words a minute). Measured 27 Dec: 1.25 ran at 231, while the winning Shorts we measured run at 159-209; ours was too fast to follow.
+4–6 lines, 18–28 s spoken (~55–85 words at this speed); STORY has its own length above. Line 1 = the hook WITH the number, under 12 words, about the viewer
 (you / your / your money). Last line: `{"id": "out", "text": "That's the game. GG.", "say": "That's the game. Gee gee."}`.
 Originality (YouTube's 1 Oct 2026 Shorts update cuts reach for re-uploads; its Creator Liaison said narration that only
 describes the footage does not count as original): every line must add a number, a calculation, a comparison or a verdict.
