@@ -8,22 +8,22 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-28c | 91 | 116 | — | — | 207 | Is AC Origins Worth It in 2026? 30¢ an Hour |
-| 2026-12-28b | 0 | — | — | — | 0 | How Much Did The Witcher 3 Cost to Make? Guess |
+| 2026-12-28c | 263 | 118 | — | — | 381 | Is AC Origins Worth It in 2026? 30¢ an Hour |
+| 2026-12-28b | 50 | 98 | — | — | 148 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28 | 0 | — | — | — | 0 | Every Dark Souls Game Costs You $164.96 |
-| 2026-12-27c | 343 | 118 | — | 101 | 562 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
+| 2026-12-27c | 349 | 118 | — | 101 | 568 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-27b | 217 | 107 | — | 100 | 424 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
-| 2026-12-27 | 891 | 134 | — | 0 | 1025 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
+| 2026-12-27 | 884 | 134 | — | 0 | 1018 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-26c | 477 | 145 | — | 337 | 959 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-26b | 879 | 124 | — | 251 | 1254 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
 | 2026-12-26 | 63 | 126 | — | 156 | 345 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
-| 2026-12-25c | 478 | 133 | — | 486 | 1097 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
-| 2026-12-25b | 280 | 121 | — | 41 | 442 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
+| 2026-12-25c | 479 | 133 | — | 486 | 1098 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
+| 2026-12-25b | 279 | 121 | — | 41 | 441 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
 | 2026-12-25 | 113 | 124 | — | 293 | 530 | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
-| 2026-12-24c | 638 | 127 | — | 470 | 1235 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an Hour |
+| 2026-12-24c | 639 | 127 | — | 470 | 1236 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an Hour |
 | 2026-12-24b | 373 | 114 | — | 393 | 880 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an Hour |
 | 2026-12-24 | 206 | 130 | — | 315 | 651 | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
-| 2026-12-23c | 407 | 115 | — | 450 | 972 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
+| 2026-12-23c | 408 | 115 | — | 450 | 973 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
 | 2026-12-23b | 396 | 125 | — | 150 | 671 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
 | 2026-12-23 | 230 | 140 | — | 296 | 666 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-22c | 554 | 151 | — | 412 | 1117 | Is Cuphead Worth It in 2026? $1.33 an Hour |
@@ -35,7 +35,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-20c | 814 | 157 | — | 527 | 1498 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-20b | 249 | 143 | — | 354 | 746 | Is Hades Worth It in 2026? 27¢ an Hour |
 | 2026-12-20 | 2 | 144 | — | 10 | 156 | GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour |
-| 2026-12-19c | 388 | 120 | — | 391 | 899 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-19c | 385 | 120 | — | 391 | 896 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-19b | 373 | 134 | — | — | 507 | Is Sekiro Worth It in 2026? $1 an Hour |
 | 2026-12-19 | 53 | 134 | — | — | 187 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-18c | 710 | 150 | — | — | 860 | Elden Ring Costs You 65¢ an Hour. Worth It? |
@@ -61,7 +61,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-12 | 143 | 122 | — | — | 265 | GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour |
 | 2026-12-11c | — | — | — | — | 0 | Crimson Desert Costs You 99¢ an Hour. Worth It? |
 | 2026-12-11b | — | — | — | — | 0 | Days Gone Costs You $1.10 an Hour. Worth It? |
-| 2026-12-11 | — | 148 | — | — | 148 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
+| 2026-12-11 | — | — | — | — | 0 | GTA 6 vs Expedition 33: $1.48 vs $1.63 an Hour |
 | 2026-12-10c | — | — | — | — | 0 | Fallout 4 Costs You 71¢ an Hour. Worth It? |
 | 2026-12-10b | — | — | — | — | 0 | The Last of Us 2 Costs You $2.17 an Hour. Worth It? |
 | 2026-12-10 | — | — | — | — | 0 | GTA 6 Goes for 8 Awards Tonight. $1.51 an Hour |
@@ -141,25 +141,25 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | 91 | — | — | — | — | — | 0 | — | — | Is AC Origins Worth It in 2026? 30¢ an Hour |
-| 2026-12-27 | 891 | — | — | — | — | — | 3 | — | — | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
+| 2026-12-28 | 50 | — | — | — | — | — | 0 | — | — | How Much Did The Witcher 3 Cost to Make? Guess |
+| 2026-12-28 | 263 | — | — | — | — | — | 2 | — | — | Is AC Origins Worth It in 2026? 30¢ an Hour |
+| 2026-12-27 | 884 | — | — | — | — | — | 3 | — | — | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-27 | 0 | — | — | — | — | — | 0 | — | — | Every Dark Souls Game Costs You $164.96 |
-| 2026-12-27 | 0 | — | — | — | — | — | 0 | — | — | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-27 | 0 | — | — | — | — | — | 0 | — | — | [replaced] Every Dark Souls Game Costs You $164.96 |
 | 2026-12-27 | 217 | — | — | — | — | — | 2 | — | — | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
-| 2026-12-27 | 343 | — | — | — | — | — | 1 | — | — | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
+| 2026-12-27 | 349 | — | — | — | — | — | 1 | — | — | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-26 | 63 | — | — | — | — | — | 0 | — | — | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-26 | 879 | — | — | — | — | — | 2 | — | — | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
 | 2026-12-26 | 477 | — | — | — | — | — | 5 | — | — | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-25 | 113 | 75.2 | 9 | 119 | 114 | 0.37 | 0 | 0 | 0 | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
-| 2026-12-25 | 280 | 74.6 | 8 | 126 | 110 | 0.47 | 2 | 0 | 0 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
-| 2026-12-25 | 478 | 74.4 | 8 | 120 | 105 | 0.48 | 0 | 0 | 0 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
+| 2026-12-25 | 279 | 74.6 | 8 | 126 | 110 | 0.47 | 2 | 0 | 0 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
+| 2026-12-25 | 479 | 74.4 | 8 | 120 | 105 | 0.48 | 0 | 0 | 0 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
 | 2026-12-24 | 206 | 56.6 | 7 | 105 | 102 | 0.13 | 1 | 0 | 0 | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
 | 2026-12-24 | 373 | 62.0 | 7 | 109 | 103 | 0.21 | 2 | 0 | 0 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an Hour |
-| 2026-12-24 | 638 | 209.9 | 27 | 263 | 251 | 0.65 | 1 | 0 | 0 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an Hour |
+| 2026-12-24 | 639 | 209.9 | 27 | 263 | 251 | 0.65 | 1 | 0 | 0 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an Hour |
 | 2026-12-23 | 230 | 79.1 | 10 | 125 | 118 | 0.49 | 0 | 0 | 0 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-23 | 396 | 70.6 | 8 | 118 | 102 | 0.42 | 0 | 0 | 0 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23 | 407 | 74.5 | 8 | 117 | 104 | 0.43 | 0 | 0 | 0 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
+| 2026-12-23 | 408 | 74.5 | 8 | 117 | 104 | 0.43 | 0 | 0 | 0 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
 | 2026-12-22 | 162 | 72.7 | 9 | 125 | 112 | 0.47 | 0 | 0 | 0 | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
 | 2026-12-22 | 266 | 80.7 | 9 | 121 | 108 | 0.48 | 0 | 0 | 0 | Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour |
 | 2026-12-22 | 554 | 80.2 | 9 | 125 | 111 | 0.45 | 2 | 0 | 0 | Is Cuphead Worth It in 2026? $1.33 an Hour |
@@ -171,7 +171,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-20 | 814 | 116.5 | 13 | 163 | 149 | 0.69 | 2 | 0 | 0 | Is Stardew Valley Worth It in 2026? 17¢ an Hour |
 | 2026-12-19 | 53 | 62.8 | 8 | — | — | — | 1 | 0 | 0 | GTA 6 vs Hogwarts Legacy: $1.43 vs 22¢ an Hour |
 | 2026-12-19 | 373 | 88.0 | 10 | 145 | 119 | 0.66 | 3 | 0 | 0 | Is Sekiro Worth It in 2026? $1 an Hour |
-| 2026-12-19 | 388 | 81.0 | 9 | 124 | 111 | 0.53 | 2 | 0 | 0 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
+| 2026-12-19 | 385 | 81.0 | 9 | 124 | 111 | 0.53 | 2 | 0 | 0 | Is Portal 2 Worth It in 2026? 23¢ an Hour |
 | 2026-12-18 | 141 | 52.3 | 6 | 107 | 100 | 0.11 | 1 | 0 | 0 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
 | 2026-12-18 | 799 | 86.5 | 10 | 125 | 114 | 0.55 | 3 | 0 | 0 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 710 | 87.4 | 10 | 129 | 119 | 0.57 | 7 | 0 | 0 | Elden Ring Costs You 65¢ an Hour. Worth It? |
@@ -197,7 +197,8 @@ Traffic sources (all time): SHORTS 12310, YT_SEARCH 5934, YT_OTHER_PAGE 344, YT_
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | reel | 116 | 89 | 0 | 0 | 0 | 0 | 4.3 | Ancient Egypt for $8.99. AC Origins works out to 30¢ an hour |
+| 2026-12-28 | reel | 98 | 78 | 0 | 0 | 0 | 0 | 4.7 | One of the best RPGs ever made. Guess what it cost CD Projek |
+| 2026-12-28 | reel | 118 | 103 | 0 | 0 | 0 | 0 | 4.3 | Ancient Egypt for $8.99. AC Origins works out to 30¢ an hour |
 | 2026-12-27 | reel | 134 | 114 | 0 | 0 | 0 | 0 | 5.7 | $9.99 for 38 hours of Death Stranding vs $79.99 for GTA 6. P |
 | 2026-12-27 | reel | 107 | 99 | 0 | 0 | 0 | 0 | 3.0 | Got a $20 gift card? $3.99 of it buys 17 hours as Batman. Th |
 | 2026-12-27 | reel | 118 | 104 | 1 | 0 | 0 | 0 | 5.1 | $1.99 for 30 hours of Borderlands 2. That's 7¢ an hour, chea |
@@ -246,7 +247,6 @@ Traffic sources (all time): SHORTS 12310, YT_SEARCH 5934, YT_OTHER_PAGE 344, YT_
 | 2026-12-12 | reel | 122 | 105 | 0 | 0 | 0 | 0 | 4.9 | Game of the Year, 8 trophies, and it costs you $1.48 an hour |
 | 2026-12-12 | reel | 137 | 110 | 0 | 0 | 0 | 0 | 6.3 | 18 hours of zombie parkour for $2.49. Dying Light costs you  |
 | 2026-12-12 | reel | 131 | 106 | 0 | 0 | 0 | 0 | 7.3 | 46.5 hours of monster hunting for $7.79: that's 17 cents an  |
-| 2026-12-11 | reel | 148 | 119 | 0 | 0 | 0 | 0 | 8.2 | The new Game of the Year costs you less per hour than last y |
 
 ## Instagram via Buffer (old view)
 | sent | views | reach | likes | comments | shares | saves | follows | avg watch s | post |
@@ -306,4 +306,4 @@ Traffic sources (all time): SHORTS 12310, YT_SEARCH 5934, YT_OTHER_PAGE 344, YT_
 | 2026-12-20 | 10 | 9 | 0 | 0 | 0 | 3.24 | Fallout 4 is $4.99 this week. GTA 6 is still $79.99. Here's  |
 | 2026-12-19 | 391 | 390 | 3 | 0 | 0 | 2.93 | Portal 2 costs less than a coffee this week: $1.99 for 8.5 h |
 
-Notes: REACH ALARM: tiktok 0 views: $9.99 for 38 hours of Death Stranding vs | instagram 0 views: $9.99 for 38 hours of Death Stranding vs | youtube 0 views after 24h: Every Dark Souls Game Costs You $164.96 | youtube 0 views after 24h: How Much Did The Witcher 3 Cost to Make? | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 2 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour
+Notes: REACH ALARM: tiktok 0 views: $9.99 for 38 hours of Death Stranding vs | instagram 0 views: $9.99 for 38 hours of Death Stranding vs | youtube 0 views after 24h: Every Dark Souls Game Costs You $164.96 | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 2 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour

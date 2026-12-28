@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-28 13:24 UTC · took 7 s
+# Delivery check · 2026-12-28 15:09 UTC · took 8 s
 
 ## Problems
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1514 (public repo: free, no cap)
 | 2026-12-28 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28b | youtube_short | direct (own API) | 2026-12-28T14:00:00.000Z | https://www.youtube.com/shorts/DB5eidnCtp8 | How Much Did The Witcher 3 Cost to Make? Guess |
-| 2026-12-28b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Witcher 3 Cost to Make? Guess |
-| 2026-12-28b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Witcher 3 Cost to Make? Guess |
+| 2026-12-28b | instagram_reel | sent | 2026-12-28T14:06:47.918Z | https://www.instagram.com/reel/DhfrMQeBbht/ | How Much Did The Witcher 3 Cost to Make? Guess |
+| 2026-12-28b | tiktok_video | sent | 2026-12-28T14:05:09.742Z | https://tiktok.com/@ggeconomics/video/7724355313930947841 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28c | youtube_short | direct (own API) | 2026-12-28T12:00:00.000Z | https://www.youtube.com/shorts/6MGOMDzCeh8 | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28c | instagram_reel | sent | 2026-12-28T12:07:16.660Z | https://www.instagram.com/reel/Dhfdap5h2Og/ | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28c | tiktok_video | sent | 2026-12-28T12:03:24.458Z | https://tiktok.com/@ggeconomics/video/7724324096091131144 | Is AC Origins Worth It in 2026? 30¢ an Hour |
