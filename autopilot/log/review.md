@@ -1,5 +1,12 @@
 # Review log (newest first; written nightly by the autopilot)
 
+## 2026-12-28 (00:15 UTC scheduled run; all 3 slots were already written 27 Dec and are booked, so review only, nothing rebuilt)
+- DISTRIBUTION (on top): market.md refreshed 28 Dec 00:15Z (fresh). No Short past 24 h is under 50 YouTube views except the old 20 Dec main (0, owner item 7 in ceo.md still open). REACH ALARM in Notes: TikTok 0 on the 26 Dec main (GTA vs Portal 2); 25 Dec and 22 Dec showed the same 0 and then filled in a day later, so read lag until it is still 0 at 48 h. 27 Dec main 0 is a read taken before it went live.
+- YouTube (fresh reads, under 24 h): 27c Borderlands 2 7¢ 252, 27b Arkham Knight 23¢ 186; 26b Disco Elysium 17¢ 610 and 26c Persona 5 Royal 445 at ~36 h, 26 Dec main 53. Retention landed for 25 Dec: 25c Cyberpunk 0.48 at 3 s (74% avg view), 25b Ghost 0.47, 25 main GTA vs Terraria 0.37. The versus main is again the weakest hold and the weakest views; E15 retires that format today, so this is the last data point.
+- Comments: inbox empty. Subs: YouTube 23 (+0); subs+ 0 on all 25 Dec posts.
+- DECISION: no change to today's 3 posts (Witcher 3 GUESS 14:00, AC Origins COST 12:00, Dark Souls RECEIPT 23:00), which already follow the E15 table. From 29 Dec the brain writes STORY (c), THENNOW (b), COST (main) per E15.
+- EXPERIMENTS: E15 day 1: cost 1, guess 1, receipt 1, story 0, thennow 0 (none published yet); decide 14 Jan · E13 B median 542 vs A 367 at 48 h (6 mature each), subs+ B 1 vs A 0; decide 31 Dec on 7-day subs · E5 extended, decide 10 Jan.
+
 ## 2026-12-28 (run early, 27 Dec ~14:30 UTC, for 2026-12-28, all 3 slots; Monday; first E15 day)
 - DISTRIBUTION (on top): market.md is fresh (27 Dec 14:20Z). No Short past 24 h is under 50 YouTube views except the old 20 Dec main (0, owner item 7 in ceo.md still open); 26 Dec main GTA vs Portal 2 is 38 at ~40 h, the weakest main of the run, and the 27 Dec posts are pre-slot reads.
 - YouTube (2-10 days): b/c cost-per-hour posts 20-26 Dec sit at 239-884 (best 21b Terraria 884, 21c Divinity 845, 20c Stardew 810); the GTA versus mains 2-228. Every one of the last 21 posts was the same cost-per-hour template (variety.py: cost 19 of 21 before today), which is what E15 now breaks.
