@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-27 22:38 UTC · took 5 s
+# Delivery check · 2026-12-28 03:09 UTC · took 7 s
 
 ## Problems
 - none
@@ -11,22 +11,13 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1591 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1540 (public repo: free, no cap)
 
 ## Actions taken
 - none
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-22 | youtube_short | direct (own API) | 2026-12-22T23:00:00.000Z | https://www.youtube.com/shorts/lMfloJCQREw | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
-| 2026-12-22 | instagram_reel | sent | 2026-12-22T23:05:23.362Z | https://www.instagram.com/reel/DhRMI0ECYbo/ | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
-| 2026-12-22 | tiktok_video | sent | 2026-12-22T23:03:03.039Z | https://tiktok.com/@ggeconomics/video/7722267580840398087 | GTA 6 vs Red Dead 2: $1.42 vs 29¢ an Hour |
-| 2026-12-22b | youtube_short | direct (own API) | 2026-12-22T14:00:00.000Z | https://www.youtube.com/shorts/iCKEWLgqhes | Is Horizon Forbidden West Worth It in 2026? $1.05  |
-| 2026-12-22b | instagram_reel | sent | 2026-12-22T14:05:10.689Z | https://www.instagram.com/reel/DhQOO4MPAIs/ | Is Horizon Forbidden West Worth It in 2026? $1.05  |
-| 2026-12-22b | tiktok_video | sent | 2026-12-22T14:04:47.419Z | https://tiktok.com/@ggeconomics/video/7722128508553628948 | Is Horizon Forbidden West Worth It in 2026? $1.05  |
-| 2026-12-22c | youtube_short | direct (own API) | 2026-12-22T12:00:00.000Z | https://www.youtube.com/shorts/iCGfWcp0lDs | Is Cuphead Worth It in 2026? $1.33 an Hour |
-| 2026-12-22c | instagram_reel | sent | 2026-12-22T12:04:54.742Z | https://www.instagram.com/reel/DhQAgRkFreB/ | Is Cuphead Worth It in 2026? $1.33 an Hour |
-| 2026-12-22c | tiktok_video | sent | 2026-12-22T12:03:13.249Z | https://tiktok.com/@ggeconomics/video/7722097466912410901 | Is Cuphead Worth It in 2026? $1.33 an Hour |
 | 2026-12-23 | youtube_short | direct (own API) | 2026-12-23T23:00:00.000Z | https://www.youtube.com/shorts/PZo_AwS8ACM | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-23 | instagram_reel | sent | 2026-12-23T23:05:53.314Z | https://www.instagram.com/reel/DhTw11SMi8d/ | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-23 | tiktok_video | sent | 2026-12-23T23:03:16.335Z | https://tiktok.com/@ggeconomics/video/7722638579607883016 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
@@ -64,8 +55,8 @@ GitHub Actions minutes used this month: ~1591 (public repo: free, no cap)
 | 2026-12-26c | instagram_reel | sent | 2026-12-26T12:03:56.580Z | https://www.instagram.com/reel/DhaTntawC0z/ | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-26c | tiktok_video | sent | 2026-12-26T12:03:08.032Z | https://tiktok.com/@ggeconomics/video/7723581798189501716 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-27 | youtube_short | direct (own API) | 2026-12-27T23:00:00.000Z | https://www.youtube.com/shorts/5WDlSb7ZMQQ | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
-| 2026-12-27 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
-| 2026-12-27 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
+| 2026-12-27 | instagram_reel | sent | 2026-12-27T23:07:28.731Z | https://www.instagram.com/reel/DheEE_4Fv5t/ | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
+| 2026-12-27 | tiktok_video | sent | 2026-12-27T23:03:46.376Z | https://tiktok.com/@ggeconomics/video/7724122986864758024 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-27b | youtube_short | direct (own API) | 2026-12-27T14:00:00.000Z | https://www.youtube.com/shorts/xsa-KgRBa6k | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
 | 2026-12-27b | instagram_reel | sent | 2026-12-27T14:04:44.038Z | https://www.instagram.com/reel/DhdGKuihg-4/ | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
 | 2026-12-27b | tiktok_video | sent | 2026-12-27T14:04:54.894Z | https://tiktok.com/@ggeconomics/video/7723983692367990034 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
