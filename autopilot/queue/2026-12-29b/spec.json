@@ -1,0 +1,58 @@
+{
+ "spec": {
+  "tag": "SKYRIM · THEN VS NOW",
+  "headline": "SKYRIM'S PRICE: |2011 VS 2026|",
+  "topic": "E15 THENNOW slot. Skyrim launch 11 Nov 2011 at $59.99 US (RPGFan; eTeknix MSRP; AFP/Phys.org '$60'). Now: Skyrim Special Edition, Steam appid 489830, $7.99 (80% off $39.99; appdetails cc=us 29 Dec 00:40 UTC; Winter Sale to 4 Jan). CPI-U (BLS CUUR0000SA0) Nov 2011 226.230 → Nov 2026 336.040: 59.99 × 336.040/226.230 = $89.11. 7.99/89.11 = 9.0%.",
+  "vo": "vo/d_2026_12_29b/vo.wav",
+  "timelinePath": "vo/d_2026_12_29b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "date",
+    "line": "hook",
+    "small": "2011",
+    "big": "$59.99",
+    "note": "launch price, US · RPGFan, AFP"
+   },
+   {
+    "kind": "date",
+    "line": "now",
+    "small": "2026",
+    "big": "$7.99",
+    "note": "Special Edition · Steam sale, 80% off $39.99"
+   },
+   {
+    "kind": "pair",
+    "line": "real",
+    "a": {
+     "value": "$59.99",
+     "label": "2011 PRICE"
+    },
+    "b": {
+     "value": "$89",
+     "label": "IN 2026 MONEY"
+    },
+    "note": "BLS CPI, Nov 2011 → Nov 2026"
+   },
+   {
+    "kind": "big",
+    "line": "twist",
+    "value": "9%",
+    "label": "of the real launch price",
+    "note": "$7.99 ÷ $89.11 · our math"
+   }
+  ],
+  "credit": "GAMEPLAY: BETHESDA · DATA: STEAM, BLS CPI, RPGFAN",
+  "endLine": "WHICH YEAR WOULD YOU PICK?",
+  "accent": "#B58CFF",
+  "pace": 2.0,
+  "look": "thennow",
+  "noCaptions": true
+ }
+}

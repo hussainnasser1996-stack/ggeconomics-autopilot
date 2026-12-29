@@ -1,0 +1,48 @@
+{
+ "id": "d_2026_12_29c",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "A tiny studio's space game had over 212,000 people playing at once.",
+   "say": "A tiny studio's space game had over two hundred twelve thousand people playing at once."
+  },
+  {
+   "id": "launch",
+   "text": "It was No Man's Sky, August 2016: the biggest Steam launch of the year so far.",
+   "say": "It was No Man's Sky, August twenty sixteen: the biggest Steam launch of the year so far."
+  },
+  {
+   "id": "problem",
+   "text": "But players found a game missing things they had expected."
+  },
+  {
+   "id": "drop",
+   "text": "So they left. Within weeks, almost nine in ten were gone."
+  },
+  {
+   "id": "turn",
+   "text": "Except the studio didn't quit. It kept shipping updates, for free."
+  },
+  {
+   "id": "then",
+   "text": "Then, in September 2025, one more free update landed.",
+   "say": "Then, in September twenty twenty-five, one more free update landed."
+  },
+  {
+   "id": "number",
+   "text": "Over 100,000 people were playing at once again.",
+   "say": "Over a hundred thousand people were playing at once again."
+  },
+  {
+   "id": "since",
+   "text": "Nine years after launch, its biggest Steam crowd since day one."
+  },
+  {
+   "id": "q",
+   "text": "Would you give a game that let you down a second chance?"
+  }
+ ]
+}

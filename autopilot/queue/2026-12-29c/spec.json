@@ -1,0 +1,44 @@
+{
+ "spec": {
+  "tag": "NO MAN'S SKY · THE COMEBACK",
+  "headline": "HOW NO MAN'S SKY WON BACK |100,000 PLAYERS|",
+  "topic": "E15 STORY slot. No Man's Sky (Hello Games). Launch Aug 2016, Steam peak 212,620 concurrent (SteamDB via PC Gamer 'biggest Steam launch this year'; GameSpot; Game Developer 'most successful Steam launch of 2016 so far'). Drop: 88% (PC Gamer), 89% (Shacknews), ~90% about two weeks after launch (TweakTown). Fans 'didn't get what they expected' (Kotaku 2019). Free Voyagers/anniversary update: 98,285 on 1 Sep 2025 (SteamDB via OpenCritic, TweakTown 'highest since launch'), over 100,000 later that week (110,893 on 7 Sep per SteamDB; GamesRadar, ixbt). Updates free (GamesRadar 'yet another free update'). No motives guessed.",
+  "vo": "vo/d_2026_12_29c/vo.wav",
+  "timelinePath": "vo/d_2026_12_29c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "date",
+    "line": "launch",
+    "small": "AUG 2016",
+    "big": "212K",
+    "note": "peak players on Steam · SteamDB via PC Gamer"
+   },
+   {
+    "kind": "big",
+    "line": "drop",
+    "value": "~90%",
+    "label": "of players gone within weeks",
+    "note": "PC Gamer 88% · TweakTown 90%"
+   },
+   {
+    "kind": "big",
+    "line": "number",
+    "value": "100K+",
+    "label": "playing at once, Sep 2025",
+    "note": "SteamDB via TweakTown, GamesRadar"
+   }
+  ],
+  "credit": "GAMEPLAY: HELLO GAMES · DATA: STEAMDB, PC GAMER, TWEAKTOWN, GAMESRADAR",
+  "endLine": "WOULD YOU GIVE IT A SECOND CHANCE?",
+  "accent": "#FF6B4A",
+  "pace": 3.0,
+  "look": "story"
+ }
+}

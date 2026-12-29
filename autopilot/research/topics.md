@@ -10,7 +10,7 @@
 - [guess] How many people made Stardew Valley / how long did it take? (developer interviews; the odd-number-out quiz). Use: 2026-12-28..2027-01-31. Status: open
 - [story] How one man made Stardew Valley alone, and what it went on to sell (Eric Barone; interviews + stardewvalley.net). Use: 2026-12-28..2027-01-31. Status: open
 - [story] How Minecraft's creator sold it to Microsoft, and what the game has sold since. Use: 2026-12-28..2027-01-31. Status: open
-- [story] How No Man's Sky went from refund requests to a comeback with free updates. Use: 2026-12-28..2027-01-31. Status: open
+- [story] How No Man's Sky went from refund requests to a comeback with free updates. Use: 2026-12-28..2027-01-31. Status: used 2026-12-29c (212,620 peak → ~90% gone → 100K+ in Sep 2025; refund angle dropped: no 2-source figure)
 - [story] How Among Us got big two years after launch (InnerSloth interviews). Use: 2026-12-28..2027-01-31. Status: open
 - [story] How Cyberpunk 2077 was pulled from the PlayStation Store and what the rescue cost (CD Projekt reports). Use: 2026-12-28..2027-01-31. Status: open
 - [story] How Terraria's or Hollow Knight's tiny team outsold big studios (developer's own figures). Use: 2026-12-28..2027-01-31. Status: open
@@ -24,6 +24,8 @@
 - [receipt] Every mainline game of a series on Steam today (Dark Souls, Resident Evil, Assassin's Creed, Borderlands), sale total vs full total while the Winter Sale runs. Use: 2026-12-28..2027-01-04. Status: open
 - [receipt] A PS5 or Switch 2 plus one new game plus a year of online: the real first-year bill (official store prices). Use: 2026-12-28..2027-01-31. Status: open
 - [receipt] Dead by Daylight, Destiny 2 or Monster Hunter World with every expansion or cosmetic pack. Use: 2026-12-28..2027-01-31. Status: open
+- [thennow] A famous game's launch price vs its Steam sale price today, in today's money (BLS CPI-U CUUR0000SA0 via api.bls.gov works). Skyrim used 2026-12-29b ($59.99 2011 = $89; $7.99 now). Next: only games with a launch price on 2 period sources (Detroit and Fallout 4 failed that check 29 Dec). Use: 2026-12-30..2027-01-31. Status: open
+- [cost per hour] Kingdom Come: Deliverance used 2026-12-29 main ($4.49 ÷ ~43 h = 10¢; HLTB id unknown, hours via GameStar + Gamepressure). Status: used 2026-12-29
 
 - [wallet] You can play GTA 6 on an Xbox One: Xbox Cloud Gaming streams it to Xbox One and Series X|S from 1 AM ET launch day (TNW, 10 Nov). Hook: "You might not need a new console for GTA 6." Re-verify on Microsoft's own post. Use: 2026-11-17. Status: used 2026-11-17
 - [wallet] Standard $79.99 vs Ultimate $99.99: what the extra $20 buys you (research the Ultimate contents from Rockstar's store page; search summaries list 5 vehicles, 4 weapon variants, cosmetics, shops, a garage, 1 side mission, unverified). Moved off 11-18: wallet ran 11-17, no two pillars in a row. Use: 2026-11-21..2026-11-24. Status: used 2026-12-05 (main: Ultimate $99.99 ÷ 52.5 h = $1.90/h vs Standard $1.52; contents only named in the caption)

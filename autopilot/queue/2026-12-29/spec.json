@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "tag": "COST PER HOUR #111",
+  "headline": "KINGDOM COME IN THE SALE: |10¢/HR|",
+  "topic": "E15 COST slot (main). Kingdom Come: Deliverance, Steam US appid 379430: $4.49 (85% off $29.99; appdetails cc=us 29 Dec 00:40 UTC; Winter Sale ends 4 Jan 2027 18:00 UTC, so E8 n/a) ÷ HLTB main ~43 h (GameStar/GamePro citing HowLongToBeat averages; Gamepressure ~40 h = 11¢) = 10¢/h (4.49/43 = 0.104). Full $29.99 = 70¢/h. vs ~$12 / 2 h = $6/h movie. Never priced before (KCD2 was 9 Dec).",
+  "vo": "vo/d_2026_12_29/vo.wav",
+  "timelinePath": "vo/d_2026_12_29/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "10¢/HR",
+    "label": "Kingdom Come, main story",
+    "note": "$4.49 ÷ 43 h to beat · our math"
+   },
+   {
+    "kind": "pair",
+    "line": "movie",
+    "note": "~$12 ticket for a 2-hour film",
+    "a": {
+     "value": "10¢/HR",
+     "label": "KINGDOM COME"
+    },
+    "b": {
+     "value": "$6/HR",
+     "label": "MOVIE TICKET"
+    }
+   }
+  ],
+  "credit": "GAMEPLAY: WARHORSE STUDIOS / DEEP SILVER · DATA: STEAM, HOWLONGTOBEAT",
+  "endLine": "HOW MANY HOURS DID YOURS TAKE?",
+  "noCaptions": true,
+  "look": "cost"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_29b",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Skyrim in 2011: $59.99"
+  },
+  {
+   "id": "now",
+   "text": "In 2026: $7.99"
+  },
+  {
+   "id": "real",
+   "text": "$59.99 then is $89 today"
+  },
+  {
+   "id": "twist",
+   "text": "Sale buyers pay 9% of that"
+  },
+  {
+   "id": "q",
+   "text": "Which year would you pick?"
+  }
+ ]
+}

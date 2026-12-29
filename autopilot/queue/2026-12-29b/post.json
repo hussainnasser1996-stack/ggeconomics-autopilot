@@ -1,0 +1,67 @@
+{
+ "title": "Skyrim Price: 2011 vs 2026",
+ "caption": "Skyrim launched on 11 Nov 2011 at $59.99. That is about $89 in today's money (BLS CPI, Nov 2011 to Nov 2026). Today the Special Edition is $7.99 in the Steam Winter Sale (80% off $39.99, until 4 Jan), 9% of the real launch price. Full price now: $39.99.\nWhich year would you pick?\n\nSources: RPGFan, AFP (2011 launch price); Steam store (US, 29 Dec); US Bureau of Labor Statistics CPI",
+ "ig_first_line": "Skyrim cost $59.99 in 2011. That's $89 in today's money. This week it's $7.99.",
+ "hashtags": [
+  "#Skyrim",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#skyrimprice"
+ ],
+ "title_candidates": [
+  {
+   "t": "Skyrim Price: 2011 vs 2026",
+   "score": 8
+  },
+  {
+   "t": "Skyrim Was $89 in Today's Money",
+   "score": 7
+  },
+  {
+   "t": "Skyrim in 2011 vs Your 2026 Price",
+   "score": 8
+  },
+  {
+   "t": "Is Skyrim Worth It in 2026? $7.99 vs $89",
+   "score": 7
+  },
+  {
+   "t": "What Skyrim Really Cost in 2011",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Precio de Skyrim: 2011 vs 2026"
+  },
+  "pt-BR": {
+   "title": "Preço do Skyrim: 2011 vs 2026"
+  },
+  "ar": {
+   "title": "سعر Skyrim: ‏2011 مقابل 2026"
+  },
+  "hi": {
+   "title": "Skyrim की कीमत: 2011 बनाम 2026"
+  },
+  "id": {
+   "title": "Harga Skyrim: 2011 vs 2026"
+  }
+ },
+ "keywords": [
+  "skyrim price",
+  "skyrim is it worth it",
+  "skyrim steam sale"
+ ],
+ "hook_style": "versus",
+ "series": "news",
+ "format": "thennow",
+ "music": "library",
+ "music_mood": "retro",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "market_ref": "marktilbury: 1990 VS 2026 McDonald's Prices (20,972,856, 6.9x channel median; market.md 28 Dec): one item, two years, two prices",
+ "experiment": {
+  "E15": "thennow"
+ }
+}

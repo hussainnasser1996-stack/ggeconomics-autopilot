@@ -1,0 +1,68 @@
+{
+ "title": "Is Kingdom Come Worth It in 2026? 10¢ an Hour",
+ "caption": "Kingdom Come: Deliverance is $4.49 in the Steam Winter Sale (85% off, until 4 Jan), and HowLongToBeat players average about 43 hours for the main story (Gamepressure says ~40, which is 11¢). That's about 10 cents an hour. At full price ($29.99) it's 70¢ an hour. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 29 Dec); HowLongToBeat via GameStar; Gamepressure",
+ "ig_first_line": "$4.49 for a 43-hour medieval RPG. Kingdom Come works out to 10¢ an hour this week.",
+ "hashtags": [
+  "#KingdomComeDeliverance",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Kingdom Come Worth It in 2026? 10¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Kingdom Come Costs You 10¢ an Hour",
+   "score": 8
+  },
+  {
+   "t": "Kingdom Come Is 85% Off. Worth It?",
+   "score": 6
+  },
+  {
+   "t": "Kingdom Come vs a Movie: 10¢ vs $6",
+   "score": 7
+  },
+  {
+   "t": "$4.49 for 43 Hours of Bohemia",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Kingdom Come en 2026? 10¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Kingdom Come vale a pena em 2026? 10¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Kingdom Come في 2026؟ 10¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Kingdom Come 2026 में लायक है? 10¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Kingdom Come Worth It di 2026? 10¢ per Jam"
+  }
+ },
+ "keywords": [
+  "kingdom come deliverance is it worth it",
+  "kingdom come deliverance worth it 2026",
+  "steam winter sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "format": "cost",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "23:00",
+ "market_ref": "mrwhosetheboss: $10,000 Power Washer! (56,419,604, 7.4x channel median; market.md 28 Dec): the price is the first thing on screen",
+ "experiment": {
+  "E15": "cost",
+  "E10": "B-adopted",
+  "E12": "B-adopted"
+ }
+}
