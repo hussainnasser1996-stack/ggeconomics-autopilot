@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-28 22:58 UTC · took 5 s
+# Delivery check · 2026-12-29 03:09 UTC · took 13 s
 
 ## Problems
 - none
@@ -11,22 +11,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1515 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1523 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-29: {'video': 'UR3lA3kto5k', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-29b: {'video': 'x6CnYIjpu6M', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-29c: {'video': 'eaEkBXNFMA4', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-23 | youtube_short | direct (own API) | 2026-12-23T23:00:00.000Z | https://www.youtube.com/shorts/PZo_AwS8ACM | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
-| 2026-12-23 | instagram_reel | sent | 2026-12-23T23:05:53.314Z | https://www.instagram.com/reel/DhTw11SMi8d/ | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
-| 2026-12-23 | tiktok_video | sent | 2026-12-23T23:03:16.335Z | https://tiktok.com/@ggeconomics/video/7722638579607883016 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
-| 2026-12-23b | youtube_short | direct (own API) | 2026-12-23T14:00:00.000Z | https://www.youtube.com/shorts/OffLIe2Yo2Y | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23b | instagram_reel | sent | 2026-12-23T14:04:55.612Z | https://www.instagram.com/reel/DhSy9EnMLDF/ | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23b | tiktok_video | sent | 2026-12-23T14:03:51.767Z | https://tiktok.com/@ggeconomics/video/7722499624476495105 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
-| 2026-12-23c | youtube_short | direct (own API) | 2026-12-23T12:00:00.000Z | https://www.youtube.com/shorts/eA0-dVhBq-U | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
-| 2026-12-23c | instagram_reel | sent | 2026-12-23T12:04:22.228Z | https://www.instagram.com/reel/DhSlUH9Blyo/ | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
-| 2026-12-23c | tiktok_video | sent | 2026-12-23T12:03:32.143Z | https://tiktok.com/@ggeconomics/video/7722468657170795777 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hou |
 | 2026-12-24 | youtube_short | direct (own API) | 2026-12-24T23:00:00.000Z | https://www.youtube.com/shorts/U2WwI4XBRdA | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
 | 2026-12-24 | instagram_reel | sent | 2026-12-24T23:04:31.677Z | https://www.instagram.com/reel/DhWVqPgFez1/ | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
 | 2026-12-24 | tiktok_video | sent | 2026-12-24T23:03:53.350Z | https://tiktok.com/@ggeconomics/video/7723009696495308039 | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
@@ -64,11 +57,20 @@ GitHub Actions minutes used this month: ~1515 (public repo: free, no cap)
 | 2026-12-27c | instagram_reel | sent | 2026-12-27T12:03:34.884Z | https://www.instagram.com/reel/Dhc4a5khI2-/ | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-27c | tiktok_video | sent | 2026-12-27T12:03:54.015Z | https://tiktok.com/@ggeconomics/video/7723952655592082689 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-28 | youtube_short | direct (own API) | 2026-12-28T23:00:00.000Z | https://www.youtube.com/shorts/eHjIdDe1654 | Every Dark Souls Game Costs You $164.96 |
-| 2026-12-28 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
-| 2026-12-28 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Every Dark Souls Game Costs You $164.96 |
+| 2026-12-28 | instagram_reel | sent | 2026-12-28T23:09:58.953Z | https://www.instagram.com/reel/Dhgo9yotF1g/ | Every Dark Souls Game Costs You $164.96 |
+| 2026-12-28 | tiktok_video | sent | 2026-12-28T23:03:44.309Z | https://tiktok.com/@ggeconomics/video/7724494216897793287 | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28b | youtube_short | direct (own API) | 2026-12-28T14:00:00.000Z | https://www.youtube.com/shorts/DB5eidnCtp8 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28b | instagram_reel | sent | 2026-12-28T14:06:47.918Z | https://www.instagram.com/reel/DhfrMQeBbht/ | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28b | tiktok_video | sent | 2026-12-28T14:05:09.742Z | https://tiktok.com/@ggeconomics/video/7724355313930947841 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28c | youtube_short | direct (own API) | 2026-12-28T12:00:00.000Z | https://www.youtube.com/shorts/6MGOMDzCeh8 | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28c | instagram_reel | sent | 2026-12-28T12:07:16.660Z | https://www.instagram.com/reel/Dhfdap5h2Og/ | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28c | tiktok_video | sent | 2026-12-28T12:03:24.458Z | https://tiktok.com/@ggeconomics/video/7724324096091131144 | Is AC Origins Worth It in 2026? 30¢ an Hour |
+| 2026-12-29 | youtube_short | direct (own API) | 2026-12-29T23:00:00.000Z | https://www.youtube.com/shorts/UR3lA3kto5k | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
+| 2026-12-29 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
+| 2026-12-29 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
+| 2026-12-29b | youtube_short | direct (own API) | 2026-12-29T14:00:00.000Z | https://www.youtube.com/shorts/x6CnYIjpu6M | Skyrim Price: 2011 vs 2026 |
+| 2026-12-29b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Skyrim Price: 2011 vs 2026 |
+| 2026-12-29b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Skyrim Price: 2011 vs 2026 |
+| 2026-12-29c | youtube_short | direct (own API) | 2026-12-29T12:00:00.000Z | https://www.youtube.com/shorts/eaEkBXNFMA4 | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-29c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-29c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How No Man's Sky Won Back 100,000 Players |
