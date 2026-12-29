@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-29 09:09 UTC · took 8 s
+# Delivery check · 2026-12-29 15:09 UTC · took 9 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1522 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1521 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1522 (public repo: free, no cap)
 | 2026-12-29 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-29 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-29b | youtube_short | direct (own API) | 2026-12-29T14:00:00.000Z | https://www.youtube.com/shorts/x6CnYIjpu6M | Skyrim Price: 2011 vs 2026 |
-| 2026-12-29b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Skyrim Price: 2011 vs 2026 |
-| 2026-12-29b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Skyrim Price: 2011 vs 2026 |
+| 2026-12-29b | instagram_reel | sent | 2026-12-29T14:06:24.519Z | https://www.instagram.com/reel/DhiPzcch89i/ | Skyrim Price: 2011 vs 2026 |
+| 2026-12-29b | tiktok_video | sent | 2026-12-29T14:04:11.641Z | https://tiktok.com/@ggeconomics/video/7724726201629166849 | Skyrim Price: 2011 vs 2026 |
 | 2026-12-29c | youtube_short | direct (own API) | 2026-12-29T12:00:00.000Z | https://www.youtube.com/shorts/eaEkBXNFMA4 | How No Man's Sky Won Back 100,000 Players |
-| 2026-12-29c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How No Man's Sky Won Back 100,000 Players |
-| 2026-12-29c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-29c | instagram_reel | sent | 2026-12-29T12:06:27.730Z | https://www.instagram.com/reel/DhiCEoLqSHl/ | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-29c | tiktok_video | sent | 2026-12-29T12:04:34.765Z | https://tiktok.com/@ggeconomics/video/7724695158490483989 | How No Man's Sky Won Back 100,000 Players |

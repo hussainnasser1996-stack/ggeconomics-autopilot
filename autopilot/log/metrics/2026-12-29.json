@@ -5,7 +5,7 @@
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
    "viewCount": 68842,
    "subscriberCount": 23,
-   "videoCount": 132
+   "videoCount": 134
   },
   "traffic_sources": {
    "SHORTS": 11908,
@@ -23,7 +23,7 @@
    "x6CnYIjpu6M": {
     "title": "Skyrim Price: 2011 vs 2026",
     "published": "2026-12-29",
-    "views": 0,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "dur": 11
@@ -31,15 +31,15 @@
    "eaEkBXNFMA4": {
     "title": "How No Man's Sky Won Back 100,000 Players",
     "published": "2026-12-29",
-    "views": 0,
-    "likes": 0,
+    "views": 425,
+    "likes": 3,
     "comments": 0,
     "dur": 33
    },
    "UR3lA3kto5k": {
     "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-29",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "dur": 12
@@ -47,7 +47,7 @@
    "eHjIdDe1654": {
     "title": "Every Dark Souls Game Costs You $164.96",
     "published": "2026-12-28",
-    "views": 102,
+    "views": 111,
     "likes": 0,
     "comments": 1,
     "dur": 24
@@ -55,7 +55,7 @@
    "DB5eidnCtp8": {
     "title": "How Much Did The Witcher 3 Cost to Make? Guess",
     "published": "2026-12-28",
-    "views": 596,
+    "views": 683,
     "likes": 1,
     "comments": 1,
     "dur": 15
@@ -63,15 +63,15 @@
    "6MGOMDzCeh8": {
     "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
     "published": "2026-12-28",
-    "views": 656,
-    "likes": 4,
+    "views": 714,
+    "likes": 5,
     "comments": 1,
     "dur": 12
    },
    "5WDlSb7ZMQQ": {
     "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 1011,
+    "views": 1013,
     "likes": 3,
     "comments": 1,
     "dur": 13
@@ -87,7 +87,7 @@
    "xsa-KgRBa6k": {
     "title": "Is Arkham Knight Worth It in 2026? 23\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 229,
+    "views": 249,
     "likes": 2,
     "comments": 3,
     "dur": 13
@@ -95,7 +95,7 @@
    "r_uCsFNjl7o": {
     "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 453,
+    "views": 485,
     "likes": 1,
     "comments": 3,
     "dur": 13
@@ -116,7 +116,7 @@
    "jtZlqYUcr50": {
     "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 1027,
+    "views": 1049,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -134,7 +134,7 @@
    "m98Go6cuJZE": {
     "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 488,
+    "views": 490,
     "likes": 5,
     "comments": 3,
     "dur": 13,
@@ -170,7 +170,7 @@
    "BJfiMedm5bo": {
     "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
     "published": "2026-12-25",
-    "views": 287,
+    "views": 288,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -224,7 +224,7 @@
    "_DrH_4-sdhU": {
     "title": "Is Final Fantasy 7 Remake Worth It in 2026? 22\u00a2 an Hour",
     "published": "2026-12-24",
-    "views": 379,
+    "views": 381,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -242,7 +242,7 @@
    "SrcVTI--Fc8": {
     "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
     "published": "2026-12-24",
-    "views": 659,
+    "views": 660,
     "likes": 1,
     "comments": 1,
     "dur": 13,
@@ -278,7 +278,7 @@
    "OffLIe2Yo2Y": {
     "title": "Is Hogwarts Legacy Worth It in 2026? 22\u00a2 an Hour",
     "published": "2026-12-23",
-    "views": 414,
+    "views": 415,
     "likes": 0,
     "comments": 1,
     "dur": 12,
@@ -296,7 +296,7 @@
    "eA0-dVhBq-U": {
     "title": "Is Metal Gear Solid V Worth It in 2026? 40\u00a2 an Hour",
     "published": "2026-12-23",
-    "views": 417,
+    "views": 418,
     "likes": 0,
     "comments": 1,
     "dur": 12,
@@ -322,12 +322,17 @@
     "avg_view_s": 9,
     "avg_view_pct": 72.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 112,
+    "hold_end": 34,
+    "vs_similar_3s": 0.47,
+    "dur_s": 13
    },
    "iCKEWLgqhes": {
     "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
     "published": "2026-12-22",
-    "views": 268,
+    "views": 273,
     "likes": 0,
     "comments": 1,
     "dur": 12,
@@ -335,12 +340,17 @@
     "avg_view_s": 9,
     "avg_view_pct": 81.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 122,
+    "hold_3s": 110,
+    "hold_end": 39,
+    "vs_similar_3s": 0.49,
+    "dur_s": 12
    },
    "iCGfWcp0lDs": {
     "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
     "published": "2026-12-22",
-    "views": 561,
+    "views": 563,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -348,7 +358,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 80.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 112,
+    "hold_end": 38,
+    "vs_similar_3s": 0.46,
+    "dur_s": 12
    },
    "IEiuvvgE6H4": {
     "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
@@ -361,12 +376,17 @@
     "avg_view_s": 8,
     "avg_view_pct": 64.5,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 115,
+    "hold_3s": 110,
+    "hold_end": 25,
+    "vs_similar_3s": 0.3,
+    "dur_s": 13
    },
    "tKtHaMK88N8": {
     "title": "Is Terraria Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 891,
+    "views": 893,
     "likes": 4,
     "comments": 1,
     "dur": 12,
@@ -374,12 +394,17 @@
     "avg_view_s": 11,
     "avg_view_pct": 96.1,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 143,
+    "hold_3s": 131,
+    "hold_end": 48,
+    "vs_similar_3s": 0.6,
+    "dur_s": 12
    },
    "eENowluoJUE": {
     "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 895,
+    "views": 899,
     "likes": 1,
     "comments": 1,
     "dur": 13,
@@ -387,7 +412,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 77.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 124,
+    "hold_3s": 108,
+    "hold_end": 22,
+    "vs_similar_3s": 0.45,
+    "dur_s": 13
    },
    "iMyj5rJ4i9Q": {
     "title": "GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour",
@@ -413,12 +443,17 @@
     "avg_view_s": 11,
     "avg_view_pct": 99.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 148,
+    "hold_3s": 138,
+    "hold_end": 59,
+    "vs_similar_3s": 0.64,
+    "dur_s": 12
    },
    "J9pX7o03HXo": {
     "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-20",
-    "views": 816,
+    "views": 818,
     "likes": 2,
     "comments": 3,
     "dur": 12,
@@ -426,7 +461,12 @@
     "avg_view_s": 13,
     "avg_view_pct": 116.4,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 163,
+    "hold_3s": 149,
+    "hold_end": 78,
+    "vs_similar_3s": 0.69,
+    "dur_s": 12
    },
    "uiLyZKoGBfs": {
     "title": "GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 an Hour",
@@ -444,7 +484,7 @@
    "2olRz0DakpQ": {
     "title": "Is Sekiro Worth It in 2026? $1 an Hour",
     "published": "2026-12-19",
-    "views": 373,
+    "views": 375,
     "likes": 3,
     "comments": 1,
     "dur": 12,
@@ -452,7 +492,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 88.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 145,
+    "hold_3s": 119,
+    "hold_end": 57,
+    "vs_similar_3s": 0.67,
+    "dur_s": 12
    },
    "Atl7z7jjwEs": {
     "title": "Is Portal 2 Worth It in 2026? 23\u00a2 an Hour",
@@ -465,7 +510,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 80.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 124,
+    "hold_3s": 110,
+    "hold_end": 45,
+    "vs_similar_3s": 0.52,
+    "dur_s": 12
    },
    "b9meOvkw7yY": {
     "title": "GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour",
@@ -478,12 +528,17 @@
     "avg_view_s": 6,
     "avg_view_pct": 52.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 107,
+    "hold_3s": 100,
+    "hold_end": 7,
+    "vs_similar_3s": 0.11,
+    "dur_s": 13
    },
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 810,
+    "views": 813,
     "likes": 3,
     "comments": 5,
     "dur": 12,
@@ -491,7 +546,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 86.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 114,
+    "hold_end": 48,
+    "vs_similar_3s": 0.55,
+    "dur_s": 12
    },
    "ViL45prN7kI": {
     "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
@@ -504,7 +564,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 87.4,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 129,
+    "hold_3s": 119,
+    "hold_end": 47,
+    "vs_similar_3s": 0.57,
+    "dur_s": 12
    },
    "DwMo_OMPX9c": {
     "title": "GTA 6 vs Zelda: $1.45 vs $1.18 an Hour",
@@ -517,7 +582,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 77.1,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 120,
+    "hold_3s": 116,
+    "hold_end": 34,
+    "vs_similar_3s": 0.46,
+    "dur_s": 13
    },
    "77hPIffIbjs": {
     "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
@@ -530,12 +600,17 @@
     "avg_view_s": 11,
     "avg_view_pct": 98.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 152,
+    "hold_3s": 131,
+    "hold_end": 57,
+    "vs_similar_3s": 0.65,
+    "dur_s": 12
    },
    "gZpYAyeh7xg": {
     "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
     "published": "2026-12-17",
-    "views": 681,
+    "views": 683,
     "likes": 9,
     "comments": 1,
     "dur": 12,
@@ -543,7 +618,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 87.0,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 130,
+    "hold_3s": 120,
+    "hold_end": 45,
+    "vs_similar_3s": 0.57,
+    "dur_s": 12
    },
    "z2ZLZhkqN2k": {
     "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
@@ -556,7 +636,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 66.0,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 112,
+    "hold_3s": 112,
+    "hold_end": 6,
+    "vs_similar_3s": 0.32,
+    "dur_s": 13
    },
    "-Kpu3RgSFA8": {
     "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
@@ -569,7 +654,12 @@
     "avg_view_s": 7,
     "avg_view_pct": 70.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 122,
+    "hold_3s": 99,
+    "hold_end": 36,
+    "vs_similar_3s": 0.39,
+    "dur_s": 11
    },
    "Nh8-6T7jz7Q": {
     "title": "Resident Evil 7 Costs You 89\u00a2 an Hour. Worth It?",
@@ -582,7 +672,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 88.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 135,
+    "hold_3s": 124,
+    "hold_end": 41,
+    "vs_similar_3s": 0.57,
+    "dur_s": 12
    },
    "tKr_KKsC440": {
     "title": "GTA 6 vs GTA 5: $1.47 vs 47\u00a2 an Hour",
@@ -595,7 +690,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 68.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 116,
+    "hold_3s": 111,
+    "hold_end": 25,
+    "vs_similar_3s": 0.34,
+    "dur_s": 13
    },
    "PLVcnTGBwUo": {
     "title": "Resident Evil Village Costs You $1 an Hour. Worth It?",
@@ -608,7 +708,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 83.1,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 126,
+    "hold_3s": 117,
+    "hold_end": 41,
+    "vs_similar_3s": 0.5,
+    "dur_s": 12
    },
    "GCD5Wues4jY": {
     "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
@@ -621,7 +726,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 73.1,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 122,
+    "hold_3s": 109,
+    "hold_end": 34,
+    "vs_similar_3s": 0.42,
+    "dur_s": 12
    },
    "_kukmOhP0Hw": {
     "title": "GTA 6 Day 26: It Costs You $1.45 an Hour",
@@ -634,7 +744,12 @@
     "avg_view_s": 23,
     "avg_view_pct": 180.1,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 231,
+    "hold_3s": 227,
+    "hold_end": 16,
+    "vs_similar_3s": 0.51,
+    "dur_s": 13
    },
    "ZE88rHSL7cY": {
     "title": "Is Dying Light 2 Worth It in 2026? 24\u00a2 an Hour",
@@ -647,7 +762,12 @@
     "avg_view_s": 53,
     "avg_view_pct": 445.7,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 497,
+    "hold_3s": 486,
+    "hold_end": 417,
+    "vs_similar_3s": 0.7,
+    "dur_s": 12
    },
    "pcLzNM-ryEw": {
     "title": "Fallout New Vegas Costs You 37\u00a2 an Hour. Worth It?",
@@ -660,7 +780,12 @@
     "avg_view_s": 12,
     "avg_view_pct": 105.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 147,
+    "hold_3s": 138,
+    "hold_end": 65,
+    "vs_similar_3s": 0.66,
+    "dur_s": 12
    },
    "G77OYE4kFmk": {
     "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
@@ -673,7 +798,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 76.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 118,
+    "hold_3s": 116,
+    "hold_end": 31,
+    "vs_similar_3s": 0.43,
+    "dur_s": 13
    }
   }
  },
@@ -1399,290 +1529,317 @@
   {
    "title": "Scawy Game - Christmas ",
    "channel": "CaseOh",
-   "views": 615450,
+   "views": 867171,
    "published": "2026-12-28"
   },
   {
    "title": "\ud83d\udd34LIVE | NEW Tarkov Season | Questing For NEW Boss | Cloakzy X Hutch | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 1147981,
+   "views": 1198206,
    "published": "2026-12-29"
   },
   {
    "title": "WILL I REACH 700 ELO IN CHESS?",
    "channel": "Jynxzi",
-   "views": 1352001,
+   "views": 1394850,
    "published": "2026-12-29"
   },
   {
-   "title": "We Attempted a Multi-Game Randomizer",
-   "channel": "Jacob Alpharad",
-   "views": 303935,
-   "published": "2026-12-28"
+   "title": "Get Ready for a Frosty January in Hay Day!",
+   "channel": "Hay Day",
+   "views": 584467,
+   "published": "2026-12-29"
   },
   {
    "title": "it's only arson if i don't get paid",
    "channel": "GrayStillPlays",
-   "views": 233673,
+   "views": 311562,
    "published": "2026-12-28"
   },
   {
-   "title": "ROBLOX GOOF...",
-   "channel": "Techys",
-   "views": 552888,
+   "title": "We Attempted a Multi-Game Randomizer",
+   "channel": "Jacob Alpharad",
+   "views": 382939,
    "published": "2026-12-28"
   },
   {
-   "title": "I AM THE LAST BOY ON EARTH\u2764\ufe0f",
-   "channel": "Dino Rants",
-   "views": 361239,
-   "published": "2026-12-28"
-  },
-  {
-   "title": "My Sister Plays Hide & Seek in Gilla!",
-   "channel": "Slat",
-   "views": 319426,
+   "title": "Yumi's Best Siege Moments of 2026",
+   "channel": "Yumi Nation",
+   "views": 52300,
    "published": "2026-12-28"
   },
   {
    "title": "MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP",
    "channel": "GothamChess",
-   "views": 1838540,
+   "views": 2084395,
    "published": "2026-12-28"
   },
   {
-   "title": "I Opened an AIRPORT in Gilla",
-   "channel": "Sapphirez",
-   "views": 788004,
+   "title": "I AM THE LAST BOY ON EARTH\u2764\ufe0f",
+   "channel": "Dino Rants",
+   "views": 553778,
    "published": "2026-12-28"
   },
   {
    "title": "The Ultimate 2027 Operator Tier List (Rainbow Six Siege)",
    "channel": "Jynxzi Live",
-   "views": 355222,
+   "views": 462569,
+   "published": "2026-12-28"
+  },
+  {
+   "title": "ROBLOX GOOF...",
+   "channel": "Techys",
+   "views": 611601,
+   "published": "2026-12-28"
+  },
+  {
+   "title": "My Sister Plays Hide & Seek in Gilla!",
+   "channel": "Slat",
+   "views": 368319,
+   "published": "2026-12-28"
+  },
+  {
+   "title": "THE CREEPIEST BACKROOMS GAME YET",
+   "channel": "Clooless Gaming",
+   "views": 183473,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "I Opened an AIRPORT in Gilla",
+   "channel": "Sapphirez",
+   "views": 951984,
+   "published": "2026-12-28"
+  },
+  {
+   "title": "Ubisoft's Best Game You Can't Play",
+   "channel": "Pyrocynical",
+   "views": 1016704,
    "published": "2026-12-28"
   },
   {
    "title": "Trying to Commute Using GTA6's Bus System",
    "channel": "Any Austin",
-   "views": 2029176,
+   "views": 2128304,
    "published": "2026-12-27"
   },
   {
-   "title": "THE CREEPIEST BACKROOMS GAME YET",
-   "channel": "Clooless Gaming",
-   "views": 114253,
+   "title": "scam line with my best friends :) \ud83d\udd34BEFORE: GIANT KRILLION TOURNAMENT \ud83d\udd34",
+   "channel": "Ludwig",
+   "views": 414730,
    "published": "2026-12-29"
   },
   {
-   "title": "Ubisoft's Best Game You Can't Play",
-   "channel": "Pyrocynical",
-   "views": 865432,
+   "title": "I Was Hired As The GM Of The Milwaukee Bucks ",
+   "channel": "KOT4Q",
+   "views": 145986,
    "published": "2026-12-28"
   },
   {
-   "title": "WE KILLED STRAWBERRY ELEPHANT?! (Enter Brainrot)",
-   "channel": "Tyler & Snowi",
-   "views": 864521,
-   "published": "2026-12-28"
-  },
-  {
-   "title": "Gmod Scary Map (not really) - Funniest Map So Far!",
-   "channel": "VanossGaming",
-   "views": 768517,
-   "published": "2026-12-28"
-  },
-  {
-   "title": "The Games That Proved Everyone Wrong",
-   "channel": "Clooless Reacts",
-   "views": 168718,
-   "published": "2026-12-28"
-  },
-  {
-   "title": "What If You Were Born as a Chess Piece?",
-   "channel": "Hypo Room",
-   "views": 1301438,
+   "title": "THINKING SPACE II 95%, 89%x2 (29-100x5, 46-100x13) \ud83d\udd34 20 END ATTEMPTS",
+   "channel": "Doggie",
+   "views": 499153,
    "published": "2026-12-29"
   },
   {
    "title": "I thought making a game with AI would be easy..",
    "channel": "Asmongold TV  ",
-   "views": 644344,
+   "views": 768761,
    "published": "2026-12-28"
   },
   {
-   "title": "He Ate Them Chapter 3 In Melon Sandbox!",
-   "channel": "cooked steak",
-   "views": 182843,
-   "published": "2026-12-28"
-  },
-  {
-   "title": "PARENTS vs KIDS SPEEDRUN in Minecraft!",
-   "channel": "Johnny Minecraft",
-   "views": 155542,
+   "title": "The Games That Proved Everyone Wrong",
+   "channel": "Clooless Reacts",
+   "views": 193950,
    "published": "2026-12-28"
   }
  ],
  "notes": [
-  "retention lMfloJCQREw: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM",
   "REACH ALARM: tiktok 0 views: Dark Souls 3 is $59.99. The whole series | instagram 0 views: Dark Souls 3 is $59.99. The whole series | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
  ],
  "outliers": [
   [
-   266.7748452122258,
-   149880,
-   284,
+   337.71011280124924,
+   189733,
+   310,
    "nature__surprises ",
    "28 December 2026"
   ],
   [
-   92.57256537907061,
-   359259,
-   2380,
+   91.80664941475975,
+   369052,
+   2400,
    "Ranjan Rao",
    "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \ud83d\udc9e #freefire #sheru #gaming #ytshorts #youtubeshorts"
   ],
   [
-   49.09096856165367,
-   2785220,
-   12500,
+   63.80976456370536,
+   3585688,
+   134000,
+   "kishan_arts ",
+   "Guess the bandana? Red or Blue | Jason and Lucia GTA 6 #gta6 #shorts"
+  ],
+  [
+   59.27039080582413,
+   1750639,
+   551,
+   "TechUnhidden",
+   "Don't Pull a Gun on GTA 6's Unbeatable Boxer \ud83d\udc80"
+  ],
+  [
+   52.688440179895615,
+   2960856,
+   13200,
    "Azor - Getearia",
    "Onde ACHAR o HULK VERMELHO no GTA 6 depois de salvar ele"
   ],
   [
-   33.21922402790561,
-   3190248,
-   5970,
-   "ZodiFun",
-   "Which one is correct: 1\ufe0f\u20e3 or 2\ufe0f\u20e3? \ud83e\udd14  GTA VI #gta #gta6 #spotthedifferencegam #findthedifferences1"
+   48.00639173751005,
+   635744,
+   553,
+   "Stress Point",
+   "How to Build a Gaming PC (I Hid ONE Mistake)"
   ],
   [
-   32.694298632160546,
-   7936459,
-   99200,
+   45.166638673770784,
+   211900,
+   8690,
+   "sanu ff shorts ",
+   "FREE FIRE vs BGMI SHERU BHAI BUNDLE \u2013 WHO DID IT BETTER?\ud83d\ude26 #shorts"
+  ],
+  [
+   41.59344343150384,
+   10087886,
+   100000,
    "vikas magic",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   24.77078730498025,
-   2184795,
-   43700,
-   "TTG",
-   "NEVER STEAL This SHARK TOOTH CAR in GTA 6"
+   38.28622532420814,
+   2337997,
+   3360,
+   "Fluxboys",
+   "She whiffed the hell out of that kick #gta6 #gta #gamingshorts #funnygaming #gtavi #gtamemes"
   ],
   [
-   23.450603321828936,
-   173066,
-   3040,
+   25.817669004453077,
+   190535,
+   3090,
    "JF | Gaming ",
    "GEHEIMER TIGER-FUNDORT IN GTA 6?! \ud83d\udc05\ud83d\ude31 #GTA6 #GTAVI #GTA #RockstarGames #Gaming"
   ],
   [
-   19.298628770957567,
-   3054360,
-   20000,
-   "SADDU_MAGIC_TRICK",
-   "Boom Clap Trend | VICE CITY X | GTA 6 GAMEPLAY #shorts #viral"
-  ],
-  [
-   17.23928196374178,
-   4631868,
-   45500,
-   "RIYAZ MAGIC TRICK ",
-   "Boom Clap Trend | VICE CITY X | GTA 6 GAMEPLAY #shorts #viral"
-  ],
-  [
-   16.876371581105623,
-   2200606,
-   32400,
+   17.53494399685267,
+   2286481,
+   32500,
    "Beans World",
    "NEVER Go Near This Crocodile in GTA 6 (Mutant Creatures)"
   ],
   [
-   14.391584187791898,
-   2340271,
+   14.63694458302335,
+   2380170,
    51800,
    "Fearsumsan",
    "She's out of Control #gta6 #gta #lucia #luciacaminos #ps5 #grandtheftauto #grandtheftauto6 #comicdub"
   ],
   [
-   13.445422349377335,
-   4004052,
+   14.134024345439588,
+   2400583,
+   43900,
+   "TTG",
+   "NEVER STEAL This SHARK TOOTH CAR in GTA 6"
+  ],
+  [
+   13.858599794945272,
+   4128984,
    58900,
    "WILD TOMATO",
    "Greed Level: GTA 6 Edition \ud83d\ude02\ud83d\ude2d #shorts #viral #usa #trending #funny #meme #comedy"
   ],
   [
-   12.35172653548726,
-   10544691,
-   13900,
+   12.425978609344911,
+   11022459,
+   14200,
    "KAGE X",
    "Boom Clap Trend \ud83d\ude31| VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   11.709372942164448,
-   8341390,
-   22900,
-   "Miss Chameli Magic",
-   "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   10.080177953884792,
-   3696872,
-   1480,
+   9.997040654822017,
+   5043542,
+   1940,
    "Tiny Vice City",
    "GTA 6: Tiny Lucia Hides From a Vice City Cop by Becoming the Sidewalk \ud83d\ude33 #Shorts"
   ],
   [
-   7.900623151679214,
-   1917203,
+   9.44600756716828,
+   2292531,
    55900000,
    "HUM TV",
    "Hurmat - Episode 26 Teaser | 28 Dec 2026 [Dananeer Mobeen & Shahveer Jafry] HUM TV"
   ],
   [
-   6.802594169701255,
-   2632310,
+   7.037522710150596,
+   2792324,
    14000,
    "Kalynax",
    "What Happens When Yujiro Hanma Loses in Tekken 8?"
   ],
   [
-   6.562785518105146,
-   84400,
-   1940,
-   "The Unseen 95",
-   "28 Dec Raat 11:20 PM! Chand ke Paas Laal Mars \ud83c\udf15\ud83d\udd34 (No Telescope Needed)#shorts#space"
+   6.89105824512237,
+   1686615,
+   489000,
+   "Pedro Ribeiro",
+   "por isso PS5 tava esquentando no gta6 #shorts #short #ytshorts #apple #ps5 #viral #fy #gta6 #fyp #yt"
   ],
   [
-   6.496049075775591,
-   2003165,
-   1110,
-   "Facto Nimation",
-   "#gta6 #montagem"
-  ],
-  [
-   6.127794176795806,
-   67840,
-   1150,
-   "FRANK NEWS",
-   "\u0b9f\u0bbf\u0b9a\u0bae\u0bcd\u0baa\u0bb0\u0bcd 27 & 28 \u0b87\u0bb0\u0bb5\u0bc1 11:30\u0b95\u0bcd\u0b95\u0bc1 \u0bb5\u0bbe\u0ba9\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95! \ud83d\ude31 \u0b92\u0bb0\u0bc7 \u0ba8\u0bbf\u0bb2\u0bbe \u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bc1 \u0b95\u0bbf\u0bb0\u0b95\u0b99\u0bcd\u0b95\u0bb3\u0bcd! \ud83c\udf19"
+   6.1129139970962365,
+   485714,
+   62000,
+   "SAAD SESSION",
+   "Remembering Sir Ratan Tata on His Birthday (28 Dec) \ud83c\uddee\ud83c\uddf3\ud83e\udee1 #shorts #ratantata"
   ]
  ],
  "ig_graph": {
+  "18126111538969295": {
+   "sent": "2026-12-29",
+   "type": "reel",
+   "caption": "Skyrim cost $59.99 in 2011. That's $89 in today's money. This week it's $7.99.\nSkyrim launched on 11 Nov 2011 at $59.99. That is about $89 in today's money (BLS CPI, Nov 2011 to Nov 2026). Today the Special Edition is $7.99 in the Steam Winter Sale (80% off $39.99, until 4 Jan), 9% of the real launc",
+   "link": "https://www.instagram.com/reel/DhiPzcch89i/",
+   "likes": 0,
+   "comments": 0,
+   "views": 116,
+   "reach": 92,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4947
+  },
+  "18118608881241215": {
+   "sent": "2026-12-29",
+   "type": "reel",
+   "caption": "9 in 10 players quit this game within weeks. Nine years later, 100,000+ came back at once.\nNo Man's Sky launched in August 2016 with over 212,000 people playing at once on Steam, then lost roughly 9 in 10 of them within weeks. Hello Games kept shipping free updates. In September 2025, nine years lat",
+   "link": "https://www.instagram.com/reel/DhiCEoLqSHl/",
+   "likes": 0,
+   "comments": 0,
+   "views": 70,
+   "reach": 59,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 7678
+  },
   "18156733168555076": {
    "sent": "2026-12-28",
    "type": "reel",
    "caption": "Dark Souls 3 is $59.99. The whole series with DLC is $164.96, and the Steam sale takes $0 off.\nEvery Dark Souls on Steam at full US price (27 Dec): Remastered $39.99, II: Scholar of the First Sin $39.99, III $59.99, plus the III Season Pass $24.99. Total $164.96, and none of it is discounted in the ",
    "link": "https://www.instagram.com/reel/Dhgo9yotF1g/",
    "likes": 0,
-   "comments": 1,
-   "views": 128,
-   "reach": 108,
+   "comments": 2,
+   "views": 130,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6776
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 6724
   },
   "17890179177527296": {
    "sent": "2026-12-28",
@@ -1691,12 +1848,12 @@
    "link": "https://www.instagram.com/reel/DhfrMQeBbht/",
    "likes": 0,
    "comments": 0,
-   "views": 110,
-   "reach": 105,
+   "views": 111,
+   "reach": 106,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4828
+   "ig_reels_avg_watch_time": 4789
   },
   "17876881260647138": {
    "sent": "2026-12-28",
@@ -1705,12 +1862,12 @@
    "link": "https://www.instagram.com/reel/Dhfdap5h2Og/",
    "likes": 0,
    "comments": 0,
-   "views": 118,
-   "reach": 103,
+   "views": 121,
+   "reach": 104,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4287
+   "ig_reels_avg_watch_time": 4333
   },
   "18139462393825369": {
    "sent": "2026-12-27",
@@ -1719,12 +1876,12 @@
    "link": "https://www.instagram.com/reel/DheEE_4Fv5t/",
    "likes": 0,
    "comments": 0,
-   "views": 134,
-   "reach": 114,
+   "views": 135,
+   "reach": 115,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5699
+   "ig_reels_avg_watch_time": 5635
   },
   "18278891197306085": {
    "sent": "2026-12-27",
@@ -1733,12 +1890,12 @@
    "link": "https://www.instagram.com/reel/DhdGKuihg-4/",
    "likes": 0,
    "comments": 0,
-   "views": 107,
-   "reach": 99,
+   "views": 108,
+   "reach": 100,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2998
+   "ig_reels_avg_watch_time": 2977
   },
   "18296299042289909": {
    "sent": "2026-12-27",
@@ -1747,12 +1904,12 @@
    "link": "https://www.instagram.com/reel/Dhc4a5khI2-/",
    "likes": 1,
    "comments": 0,
-   "views": 118,
-   "reach": 104,
+   "views": 119,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5062
+   "ig_reels_avg_watch_time": 5043
   },
   "18106469438453816": {
    "sent": "2026-12-26",
@@ -1761,12 +1918,12 @@
    "link": "https://www.instagram.com/reel/DhbfLxnqMjs/",
    "likes": 0,
    "comments": 0,
-   "views": 126,
-   "reach": 107,
+   "views": 127,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5637
+   "ig_reels_avg_watch_time": 5653
   },
   "18448914259177744": {
    "sent": "2026-12-26",
@@ -1775,12 +1932,12 @@
    "link": "https://www.instagram.com/reel/DhahWSNqyuJ/",
    "likes": 0,
    "comments": 0,
-   "views": 124,
-   "reach": 107,
+   "views": 127,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4131
+   "ig_reels_avg_watch_time": 4147
   },
   "18015968576771964": {
    "sent": "2026-12-26",
@@ -1789,12 +1946,12 @@
    "link": "https://www.instagram.com/reel/DhaTntawC0z/",
    "likes": 2,
    "comments": 0,
-   "views": 145,
-   "reach": 108,
+   "views": 146,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7834
+   "ig_reels_avg_watch_time": 7778
   },
   "18108140372641797": {
    "sent": "2026-12-25",
@@ -1803,12 +1960,12 @@
    "link": "https://www.instagram.com/reel/DhY6UZypfrB/",
    "likes": 0,
    "comments": 0,
-   "views": 124,
-   "reach": 108,
+   "views": 125,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5240
+   "ig_reels_avg_watch_time": 5210
   },
   "18036354533683121": {
    "sent": "2026-12-25",
@@ -1817,12 +1974,12 @@
    "link": "https://www.instagram.com/reel/DhX8qX6yq13/",
    "likes": 0,
    "comments": 0,
-   "views": 121,
-   "reach": 104,
+   "views": 122,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5160
+   "ig_reels_avg_watch_time": 5119
   },
   "18208687981330384": {
    "sent": "2026-12-25",
@@ -1831,12 +1988,12 @@
    "link": "https://www.instagram.com/reel/DhXu0oXqfXB/",
    "likes": 0,
    "comments": 0,
-   "views": 133,
-   "reach": 108,
+   "views": 134,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5822
+   "ig_reels_avg_watch_time": 5773
   },
   "18511738765101446": {
    "sent": "2026-12-24",
@@ -1845,12 +2002,12 @@
    "link": "https://www.instagram.com/reel/DhWVqPgFez1/",
    "likes": 0,
    "comments": 0,
-   "views": 130,
-   "reach": 113,
+   "views": 131,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6339
+   "ig_reels_avg_watch_time": 6288
   },
   "18022296425747991": {
    "sent": "2026-12-24",
@@ -1859,12 +2016,12 @@
    "link": "https://www.instagram.com/reel/DhVXrdVKrP7/",
    "likes": 1,
    "comments": 0,
-   "views": 114,
-   "reach": 102,
+   "views": 115,
+   "reach": 103,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4244
+   "ig_reels_avg_watch_time": 4208
   },
   "18114545674933381": {
    "sent": "2026-12-24",
@@ -1873,12 +2030,12 @@
    "link": "https://www.instagram.com/reel/DhVKHU2BYOH/",
    "likes": 0,
    "comments": 0,
-   "views": 127,
-   "reach": 104,
+   "views": 128,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5242
+   "ig_reels_avg_watch_time": 5198
   },
   "18169613557501206": {
    "sent": "2026-12-23",
@@ -1887,12 +2044,12 @@
    "link": "https://www.instagram.com/reel/DhTw11SMi8d/",
    "likes": 0,
    "comments": 0,
-   "views": 140,
-   "reach": 108,
+   "views": 141,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8316
+   "ig_reels_avg_watch_time": 8246
   },
   "17926302051523512": {
    "sent": "2026-12-23",
@@ -1901,12 +2058,12 @@
    "link": "https://www.instagram.com/reel/DhSy9EnMLDF/",
    "likes": 0,
    "comments": 0,
-   "views": 125,
-   "reach": 110,
+   "views": 126,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5047
+   "ig_reels_avg_watch_time": 5007
   },
   "18092953436300562": {
    "sent": "2026-12-23",
@@ -1915,12 +2072,12 @@
    "link": "https://www.instagram.com/reel/DhSlUH9Blyo/",
    "likes": 1,
    "comments": 0,
-   "views": 115,
-   "reach": 108,
+   "views": 116,
+   "reach": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4101
+   "ig_reels_avg_watch_time": 4068
   },
   "17914161912600338": {
    "sent": "2026-12-22",
@@ -1929,12 +2086,12 @@
    "link": "https://www.instagram.com/reel/DhRMI0ECYbo/",
    "likes": 1,
    "comments": 0,
-   "views": 133,
-   "reach": 106,
+   "views": 134,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6925
+   "ig_reels_avg_watch_time": 6872
   },
   "18060142079814244": {
    "sent": "2026-12-22",
@@ -1943,12 +2100,12 @@
    "link": "https://www.instagram.com/reel/DhQOO4MPAIs/",
    "likes": 0,
    "comments": 0,
-   "views": 133,
-   "reach": 115,
+   "views": 134,
+   "reach": 116,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5192
+   "ig_reels_avg_watch_time": 5158
   },
   "18133257869287922": {
    "sent": "2026-12-22",
@@ -1957,12 +2114,12 @@
    "link": "https://www.instagram.com/reel/DhQAgRkFreB/",
    "likes": 0,
    "comments": 0,
-   "views": 151,
-   "reach": 121,
+   "views": 152,
+   "reach": 122,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6708
+   "ig_reels_avg_watch_time": 6690
   },
   "18143635000655511": {
    "sent": "2026-12-21",
@@ -1971,12 +2128,12 @@
    "link": "https://www.instagram.com/reel/DhOnVDbyZAw/",
    "likes": 0,
    "comments": 0,
-   "views": 138,
-   "reach": 114,
+   "views": 139,
+   "reach": 115,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6580
+   "ig_reels_avg_watch_time": 6595
   },
   "18140357828482133": {
    "sent": "2026-12-21",
@@ -1985,12 +2142,12 @@
    "link": "https://www.instagram.com/reel/DhNpZCMCruL/",
    "likes": 1,
    "comments": 0,
-   "views": 1029,
-   "reach": 803,
+   "views": 1030,
+   "reach": 804,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6420
+   "ig_reels_avg_watch_time": 6414
   },
   "18122141759172297": {
    "sent": "2026-12-21",
@@ -1999,12 +2156,12 @@
    "link": "https://www.instagram.com/reel/DhNb1VZzBBj/",
    "likes": 0,
    "comments": 0,
-   "views": 131,
-   "reach": 108,
+   "views": 132,
+   "reach": 109,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5024
+   "ig_reels_avg_watch_time": 4985
   },
   "17983876880924399": {
    "sent": "2026-12-20",
@@ -2013,12 +2170,12 @@
    "link": "https://www.instagram.com/reel/DhMCacMCp7K/",
    "likes": 0,
    "comments": 0,
-   "views": 144,
-   "reach": 120,
+   "views": 145,
+   "reach": 121,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7392
+   "ig_reels_avg_watch_time": 7344
   },
   "18058890698674598": {
    "sent": "2026-12-20",
@@ -2027,12 +2184,12 @@
    "link": "https://www.instagram.com/reel/DhLEhRVH_Jd/",
    "likes": 0,
    "comments": 0,
-   "views": 143,
-   "reach": 111,
+   "views": 144,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5589
+   "ig_reels_avg_watch_time": 5545
   },
   "18157673836554342": {
    "sent": "2026-12-20",
@@ -2041,12 +2198,12 @@
    "link": "https://www.instagram.com/reel/DhK24YBBvWO/",
    "likes": 1,
    "comments": 0,
-   "views": 157,
-   "reach": 124,
+   "views": 159,
+   "reach": 125,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6624
+   "ig_reels_avg_watch_time": 6662
   },
   "17948107485403965": {
    "sent": "2026-12-19",
@@ -2055,12 +2212,12 @@
    "link": "https://www.instagram.com/reel/DhJdmqDMfuT/",
    "likes": 0,
    "comments": 0,
-   "views": 134,
-   "reach": 119,
+   "views": 135,
+   "reach": 120,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 5357
+   "ig_reels_avg_watch_time": 5321
   },
   "18129559009715038": {
    "sent": "2026-12-19",
@@ -2069,12 +2226,12 @@
    "link": "https://www.instagram.com/reel/DhIfuq5Qo9J/",
    "likes": 0,
    "comments": 0,
-   "views": 134,
-   "reach": 113,
+   "views": 135,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5791
+   "ig_reels_avg_watch_time": 5760
   },
   "18134061610889296": {
    "sent": "2026-12-19",
@@ -2083,12 +2240,12 @@
    "link": "https://www.instagram.com/reel/DhIR_cWKxvc/",
    "likes": 0,
    "comments": 0,
-   "views": 120,
-   "reach": 107,
+   "views": 121,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5192
+   "ig_reels_avg_watch_time": 5226
   },
   "18125395271601364": {
    "sent": "2026-12-18",
@@ -2097,12 +2254,12 @@
    "link": "https://www.instagram.com/reel/DhG4wZIlVo9/",
    "likes": 0,
    "comments": 0,
-   "views": 144,
-   "reach": 120,
+   "views": 145,
+   "reach": 121,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6593
+   "ig_reels_avg_watch_time": 6544
   },
   "18136257166838586": {
    "sent": "2026-12-18",
@@ -2111,12 +2268,12 @@
    "link": "https://www.instagram.com/reel/DhF7AstlZ4T/",
    "likes": 0,
    "comments": 0,
-   "views": 131,
-   "reach": 113,
+   "views": 132,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4613
+   "ig_reels_avg_watch_time": 4580
   },
   "18418042723092434": {
    "sent": "2026-12-18",
@@ -2125,12 +2282,12 @@
    "link": "https://www.instagram.com/reel/DhFtVKNqX0-/",
    "likes": 0,
    "comments": 0,
-   "views": 150,
-   "reach": 111,
+   "views": 151,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6509
+   "ig_reels_avg_watch_time": 6456
   },
   "18233617306331545": {
    "sent": "2026-12-17",
@@ -2139,12 +2296,12 @@
    "link": "https://www.instagram.com/reel/DhET_kmNT6B/",
    "likes": 0,
    "comments": 0,
-   "views": 135,
-   "reach": 109,
+   "views": 136,
+   "reach": 110,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7224
+   "ig_reels_avg_watch_time": 7163
   },
   "17907338721370705": {
    "sent": "2026-12-17",
@@ -2153,12 +2310,12 @@
    "link": "https://www.instagram.com/reel/DhDWRyTF3VE/",
    "likes": 0,
    "comments": 0,
-   "views": 128,
-   "reach": 105,
+   "views": 129,
+   "reach": 106,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4937
+   "ig_reels_avg_watch_time": 4895
   },
   "18665093437001412": {
    "sent": "2026-12-17",
@@ -2167,12 +2324,12 @@
    "link": "https://www.instagram.com/reel/DhDIeHytArD/",
    "likes": 0,
    "comments": 0,
-   "views": 158,
-   "reach": 125,
+   "views": 159,
+   "reach": 126,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6420
+   "ig_reels_avg_watch_time": 6374
   },
   "18361278580173468": {
    "sent": "2026-12-16",
@@ -2181,12 +2338,12 @@
    "link": "https://www.instagram.com/reel/DhBvUgjJOVf/",
    "likes": 0,
    "comments": 0,
-   "views": 127,
-   "reach": 110,
+   "views": 128,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5625
+   "ig_reels_avg_watch_time": 5578
   },
   "18223686850347580": {
    "sent": "2026-12-16",
@@ -2341,313 +2498,285 @@
    "shares": 0,
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 4774
-  },
-  "17911521648672233": {
-   "sent": "2026-12-12",
-   "type": "reel",
-   "caption": "Game of the Year, 8 trophies, and it costs you $1.48 an hour. A movie costs $6.\nGTA 6 is Game of the Year, with 8 wins at The Game Awards on the Push Square and GamesBeat winners lists (Variety counts 10). At $79.99 and HowLongToBeat's 54-hour main story, that's $1.48 an hour. Go 100% (119 h) and it",
-   "link": "https://www.instagram.com/reel/Dg3cGsrBxe0/",
-   "likes": 0,
-   "comments": 0,
-   "views": 122,
-   "reach": 105,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4866
-  },
-  "17982508626171633": {
-   "sent": "2026-12-12",
-   "type": "reel",
-   "caption": "18 hours of zombie parkour for $2.49. Dying Light costs you 14 cents an hour this week.\nDying Light is $2.49 on Steam until 17 Dec (90% off). HowLongToBeat players average 18 hours for the main story: 14 cents an hour. At the full $24.99 it's $1.39. A $12 movie ticket for 2 hours is $6 an hour. Our ",
-   "link": "https://www.instagram.com/reel/Dg2eVfzygVf/",
-   "likes": 0,
-   "comments": 0,
-   "views": 137,
-   "reach": 110,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6350
   }
  },
  "ig_account": {
   "username": "ggeconomics",
-  "followers_count": 1,
+  "followers_count": 2,
   "follows_count": 0,
-  "media_count": 120
+  "media_count": 122
  },
  "per_post": {
   "2026-12-29c": {
    "title": "How No Man's Sky Won Back 100,000 Players",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 425,
+   "instagram_reel": 70,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-29b": {
    "title": "Skyrim Price: 2011 vs 2026",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 52,
+   "instagram_reel": 116,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-29": {
    "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 0,
+   "youtube_short": 1,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-28c": {
    "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
-   "youtube_short": 656,
-   "instagram_reel": 118,
+   "youtube_short": 714,
+   "instagram_reel": 121,
    "instagram_carousel": null,
    "tiktok_video": 78
   },
   "2026-12-28b": {
    "title": "How Much Did The Witcher 3 Cost to Make? Guess",
-   "youtube_short": 596,
-   "instagram_reel": 110,
+   "youtube_short": 683,
+   "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": 93
   },
   "2026-12-28": {
    "title": "Every Dark Souls Game Costs You $164.96",
    "youtube_short": 0,
-   "instagram_reel": 128,
+   "instagram_reel": 130,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-27c": {
    "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
-   "youtube_short": 453,
-   "instagram_reel": 118,
+   "youtube_short": 485,
+   "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": 296
   },
   "2026-12-27b": {
    "title": "Is Arkham Knight Worth It in 2026? 23\u00a2 an Hour",
-   "youtube_short": 229,
-   "instagram_reel": 107,
+   "youtube_short": 249,
+   "instagram_reel": 108,
    "instagram_carousel": null,
    "tiktok_video": 230
   },
   "2026-12-27": {
    "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
-   "youtube_short": 1011,
-   "instagram_reel": 134,
+   "youtube_short": 1013,
+   "instagram_reel": 135,
    "instagram_carousel": null,
    "tiktok_video": 317
   },
   "2026-12-26c": {
    "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 488,
-   "instagram_reel": 145,
+   "youtube_short": 490,
+   "instagram_reel": 146,
    "instagram_carousel": null,
    "tiktok_video": 339
   },
   "2026-12-26b": {
    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 1027,
-   "instagram_reel": 124,
+   "youtube_short": 1049,
+   "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": 426
   },
   "2026-12-26": {
    "title": "GTA 6 vs Portal 2: $1.40 vs 23\u00a2 an Hour",
    "youtube_short": 66,
-   "instagram_reel": 126,
+   "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": 288
   },
   "2026-12-25c": {
    "title": "Is Cyberpunk 2077 Worth It in 2026? 69\u00a2 an Hour",
    "youtube_short": 485,
-   "instagram_reel": 133,
+   "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": 487
   },
   "2026-12-25b": {
    "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
-   "youtube_short": 287,
-   "instagram_reel": 121,
+   "youtube_short": 288,
+   "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": 41
   },
   "2026-12-25": {
    "title": "GTA 6 vs Terraria: $1.40 vs 10\u00a2 an Hour",
    "youtube_short": 113,
-   "instagram_reel": 124,
+   "instagram_reel": 125,
    "instagram_carousel": null,
    "tiktok_video": 357
   },
   "2026-12-24c": {
    "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
-   "youtube_short": 659,
-   "instagram_reel": 127,
+   "youtube_short": 660,
+   "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 471
   },
   "2026-12-24b": {
    "title": "Is Final Fantasy 7 Remake Worth It in 2026? 22\u00a2 an Hour",
-   "youtube_short": 379,
-   "instagram_reel": 114,
+   "youtube_short": 381,
+   "instagram_reel": 115,
    "instagram_carousel": null,
    "tiktok_video": 393
   },
   "2026-12-24": {
    "title": "GTA 6 vs Stardew Valley: $1.40 vs 17\u00a2 an Hour",
    "youtube_short": 206,
-   "instagram_reel": 130,
+   "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 315
   },
   "2026-12-23c": {
    "title": "Is Metal Gear Solid V Worth It in 2026? 40\u00a2 an Hour",
-   "youtube_short": 417,
-   "instagram_reel": 115,
+   "youtube_short": 418,
+   "instagram_reel": 116,
    "instagram_carousel": null,
    "tiktok_video": 450
   },
   "2026-12-23b": {
    "title": "Is Hogwarts Legacy Worth It in 2026? 22\u00a2 an Hour",
-   "youtube_short": 414,
-   "instagram_reel": 125,
+   "youtube_short": 415,
+   "instagram_reel": 126,
    "instagram_carousel": null,
    "tiktok_video": 150
   },
   "2026-12-23": {
    "title": "GTA 6 vs AC Valhalla: $1.40 vs 10\u00a2 an Hour",
    "youtube_short": 230,
-   "instagram_reel": 140,
+   "instagram_reel": 141,
    "instagram_carousel": null,
    "tiktok_video": 296
   },
   "2026-12-22c": {
    "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
-   "youtube_short": 561,
-   "instagram_reel": 151,
+   "youtube_short": 563,
+   "instagram_reel": 152,
    "instagram_carousel": null,
    "tiktok_video": 412
   },
   "2026-12-22b": {
    "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
-   "youtube_short": 268,
-   "instagram_reel": 133,
+   "youtube_short": 273,
+   "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": 364
   },
   "2026-12-22": {
    "title": "GTA 6 vs Red Dead 2: $1.42 vs 29\u00a2 an Hour",
    "youtube_short": 162,
-   "instagram_reel": 133,
+   "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": 541
   },
   "2026-12-21c": {
    "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
-   "youtube_short": 895,
-   "instagram_reel": 131,
+   "youtube_short": 899,
+   "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": 513
   },
   "2026-12-21b": {
    "title": "Is Terraria Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 891,
-   "instagram_reel": 1029,
+   "youtube_short": 893,
+   "instagram_reel": 1030,
    "instagram_carousel": null,
    "tiktok_video": 408
   },
   "2026-12-21": {
    "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
    "youtube_short": 80,
-   "instagram_reel": 138,
+   "instagram_reel": 139,
    "instagram_carousel": null,
    "tiktok_video": 457
   },
   "2026-12-20c": {
    "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 816,
-   "instagram_reel": 157,
+   "youtube_short": 818,
+   "instagram_reel": 159,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-20b": {
    "title": "Is Hades Worth It in 2026? 27\u00a2 an Hour",
    "youtube_short": 259,
-   "instagram_reel": 143,
+   "instagram_reel": 144,
    "instagram_carousel": null,
    "tiktok_video": 354
   },
   "2026-12-20": {
    "title": "GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour",
    "youtube_short": 6,
-   "instagram_reel": 144,
+   "instagram_reel": 145,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-19c": {
    "title": "Is Portal 2 Worth It in 2026? 23\u00a2 an Hour",
    "youtube_short": 387,
-   "instagram_reel": 120,
+   "instagram_reel": 121,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-19b": {
    "title": "Is Sekiro Worth It in 2026? $1 an Hour",
-   "youtube_short": 373,
-   "instagram_reel": 134,
+   "youtube_short": 375,
+   "instagram_reel": 135,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-19": {
    "title": "GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 an Hour",
    "youtube_short": 54,
-   "instagram_reel": 134,
+   "instagram_reel": 135,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-18c": {
    "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
    "youtube_short": 710,
-   "instagram_reel": 150,
+   "instagram_reel": 151,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 810,
-   "instagram_reel": 131,
+   "youtube_short": 813,
+   "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-18": {
    "title": "GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour",
    "youtube_short": 141,
-   "instagram_reel": 144,
+   "instagram_reel": 145,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-17c": {
    "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
-   "youtube_short": 681,
-   "instagram_reel": 158,
+   "youtube_short": 683,
+   "instagram_reel": 159,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-17b": {
    "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
    "youtube_short": 155,
-   "instagram_reel": 128,
+   "instagram_reel": 129,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-17": {
    "title": "GTA 6 vs Zelda: $1.45 vs $1.18 an Hour",
    "youtube_short": 698,
-   "instagram_reel": 135,
+   "instagram_reel": 136,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2668,7 +2797,7 @@
   "2026-12-16": {
    "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
    "youtube_short": 101,
-   "instagram_reel": 127,
+   "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2745,14 +2874,14 @@
   "2026-12-12b": {
    "title": "Is Dying Light Worth It in 2026? 14\u00a2 an Hour",
    "youtube_short": null,
-   "instagram_reel": 137,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-12": {
    "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
    "youtube_short": null,
-   "instagram_reel": 122,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
