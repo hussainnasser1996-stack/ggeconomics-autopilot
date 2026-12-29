@@ -8,6 +8,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2026-12-29c | — | — | — | — | 0 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-29 | — | — | — | — | 0 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-28c | 578 | 118 | — | 78 | 774 | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28b | 443 | 110 | — | 93 | 646 | How Much Did The Witcher 3 Cost to Make? Guess |

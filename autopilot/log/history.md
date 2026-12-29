@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2026-12-29c · How No Man's Sky Won Back 100,000 Players · footage: No Man's Sky — No Man's Sky FORSAKEN Trailer · VO similarity 0.99 · instagram_reel 6b33070313c76ae0620a38b5 · tiktok_video 6b3307045a6ad1030a0e9283 · due 23:00 UTC
 - 2026-12-29 · Is Kingdom Come Worth It in 2026? 10¢ an Hour · footage: Kingdom Come: Deliverance II — Kingdom Come: Deliverance II - Royal Edition Launch Trailer ESRB · VO similarity 1.00 · instagram_reel 6b32ffda1d477da4c7552343 · tiktok_video 6b32ffdbf01cea63a0bf28f8 · due 23:00 UTC
 - 2026-12-28 · Every Dark Souls Game Costs You $164.96 · footage: DARK SOULS™ III — series combined · VO similarity 1.00 · instagram_reel 6b3143747b4f623d9283ee43 · tiktok_video 6b314374cd21efd262a54967 · due 23:00 UTC
 - 2026-12-28c · Is AC Origins Worth It in 2026? 30¢ an Hour · footage: Assassin's Creed® Origins — Launch ESRB · VO similarity 1.00 · instagram_reel 6b312b20d0309689438f2643 · tiktok_video 6b312b20463a1e36786cdd22 · due 23:00 UTC

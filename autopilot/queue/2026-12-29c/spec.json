@@ -1,6 +1,6 @@
 {
  "spec": {
-  "tag": "NO MAN'S SKY · THE COMEBACK",
+  "tag": "NO MAN'S SKY \u00b7 THE COMEBACK",
   "headline": "HOW NO MAN'S SKY WON BACK |100,000 PLAYERS|",
   "topic": "E15 STORY slot. No Man's Sky (Hello Games). Launch Aug 2016, Steam peak 212,620 concurrent (SteamDB via PC Gamer 'biggest Steam launch this year'; GameSpot; Game Developer 'most successful Steam launch of 2016 so far'). Drop: 88% (PC Gamer), 89% (Shacknews), ~90% about two weeks after launch (TweakTown). Fans 'didn't get what they expected' (Kotaku 2019). Free Voyagers/anniversary update: 98,285 on 1 Sep 2025 (SteamDB via OpenCritic, TweakTown 'highest since launch'), over 100,000 later that week (110,893 on 7 Sep per SteamDB; GamesRadar, ixbt). Updates free (GamesRadar 'yet another free update'). No motives guessed.",
   "vo": "vo/d_2026_12_29c/vo.wav",
@@ -11,21 +11,184 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_29c",
+    "from": 30.43,
+    "dur": 1.29,
+    "shot": 17
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 5.63,
+    "dur": 1.29,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 18.9,
+    "dur": 1.22,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 15.77,
+    "dur": 1.35,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 31.9,
+    "dur": 1.89,
+    "shot": 18.0
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 28.92,
+    "dur": 1.33,
+    "shot": 16.01
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 32.2,
+    "dur": 1.59,
+    "shot": 18.0
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 15.92,
+    "dur": 1.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 29.05,
+    "dur": 1.2,
+    "shot": 16.01
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 5.72,
+    "dur": 1.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 30.52,
+    "dur": 1.2,
+    "shot": 17
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 18.92,
+    "dur": 1.2,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 32.2,
+    "dur": 1.59,
+    "shot": 18.0
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 15.92,
+    "dur": 1.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 29.05,
+    "dur": 1.2,
+    "shot": 16.01
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 5.72,
+    "dur": 1.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 30.52,
+    "dur": 1.2,
+    "shot": 17
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 18.92,
+    "dur": 1.2,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 32.2,
+    "dur": 1.59,
+    "shot": 18.0
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 15.92,
+    "dur": 1.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 29.05,
+    "dur": 1.2,
+    "shot": 16.01
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 5.72,
+    "dur": 1.2,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 30.52,
+    "dur": 1.2,
+    "shot": 17
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 18.92,
+    "dur": 1.2,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 32.2,
+    "dur": 1.59,
+    "shot": 18.0
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 15.92,
+    "dur": 1.2,
+    "shot": 8
+   },
+   {
+    "src": "d_2026_12_29c",
+    "from": 29.05,
+    "dur": 1.2,
+    "shot": 16.01
+   }
+  ],
   "cards": [
    {
     "kind": "date",
     "line": "launch",
     "small": "AUG 2016",
     "big": "212K",
-    "note": "peak players on Steam · SteamDB via PC Gamer"
+    "note": "peak players on Steam \u00b7 SteamDB via PC Gamer"
    },
    {
     "kind": "big",
     "line": "drop",
     "value": "~90%",
     "label": "of players gone within weeks",
-    "note": "PC Gamer 88% · TweakTown 90%"
+    "note": "PC Gamer 88% \u00b7 TweakTown 90%"
    },
    {
     "kind": "big",
@@ -35,10 +198,11 @@
     "note": "SteamDB via TweakTown, GamesRadar"
    }
   ],
-  "credit": "GAMEPLAY: HELLO GAMES · DATA: STEAMDB, PC GAMER, TWEAKTOWN, GAMESRADAR",
+  "credit": "GAMEPLAY: HELLO GAMES \u00b7 DATA: STEAMDB, PC GAMER, TWEAKTOWN, GAMESRADAR",
   "endLine": "WOULD YOU GIVE IT A SECOND CHANCE?",
   "accent": "#FF6B4A",
   "pace": 3.0,
-  "look": "story"
+  "look": "story",
+  "noCaptions": false
  }
 }
