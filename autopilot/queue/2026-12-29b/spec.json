@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "SKYRIM · THEN VS NOW",
+  "tag": "SKYRIM \u00b7 THEN VS NOW",
   "headline": "SKYRIM'S PRICE: |2011 VS 2026|",
-  "topic": "E15 THENNOW slot. Skyrim launch 11 Nov 2011 at $59.99 US (RPGFan; eTeknix MSRP; AFP/Phys.org '$60'). Now: Skyrim Special Edition, Steam appid 489830, $7.99 (80% off $39.99; appdetails cc=us 29 Dec 00:40 UTC; Winter Sale to 4 Jan). CPI-U (BLS CUUR0000SA0) Nov 2011 226.230 → Nov 2026 336.040: 59.99 × 336.040/226.230 = $89.11. 7.99/89.11 = 9.0%.",
+  "topic": "E15 THENNOW slot. Skyrim launch 11 Nov 2011 at $59.99 US (RPGFan; eTeknix MSRP; AFP/Phys.org '$60'). Now: Skyrim Special Edition, Steam appid 489830, $7.99 (80% off $39.99; appdetails cc=us 29 Dec 00:40 UTC; Winter Sale to 4 Jan). CPI-U (BLS CUUR0000SA0) Nov 2011 226.230 \u2192 Nov 2026 336.040: 59.99 \u00d7 336.040/226.230 = $89.11. 7.99/89.11 = 9.0%.",
   "vo": "vo/d_2026_12_29b/vo.wav",
   "timelinePath": "vo/d_2026_12_29b/timeline.json",
   "timeline": {
@@ -11,21 +11,78 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_29b",
+    "from": 4.43,
+    "dur": 1.62,
+    "shot": 3,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_29b",
+    "from": 20.23,
+    "dur": 1.56,
+    "shot": 17,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_29b",
+    "from": 24.92,
+    "dur": 2.0,
+    "shot": 19.02,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_29b",
+    "from": 35.57,
+    "dur": 2.0,
+    "shot": 23,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_29b",
+    "from": 42.97,
+    "dur": 2.0,
+    "shot": 25,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_29b",
+    "from": 13.77,
+    "dur": 1.35,
+    "shot": 11,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_29b",
+    "from": 46.43,
+    "dur": 2.0,
+    "shot": 26,
+    "zoom": 1.35
+   },
+   {
+    "src": "d_2026_12_29b",
+    "from": 32.77,
+    "dur": 1.2,
+    "shot": 21,
+    "zoom": 1.35
+   }
+  ],
   "cards": [
    {
     "kind": "date",
     "line": "hook",
     "small": "2011",
     "big": "$59.99",
-    "note": "launch price, US · RPGFan, AFP"
+    "note": "launch price, US \u00b7 RPGFan, AFP"
    },
    {
     "kind": "date",
     "line": "now",
     "small": "2026",
     "big": "$7.99",
-    "note": "Special Edition · Steam sale, 80% off $39.99"
+    "note": "Special Edition \u00b7 Steam sale, 80% off $39.99"
    },
    {
     "kind": "pair",
@@ -38,17 +95,17 @@
      "value": "$89",
      "label": "IN 2026 MONEY"
     },
-    "note": "BLS CPI, Nov 2011 → Nov 2026"
+    "note": "BLS CPI, Nov 2011 \u2192 Nov 2026"
    },
    {
     "kind": "big",
     "line": "twist",
     "value": "9%",
     "label": "of the real launch price",
-    "note": "$7.99 ÷ $89.11 · our math"
+    "note": "$7.99 \u00f7 $89.11 \u00b7 our math"
    }
   ],
-  "credit": "GAMEPLAY: BETHESDA · DATA: STEAM, BLS CPI, RPGFAN",
+  "credit": "GAMEPLAY: BETHESDA \u00b7 DATA: STEAM, BLS CPI, RPGFAN",
   "endLine": "WHICH YEAR WOULD YOU PICK?",
   "accent": "#B58CFF",
   "pace": 2.0,

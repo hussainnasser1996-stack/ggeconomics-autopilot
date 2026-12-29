@@ -8,19 +8,26 @@
    "videoCount": 132
   },
   "traffic_sources": {
-   "SHORTS": 12822,
-   "YT_SEARCH": 6802,
-   "YT_OTHER_PAGE": 361,
+   "SHORTS": 11912,
+   "YT_SEARCH": 6543,
+   "YT_OTHER_PAGE": 341,
    "YT_CHANNEL": 55,
-   "SUBSCRIBER": 16,
-   "EXT_URL": 10,
+   "SUBSCRIBER": 15,
+   "EXT_URL": 9,
    "NO_LINK_OTHER": 3,
    "HASHTAGS": 2,
    "NOTIFICATION": 1,
-   "SOUND_PAGE": 1,
    "RELATED_VIDEO": 0
   },
   "videos": {
+   "UR3lA3kto5k": {
+    "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
+    "published": "2026-12-29",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 12
+   },
    "eHjIdDe1654": {
     "title": "Every Dark Souls Game Costs You $164.96",
     "published": "2026-12-28",
@@ -93,7 +100,7 @@
    "jtZlqYUcr50": {
     "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 990,
+    "views": 972,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -201,7 +208,7 @@
    "_DrH_4-sdhU": {
     "title": "Is Final Fantasy 7 Remake Worth It in 2026? 22\u00a2 an Hour",
     "published": "2026-12-24",
-    "views": 378,
+    "views": 377,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -515,7 +522,7 @@
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 801,
+    "views": 800,
     "likes": 3,
     "comments": 5,
     "dur": 12,
@@ -817,24 +824,6 @@
     "hold_end": 37,
     "vs_similar_3s": 0.43,
     "dur_s": 12
-   },
-   "-YQBgfr4vyk": {
-    "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
-    "published": "2026-12-12",
-    "views": 143,
-    "likes": 2,
-    "comments": 1,
-    "dur": 13,
-    "an_views": 143,
-    "avg_view_s": 8,
-    "avg_view_pct": 65.3,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 117,
-    "hold_3s": 112,
-    "hold_end": 21,
-    "vs_similar_3s": 0.32,
-    "dur_s": 13
    }
   }
  },
@@ -1560,121 +1549,121 @@
   {
    "title": "ROBLOX GOOF...",
    "channel": "Techys",
-   "views": 378214,
+   "views": 383232,
    "published": "2026-12-28"
   },
   {
    "title": "Trying to Commute Using GTA6's Bus System",
    "channel": "Any Austin",
-   "views": 1778517,
+   "views": 1783461,
    "published": "2026-12-27"
   },
   {
    "title": "My Sister Plays Hide & Seek in Gilla!",
    "channel": "Slat",
-   "views": 180344,
+   "views": 184695,
    "published": "2026-12-28"
   },
   {
    "title": "Working Overnight At The Gas Station\u2026",
    "channel": "CaseOh",
-   "views": 937065,
+   "views": 941323,
    "published": "2026-12-27"
   },
   {
    "title": "MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP",
    "channel": "GothamChess",
-   "views": 1116931,
+   "views": 1142316,
    "published": "2026-12-28"
   },
   {
    "title": "WE KILLED STRAWBERRY ELEPHANT?! (Enter Brainrot)",
    "channel": "Tyler & Snowi",
-   "views": 698850,
+   "views": 701672,
    "published": "2026-12-28"
   },
   {
    "title": "Gmod Scary Map (not really) - Funniest Map So Far!",
    "channel": "VanossGaming",
-   "views": 631381,
+   "views": 634202,
    "published": "2026-12-28"
   },
   {
    "title": "NOOB vs PRO: DUCK SONG Safest Security House Build Challenge to Protect My Family",
    "channel": "Milo and Chip",
-   "views": 520779,
+   "views": 523557,
    "published": "2026-12-26"
   },
   {
    "title": "Ubisoft's Best Game You Can't Play",
    "channel": "Pyrocynical",
-   "views": 469098,
+   "views": 477818,
    "published": "2026-12-28"
   },
   {
    "title": "\ud83d\udd34LIVE | NEW Tarkov Season | HUTCH X CLOAKZY | 3 HOUR BONUS BANGER SUNDAY STREAM | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 888316,
+   "views": 889232,
    "published": "2026-12-28"
   },
   {
    "title": "I Opened an AIRPORT in Gilla",
    "channel": "Sapphirez",
-   "views": 329828,
+   "views": 337724,
    "published": "2026-12-28"
   },
   {
    "title": "Commanding An Army Of Shapes [We March As One]",
    "channel": "Joe Bart Games",
-   "views": 1438190,
+   "views": 1442652,
    "published": "2026-12-27"
   },
   {
    "title": "They\u2019re trying to cancel xQc over THIS??",
    "channel": "Asmongold TV  ",
-   "views": 1052206,
+   "views": 1054116,
    "published": "2026-12-28"
   },
   {
    "title": "Gilla VR with VIEWERS!",
    "channel": "brdy",
-   "views": 1219861,
+   "views": 1219892,
    "published": "2026-12-28"
   },
   {
    "title": "PARENTS vs KIDS SPEEDRUN in Minecraft!",
    "channel": "Johnny Minecraft",
-   "views": 76023,
+   "views": 78607,
    "published": "2026-12-28"
   },
   {
    "title": "Becoming the MONSTER in he ate them..",
    "channel": "steak",
-   "views": 224999,
+   "views": 227729,
    "published": "2026-12-28"
   },
   {
    "title": "We Made the Wildcard Playoffs! Wheel of MUT! Ep. #26",
    "channel": "MMG",
-   "views": 405782,
+   "views": 407099,
    "published": "2026-12-27"
   },
   {
    "title": "The EX GOOBER Came Back..",
    "channel": "GOOBERS",
-   "views": 443978,
+   "views": 447000,
    "published": "2026-12-28"
   },
   {
    "title": "I Like This Cat",
    "channel": "penguinz0",
-   "views": 1227833,
+   "views": 1231571,
    "published": "2026-12-28"
   },
   {
    "title": "Sparky Evolution",
    "channel": "Ken",
-   "views": 384260,
+   "views": 388447,
    "published": "2026-12-28"
   }
  ],
@@ -1683,128 +1672,128 @@
  ],
  "outliers": [
   [
-   198.3248887118153,
-   338363,
+   198.36474558869725,
+   338431,
    2370,
    "Ranjan Rao",
    "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \ud83d\udc9e #freefire #sheru #gaming #ytshorts #youtubeshorts"
   ],
   [
-   71.49134793356603,
-   383675,
-   394,
+   72.15972472391647,
+   387262,
+   396,
    "Stress Point",
    "How to Build a Gaming PC (I Hid ONE Mistake)"
   ],
   [
-   53.28738110116935,
-   12181093,
+   53.29316431929401,
+   12182415,
    11300,
    "MISS MAGIC DEMO",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   46.06812512560689,
-   2294481,
+   46.32405681167277,
+   2307228,
    11700,
    "Azor - Getearia",
    "Onde ACHAR o HULK VERMELHO no GTA 6 depois de salvar ele"
   ],
   [
-   38.16729337113713,
-   3164670,
+   38.1729255937715,
+   3165137,
    5950,
    "ZodiFun",
    "Which one is correct: 1\ufe0f\u20e3 or 2\ufe0f\u20e3? \ud83e\udd14  GTA VI #gta #gta6 #spotthedifferencegam #findthedifferences1"
   ],
   [
-   32.8802489123124,
-   135674,
+   32.8928509800884,
+   135726,
    8460,
    "sanu ff shorts ",
    "FREE FIRE vs BGMI SHERU BHAI BUNDLE \u2013 WHO DID IT BETTER?\ud83d\ude26 #shorts"
   ],
   [
-   24.79402112556696,
-   5953729,
+   24.924285197177834,
+   5985009,
    98500,
    "vikas magic",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   15.51588571747069,
-   2012728,
-   32200,
+   15.542620125531883,
+   2016196,
+   32300,
    "Beans World",
    "NEVER Go Near This Crocodile in GTA 6 (Mutant Creatures)"
   ],
   [
-   13.846941987178893,
-   2722300,
+   13.847623576359469,
+   2722434,
    131000,
    "DEEP FACTZ 1M",
    "GTA6 khelne k liye Tv le liya \ud83d\ude40\ud83d\ude28 #shorts #entertainment #gta6 #tv"
   ],
   [
-   13.27382437583328,
-   3505157,
+   13.308410512210191,
+   3514290,
    45200,
    "RIYAZ MAGIC TRICK ",
    "Boom Clap Trend | VICE CITY X | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   12.026139364103043,
-   2856776,
-   1160,
+   12.040056596933944,
+   2860082,
+   1170,
    "Tiny Vice City",
    "GTA 6: Tiny Lucia Hides From a Vice City Cop by Becoming the Sidewalk \ud83d\ude33 #Shorts"
   ],
   [
-   11.616010995980233,
-   8111206,
+   11.619038443100365,
+   8113320,
    22700,
    "Miss Chameli Magic",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   10.319630495614344,
-   3525017,
+   10.323966183290178,
+   3526498,
    389000,
    "Chetvika Shorts",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   7.94994968665234,
-   2816173,
+   7.951838248306887,
+   2816842,
    30000,
    "Sudesh_Magic_tricks ",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   6.93864426070984,
-   83315,
+   6.938810824816201,
+   83317,
    1910,
    "The Unseen 95",
    "28 Dec Raat 11:20 PM! Chand ke Paas Laal Mars \ud83c\udf15\ud83d\udd34 (No Telescope Needed)#shorts#space"
   ],
   [
-   6.313614292352309,
-   2381755,
+   6.323533677294078,
+   2385497,
    13900,
    "Kalynax",
    "What Happens When Yujiro Hanma Loses in Tekken 8?"
   ],
   [
-   6.2290909026992916,
-   66866,
+   6.229649849629214,
+   66872,
    1140,
    "FRANK NEWS",
    "\u0b9f\u0bbf\u0b9a\u0bae\u0bcd\u0baa\u0bb0\u0bcd 27 & 28 \u0b87\u0bb0\u0bb5\u0bc1 11:30\u0b95\u0bcd\u0b95\u0bc1 \u0bb5\u0bbe\u0ba9\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95! \ud83d\ude31 \u0b92\u0bb0\u0bc7 \u0ba8\u0bbf\u0bb2\u0bbe \u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bc1 \u0b95\u0bbf\u0bb0\u0b95\u0b99\u0bcd\u0b95\u0bb3\u0bcd! \ud83c\udf19"
   ],
   [
-   5.766768367305143,
-   2308961,
-   994,
+   5.783277238138339,
+   2315571,
+   1000,
    "N8 Games",
    "Don't Kill the Red Hulk in GTA 6"
   ],
@@ -1816,8 +1805,8 @@
    "28 December Aaj Raat 11:14 PM IST \u2014 Chhat Par Zaroor Jaana! \ud83c\udf15\ud83d\udd34 Moon + Mars Conjunction #shorts"
   ],
   [
-   5.528523809627122,
-   470869,
+   5.5545773284053,
+   473088,
    7480,
    "Wondray",
    "ABONNE TOI !!! #humour #gta #gta6 #gtavi #gaming #wondray"
@@ -2590,7 +2579,7 @@
   },
   "2026-12-26b": {
    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 990,
+   "youtube_short": 972,
    "instagram_reel": 124,
    "instagram_carousel": null,
    "tiktok_video": 426
@@ -2632,7 +2621,7 @@
   },
   "2026-12-24b": {
    "title": "Is Final Fantasy 7 Remake Worth It in 2026? 22\u00a2 an Hour",
-   "youtube_short": 378,
+   "youtube_short": 377,
    "instagram_reel": 114,
    "instagram_carousel": null,
    "tiktok_video": 393
@@ -2758,7 +2747,7 @@
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 801,
+   "youtube_short": 800,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2891,7 +2880,7 @@
   },
   "2026-12-12": {
    "title": "GTA 6 Won 8 Game Awards. You Paid $1.48 an Hour",
-   "youtube_short": 143,
+   "youtube_short": null,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": null

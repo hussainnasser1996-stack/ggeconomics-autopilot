@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 10.7s
+music: library bit_quest.m4a (fallback: no footage record)
+PASS
