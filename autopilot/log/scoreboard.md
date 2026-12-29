@@ -9,6 +9,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
 | 2026-12-29c | — | — | — | — | 0 | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-29b | — | — | — | — | 0 | Skyrim Price: 2011 vs 2026 |
 | 2026-12-29 | — | — | — | — | 0 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-28c | 578 | 118 | — | 78 | 774 | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28b | 443 | 110 | — | 93 | 646 | How Much Did The Witcher 3 Cost to Make? Guess |
@@ -55,7 +56,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-14c | 227 | 150 | — | — | 377 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-14b | 759 | 149 | — | — | 908 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | 1026 | 133 | — | — | 1159 | GTA 6 Day 26: It Costs You $1.45 an Hour |
-| 2026-12-13c | 1251 | 122 | — | — | 1373 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
+| 2026-12-13c | — | 122 | — | — | 122 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
 | 2026-12-13b | 295 | 142 | — | — | 437 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
 | 2026-12-13 | 480 | 1419 | — | — | 1899 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-12c | — | — | — | — | 0 | Monster Hunter World Costs You 17¢ an Hour. Worth It? |
@@ -143,6 +144,7 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-29 | 0 | — | — | — | — | — | 0 | — | — | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-29 | 0 | — | — | — | — | — | 0 | — | — | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-28 | 4 | — | — | — | — | — | 0 | — | — | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | 443 | — | — | — | — | — | 1 | — | — | How Much Did The Witcher 3 Cost to Make? Guess |
@@ -192,7 +194,6 @@ Followers: YouTube 23 subscribers · Instagram 1 followers
 | 2026-12-14 | 227 | 105.9 | 12 | 147 | 138 | 0.66 | 1 | 0 | 0 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-13 | 480 | 76.3 | 9 | 118 | 116 | 0.43 | 4 | 0 | 0 | GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour |
 | 2026-12-13 | 295 | 84.2 | 10 | 123 | 120 | 0.55 | 2 | 0 | 0 | BioShock Infinite Costs You 61¢ an Hour. Worth It? |
-| 2026-12-13 | 1251 | 73.9 | 8 | 116 | 102 | 0.43 | 8 | 0 | 0 | Is AC Valhalla Worth It in 2026? 10¢ an Hour |
 
 Traffic sources (all time): SHORTS 11912, YT_SEARCH 6543, YT_OTHER_PAGE 341, YT_CHANNEL 55, SUBSCRIBER 15, EXT_URL 9, NO_LINK_OTHER 3, HASHTAGS 2, NOTIFICATION 1, RELATED_VIDEO 0
 
