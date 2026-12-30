@@ -1,6 +1,6 @@
 {
  "spec": {
-  "tag": "STARDEW VALLEY · ONE MAN",
+  "tag": "STARDEW VALLEY \u00b7 ONE MAN",
   "headline": "HOW ONE MAN MADE |41 MILLION| COPIES ALONE",
   "topic": "E15 STORY slot. Stardew Valley (ConcernedApe). Solo dev for four years (stardewvalley.net press page 'the four years he spent solo-developing it'; Game Developer 'The 4 years of self-imposed crunch'); he did art, code, music, design himself (press page; Wikipedia). Released Feb 2016 on PC at $14.99 (press page; Steam initial 1499). Over 41 million copies as of Dec 2024 (press page; Game Developer, PocketGamer.biz, GamesRadar). Pledge July 2024 on X: 'I will never charge money for a DLC or update for as long as I live' (PC Gamer, GamesRadar, Nintendo Life). No motives guessed.",
   "vo": "vo/d_2026_12_30/vo.wav",
@@ -11,21 +11,103 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_30",
+    "from": 22.3,
+    "dur": 3.0,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 120.17,
+    "dur": 3.0,
+    "shot": 27
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 52.37,
+    "dur": 3.0,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 71.52,
+    "dur": 3.0,
+    "shot": 16.01
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 17.7,
+    "dur": 3.0,
+    "shot": 4
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 67.63,
+    "dur": 3.0,
+    "shot": 15
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 59.57,
+    "dur": 3.0,
+    "shot": 13,
+    "zoom": 1.343
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 74.7,
+    "dur": 2.0,
+    "shot": 16.01,
+    "zoom": 1.477
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 64.3,
+    "dur": 3.0,
+    "shot": 14
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 24.62,
+    "dur": 2.0,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 61.93,
+    "dur": 2.0,
+    "shot": 13,
+    "zoom": 1.272
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 122.49,
+    "dur": 2.0,
+    "shot": 27
+   },
+   {
+    "src": "d_2026_12_30",
+    "from": 19.99,
+    "dur": 2.0,
+    "shot": 4
+   }
+  ],
   "cards": [
    {
     "kind": "date",
     "line": "launch",
     "small": "FEB 2016",
     "big": "$14.99",
-    "note": "PC launch price · stardewvalley.net"
+    "note": "PC launch price \u00b7 stardewvalley.net"
    },
    {
     "kind": "big",
     "line": "number",
     "value": "41M+",
     "label": "copies sold by Dec 2024",
-    "note": "ConcernedApe press page · Game Developer"
+    "note": "ConcernedApe press page \u00b7 Game Developer"
    },
    {
     "kind": "quote",
@@ -35,7 +117,7 @@
     "note": "via PC Gamer, GamesRadar"
    }
   ],
-  "credit": "GAMEPLAY: CONCERNEDAPE · DATA: STARDEWVALLEY.NET, GAME DEVELOPER, PC GAMER, GAMESRADAR",
+  "credit": "GAMEPLAY: CONCERNEDAPE \u00b7 DATA: STARDEWVALLEY.NET, GAME DEVELOPER, PC GAMER, GAMESRADAR",
   "endLine": "WOULD YOU PAY FOR MORE STARDEW?",
   "accent": "#FF6B4A",
   "pace": 3.0,
