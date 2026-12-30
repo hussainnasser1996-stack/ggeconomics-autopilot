@@ -11,7 +11,79 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_30c",
+    "from": 29.5,
+    "dur": 1.6,
+    "shot": 7
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 46.3,
+    "dur": 1.6,
+    "shot": 11
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 12.7,
+    "dur": 1.6,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 0.1,
+    "dur": 1.6,
+    "shot": 0,
+    "zoom": 1.089
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 21.1,
+    "dur": 1.6,
+    "shot": 5,
+    "zoom": 1.83
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 33.7,
+    "dur": 1.6,
+    "shot": 8,
+    "zoom": 1.615
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 54.7,
+    "dur": 1.6,
+    "shot": 13
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 37.9,
+    "dur": 1.6,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 4.3,
+    "dur": 1.6,
+    "shot": 1,
+    "zoom": 1.099
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 42.1,
+    "dur": 1.6,
+    "shot": 10,
+    "zoom": 1.334
+   },
+   {
+    "src": "d_2026_12_30c",
+    "from": 31.59,
+    "dur": 1.93,
+    "shot": 7
+   }
+  ],
   "cards": [
    {
     "kind": "quiz",
@@ -41,7 +113,7 @@
      "$400M"
     ],
     "answer": 1,
-    "note": "Sony court filing, 2023 · Axios, GameSpot"
+    "note": "Sony court filing, 2023 \u00b7 Axios, GameSpot"
    },
    {
     "kind": "big",
@@ -51,7 +123,7 @@
     "note": "same Sony filing"
    }
   ],
-  "credit": "GAMEPLAY: SONY INTERACTIVE ENTERTAINMENT / NAUGHTY DOG · DATA: SONY FILING VIA AXIOS, GAMESPOT, VGC",
+  "credit": "GAMEPLAY: SONY INTERACTIVE ENTERTAINMENT / NAUGHTY DOG \u00b7 DATA: SONY FILING VIA AXIOS, GAMESPOT, VGC",
   "endLine": "DID YOU GET IT RIGHT?",
   "accent": "#3AE0FF",
   "pace": 1.6,
