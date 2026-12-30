@@ -3,9 +3,9 @@
  "youtube": {
   "channel": {
    "id": "UCpsoR_hS2XJT-Yv7UN0qZbQ",
-   "viewCount": 71410,
+   "viewCount": 72159,
    "subscriberCount": 23,
-   "videoCount": 135
+   "videoCount": 137
   },
   "traffic_sources": {
    "SHORTS": 12634,
@@ -20,21 +20,21 @@
    "NOTIFICATION": 0
   },
   "videos": {
-   "tbWldYjaVH8": {
-    "title": "How Much Did The Last of Us 2 Cost to Make? Guess",
-    "published": "2026-12-30",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "dur": 15
-   },
    "UdQNNx-lU34": {
     "title": "The Sims 4 Is Free. All Its DLC Costs $1,570.85",
     "published": "2026-12-30",
-    "views": 0,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "dur": 22
+   },
+   "tbWldYjaVH8": {
+    "title": "How Much Did The Last of Us 2 Cost to Make? Guess",
+    "published": "2026-12-30",
+    "views": 21,
+    "likes": 0,
+    "comments": 0,
+    "dur": 15
    },
    "5a0SvT94zBw": {
     "title": "How One Man Made Stardew Valley Alone",
@@ -47,15 +47,15 @@
    "UR3lA3kto5k": {
     "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-29",
-    "views": 57,
-    "likes": 0,
+    "views": 80,
+    "likes": 1,
     "comments": 1,
     "dur": 12
    },
    "x6CnYIjpu6M": {
     "title": "Skyrim Price: 2011 vs 2026",
     "published": "2026-12-29",
-    "views": 749,
+    "views": 846,
     "likes": 7,
     "comments": 1,
     "dur": 11
@@ -63,23 +63,23 @@
    "eaEkBXNFMA4": {
     "title": "How No Man's Sky Won Back 100,000 Players",
     "published": "2026-12-29",
-    "views": 864,
-    "likes": 5,
+    "views": 924,
+    "likes": 6,
     "comments": 1,
     "dur": 33
    },
    "eHjIdDe1654": {
     "title": "Every Dark Souls Game Costs You $164.96",
     "published": "2026-12-28",
-    "views": 149,
-    "likes": 0,
+    "views": 185,
+    "likes": 1,
     "comments": 1,
     "dur": 24
    },
    "DB5eidnCtp8": {
     "title": "How Much Did The Witcher 3 Cost to Make? Guess",
     "published": "2026-12-28",
-    "views": 799,
+    "views": 830,
     "likes": 1,
     "comments": 1,
     "dur": 15
@@ -87,7 +87,7 @@
    "6MGOMDzCeh8": {
     "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
     "published": "2026-12-28",
-    "views": 907,
+    "views": 920,
     "likes": 6,
     "comments": 1,
     "dur": 12
@@ -95,7 +95,7 @@
    "5WDlSb7ZMQQ": {
     "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 1030,
+    "views": 1031,
     "likes": 3,
     "comments": 1,
     "dur": 13,
@@ -139,7 +139,7 @@
    "r_uCsFNjl7o": {
     "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 523,
+    "views": 524,
     "likes": 1,
     "comments": 3,
     "dur": 13,
@@ -175,7 +175,7 @@
    "jtZlqYUcr50": {
     "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 1081,
+    "views": 1084,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -229,7 +229,7 @@
    "BJfiMedm5bo": {
     "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
     "published": "2026-12-25",
-    "views": 294,
+    "views": 295,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -301,7 +301,7 @@
    "SrcVTI--Fc8": {
     "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
     "published": "2026-12-24",
-    "views": 663,
+    "views": 667,
     "likes": 1,
     "comments": 1,
     "dur": 13,
@@ -391,7 +391,7 @@
    "iCKEWLgqhes": {
     "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
     "published": "2026-12-22",
-    "views": 289,
+    "views": 291,
     "likes": 0,
     "comments": 1,
     "dur": 12,
@@ -463,7 +463,7 @@
    "eENowluoJUE": {
     "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
     "published": "2026-12-21",
-    "views": 913,
+    "views": 919,
     "likes": 1,
     "comments": 1,
     "dur": 13,
@@ -1534,151 +1534,151 @@
   {
    "title": "I Got A Job At A Pawn Shop\u2026",
    "channel": "CaseOh",
-   "views": 545882,
+   "views": 771313,
    "published": "2026-12-29"
   },
   {
    "title": "\ud83d\udd34LIVE | NEW Tarkov Season | Questing For NEW Boss | John | I've Got Flu | Half Stream | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 910228,
+   "views": 958870,
    "published": "2026-12-30"
   },
   {
    "title": "I Opened a Prison in Gilla",
    "channel": "Slat",
-   "views": 843838,
+   "views": 996434,
    "published": "2026-12-29"
   },
   {
    "title": "I GOT MY 700 ELO BACK",
    "channel": "Jynxzi",
-   "views": 1139565,
+   "views": 1190803,
    "published": "2026-12-30"
   },
   {
    "title": "Emma Becomes a MOM in GTA 5\u2026",
    "channel": "TechyCrew",
-   "views": 836571,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "Game So Horrible I Had to Yap About It",
-   "channel": "penguinz0",
-   "views": 1426267,
+   "views": 948768,
    "published": "2026-12-29"
   },
   {
    "title": "THE LAST ELEVATOR \u2013 JAPANESE HORROR GAME \ud83d\udc7b",
    "channel": "THAM Gamer",
-   "views": 11459780,
+   "views": 18715275,
    "published": "2026-12-30"
   },
   {
-   "title": "ROBLOX RIDE OUT To RIZZ GIRLS!",
-   "channel": "Techy Plays",
-   "views": 571726,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "$1 vs $1,000,000 Plane in Minecraft!",
-   "channel": "TechyCraft",
-   "views": 575414,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "Reacting To IN THIS WORLD Stories..",
-   "channel": "Foltyn",
-   "views": 1426436,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "I Turned an Alien Planet into an AI Data Center",
-   "channel": "Reggie",
-   "views": 745614,
+   "title": "Game So Horrible I Had to Yap About It",
+   "channel": "penguinz0",
+   "views": 1671021,
    "published": "2026-12-29"
   },
   {
    "title": "Flight MOVES ONTO CHAPTER 4 In GTA 6!",
    "channel": "NotYourAverageFlight",
-   "views": 58597,
+   "views": 97432,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "ROBLOX RIDE OUT To RIZZ GIRLS!",
+   "channel": "Techy Plays",
+   "views": 642042,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "$1 vs $1,000,000 Plane in Minecraft!",
+   "channel": "TechyCraft",
+   "views": 633962,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "Reacting To IN THIS WORLD Stories..",
+   "channel": "Foltyn",
+   "views": 1608910,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "I Turned an Alien Planet into an AI Data Center",
+   "channel": "Reggie",
+   "views": 858272,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "THINKING SPACE II 95%x2 (29-100x5, 46-100x16) \ud83d\udd34 23 END ATTEMPTS",
+   "channel": "Doggie",
+   "views": 718642,
    "published": "2026-12-30"
   },
   {
    "title": "7 FRIENDS on a MEEMEOW Block!",
    "channel": "Aphmau",
-   "views": 249638,
+   "views": 347157,
    "published": "2026-12-29"
   },
   {
    "title": "RIDICULOUS Blitz Chess World Championship",
    "channel": "GothamChess",
-   "views": 801200,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "Get Ready for a Frosty January in Hay Day!",
-   "channel": "Hay Day",
-   "views": 958450,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "Testing SCARY Mario Myths You Should NEVER Try...",
-   "channel": "Manx Ninja Pig",
-   "views": 1369997,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "Elevator horror game LIVE #horror #shorts #vertical",
-   "channel": "GG HORROR GAMERS ",
-   "views": 7147101,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "WE TERRORIZED the FIRST DAY of SCHOOL in GTA 5 RP..",
-   "channel": "Jefe",
-   "views": 146442,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "I cheated..",
-   "channel": "Asmongold TV  ",
-   "views": 973235,
+   "views": 936893,
    "published": "2026-12-29"
   },
   {
    "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
    "channel": "Gamers Nexus",
-   "views": 443881,
+   "views": 630361,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "WE TERRORIZED the FIRST DAY of SCHOOL in GTA 5 RP..",
+   "channel": "Jefe",
+   "views": 182320,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "Rockstar Updated GTA 6 Without Telling Us...",
+   "channel": "TGG",
+   "views": 543591,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "Testing SCARY Mario Myths You Should NEVER Try...",
+   "channel": "Manx Ninja Pig",
+   "views": 1736481,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "Get Ready for a Frosty January in Hay Day!",
+   "channel": "Hay Day",
+   "views": 997327,
    "published": "2026-12-29"
   },
   {
    "title": "GTA 6 STUNT JUMPS make me angry",
    "channel": "JEV",
-   "views": 232374,
+   "views": 277999,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "I cheated..",
+   "channel": "Asmongold TV  ",
+   "views": 1069811,
    "published": "2026-12-29"
   },
   {
    "title": "Viewers Try To Make Us Laugh",
    "channel": "SSundeePlus",
-   "views": 259427,
+   "views": 342195,
    "published": "2026-12-29"
   },
   {
-   "title": "10 Creepy Gilla Ghost Clips You Shouldn't Watch Alone",
-   "channel": "grimmgilla",
-   "views": 363018,
-   "published": "2026-12-29"
+   "title": "Elevator horror game LIVE #horror #shorts #vertical",
+   "channel": "GG HORROR GAMERS ",
+   "views": 7151924,
+   "published": "2026-12-30"
   },
   {
    "title": "roblox got attacked today.",
    "channel": "KreekCraft",
-   "views": 377328,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "SOMETHING'S WRONG WITH GOOFY..",
-   "channel": "Tyler & Snowi",
-   "views": 197743,
+   "views": 522463,
    "published": "2026-12-30"
   }
  ],
@@ -1687,147 +1687,175 @@
  ],
  "outliers": [
   [
-   92.96225722386004,
-   382265,
-   2400,
-   "Ranjan Rao",
-   "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \ud83d\udc9e #freefire #sheru #gaming #ytshorts #youtubeshorts"
+   114.95940623299495,
+   11460836,
+   16600,
+   "KR FAMILY MAGIC ",
+   "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   59.403310176696465,
-   291784,
-   8930,
+   62.555039912164666,
+   317765,
+   9030,
    "sanu ff shorts ",
    "FREE FIRE vs BGMI SHERU BHAI BUNDLE \u2013 WHO DID IT BETTER?\ud83d\ude26 #shorts"
   ],
   [
-   43.584581709824576,
-   105713,
-   413,
-   "Adam Cige",
-   "Honestly a better choice in my opinion #zelda #legendofzelda #movie #videogames #gaming"
+   17.502984954764823,
+   5775101,
+   704000,
+   "magic_demo_",
+   "Jingle Bell x Brazilian | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   43.080214755027285,
-   4546436,
-   2330,
-   "Salma magic Nova ",
-   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
-  ],
-  [
-   33.221758920411354,
-   836062,
-   708,
-   "Stress Point",
-   "How to Build a Gaming PC (I Hid ONE Mistake)"
-  ],
-  [
-   14.454478234844546,
-   2791524,
-   44100,
-   "TTG",
-   "NEVER STEAL This SHARK TOOTH CAR in GTA 6"
-  ],
-  [
-   14.377857978728326,
-   4280854,
-   58900,
+   14.72086863176778,
+   4386290,
+   59000,
    "WILD TOMATO",
    "Greed Level: GTA 6 Edition \ud83d\ude02\ud83d\ude2d #shorts #viral #usa #trending #funny #meme #comedy"
   ],
   [
-   10.747788868854673,
-   2608860,
-   56000000,
-   "HUM TV",
-   "Hurmat - Episode 26 Teaser | 28 Dec 2026 [Dananeer Mobeen & Shahveer Jafry] HUM TV"
+   13.775006497280136,
+   2858627,
+   44200,
+   "TTG",
+   "NEVER STEAL This SHARK TOOTH CAR in GTA 6"
   ],
   [
-   10.734297595492054,
-   725196,
+   10.847442611083794,
+   733100,
    10300000,
    "BanglaVision NEWS",
    "\u09b8\u0995\u09be\u09b2 \u09ed:\u09e9\u09e6 \u099f\u09be\u09b0 \u09ac\u09be\u0982\u09b2\u09be\u09ad\u09bf\u09b6\u09a8 \u09b8\u0982\u09ac\u09be\u09a6 \u09b6\u09bf\u09b0\u09cb\u09a8\u09be\u09ae | 28 December 2026"
   ],
   [
-   8.08289336190332,
-   1979165,
+   10.82109104986945,
+   2627191,
+   56000000,
+   "HUM TV",
+   "Hurmat - Episode 26 Teaser | 28 Dec 2026 [Dananeer Mobeen & Shahveer Jafry] HUM TV"
+  ],
+  [
+   10.810122052097336,
+   257125,
+   217000,
+   "49ers Report by Chat Sports",
+   "This Is Why The San Francisco 49ers Lost To The Chiefs AGAIN #shorts 49ers News"
+  ],
+  [
+   9.039233840353628,
+   723732,
+   62600,
+   "SAAD SESSION",
+   "Remembering Sir Ratan Tata on His Birthday (28 Dec) \ud83c\uddee\ud83c\uddf3\ud83e\udee1 #shorts #ratantata"
+  ],
+  [
+   8.66252894427707,
+   4192655,
+   6560,
+   "Making Art",
+   "Grand Theft Auto VI- GTA 6 Jason & Lucia Paper puzzle \u2728\ufe0f#art"
+  ],
+  [
+   8.289535172124086,
+   2029763,
    490000,
    "Pedro Ribeiro",
    "por isso PS5 tava esquentando no gta6 #shorts #short #ytshorts #apple #ps5 #viral #fy #gta6 #fyp #yt"
   ],
   [
-   7.8929243198852,
-   631952,
-   62400,
-   "SAAD SESSION",
-   "Remembering Sir Ratan Tata on His Birthday (28 Dec) \ud83c\uddee\ud83c\uddf3\ud83e\udee1 #shorts #ratantata"
-  ],
-  [
-   7.60400394248781,
-   3680330,
-   5790,
+   7.540636037730328,
+   3649660,
+   6560,
    "Making Art",
    "Grand Theft Auto VI- GTA 6 Jason & Lucia Paper puzzle \u2728\ufe0f#art"
   ],
   [
-   6.004204302092535,
-   1457428,
+   6.415363711920558,
+   2584243,
+   21900,
+   "Paytaha",
+   "Yes.. Rockstar Didn't Expect Players To Try This - GTA6"
+  ],
+  [
+   6.035707452256972,
+   1465375,
    56000000,
    "HUM TV",
    "Zara Si Mohabbat - Episode 22 Teaser - 28 Dec 2026 [ Nazeeha Zainab & Hashir Muhammad ] - HUM TV"
   ],
   [
-   5.815908203206614,
-   2352511,
-   21800,
-   "Paytaha",
-   "Yes.. Rockstar Didn't Expect Players To Try This - GTA6"
+   5.809893399435356,
+   548174,
+   7620,
+   "Wondray",
+   "ABONNE TOI !!! #humour #gta #gta6 #gtavi #gaming #wondray"
   ],
   [
-   4.688110812565851,
-   68402,
-   2560,
+   5.727733480048178,
+   2530092,
+   13000,
+   "Ataberk Y\u0130\u011e\u0130T",
+   "The Real Voices Behind GTA (GTA 6 to Vice City) \ud83c\udf99\ufe0f"
+  ],
+  [
+   4.556547871320176,
+   1889482,
+   55400,
+   "donga ranks",
+   "Best Voice Actors In GTA VI #gta6 #voiceacting"
+  ],
+  [
+   4.339011827909304,
+   68490,
+   2690,
    "The Unseen 95",
    "28 December Aaj Raat 11:14 PM IST \u2014 Chhat Par Zaroor Jaana! \ud83c\udf15\ud83d\udd34 Moon + Mars Conjunction #shorts"
   ],
   [
-   3.6526267434900235,
-   136418,
+   3.6619269473169123,
+   136799,
    14700000,
    "ABP ANANDA",
    "ABP Ananda Headlines : 11:00 AM Headlines :\u098f\u09ac\u09bf\u09aa\u09bf \u0986\u09a8\u09a8\u09cd\u09a6 \u09b9\u09c7\u09a1\u09b2\u09be\u0987\u09a8\u09b8 : 28 DECEMBER 2026 : ABP Ananda Live"
   ],
   [
-   3.264450732755271,
-   91036,
-   643,
-   "crazy_igc",
-   "who is right \u2705\ufe0f @JONATHANGAMINGYT #rntx #skyesportschampionship #jonathangaming #slug #bgmi"
-  ],
-  [
-   3.1573559335458916,
-   2800261,
-   43600,
-   "Nonz",
-   "jason save her \ud83d\ude2d #gta6 #grandtheftauto6 #gta6memes #gaming #explore #ytshorts"
-  ],
-  [
-   3.140420997106156,
-   1983642,
-   25800,
-   "VielFlo",
-   "GTA 6 f\u00fcr PS4 ist ihr einfach weggefahren \ud83d\ude02"
-  ],
-  [
-   3.02219798049794,
-   9792540,
-   10700,
-   "Kai Inc",
-   "Beer is All You Need to Rob a Store in GTA 6 #5"
+   3.528202915913838,
+   87706,
+   51300,
+   "Gaming Is Culture ",
+   "The Best New Hero in Marvel's Avengers"
   ]
  ],
  "ig_graph": {
+  "18045889058850205": {
+   "sent": "2026-12-30",
+   "type": "reel",
+   "caption": "The game costs $0. Buying every Sims 4 pack on Steam costs $1,570.85.\nThe Sims 4 base game is free on Steam. Every pack on its Steam page at full US price (30 Dec): 21 expansions $839.79, 11 game packs $219.89, 19 stuff packs $189.81, 64 kits $321.36. Total $1,570.85; in the Winter Sale (to 4 Jan) i",
+   "link": "https://www.instagram.com/reel/Dhk0mN3sgzG/",
+   "likes": 0,
+   "comments": 0,
+   "views": 80,
+   "reach": 64,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 4739
+  },
+  "18207169339378860": {
+   "sent": "2026-12-30",
+   "type": "reel",
+   "caption": "Naughty Dog's biggest game. Guess what it cost Sony before you look.\nA poorly redacted Sony court filing in 2023 (FTC v. Microsoft) showed The Last of Us Part II cost about $220 million to make, with more than 200 full-time staff at its peak.\nWhat was your guess?\n\nSources: Sony filing via Axios, Gam",
+   "link": "https://www.instagram.com/reel/Dhkmy7cKOvf/",
+   "likes": 0,
+   "comments": 0,
+   "views": 54,
+   "reach": 37,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 6414
+  },
   "18666475201032206": {
    "sent": "2026-12-29",
    "type": "reel",
@@ -2499,54 +2527,26 @@
    "shares": 0,
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 6037
-  },
-  "17993238549082042": {
-   "sent": "2026-12-13",
-   "type": "reel",
-   "caption": "GTA 6 costs $20 more than Cyberpunk 2077, but every hour of it is 84 cents cheaper.\nGTA 6 is $79.99 for about 54.5 hours of main story (HowLongToBeat): $1.47 an hour. Cyberpunk 2077 is $59.99 on Steam for about 26 hours: $2.31 an hour. The more expensive game is the cheaper hour. A $12 movie ticket ",
-   "link": "https://www.instagram.com/reel/Dg6A-KavgsO/",
-   "likes": 3,
-   "comments": 0,
-   "views": 1419,
-   "reach": 1140,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 6799
-  },
-  "18033683267919792": {
-   "sent": "2026-12-13",
-   "type": "reel",
-   "caption": "11.5 hours in Columbia for $7. BioShock Infinite costs you 61 cents an hour this week.\nBioShock Infinite is $7 on Steam until 18 Dec (65% off). HowLongToBeat players average 11.5 hours for the main story: 61 cents an hour. At the full $19.99 it's $1.74. A $12 movie ticket for 2 hours is $6 an hour. ",
-   "link": "https://www.instagram.com/reel/Dg5DHgPCtT0/",
-   "likes": 0,
-   "comments": 0,
-   "views": 142,
-   "reach": 111,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5758
   }
  },
  "ig_account": {
   "username": "ggeconomics",
   "followers_count": 2,
   "follows_count": 0,
-  "media_count": 123
+  "media_count": 125
  },
  "per_post": {
   "2026-12-30c": {
    "title": "How Much Did The Last of Us 2 Cost to Make? Guess",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 21,
+   "instagram_reel": 54,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-30b": {
    "title": "The Sims 4 Is Free. All Its DLC Costs $1,570.85",
-   "youtube_short": 0,
-   "instagram_reel": null,
+   "youtube_short": 12,
+   "instagram_reel": 80,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2559,35 +2559,35 @@
   },
   "2026-12-29c": {
    "title": "How No Man's Sky Won Back 100,000 Players",
-   "youtube_short": 864,
+   "youtube_short": 924,
    "instagram_reel": 114,
    "instagram_carousel": null,
    "tiktok_video": 103
   },
   "2026-12-29b": {
    "title": "Skyrim Price: 2011 vs 2026",
-   "youtube_short": 749,
+   "youtube_short": 846,
    "instagram_reel": 124,
    "instagram_carousel": null,
    "tiktok_video": 76
   },
   "2026-12-29": {
    "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 57,
+   "youtube_short": 80,
    "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-28c": {
    "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
-   "youtube_short": 907,
+   "youtube_short": 920,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": 162
   },
   "2026-12-28b": {
    "title": "How Much Did The Witcher 3 Cost to Make? Guess",
-   "youtube_short": 799,
+   "youtube_short": 830,
    "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": 334
@@ -2601,7 +2601,7 @@
   },
   "2026-12-27c": {
    "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
-   "youtube_short": 523,
+   "youtube_short": 524,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": 359
@@ -2615,7 +2615,7 @@
   },
   "2026-12-27": {
    "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
-   "youtube_short": 1030,
+   "youtube_short": 1031,
    "instagram_reel": 135,
    "instagram_carousel": null,
    "tiktok_video": 381
@@ -2629,7 +2629,7 @@
   },
   "2026-12-26b": {
    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 1081,
+   "youtube_short": 1084,
    "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": 433
@@ -2650,7 +2650,7 @@
   },
   "2026-12-25b": {
    "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
-   "youtube_short": 294,
+   "youtube_short": 295,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": 43
@@ -2664,7 +2664,7 @@
   },
   "2026-12-24c": {
    "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
-   "youtube_short": 663,
+   "youtube_short": 667,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 471
@@ -2713,7 +2713,7 @@
   },
   "2026-12-22b": {
    "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
-   "youtube_short": 289,
+   "youtube_short": 291,
    "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": 365
@@ -2727,7 +2727,7 @@
   },
   "2026-12-21c": {
    "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
-   "youtube_short": 913,
+   "youtube_short": 919,
    "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": 513
@@ -2903,14 +2903,14 @@
   "2026-12-13b": {
    "title": "BioShock Infinite Costs You 61\u00a2 an Hour. Worth It?",
    "youtube_short": null,
-   "instagram_reel": 142,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-13": {
    "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
    "youtube_short": null,
-   "instagram_reel": 1419,
+   "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },

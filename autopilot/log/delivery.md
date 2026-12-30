@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-30 09:09 UTC · took 6 s
+# Delivery check · 2026-12-30 15:09 UTC · took 8 s
 
 ## Problems
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1545 (public repo: free, no cap)
 | 2026-12-30 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How One Man Made Stardew Valley Alone |
 | 2026-12-30 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How One Man Made Stardew Valley Alone |
 | 2026-12-30b | youtube_short | direct (own API) | 2026-12-30T14:00:00.000Z | https://www.youtube.com/shorts/UdQNNx-lU34 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
-| 2026-12-30b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
-| 2026-12-30b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
+| 2026-12-30b | instagram_reel | sent | 2026-12-30T14:04:12.229Z | https://www.instagram.com/reel/Dhk0mN3sgzG/ | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
+| 2026-12-30b | tiktok_video | sent | 2026-12-30T14:03:59.222Z | https://tiktok.com/@ggeconomics/video/7725097215613521158 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
 | 2026-12-30c | youtube_short | direct (own API) | 2026-12-30T12:00:00.000Z | https://www.youtube.com/shorts/tbWldYjaVH8 | How Much Did The Last of Us 2 Cost to Make? Guess |
-| 2026-12-30c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Last of Us 2 Cost to Make? Guess |
-| 2026-12-30c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did The Last of Us 2 Cost to Make? Guess |
+| 2026-12-30c | instagram_reel | sent | 2026-12-30T12:03:57.692Z | https://www.instagram.com/reel/Dhkmy7cKOvf/ | How Much Did The Last of Us 2 Cost to Make? Guess |
+| 2026-12-30c | tiktok_video | sent | 2026-12-30T12:05:10.912Z | https://tiktok.com/@ggeconomics/video/7725066300061469958 | How Much Did The Last of Us 2 Cost to Make? Guess |
