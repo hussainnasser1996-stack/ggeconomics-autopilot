@@ -8,22 +8,30 @@
    "videoCount": 135
   },
   "traffic_sources": {
-   "SHORTS": 13448,
-   "YT_SEARCH": 7287,
-   "YT_OTHER_PAGE": 383,
-   "YT_CHANNEL": 62,
+   "SHORTS": 12653,
+   "YT_SEARCH": 6777,
+   "YT_OTHER_PAGE": 359,
+   "YT_CHANNEL": 52,
    "SUBSCRIBER": 17,
    "EXT_URL": 12,
    "NO_LINK_OTHER": 5,
-   "HASHTAGS": 2,
-   "NOTIFICATION": 1,
-   "RELATED_VIDEO": 0
+   "HASHTAGS": 1,
+   "RELATED_VIDEO": 0,
+   "NOTIFICATION": 0
   },
   "videos": {
+   "5a0SvT94zBw": {
+    "title": "How One Man Made Stardew Valley Alone",
+    "published": "2026-12-30",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 31
+   },
    "UR3lA3kto5k": {
     "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-29",
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "dur": 12
@@ -31,7 +39,7 @@
    "x6CnYIjpu6M": {
     "title": "Skyrim Price: 2011 vs 2026",
     "published": "2026-12-29",
-    "views": 523,
+    "views": 535,
     "likes": 6,
     "comments": 1,
     "dur": 11
@@ -39,7 +47,7 @@
    "eaEkBXNFMA4": {
     "title": "How No Man's Sky Won Back 100,000 Players",
     "published": "2026-12-29",
-    "views": 743,
+    "views": 757,
     "likes": 4,
     "comments": 1,
     "dur": 33
@@ -47,7 +55,7 @@
    "eHjIdDe1654": {
     "title": "Every Dark Souls Game Costs You $164.96",
     "published": "2026-12-28",
-    "views": 141,
+    "views": 140,
     "likes": 0,
     "comments": 1,
     "dur": 24
@@ -55,7 +63,7 @@
    "DB5eidnCtp8": {
     "title": "How Much Did The Witcher 3 Cost to Make? Guess",
     "published": "2026-12-28",
-    "views": 735,
+    "views": 743,
     "likes": 1,
     "comments": 1,
     "dur": 15
@@ -63,7 +71,7 @@
    "6MGOMDzCeh8": {
     "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
     "published": "2026-12-28",
-    "views": 847,
+    "views": 875,
     "likes": 6,
     "comments": 1,
     "dur": 12
@@ -71,7 +79,7 @@
    "5WDlSb7ZMQQ": {
     "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 1022,
+    "views": 1026,
     "likes": 3,
     "comments": 1,
     "dur": 13,
@@ -115,7 +123,7 @@
    "r_uCsFNjl7o": {
     "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 508,
+    "views": 512,
     "likes": 1,
     "comments": 3,
     "dur": 13,
@@ -821,24 +829,6 @@
     "hold_end": 65,
     "vs_similar_3s": 0.66,
     "dur_s": 12
-   },
-   "G77OYE4kFmk": {
-    "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
-    "published": "2026-12-13",
-    "views": 480,
-    "likes": 4,
-    "comments": 1,
-    "dur": 13,
-    "an_views": 480,
-    "avg_view_s": 9,
-    "avg_view_pct": 76.3,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 118,
-    "hold_3s": 116,
-    "hold_end": 31,
-    "vs_similar_3s": 0.43,
-    "dur_s": 13
    }
   }
  },
@@ -1564,242 +1554,242 @@
   {
    "title": "I Opened a Prison in Gilla",
    "channel": "Slat",
-   "views": 482149,
+   "views": 508833,
    "published": "2026-12-29"
   },
   {
    "title": "Scawy Game - Christmas ",
    "channel": "CaseOh",
-   "views": 1227267,
+   "views": 1240434,
    "published": "2026-12-28"
   },
   {
    "title": "Emma Becomes a MOM in GTA 5\u2026",
    "channel": "TechyCrew",
-   "views": 554630,
+   "views": 569991,
    "published": "2026-12-29"
   },
   {
    "title": "Game So Horrible I Had to Yap About It",
    "channel": "penguinz0",
-   "views": 888551,
+   "views": 930260,
    "published": "2026-12-29"
   },
   {
    "title": "ROBLOX RIDE OUT To RIZZ GIRLS!",
    "channel": "Techy Plays",
-   "views": 396271,
+   "views": 404903,
    "published": "2026-12-29"
   },
   {
    "title": "$1 vs $1,000,000 Plane in Minecraft!",
    "channel": "TechyCraft",
-   "views": 426683,
+   "views": 437143,
    "published": "2026-12-29"
   },
   {
    "title": "Get Ready for a Frosty January in Hay Day!",
    "channel": "Hay Day",
-   "views": 886571,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | NEW Tarkov Season | Questing For NEW Boss | Cloakzy X Hutch | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1243741,
+   "views": 892317,
    "published": "2026-12-29"
   },
   {
    "title": "Reacting To IN THIS WORLD Stories..",
    "channel": "Foltyn",
-   "views": 1064057,
+   "views": 1083294,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | NEW Tarkov Season | Questing For NEW Boss | Cloakzy X Hutch | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1246805,
    "published": "2026-12-29"
   },
   {
    "title": "Testing SCARY Mario Myths You Should NEVER Try...",
    "channel": "Manx Ninja Pig",
-   "views": 981448,
+   "views": 1009857,
    "published": "2026-12-29"
   },
   {
    "title": "I Turned an Alien Planet into an AI Data Center",
    "channel": "Reggie",
-   "views": 417367,
+   "views": 444724,
    "published": "2026-12-29"
   },
   {
    "title": "I cheated..",
    "channel": "Asmongold TV  ",
-   "views": 709386,
+   "views": 727249,
    "published": "2026-12-29"
   },
   {
    "title": "RIDICULOUS Blitz Chess World Championship",
    "channel": "GothamChess",
-   "views": 480025,
+   "views": 507500,
    "published": "2026-12-29"
   },
   {
    "title": "We Lived In An RV For 24 HOURS...",
    "channel": "Dash",
-   "views": 285124,
+   "views": 290247,
    "published": "2026-12-29"
   },
   {
    "title": "10 Creepy Gilla Ghost Clips You Shouldn't Watch Alone",
    "channel": "grimmgilla",
-   "views": 158465,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "WILL I REACH 700 ELO IN CHESS?",
-   "channel": "Jynxzi",
-   "views": 1451594,
+   "views": 184558,
    "published": "2026-12-29"
   },
   {
    "title": "We Attempted a Multi-Game Randomizer",
    "channel": "Jacob Alpharad",
-   "views": 518309,
+   "views": 522571,
    "published": "2026-12-28"
+  },
+  {
+   "title": "WILL I REACH 700 ELO IN CHESS?",
+   "channel": "Jynxzi",
+   "views": 1453257,
+   "published": "2026-12-29"
   },
   {
    "title": "I Went From JANITOR to CEO in Roblox...",
    "channel": "More Techy",
-   "views": 215013,
+   "views": 222937,
    "published": "2026-12-29"
   },
   {
    "title": "it's only arson if i don't get paid",
    "channel": "GrayStillPlays",
-   "views": 410763,
+   "views": 414848,
    "published": "2026-12-28"
-  },
-  {
-   "title": "Catching Hackers On Balsmp",
-   "channel": "ikeacpvp",
-   "views": 2138504,
-   "published": "2026-12-29"
   },
   {
    "title": "THE CREEPIEST BACKROOMS GAME YET",
    "channel": "Clooless Gaming",
-   "views": 311236,
+   "views": 316494,
+   "published": "2026-12-29"
+  },
+  {
+   "title": "Catching Hackers On Balsmp",
+   "channel": "ikeacpvp",
+   "views": 2138565,
    "published": "2026-12-29"
   }
  ],
  "notes": [
-  "REACH ALARM: tiktok 0 views: $4.49 for a 43-hour medieval RPG. Kingdo | instagram 0 views: $4.49 for a 43-hour medieval RPG. Kingdo | youtube 11 views after 24h: Is Kingdom Come Worth It in 2026? 10\u00a2 an | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
+  "REACH ALARM: tiktok 0 views: $4.49 for a 43-hour medieval RPG. Kingdo | instagram 0 views: $4.49 for a 43-hour medieval RPG. Kingdo | youtube 12 views after 24h: Is Kingdom Come Worth It in 2026? 10\u00a2 an | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
  ],
  "outliers": [
   [
-   94.62464179678287,
-   380380,
+   94.62638314094549,
+   380387,
    2400,
    "Ranjan Rao",
    "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \ud83d\udc9e #freefire #sheru #gaming #ytshorts #youtubeshorts"
   ],
   [
-   55.01125044603138,
-   257272,
-   8760,
+   55.04610396224264,
+   257435,
+   8770,
    "sanu ff shorts ",
    "FREE FIRE vs BGMI SHERU BHAI BUNDLE \u2013 WHO DID IT BETTER?\ud83d\ude26 #shorts"
   ],
   [
-   51.74400011146183,
-   12691945,
+   51.99780447186041,
+   12754199,
    100000,
    "vikas magic",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   43.43655721417882,
-   104516,
+   43.4631554351374,
+   104580,
    413,
    "Adam Cige",
    "Honestly a better choice in my opinion #zelda #legendofzelda #movie #videogames #gaming"
   ],
   [
-   38.812692981203256,
-   2386948,
+   38.82358743902027,
+   2387618,
    3380,
    "Fluxboys",
    "She whiffed the hell out of that kick #gta6 #gta #gamingshorts #funnygaming #gtavi #gtamemes"
   ],
   [
-   15.524568781440568,
-   2636759,
+   15.583593440893305,
+   2646784,
    44100,
    "TTG",
    "NEVER STEAL This SHARK TOOTH CAR in GTA 6"
   ],
   [
-   14.908307249659686,
-   2435884,
+   14.921618872162238,
+   2438059,
    51900,
    "Fearsumsan",
    "She's out of Control #gta6 #gta #lucia #luciacaminos #ps5 #grandtheftauto #grandtheftauto6 #comicdub"
   ],
   [
-   14.228899065078114,
-   4230981,
+   14.230385522565577,
+   4231423,
    58900,
    "WILD TOMATO",
    "Greed Level: GTA 6 Edition \ud83d\ude02\ud83d\ude2d #shorts #viral #usa #trending #funny #meme #comedy"
   ],
   [
-   12.650403812857592,
-   6382173,
+   12.650865653062862,
+   6382406,
    2190,
    "Tiny Vice City",
    "GTA 6: Tiny Lucia Hides From a Vice City Cop by Becoming the Sidewalk \ud83d\ude33 #Shorts"
   ],
   [
-   10.632964291579391,
-   717652,
+   10.632756863048456,
+   717638,
    10300000,
    "BanglaVision NEWS",
    "\u09b8\u0995\u09be\u09b2 \u09ed:\u09e9\u09e6 \u099f\u09be\u09b0 \u09ac\u09be\u0982\u09b2\u09be\u09ad\u09bf\u09b6\u09a8 \u09b8\u0982\u09ac\u09be\u09a6 \u09b6\u09bf\u09b0\u09cb\u09a8\u09be\u09ae | 28 December 2026"
   ],
   [
-   8.892579578470459,
-   3167587,
-   5010,
+   8.935942170932497,
+   3183033,
+   5020,
    "Making Art",
    "Grand Theft Auto VI- GTA 6 Jason & Lucia Paper puzzle \u2728\ufe0f#art"
   ],
   [
-   7.472161165403952,
-   1826770,
+   7.529115446494119,
+   1840694,
    489000,
    "Pedro Ribeiro",
    "por isso PS5 tava esquentando no gta6 #shorts #short #ytshorts #apple #ps5 #viral #fy #gta6 #fyp #yt"
   ],
   [
-   7.131225384729804,
-   566626,
+   7.138021510759591,
+   567166,
    62200,
    "SAAD SESSION",
    "Remembering Sir Ratan Tata on His Birthday (28 Dec) \ud83c\uddee\ud83c\uddf3\ud83e\udee1 #shorts #ratantata"
   ],
   [
-   6.786215458756926,
-   2518008,
+   6.948095020509801,
+   2578073,
    1670000,
    "Stable Ronaldo Live",
    "\u23f0 TRAPPED IN A WHITE ROOM FOR 72 HOURS \u23f0"
   ],
   [
-   6.703809899702823,
-   2887465,
-   1470,
+   6.713027024517087,
+   2891435,
+   1480,
    "Facto Nimation",
    "#gta6 #montagem"
   ],
   [
-   5.96368763778923,
-   1446858,
+   5.964660387210747,
+   1447094,
    56000000,
    "HUM TV",
    "Zara Si Mohabbat - Episode 22 Teaser - 28 Dec 2026 [ Nazeeha Zainab & Hashir Muhammad ] - HUM TV"
@@ -1807,27 +1797,27 @@
   [
    5.393406066810609,
    68306,
-   2270,
+   2280,
    "The Unseen 95",
    "28 December Aaj Raat 11:14 PM IST \u2014 Chhat Par Zaroor Jaana! \ud83c\udf15\ud83d\udd34 Moon + Mars Conjunction #shorts"
   ],
   [
-   4.673671042400735,
-   1873620,
+   4.74572602779307,
+   1902506,
    21600,
    "Paytaha",
    "Yes.. Rockstar Didn't Expect Players To Try This - GTA6"
   ],
   [
-   3.6202588668051896,
-   135141,
+   3.626152392461335,
+   135361,
    14700000,
    "ABP ANANDA",
    "ABP Ananda Headlines : 11:00 AM Headlines :\u098f\u09ac\u09bf\u09aa\u09bf \u0986\u09a8\u09a8\u09cd\u09a6 \u09b9\u09c7\u09a1\u09b2\u09be\u0987\u09a8\u09b8 : 28 DECEMBER 2026 : ABP Ananda Live"
   ],
   [
-   3.202210628974976,
-   196511,
+   3.210293110220156,
+   197007,
    11100,
    "CC7\ud83c\udfae\ud83c\udf53",
    "SPENDING \ud83d\udcb8\ud83e\udd11||PACKS|| #shorts #fcmobile #fifa23 #fifa #tiktokeffects #gaming"
@@ -1842,11 +1832,11 @@
    "likes": 0,
    "comments": 0,
    "views": 131,
-   "reach": 102,
+   "reach": 103,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6325
+   "ig_reels_avg_watch_time": 6276
   },
   "18126111538969295": {
    "sent": "2026-12-29",
@@ -2542,6 +2532,13 @@
   "media_count": 123
  },
  "per_post": {
+  "2026-12-30b": {
+   "title": "The Sims 4 Is Free. All Its DLC Costs $1,570.85",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-30": {
    "title": "How One Man Made Stardew Valley Alone",
    "youtube_short": null,
@@ -2551,35 +2548,35 @@
   },
   "2026-12-29c": {
    "title": "How No Man's Sky Won Back 100,000 Players",
-   "youtube_short": 743,
+   "youtube_short": 757,
    "instagram_reel": 114,
    "instagram_carousel": null,
    "tiktok_video": 103
   },
   "2026-12-29b": {
    "title": "Skyrim Price: 2011 vs 2026",
-   "youtube_short": 523,
+   "youtube_short": 535,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": 76
   },
   "2026-12-29": {
    "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 11,
+   "youtube_short": 12,
    "instagram_reel": 131,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-28c": {
    "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
-   "youtube_short": 847,
+   "youtube_short": 875,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": 162
   },
   "2026-12-28b": {
    "title": "How Much Did The Witcher 3 Cost to Make? Guess",
-   "youtube_short": 735,
+   "youtube_short": 743,
    "instagram_reel": 111,
    "instagram_carousel": null,
    "tiktok_video": 334
@@ -2593,7 +2590,7 @@
   },
   "2026-12-27c": {
    "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
-   "youtube_short": 508,
+   "youtube_short": 512,
    "instagram_reel": 119,
    "instagram_carousel": null,
    "tiktok_video": 359
@@ -2607,7 +2604,7 @@
   },
   "2026-12-27": {
    "title": "GTA 6 vs Death Stranding: $1.39 vs 26\u00a2 an Hour",
-   "youtube_short": 1022,
+   "youtube_short": 1026,
    "instagram_reel": 135,
    "instagram_carousel": null,
    "tiktok_video": 381
@@ -2901,7 +2898,7 @@
   },
   "2026-12-13": {
    "title": "GTA 6 vs Cyberpunk: $1.47 vs $2.31 an Hour",
-   "youtube_short": 480,
+   "youtube_short": null,
    "instagram_reel": 1419,
    "instagram_carousel": null,
    "tiktok_video": null
