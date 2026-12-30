@@ -1,0 +1,61 @@
+{
+ "spec": {
+  "tag": "GUESS THE BUDGET",
+  "headline": "WHAT DID THE LAST OF US PART II |COST TO MAKE?|",
+  "topic": "E15 GUESS slot. The Last of Us Part II development cost about $220M with a peak of 200+ full-time staff, from a poorly redacted Sony filing in FTC v. Microsoft (June 2023): Axios, GameSpot, VGC, Push Square, MP1st. Answer index 1 (28b used 2).",
+  "vo": "vo/d_2026_12_30c/vo.wav",
+  "timelinePath": "vo/d_2026_12_30c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "quiz",
+    "line": "hook",
+    "options": [
+     "$90M",
+     "$220M",
+     "$400M"
+    ]
+   },
+   {
+    "kind": "quiz",
+    "line": "pick",
+    "options": [
+     "$90M",
+     "$220M",
+     "$400M"
+    ],
+    "timer": true
+   },
+   {
+    "kind": "quiz",
+    "line": "reveal",
+    "options": [
+     "$90M",
+     "$220M",
+     "$400M"
+    ],
+    "answer": 1,
+    "note": "Sony court filing, 2023 · Axios, GameSpot"
+   },
+   {
+    "kind": "big",
+    "line": "fact",
+    "value": "200+",
+    "label": "staff at its peak",
+    "note": "same Sony filing"
+   }
+  ],
+  "credit": "GAMEPLAY: SONY INTERACTIVE ENTERTAINMENT / NAUGHTY DOG · DATA: SONY FILING VIA AXIOS, GAMESPOT, VGC",
+  "endLine": "DID YOU GET IT RIGHT?",
+  "accent": "#3AE0FF",
+  "pace": 1.6,
+  "look": "guess",
+  "noCaptions": true
+ }
+}

@@ -1,14 +1,14 @@
 # Topic bank (ranked; the routine takes the top open one)
 
 ## E15 bank, added 27 Dec (all formats; verify every number on the day, pick any open one)
-- [guess] What did The Last of Us Part II cost to make? $220M (Sony filing in the FTC v. Microsoft case, June 2023: VGC, GameSpot, Axios). Use: 2026-12-28..2027-01-31. Status: open
+- [guess] What did The Last of Us Part II cost to make? $220M (Sony filing in the FTC v. Microsoft case, June 2023: VGC, GameSpot, Axios). Use: 2026-12-28..2027-01-31. Status: used 2026-12-30c (answer index 1, options $90M/$220M/$400M)
 - [guess] What did Horizon Forbidden West cost to make? $212M (same filing). Not within 5 days of the one above. Use: 2027-01-02..2027-01-31. Status: open
 - [guess] What did CD Projekt spend fixing and expanding Cyberpunk 2077 after launch? About $125M is reported; find CD Projekt's own figure first. Use: 2026-12-29..2027-01-31. Status: open
 - [guess] What did Microsoft pay for Minecraft (Mojang, 2014)? Microsoft's press release. Use: 2026-12-28..2027-01-31. Status: open
 - [guess] How many copies has a famous game sold (Terraria, Stardew Valley, Witcher 3, Elden Ring)? Publisher's own latest figure only. Use: 2026-12-28..2027-01-31. Status: open
 - [guess] A 1990s or 2000s game's launch price in today's money (BLS CPI calculator + a period price source). Use: 2026-12-28..2027-01-31. Status: open
 - [guess] How many people made Stardew Valley / how long did it take? (developer interviews; the odd-number-out quiz). Use: 2026-12-28..2027-01-31. Status: open
-- [story] How one man made Stardew Valley alone, and what it went on to sell (Eric Barone; interviews + stardewvalley.net). Use: 2026-12-28..2027-01-31. Status: open
+- [story] How one man made Stardew Valley alone, and what it went on to sell (Eric Barone; interviews + stardewvalley.net). Use: 2026-12-28..2027-01-31. Status: used 2026-12-30 (4 years solo, $14.99, 41M+ by Dec 2024, July 2024 no-paid-DLC pledge)
 - [story] How Minecraft's creator sold it to Microsoft, and what the game has sold since. Use: 2026-12-28..2027-01-31. Status: open
 - [story] How No Man's Sky went from refund requests to a comeback with free updates. Use: 2026-12-28..2027-01-31. Status: used 2026-12-29c (212,620 peak → ~90% gone → 100K+ in Sep 2025; refund angle dropped: no 2-source figure)
 - [story] How Among Us got big two years after launch (InnerSloth interviews). Use: 2026-12-28..2027-01-31. Status: open
@@ -18,7 +18,7 @@
 - [thennow] PlayStation 1 launch price (1995) vs PS5 today, in today's money (Sony sources + BLS CPI). Use: 2026-12-28..2027-01-31. Status: open
 - [thennow] First Assassin's Creed, Resident Evil or The Witcher vs the latest one: price, length, copies sold. Use: 2026-12-28..2027-01-31. Status: open
 - [thennow] GTA 5 at launch vs GTA 6 at launch: price in today's money and first-day sales (Take-Two). Counts as the day's GTA post. Use: 2026-12-29..2027-01-31. Status: open
-- [receipt] The Sims 4 with every pack at full price (Steam `dlc` list, cc=us). Use: 2026-12-28..2027-01-31. Status: open
+- [receipt] The Sims 4 with every pack at full price (Steam `dlc` list, cc=us). Use: 2026-12-28..2027-01-31. Status: used 2026-12-30b (115 packs $1,570.85 full, $1,003.85 Winter Sale; multi-appid appdetails works with filters=price_overview, names need one call each)
 - [receipt] A Paradox game with every DLC: Europa Universalis IV, Crusader Kings III, Stellaris or Cities: Skylines (one per post). Use: 2026-12-28..2027-01-31. Status: open
 - [receipt] Euro Truck Simulator 2 with every map DLC. Use: 2026-12-28..2027-01-31. Status: open
 - [receipt] Every mainline game of a series on Steam today (Dark Souls, Resident Evil, Assassin's Creed, Borderlands), sale total vs full total while the Winter Sale runs. Use: 2026-12-28..2027-01-04. Status: open

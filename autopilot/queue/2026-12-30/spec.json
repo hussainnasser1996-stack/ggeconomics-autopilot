@@ -1,0 +1,45 @@
+{
+ "spec": {
+  "tag": "STARDEW VALLEY · ONE MAN",
+  "headline": "HOW ONE MAN MADE |41 MILLION| COPIES ALONE",
+  "topic": "E15 STORY slot. Stardew Valley (ConcernedApe). Solo dev for four years (stardewvalley.net press page 'the four years he spent solo-developing it'; Game Developer 'The 4 years of self-imposed crunch'); he did art, code, music, design himself (press page; Wikipedia). Released Feb 2016 on PC at $14.99 (press page; Steam initial 1499). Over 41 million copies as of Dec 2024 (press page; Game Developer, PocketGamer.biz, GamesRadar). Pledge July 2024 on X: 'I will never charge money for a DLC or update for as long as I live' (PC Gamer, GamesRadar, Nintendo Life). No motives guessed.",
+  "vo": "vo/d_2026_12_30/vo.wav",
+  "timelinePath": "vo/d_2026_12_30/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "date",
+    "line": "launch",
+    "small": "FEB 2016",
+    "big": "$14.99",
+    "note": "PC launch price · stardewvalley.net"
+   },
+   {
+    "kind": "big",
+    "line": "number",
+    "value": "41M+",
+    "label": "copies sold by Dec 2024",
+    "note": "ConcernedApe press page · Game Developer"
+   },
+   {
+    "kind": "quote",
+    "line": "quote",
+    "text": "I will never charge money for a DLC or update for as long as I live.",
+    "who": "Eric Barone, July 2024",
+    "note": "via PC Gamer, GamesRadar"
+   }
+  ],
+  "credit": "GAMEPLAY: CONCERNEDAPE · DATA: STARDEWVALLEY.NET, GAME DEVELOPER, PC GAMER, GAMESRADAR",
+  "endLine": "WOULD YOU PAY FOR MORE STARDEW?",
+  "accent": "#FF6B4A",
+  "pace": 3.0,
+  "look": "story",
+  "noCaptions": false
+ }
+}

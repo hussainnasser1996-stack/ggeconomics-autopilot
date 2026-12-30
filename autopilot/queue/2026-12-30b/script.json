@@ -1,0 +1,37 @@
+{
+ "id": "d_2026_12_30b",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The Sims 4 is free. So what does every pack for it cost?",
+   "say": "The Sims Four is free. So what does every pack for it cost?"
+  },
+  {
+   "id": "r1",
+   "text": "21 expansion packs: $839.79.",
+   "say": "Twenty-one expansion packs: eight hundred thirty-nine seventy-nine."
+  },
+  {
+   "id": "r2",
+   "text": "11 game packs: another $219.89.",
+   "say": "Eleven game packs: another two hundred nineteen eighty-nine."
+  },
+  {
+   "id": "r3",
+   "text": "19 stuff packs: $189.81.",
+   "say": "Nineteen stuff packs: one hundred eighty-nine eighty-one."
+  },
+  {
+   "id": "total",
+   "text": "Add 64 kits, and the free game costs $1,570.85 at full price.",
+   "say": "Add sixty-four kits, and the free game costs fifteen hundred seventy dollars at full price."
+  },
+  {
+   "id": "q",
+   "text": "So how much have you spent on The Sims?"
+  }
+ ]
+}

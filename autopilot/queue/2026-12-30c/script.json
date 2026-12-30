@@ -1,0 +1,30 @@
+{
+ "id": "d_2026_12_30c",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Guess what The Last of Us Part II cost to make"
+  },
+  {
+   "id": "pick",
+   "text": "Lock in your answer",
+   "secs": 3
+  },
+  {
+   "id": "reveal",
+   "text": "It cost about $220M"
+  },
+  {
+   "id": "fact",
+   "text": "Over 200 people worked on it at its peak"
+  },
+  {
+   "id": "q",
+   "text": "Did you get it right?"
+  }
+ ]
+}

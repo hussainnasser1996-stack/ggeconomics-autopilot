@@ -1,0 +1,131 @@
+{
+ "spec": {
+  "tag": "THE REAL PRICE",
+  "headline": "THE SIMS 4 IS FREE. |EVERY PACK ISN'T|",
+  "topic": "E15 RECEIPT slot. Steam appdetails cc=us 30 Dec ~00:30 UTC, The Sims 4 (1222670) is_free; its `dlc` list = 117 ids, price_overview.initial (full price): 21 expansion packs x $39.99 = $839.79; 11 game packs x $19.99 = $219.89; 19 stuff packs x $9.99 = $189.81; 64 kits ($3.99 x2, $4.99 x60, $6.99 x2) = $321.36; total $1,570.85 (summed in python). Winter Sale prices (to 4 Jan): $1,003.85 (kits 0% off). Left out: Digital Deluxe Upgrade $9.99, a 300 Moola bundle (no price).",
+  "vo": "vo/d_2026_12_30b/vo.wav",
+  "timelinePath": "vo/d_2026_12_30b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "FREE",
+    "label": "The Sims 4 base game",
+    "note": "Steam US, 30 Dec"
+   },
+   {
+    "kind": "receipt",
+    "line": "r1",
+    "title": "THE SIMS 4",
+    "rows": [
+     {
+      "label": "21 EXPANSIONS",
+      "value": "$839.79"
+     },
+     {
+      "label": "11 GAME PACKS",
+      "value": "$219.89"
+     },
+     {
+      "label": "19 STUFF PACKS",
+      "value": "$189.81"
+     },
+     {
+      "label": "64 KITS",
+      "value": "$321.36"
+     }
+    ],
+    "show": 1
+   },
+   {
+    "kind": "receipt",
+    "line": "r2",
+    "title": "THE SIMS 4",
+    "rows": [
+     {
+      "label": "21 EXPANSIONS",
+      "value": "$839.79"
+     },
+     {
+      "label": "11 GAME PACKS",
+      "value": "$219.89"
+     },
+     {
+      "label": "19 STUFF PACKS",
+      "value": "$189.81"
+     },
+     {
+      "label": "64 KITS",
+      "value": "$321.36"
+     }
+    ],
+    "show": 2
+   },
+   {
+    "kind": "receipt",
+    "line": "r3",
+    "title": "THE SIMS 4",
+    "rows": [
+     {
+      "label": "21 EXPANSIONS",
+      "value": "$839.79"
+     },
+     {
+      "label": "11 GAME PACKS",
+      "value": "$219.89"
+     },
+     {
+      "label": "19 STUFF PACKS",
+      "value": "$189.81"
+     },
+     {
+      "label": "64 KITS",
+      "value": "$321.36"
+     }
+    ],
+    "show": 3
+   },
+   {
+    "kind": "receipt",
+    "line": "total",
+    "title": "THE SIMS 4",
+    "rows": [
+     {
+      "label": "21 EXPANSIONS",
+      "value": "$839.79"
+     },
+     {
+      "label": "11 GAME PACKS",
+      "value": "$219.89"
+     },
+     {
+      "label": "19 STUFF PACKS",
+      "value": "$189.81"
+     },
+     {
+      "label": "64 KITS",
+      "value": "$321.36"
+     }
+    ],
+    "total": {
+     "label": "TOTAL",
+     "value": "$1,570.85"
+    },
+    "note": "Steam US full prices, 30 Dec · 115 packs"
+   }
+  ],
+  "credit": "GAMEPLAY: ELECTRONIC ARTS · DATA: STEAM",
+  "endLine": "HOW MUCH HAVE YOU SPENT ON THE SIMS?",
+  "accent": "#FFB23A",
+  "pace": 2.2,
+  "look": "receipt",
+  "noCaptions": false
+ }
+}

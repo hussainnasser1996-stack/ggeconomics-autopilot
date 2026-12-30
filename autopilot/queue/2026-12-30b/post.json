@@ -1,0 +1,67 @@
+{
+ "title": "The Sims 4 Is Free. All Its DLC Costs $1,570.85",
+ "caption": "The Sims 4 base game is free on Steam. Every pack on its Steam page at full US price (30 Dec): 21 expansions $839.79, 11 game packs $219.89, 19 stuff packs $189.81, 64 kits $321.36. Total $1,570.85; in the Winter Sale (to 4 Jan) it's $1,003.85. Left out: the Digital Deluxe Upgrade and a Moola bundle.\nHow much have you spent on The Sims?\n\nSources: Steam store (US prices, 30 Dec)",
+ "ig_first_line": "The game costs $0. Buying every Sims 4 pack on Steam costs $1,570.85.",
+ "hashtags": [
+  "#Sims4",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#sims4dlc"
+ ],
+ "title_candidates": [
+  {
+   "t": "The Sims 4 Is Free. All Its DLC Costs $1,570.85",
+   "score": 9
+  },
+  {
+   "t": "Every Sims 4 Pack Costs You $1,570.85",
+   "score": 9
+  },
+  {
+   "t": "The Sims 4 Full Price: The Real Receipt",
+   "score": 6
+  },
+  {
+   "t": "Is The Sims 4 Worth It? The DLC Bill",
+   "score": 7
+  },
+  {
+   "t": "$1,570 for a Free Game",
+   "score": 7
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Los Sims 4 es gratis. Todo su DLC cuesta $1,570.85"
+  },
+  "pt-BR": {
+   "title": "The Sims 4 é grátis. Todas as DLCs custam $1,570.85"
+  },
+  "ar": {
+   "title": "The Sims 4 مجانية. كل محتواها الإضافي يكلف $1,570.85"
+  },
+  "hi": {
+   "title": "The Sims 4 फ्री है, पर सारे DLC की कीमत $1,570.85"
+  },
+  "id": {
+   "title": "The Sims 4 Gratis. Semua DLC-nya $1,570.85"
+  }
+ },
+ "keywords": [
+  "the sims 4 all dlc price",
+  "the sims 4 worth it",
+  "the sims 4 best dlcs"
+ ],
+ "hook_style": "number",
+ "series": "news",
+ "format": "receipt",
+ "music": "library",
+ "music_mood": "lounge",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "market_ref": "marktilbury: Cost vs Price: Nutella Jar (19M; GROWTH E15 market read): the bill builds line by line; BRAIN's own RECEIPT example (The Sims 4 is free)",
+ "experiment": {
+  "E15": "receipt"
+ }
+}
