@@ -1933,5 +1933,50 @@
    "id",
    "pt-BR"
   ]
+ },
+ "2026-12-30": {
+  "video": "5a0SvT94zBw",
+  "series": "news",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "library",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
+ },
+ "2026-12-30b": {
+  "video": "UdQNNx-lU34",
+  "series": "news",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "library",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
+ },
+ "2026-12-30c": {
+  "video": "tbWldYjaVH8",
+  "series": "news",
+  "playlist": "ok",
+  "blocked_in": 0,
+  "allowed_only": null,
+  "music": "library",
+  "localized": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt-BR"
+  ]
  }
 }
