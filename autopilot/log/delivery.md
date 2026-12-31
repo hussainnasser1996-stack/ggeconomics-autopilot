@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-30 21:09 UTC · took 6 s
+# Delivery check · 2026-12-31 03:09 UTC · took 10 s
 
 ## Problems
 - none
@@ -11,22 +11,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1543 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1562 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2026-12-31: {'video': 'u1diAVVXozs', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-31b: {'video': 'hSHRUBnvzLA', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2026-12-31c: {'video': '0dnkdOTVjWQ', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-25 | youtube_short | direct (own API) | 2026-12-25T23:00:00.000Z | https://www.youtube.com/shorts/z-djRXwldUA | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
-| 2026-12-25 | instagram_reel | sent | 2026-12-25T23:03:50.644Z | https://www.instagram.com/reel/DhY6UZypfrB/ | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
-| 2026-12-25 | tiktok_video | sent | 2026-12-25T23:02:45.912Z | https://tiktok.com/@ggeconomics/video/7723380593223814401 | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
-| 2026-12-25b | youtube_short | direct (own API) | 2026-12-25T14:00:00.000Z | https://www.youtube.com/shorts/BJfiMedm5bo | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
-| 2026-12-25b | instagram_reel | sent | 2026-12-25T14:05:18.807Z | https://www.instagram.com/reel/DhX8qX6yq13/ | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
-| 2026-12-25b | tiktok_video | sent | 2026-12-25T14:03:53.092Z | https://tiktok.com/@ggeconomics/video/7723241763527249172 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Ho |
-| 2026-12-25c | youtube_short | direct (own API) | 2026-12-25T12:00:00.000Z | https://www.youtube.com/shorts/8lMn8HLZaSI | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
-| 2026-12-25c | instagram_reel | sent | 2026-12-25T12:03:42.010Z | https://www.instagram.com/reel/DhXu0oXqfXB/ | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
-| 2026-12-25c | tiktok_video | sent | 2026-12-25T12:03:06.112Z | https://tiktok.com/@ggeconomics/video/7723210677770325269 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
 | 2026-12-26 | youtube_short | direct (own API) | 2026-12-26T23:00:00.000Z | https://www.youtube.com/shorts/2y1TlmMFcas | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-26 | instagram_reel | sent | 2026-12-26T23:05:27.464Z | https://www.instagram.com/reel/DhbfLxnqMjs/ | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-26 | tiktok_video | sent | 2026-12-26T23:03:13.692Z | https://tiktok.com/@ggeconomics/video/7723751906694139156 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
@@ -64,11 +57,20 @@ GitHub Actions minutes used this month: ~1543 (public repo: free, no cap)
 | 2026-12-29c | instagram_reel | sent | 2026-12-29T12:06:27.730Z | https://www.instagram.com/reel/DhiCEoLqSHl/ | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-29c | tiktok_video | sent | 2026-12-29T12:04:34.765Z | https://tiktok.com/@ggeconomics/video/7724695158490483989 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-30 | youtube_short | direct (own API) | 2026-12-30T23:00:00.000Z | https://www.youtube.com/shorts/5a0SvT94zBw | How One Man Made Stardew Valley Alone |
-| 2026-12-30 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How One Man Made Stardew Valley Alone |
-| 2026-12-30 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How One Man Made Stardew Valley Alone |
+| 2026-12-30 | instagram_reel | sent | 2026-12-30T23:06:00.274Z | https://www.instagram.com/reel/DhlybAfwtde/ | How One Man Made Stardew Valley Alone |
+| 2026-12-30 | tiktok_video | sent | 2026-12-30T23:04:22.127Z | https://tiktok.com/@ggeconomics/video/7725236426836626708 | How One Man Made Stardew Valley Alone |
 | 2026-12-30b | youtube_short | direct (own API) | 2026-12-30T14:00:00.000Z | https://www.youtube.com/shorts/UdQNNx-lU34 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
 | 2026-12-30b | instagram_reel | sent | 2026-12-30T14:04:12.229Z | https://www.instagram.com/reel/Dhk0mN3sgzG/ | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
 | 2026-12-30b | tiktok_video | sent | 2026-12-30T14:03:59.222Z | https://tiktok.com/@ggeconomics/video/7725097215613521158 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
 | 2026-12-30c | youtube_short | direct (own API) | 2026-12-30T12:00:00.000Z | https://www.youtube.com/shorts/tbWldYjaVH8 | How Much Did The Last of Us 2 Cost to Make? Guess |
 | 2026-12-30c | instagram_reel | sent | 2026-12-30T12:03:57.692Z | https://www.instagram.com/reel/Dhkmy7cKOvf/ | How Much Did The Last of Us 2 Cost to Make? Guess |
 | 2026-12-30c | tiktok_video | sent | 2026-12-30T12:05:10.912Z | https://tiktok.com/@ggeconomics/video/7725066300061469958 | How Much Did The Last of Us 2 Cost to Make? Guess |
+| 2026-12-31 | youtube_short | direct (own API) | 2026-12-31T23:00:00.000Z | https://www.youtube.com/shorts/u1diAVVXozs | How Much Did Microsoft Pay for Minecraft? Guess |
+| 2026-12-31 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did Microsoft Pay for Minecraft? Guess |
+| 2026-12-31 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did Microsoft Pay for Minecraft? Guess |
+| 2026-12-31b | youtube_short | direct (own API) | 2026-12-31T14:00:00.000Z | https://www.youtube.com/shorts/hSHRUBnvzLA | Is Mad Max Worth It in 2026? 15¢ an Hour |
+| 2026-12-31b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Mad Max Worth It in 2026? 15¢ an Hour |
+| 2026-12-31b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Mad Max Worth It in 2026? 15¢ an Hour |
+| 2026-12-31c | youtube_short | direct (own API) | 2026-12-31T12:00:00.000Z | https://www.youtube.com/shorts/0dnkdOTVjWQ | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-31c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-31c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Hollow Knight Price: 2017 vs 2026 |
