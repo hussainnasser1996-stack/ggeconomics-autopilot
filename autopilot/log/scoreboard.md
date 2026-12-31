@@ -11,12 +11,12 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-31c | 0 | — | — | — | 0 | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31b | 0 | — | — | — | 0 | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31 | 0 | — | — | — | 0 | How Much Did Microsoft Pay for Minecraft? Guess |
-| 2026-12-30c | 89 | 105 | — | 86 | 280 | How Much Did The Last of Us 2 Cost to Make? Guess |
-| 2026-12-30b | 84 | 109 | — | 53 | 246 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
-| 2026-12-30 | 324 | 138 | — | 0 | 462 | How One Man Made Stardew Valley Alone |
-| 2026-12-29c | 962 | 114 | — | 185 | 1261 | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-30c | 89 | 107 | — | 86 | 282 | How Much Did The Last of Us 2 Cost to Make? Guess |
+| 2026-12-30b | 85 | 109 | — | 53 | 247 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
+| 2026-12-30 | 333 | 138 | — | 0 | 471 | How One Man Made Stardew Valley Alone |
+| 2026-12-29c | 966 | 114 | — | 185 | 1265 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-29b | 896 | 124 | — | 154 | 1174 | Skyrim Price: 2011 vs 2026 |
-| 2026-12-29 | 156 | 132 | — | 142 | 430 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
+| 2026-12-29 | 158 | 132 | — | 142 | 432 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-28c | 955 | 123 | — | 164 | 1242 | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28b | 832 | 111 | — | 334 | 1277 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28 | 0 | 130 | — | 475 | 605 | Every Dark Souls Game Costs You $164.96 |
@@ -26,11 +26,11 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-26c | 499 | 146 | — | 344 | 989 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-26b | 1123 | 127 | — | 435 | 1685 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
 | 2026-12-26 | 66 | 127 | — | 290 | 483 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
-| 2026-12-25c | 489 | 134 | — | 490 | 1113 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
+| 2026-12-25c | 490 | 134 | — | 490 | 1114 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
 | 2026-12-25b | 310 | 122 | — | 43 | 475 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
 | 2026-12-25 | 114 | 125 | — | 360 | 599 | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
 | 2026-12-24c | 673 | 128 | — | 471 | 1272 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an Hour |
-| 2026-12-24b | 384 | 115 | — | 394 | 893 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an Hour |
+| 2026-12-24b | 385 | 115 | — | 394 | 894 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an Hour |
 | 2026-12-24 | 206 | 131 | — | 317 | 654 | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
 | 2026-12-23c | 424 | 116 | — | 450 | 990 | Is Metal Gear Solid V Worth It in 2026? 40¢ an Hour |
 | 2026-12-23b | 417 | 126 | — | 150 | 693 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
@@ -153,12 +153,12 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-31 | 0 | — | — | — | — | — | 0 | — | — | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31 | 0 | — | — | — | — | — | 0 | — | — | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31 | 0 | — | — | — | — | — | 0 | — | — | How Much Did Microsoft Pay for Minecraft? Guess |
-| 2026-12-30 | 324 | — | — | — | — | — | 2 | — | — | How One Man Made Stardew Valley Alone |
-| 2026-12-30 | 84 | — | — | — | — | — | 0 | — | — | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
+| 2026-12-30 | 333 | — | — | — | — | — | 2 | — | — | How One Man Made Stardew Valley Alone |
+| 2026-12-30 | 85 | — | — | — | — | — | 0 | — | — | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
 | 2026-12-30 | 89 | — | — | — | — | — | 0 | — | — | How Much Did The Last of Us 2 Cost to Make? Guess |
-| 2026-12-29 | 156 | — | — | — | — | — | 1 | — | — | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
+| 2026-12-29 | 158 | — | — | — | — | — | 1 | — | — | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-29 | 896 | — | — | — | — | — | 7 | — | — | Skyrim Price: 2011 vs 2026 |
-| 2026-12-29 | 962 | — | — | — | — | — | 6 | — | — | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-29 | 966 | — | — | — | — | — | 6 | — | — | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-28 | 248 | 42.8 | 10 | 106 | 100 | 0.14 | 3 | 0 | 0 | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | 832 | 72.2 | 10 | 115 | 109 | 0.34 | 1 | 0 | 0 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28 | 955 | 76.9 | 9 | 120 | 112 | 0.44 | 6 | 0 | 0 | Is AC Origins Worth It in 2026? 30¢ an Hour |
@@ -171,9 +171,9 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-26 | 499 | 85.0 | 11 | 135 | 118 | 0.56 | 5 | 0 | 1 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-25 | 114 | 77.0 | 10 | 123 | 117 | 0.46 | 0 | 0 | 0 | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
 | 2026-12-25 | 310 | 71.2 | 8 | 119 | 107 | 0.4 | 2 | 0 | 0 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
-| 2026-12-25 | 489 | 78.6 | 9 | 125 | 110 | 0.55 | 0 | 0 | 0 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
+| 2026-12-25 | 490 | 78.6 | 9 | 125 | 110 | 0.55 | 0 | 0 | 0 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
 | 2026-12-24 | 206 | 56.4 | 7 | 105 | 101 | 0.13 | 1 | 0 | 0 | GTA 6 vs Stardew Valley: $1.40 vs 17¢ an Hour |
-| 2026-12-24 | 384 | 63.8 | 7 | 113 | 102 | 0.24 | 2 | 0 | 0 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an Hour |
+| 2026-12-24 | 385 | 63.8 | 7 | 113 | 102 | 0.24 | 2 | 0 | 0 | Is Final Fantasy 7 Remake Worth It in 2026? 22¢ an Hour |
 | 2026-12-24 | 673 | 180.3 | 23 | 229 | 217 | 0.67 | 1 | 0 | 0 | Is Ori Will of the Wisps Worth It in 2026? 62¢ an Hour |
 | 2026-12-23 | 231 | 79.6 | 10 | 126 | 117 | 0.49 | 0 | 0 | 0 | GTA 6 vs AC Valhalla: $1.40 vs 10¢ an Hour |
 | 2026-12-23 | 417 | 69.4 | 8 | 119 | 102 | 0.42 | 0 | 0 | 0 | Is Hogwarts Legacy Worth It in 2026? 22¢ an Hour |
@@ -208,7 +208,7 @@ Traffic sources (all time): SHORTS 12480, YT_SEARCH 6869, YT_OTHER_PAGE 370, YT_
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-30 | reel | 138 | 118 | 1 | 0 | 0 | 0 | 11.7 | $14.99, one developer, 41 million copies. And he swore he'll |
 | 2026-12-30 | reel | 109 | 96 | 0 | 0 | 0 | 0 | 5.2 | The game costs $0. Buying every Sims 4 pack on Steam costs $ |
-| 2026-12-30 | reel | 105 | 96 | 0 | 0 | 0 | 1 | 5.1 | Naughty Dog's biggest game. Guess what it cost Sony before y |
+| 2026-12-30 | reel | 107 | 97 | 0 | 0 | 0 | 1 | 5.1 | Naughty Dog's biggest game. Guess what it cost Sony before y |
 | 2026-12-29 | reel | 132 | 104 | 0 | 0 | 0 | 0 | 6.3 | $4.49 for a 43-hour medieval RPG. Kingdom Come works out to  |
 | 2026-12-29 | reel | 124 | 106 | 0 | 0 | 0 | 0 | 5.3 | Skyrim cost $59.99 in 2011. That's $89 in today's money. Thi |
 | 2026-12-29 | reel | 114 | 103 | 0 | 0 | 0 | 0 | 8.4 | 9 in 10 players quit this game within weeks. Nine years late |
