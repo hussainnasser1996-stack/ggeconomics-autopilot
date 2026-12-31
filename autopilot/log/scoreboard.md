@@ -8,7 +8,7 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
-| 2026-12-31c | 433 | 133 | — | — | 566 | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-31c | 484 | 133 | — | — | 617 | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31b | 53 | 116 | — | — | 169 | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31 | 0 | — | — | — | 0 | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-30c | 104 | 107 | — | 86 | 297 | How Much Did The Last of Us 2 Cost to Make? Guess |
@@ -17,7 +17,7 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-29c | 1065 | 114 | — | 185 | 1364 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-29b | 987 | 124 | — | 154 | 1265 | Skyrim Price: 2011 vs 2026 |
 | 2026-12-29 | 179 | 132 | — | 142 | 453 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
-| 2026-12-28c | 956 | 123 | — | 164 | 1243 | Is AC Origins Worth It in 2026? 30¢ an Hour |
+| 2026-12-28c | 957 | 123 | — | 164 | 1244 | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-28b | 832 | 111 | — | 334 | 1277 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28 | 0 | 130 | — | 475 | 605 | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-27c | 536 | 119 | — | 438 | 1093 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
@@ -151,7 +151,7 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-31 | 53 | — | — | — | — | — | 0 | — | — | Is Mad Max Worth It in 2026? 15¢ an Hour |
-| 2026-12-31 | 433 | — | — | — | — | — | 2 | — | — | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-31 | 484 | — | — | — | — | — | 1 | — | — | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31 | 0 | — | — | — | — | — | 0 | — | — | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-30 | 466 | — | — | — | — | — | 2 | — | — | How One Man Made Stardew Valley Alone |
 | 2026-12-30 | 95 | — | — | — | — | — | 0 | — | — | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
@@ -161,7 +161,7 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-29 | 1065 | 55.1 | 18 | 115 | 111 | 0.33 | 6 | 0 | 0 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-28 | 248 | 51.5 | 12 | 111 | 102 | 0.18 | 3 | 0 | 0 | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | 832 | 72.8 | 10 | 116 | 108 | 0.35 | 1 | 0 | 0 | How Much Did The Witcher 3 Cost to Make? Guess |
-| 2026-12-28 | 956 | 78.6 | 9 | 121 | 113 | 0.46 | 6 | 1 | 0 | Is AC Origins Worth It in 2026? 30¢ an Hour |
+| 2026-12-28 | 957 | 78.6 | 9 | 121 | 113 | 0.46 | 6 | 1 | 0 | Is AC Origins Worth It in 2026? 30¢ an Hour |
 | 2026-12-27 | 1031 | 82.1 | 10 | 125 | 119 | 0.48 | 3 | 1 | 0 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-27 | 0 | — | — | — | — | — | 0 | — | — | [replaced] Every Dark Souls Game Costs You $164.96 |
 | 2026-12-27 | 251 | 69.2 | 8 | 117 | 110 | 0.36 | 2 | 0 | 0 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
