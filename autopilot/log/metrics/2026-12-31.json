@@ -20,6 +20,14 @@
    "NOTIFICATION": 0
   },
   "videos": {
+   "hSHRUBnvzLA": {
+    "title": "Is Mad Max Worth It in 2026? 15\u00a2 an Hour",
+    "published": "2026-12-31",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 12
+   },
    "u1diAVVXozs": {
     "title": "How Much Did Microsoft Pay for Minecraft? Guess",
     "published": "2026-12-31",
@@ -31,7 +39,7 @@
    "5a0SvT94zBw": {
     "title": "How One Man Made Stardew Valley Alone",
     "published": "2026-12-30",
-    "views": 181,
+    "views": 188,
     "likes": 1,
     "comments": 0,
     "dur": 31
@@ -39,7 +47,7 @@
    "UdQNNx-lU34": {
     "title": "The Sims 4 Is Free. All Its DLC Costs $1,570.85",
     "published": "2026-12-30",
-    "views": 64,
+    "views": 65,
     "likes": 0,
     "comments": 1,
     "dur": 22
@@ -47,7 +55,7 @@
    "tbWldYjaVH8": {
     "title": "How Much Did The Last of Us 2 Cost to Make? Guess",
     "published": "2026-12-30",
-    "views": 77,
+    "views": 81,
     "likes": 0,
     "comments": 1,
     "dur": 15
@@ -55,7 +63,7 @@
    "UR3lA3kto5k": {
     "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
     "published": "2026-12-29",
-    "views": 142,
+    "views": 138,
     "likes": 1,
     "comments": 1,
     "dur": 12
@@ -115,7 +123,7 @@
    "6MGOMDzCeh8": {
     "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
     "published": "2026-12-28",
-    "views": 947,
+    "views": 946,
     "likes": 6,
     "comments": 1,
     "dur": 12,
@@ -213,7 +221,7 @@
    "jtZlqYUcr50": {
     "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 1098,
+    "views": 1100,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -267,7 +275,7 @@
    "BJfiMedm5bo": {
     "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
     "published": "2026-12-25",
-    "views": 303,
+    "views": 305,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -810,24 +818,6 @@
     "hold_3s": 117,
     "hold_end": 41,
     "vs_similar_3s": 0.5,
-    "dur_s": 12
-   },
-   "GCD5Wues4jY": {
-    "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
-    "published": "2026-12-15",
-    "views": 675,
-    "likes": 4,
-    "comments": 1,
-    "dur": 12,
-    "an_views": 673,
-    "avg_view_s": 8,
-    "avg_view_pct": 73.1,
-    "subs": 1,
-    "shares": 0,
-    "hold_1s": 122,
-    "hold_3s": 109,
-    "hold_end": 34,
-    "vs_similar_3s": 0.42,
     "dur_s": 12
    }
   }
@@ -1554,146 +1544,146 @@
   {
    "title": "I Got A Job At A Pawn Shop\u2026",
    "channel": "CaseOh",
-   "views": 1103146,
+   "views": 1109291,
    "published": "2026-12-29"
   },
   {
    "title": "Exposing 7 HIDDEN SECRETS Inside Mobs Heads..",
    "channel": "Cash",
-   "views": 335575,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "ROBLOX MOUSE\u2026",
-   "channel": "More Techy",
-   "views": 280091,
+   "views": 341267,
    "published": "2026-12-30"
   },
   {
    "title": "THAT'S NOT MY AUNTIE IN ROBLOX...",
    "channel": "ItsFunneh",
-   "views": 123101,
+   "views": 130846,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "ROBLOX MOUSE\u2026",
+   "channel": "More Techy",
+   "views": 284766,
    "published": "2026-12-30"
   },
   {
    "title": "Gilla, but WE FEEL PAIN IN REAL LIFE...",
    "channel": "Techy Plays",
-   "views": 313296,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1004602,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "ROBLOX THE BLEAK...",
-   "channel": "Techys",
-   "views": 297699,
+   "views": 318295,
    "published": "2026-12-30"
   },
   {
    "title": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
    "channel": "GothamChess",
-   "views": 601683,
+   "views": 629208,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "ROBLOX THE BLEAK...",
+   "channel": "Techys",
+   "views": 304512,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1006617,
    "published": "2026-12-30"
   },
   {
    "title": "Pretending to be a SKIN DEEP DOG to Troll My Friends!",
    "channel": "TechyCraft",
-   "views": 372823,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "I Opened a Prison in Gilla",
-   "channel": "Slat",
-   "views": 1200276,
-   "published": "2026-12-29"
-  },
-  {
-   "title": "The creator of Gears of War just called me out..",
-   "channel": "Asmongold TV  ",
-   "views": 593335,
+   "views": 376450,
    "published": "2026-12-30"
   },
   {
    "title": "Hermitcraft 11: Episode 35 - i cheated",
    "channel": "Mumbo Jumbo",
-   "views": 240159,
+   "views": 257874,
    "published": "2026-12-30"
+  },
+  {
+   "title": "The creator of Gears of War just called me out..",
+   "channel": "Asmongold TV  ",
+   "views": 602671,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "I Opened a Prison in Gilla",
+   "channel": "Slat",
+   "views": 1203946,
+   "published": "2026-12-29"
   },
   {
    "title": "Make Sure You DO NOT Slip...",
    "channel": "Aimin",
-   "views": 141338,
+   "views": 151571,
    "published": "2026-12-30"
   },
   {
    "title": "trying 10,000cc on 10,240 player mario kart wii",
    "channel": "Poofesure",
-   "views": 190256,
+   "views": 196845,
    "published": "2026-12-30"
   },
   {
    "title": "WE HAD TO WORK OVERTIME FOR THE HOLIDAYS! (Lethal Company)",
    "channel": "RDC Live",
-   "views": 82577,
+   "views": 86351,
    "published": "2026-12-30"
   },
   {
    "title": "Emma Becomes a MOM in GTA 5\u2026",
    "channel": "TechyCrew",
-   "views": 1112252,
+   "views": 1116032,
    "published": "2026-12-29"
   },
   {
    "title": "I GOT MY 700 ELO BACK",
    "channel": "Jynxzi",
-   "views": 1255456,
+   "views": 1256643,
    "published": "2026-12-30"
   },
   {
    "title": "THE LAST ELEVATOR \u2013 JAPANESE HORROR GAME \ud83d\udc7b",
    "channel": "THAM Gamer",
-   "views": 9073550,
+   "views": 9073632,
    "published": "2026-12-30"
   },
   {
    "title": "Game So Horrible I Had to Yap About It",
    "channel": "penguinz0",
-   "views": 2004596,
+   "views": 2011313,
    "published": "2026-12-29"
   },
   {
    "title": "SOMETHING'S WRONG WITH GOOFY..",
    "channel": "Tyler & Snowi",
-   "views": 590685,
+   "views": 594885,
    "published": "2026-12-30"
   },
   {
    "title": "Flight MOVES ONTO CHAPTER 4 In GTA 6!",
    "channel": "NotYourAverageFlight",
-   "views": 142496,
+   "views": 143897,
    "published": "2026-12-30"
   },
   {
    "title": "Rockstar Updated GTA 6 Without Telling Us...",
    "channel": "TGG",
-   "views": 950270,
+   "views": 955358,
    "published": "2026-12-30"
   },
   {
    "title": "Lore Teaser - \"Old Capital Reconstruction Plan\" | Zenless Zone Zero",
    "channel": "Zenless Zone Zero",
-   "views": 612706,
+   "views": 618345,
    "published": "2026-12-30"
   },
   {
-   "title": "7 FRIENDS on a MEEMEOW Block!",
-   "channel": "Aphmau",
-   "views": 506506,
-   "published": "2026-12-29"
+   "title": "Minecraft, But It Gets MORE REALISTIC Until I Reveal DAISY'S FACE!",
+   "channel": "Johnny Minecraft",
+   "views": 95081,
+   "published": "2026-12-30"
   }
  ],
  "notes": [
@@ -1701,50 +1691,43 @@
  ],
  "outliers": [
   [
-   328.9637208500431,
-   2344752,
+   330.09213665128647,
+   2352795,
    2900,
    "Gx-BD GAMING",
    "Lucia Has No Patience \ud83d\ude24 #gta6 #shorts"
   ],
   [
-   308.5873213317181,
-   2730315,
+   308.7257740262355,
+   2731540,
    2830,
    "TheStachLord",
    "Pire qu\u2019un ado \ud83d\ude02 #gaming #humour #fun #gta6"
   ],
   [
-   280.19086233656907,
-   259251,
-   395,
+   280.38107796455597,
+   259427,
+   398,
    "nature__surprises ",
    "28 December 2026"
   ],
   [
-   117.73803584059863,
-   11715321,
+   117.76216569790714,
+   11717722,
    16600,
    "KR FAMILY MAGIC ",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   32.54325754801771,
-   87680,
-   154,
-   "noobs",
-   "4 games like Cyberpunk 2077."
+   94.92544019827261,
+   387401,
+   2410,
+   "Ranjan Rao",
+   "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \ud83d\udc9e #freefire #sheru #gaming #ytshorts #youtubeshorts"
   ],
   [
-   19.77669427566782,
-   2532645,
-   4060,
-   "RO KO Vlogs",
-   "\ud83d\ude31Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
-  ],
-  [
-   14.237177549383345,
-   2954538,
+   14.246044047864956,
+   2956378,
    44300,
    "TTG",
    "NEVER STEAL This SHARK TOOTH CAR in GTA 6"
@@ -1757,8 +1740,8 @@
    "GTA 6: Lucia & Jason Pick a Door... Then Swap \ud83d\udda4\ud83d\udc97 #Shorts"
   ],
   [
-   10.954983779459843,
-   2658522,
+   10.955972748558866,
+   2658762,
    56000000,
    "HUM TV",
    "Hurmat - Episode 26 Teaser | 28 Dec 2026 [Dananeer Mobeen & Shahveer Jafry] HUM TV"
@@ -1771,53 +1754,60 @@
    "\u09b8\u0995\u09be\u09b2 \u09ed:\u09e9\u09e6 \u099f\u09be\u09b0 \u09ac\u09be\u0982\u09b2\u09be\u09ad\u09bf\u09b6\u09a8 \u09b8\u0982\u09ac\u09be\u09a6 \u09b6\u09bf\u09b0\u09cb\u09a8\u09be\u09ae | 28 December 2026"
   ],
   [
-   10.384065609800967,
-   838501,
+   10.395595190663393,
+   839432,
    62800,
    "SAAD SESSION",
    "Remembering Sir Ratan Tata on His Birthday (28 Dec) \ud83c\uddee\ud83c\uddf3\ud83e\udee1 #shorts #ratantata"
   ],
   [
-   8.069964451199821,
-   4732653,
-   6980,
+   8.645372069430364,
+   9897600,
+   68000,
+   "Kaishorts",
+   "Boom Club Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral #relatable #bts"
+  ],
+  [
+   8.101257678826782,
+   4751005,
+   7000,
    "Making Art",
    "Grand Theft Auto VI- GTA 6 Jason & Lucia Paper puzzle \u2728\ufe0f#art"
   ],
   [
-   7.7348181993182035,
-   820992,
+   7.7356378530826015,
+   821079,
    1850,
    "vaysiti",
    "UNO'da bu iki kart\u0131 herkes kar\u0131\u015ft\u0131r\u0131yormu\u015f"
   ],
   [
-   6.071330747351464,
-   1473372,
+   6.071569748217061,
+   1473430,
    56000000,
    "HUM TV",
    "Zara Si Mohabbat - Episode 22 Teaser - 28 Dec 2026 [ Nazeeha Zainab & Hashir Muhammad ] - HUM TV"
   ],
   [
-   5.976575238978289,
-   243179,
+   5.988656296661047,
+   243189,
    3920,
    "NOT GAMEBOT",
    "Sheek Leaving Team Apex Gaming \ud83e\udd14 #jonathangaming #bgmi #shorts"
   ],
   [
-   4.854046595369721,
-   91985,
-   187,
-   "STUART PlayzZz",
-   "8BIT GOLDY FINALLY REVEALS SCOUT'S HABITS & CO-OWNER ROLE! \ud83d\ude31\ud83d\udd25 BGMI#8BitGoldy #Scout #S8UL#BGMIShorts"
-  ],
-  [
-   4.497093707577275,
-   1939007,
-   58200,
+   4.503951808704969,
+   1941964,
+   58300,
    "donga ranks",
    "Best Voice Actors In GTA VI #gta6 #voiceacting"
+  ],
+  [
+   4.3450694013878275,
+   818303,
+   67800,
+   "Iffuvlogs",
+   "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \u2764\u200d\ud83e\ude79 #trend #shorts"
   ],
   [
    4.191399617917272,
@@ -1827,14 +1817,14 @@
    "Legit KNIFED Jonathan! \ud83d\ude31 Jonathan Angry Reaction | TAG vs iQOO SouL #bgmi #shorts #jonathan"
   ],
   [
-   3.9613215856109827,
-   161152,
+   3.9667048847772906,
+   161371,
    479000,
    "FIDE chess",
    "Hans Niemann after his game against Magnus Carlsen!"
   ],
   [
-   3.7174422653266124,
+   3.717449308951848,
    138845,
    14700000,
    "ABP ANANDA",
@@ -1849,12 +1839,12 @@
    "link": "https://www.instagram.com/reel/DhlybAfwtde/",
    "likes": 1,
    "comments": 0,
-   "views": 136,
-   "reach": 116,
+   "views": 137,
+   "reach": 117,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 11394
+   "ig_reels_avg_watch_time": 11575
   },
   "18045889058850205": {
    "sent": "2026-12-30",
@@ -1863,12 +1853,12 @@
    "link": "https://www.instagram.com/reel/Dhk0mN3sgzG/",
    "likes": 0,
    "comments": 0,
-   "views": 103,
-   "reach": 90,
+   "views": 104,
+   "reach": 91,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 4997
+   "ig_reels_avg_watch_time": 4952
   },
   "18207169339378860": {
    "sent": "2026-12-30",
@@ -2550,6 +2540,13 @@
   "media_count": 126
  },
  "per_post": {
+  "2026-12-31c": {
+   "title": "Hollow Knight Price: 2017 vs 2026",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2026-12-31b": {
    "title": "Is Mad Max Worth It in 2026? 15\u00a2 an Hour",
    "youtube_short": null,
@@ -2566,22 +2563,22 @@
   },
   "2026-12-30c": {
    "title": "How Much Did The Last of Us 2 Cost to Make? Guess",
-   "youtube_short": 77,
+   "youtube_short": 81,
    "instagram_reel": 96,
    "instagram_carousel": null,
    "tiktok_video": 86
   },
   "2026-12-30b": {
    "title": "The Sims 4 Is Free. All Its DLC Costs $1,570.85",
-   "youtube_short": 64,
-   "instagram_reel": 103,
+   "youtube_short": 65,
+   "instagram_reel": 104,
    "instagram_carousel": null,
    "tiktok_video": 53
   },
   "2026-12-30": {
    "title": "How One Man Made Stardew Valley Alone",
-   "youtube_short": 181,
-   "instagram_reel": 136,
+   "youtube_short": 188,
+   "instagram_reel": 137,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
@@ -2601,14 +2598,14 @@
   },
   "2026-12-29": {
    "title": "Is Kingdom Come Worth It in 2026? 10\u00a2 an Hour",
-   "youtube_short": 142,
+   "youtube_short": 138,
    "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": 142
   },
   "2026-12-28c": {
    "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
-   "youtube_short": 947,
+   "youtube_short": 946,
    "instagram_reel": 123,
    "instagram_carousel": null,
    "tiktok_video": 164
@@ -2657,7 +2654,7 @@
   },
   "2026-12-26b": {
    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 1098,
+   "youtube_short": 1100,
    "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": 435
@@ -2678,7 +2675,7 @@
   },
   "2026-12-25b": {
    "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
-   "youtube_short": 303,
+   "youtube_short": 305,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": 43
@@ -2881,7 +2878,7 @@
   },
   "2026-12-15c": {
    "title": "Is AC Odyssey Worth It in 2026? 26\u00a2 an Hour",
-   "youtube_short": 675,
+   "youtube_short": null,
    "instagram_reel": 117,
    "instagram_carousel": null,
    "tiktok_video": null
