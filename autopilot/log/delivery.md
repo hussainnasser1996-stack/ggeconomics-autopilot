@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-31 09:09 UTC · took 6 s
+# Delivery check · 2026-12-31 15:09 UTC · took 8 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1539 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~1541 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~1539 (public repo: free, no cap)
 | 2026-12-31 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-31 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-31b | youtube_short | direct (own API) | 2026-12-31T14:00:00.000Z | https://www.youtube.com/shorts/hSHRUBnvzLA | Is Mad Max Worth It in 2026? 15¢ an Hour |
-| 2026-12-31b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Mad Max Worth It in 2026? 15¢ an Hour |
-| 2026-12-31b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Mad Max Worth It in 2026? 15¢ an Hour |
+| 2026-12-31b | instagram_reel | sent | 2026-12-31T14:05:26.788Z | https://www.instagram.com/reel/DhnZc1dAEzy/ | Is Mad Max Worth It in 2026? 15¢ an Hour |
+| 2026-12-31b | tiktok_video | sent | 2026-12-31T14:04:03.415Z | https://tiktok.com/@ggeconomics/video/7725468332027055412 | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31c | youtube_short | direct (own API) | 2026-12-31T12:00:00.000Z | https://www.youtube.com/shorts/0dnkdOTVjWQ | Hollow Knight Price: 2017 vs 2026 |
-| 2026-12-31c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Hollow Knight Price: 2017 vs 2026 |
-| 2026-12-31c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-31c | instagram_reel | sent | 2026-12-31T12:05:16.605Z | https://www.instagram.com/reel/DhnLtCUIgY6/ | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-31c | tiktok_video | sent | 2026-12-31T12:02:56.095Z | https://tiktok.com/@ggeconomics/video/7725437178658000148 | Hollow Knight Price: 2017 vs 2026 |
