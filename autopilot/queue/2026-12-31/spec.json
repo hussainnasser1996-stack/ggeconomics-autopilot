@@ -1,0 +1,61 @@
+{
+ "spec": {
+  "tag": "GUESS THE PRICE",
+  "headline": "WHAT DID MICROSOFT PAY |FOR MINECRAFT?|",
+  "topic": "E15 GUESS slot (main). Microsoft acquired Mojang (Minecraft) for $2.5 billion, announced 15 Sep 2014 (Microsoft press release, news.microsoft.com; Fortune, PBS NewsHour). Minecraft sales 350M+ as of April 2025 per Mojang/Minecraft Annual via Guinness (Gamereactor, VGChartz); 300M at Minecraft Live Oct 2023 (PC Gamer). Answer index 0 (28b used 2, 30c used 1). Footage: Minecraft is not on Steam; Mojang's Minecraft Legends trailer.",
+  "vo": "vo/d_2026_12_31/vo.wav",
+  "timelinePath": "vo/d_2026_12_31/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "quiz",
+    "line": "hook",
+    "options": [
+     "$2.5B",
+     "$800M",
+     "$6B"
+    ]
+   },
+   {
+    "kind": "quiz",
+    "line": "pick",
+    "options": [
+     "$2.5B",
+     "$800M",
+     "$6B"
+    ],
+    "timer": true
+   },
+   {
+    "kind": "quiz",
+    "line": "reveal",
+    "options": [
+     "$2.5B",
+     "$800M",
+     "$6B"
+    ],
+    "answer": 0,
+    "note": "Microsoft press release, 15 Sep 2014 · Fortune"
+   },
+   {
+    "kind": "big",
+    "line": "fact",
+    "value": "350M",
+    "label": "copies sold",
+    "note": "Mojang via Guinness, Apr 2025 · Gamereactor, VGChartz"
+   }
+  ],
+  "credit": "GAMEPLAY: MOJANG STUDIOS / XBOX GAME STUDIOS · DATA: MICROSOFT, FORTUNE, GUINNESS VIA GAMEREACTOR",
+  "endLine": "DID YOU GET IT RIGHT?",
+  "accent": "#3AE0FF",
+  "pace": 1.6,
+  "look": "guess",
+  "noCaptions": true
+ }
+}

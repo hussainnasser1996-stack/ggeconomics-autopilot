@@ -1,0 +1,30 @@
+{
+ "id": "d_2026_12_31",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Guess what Microsoft paid for Minecraft"
+  },
+  {
+   "id": "pick",
+   "text": "Lock in your answer",
+   "secs": 3
+  },
+  {
+   "id": "reveal",
+   "text": "It paid $2.5B in 2014"
+  },
+  {
+   "id": "fact",
+   "text": "Minecraft has sold 350 million copies since"
+  },
+  {
+   "id": "q",
+   "text": "Did you get it right?"
+  }
+ ]
+}

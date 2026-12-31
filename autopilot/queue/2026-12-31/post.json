@@ -1,0 +1,67 @@
+{
+ "title": "How Much Did Microsoft Pay for Minecraft? Guess",
+ "caption": "Microsoft bought Mojang, the studio behind Minecraft, for $2.5 billion in September 2014. Minecraft has since passed 350 million copies sold (Mojang, via Guinness World Records, April 2025), the best-selling game of all time.\nWhat was your guess?\n\nSources: Microsoft press release (15 Sep 2014); Fortune; Guinness via Gamereactor, VGChartz",
+ "ig_first_line": "The biggest game ever made changed owners in 2014. Guess what Microsoft paid before you look.",
+ "hashtags": [
+  "#Minecraft",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#microsoft"
+ ],
+ "title_candidates": [
+  {
+   "t": "How Much Did Microsoft Pay for Minecraft? Guess",
+   "score": 9
+  },
+  {
+   "t": "Guess What Microsoft Paid for Minecraft",
+   "score": 8
+  },
+  {
+   "t": "What Minecraft Really Sold For",
+   "score": 6
+  },
+  {
+   "t": "Minecraft's Price Tag: Can You Guess It?",
+   "score": 7
+  },
+  {
+   "t": "Guess the Price of the Best-Selling Game Ever",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Cuánto pagó Microsoft por Minecraft? Adivina"
+  },
+  "pt-BR": {
+   "title": "Quanto a Microsoft pagou pelo Minecraft? Adivinhe"
+  },
+  "ar": {
+   "title": "كم دفعت مايكروسوفت مقابل Minecraft؟ خمّن"
+  },
+  "hi": {
+   "title": "Microsoft ने Minecraft के लिए कितना दिया? अंदाज़ा लगाओ"
+  },
+  "id": {
+   "title": "Berapa Microsoft Bayar untuk Minecraft? Tebak"
+  }
+ },
+ "keywords": [
+  "how much did microsoft pay for minecraft",
+  "minecraft microsoft",
+  "minecraft copies sold"
+ ],
+ "hook_style": "question",
+ "series": "news",
+ "format": "guess",
+ "music": "library",
+ "music_mood": "quiz",
+ "carousel": false,
+ "publish_time_utc": "23:00",
+ "market_ref": "Dexerto: Guess the NBA Moment (334K vs 13K channel median; GROWTH E15 market read) · our 28b Witcher 3 guess 831 YouTube views",
+ "experiment": {
+  "E15": "guess"
+ }
+}

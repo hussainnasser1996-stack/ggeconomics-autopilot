@@ -1,0 +1,29 @@
+{
+ "id": "d_2026_12_31c",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Hollow Knight in 2017: $15"
+  },
+  {
+   "id": "now",
+   "text": "In 2026: still $14.99"
+  },
+  {
+   "id": "real",
+   "text": "$15 then is about $21 today"
+  },
+  {
+   "id": "twist",
+   "text": "Silksong launched at $19.99. Less, in real money"
+  },
+  {
+   "id": "q",
+   "text": "Which year would you pick?"
+  }
+ ]
+}

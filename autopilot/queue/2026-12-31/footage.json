@@ -1,0 +1,14 @@
+{
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "Minecraft Legends",
+   "prefer": "launch"
+  },
+  {
+   "source": "steam",
+   "game": "Minecraft Dungeons"
+  }
+ ],
+ "credit": "GAMEPLAY: MOJANG STUDIOS / XBOX GAME STUDIOS"
+}

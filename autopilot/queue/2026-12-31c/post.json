@@ -1,0 +1,67 @@
+{
+ "title": "Hollow Knight Price: 2017 vs 2026",
+ "caption": "Hollow Knight launched on Steam in February 2017 for $15. That's about $21 in today's money (BLS CPI, Feb 2017 to Nov 2026), and the full price today is still $14.99 ($7.49 in the Steam Winter Sale until 4 Jan). Its sequel Silksong launched in 2025 at $19.99, less than the first game in real money.\nWhich year would you pick?\n\nSources: PC Gamer, Automaton (2017 price); Steam store (US, 31 Dec); US Bureau of Labor Statistics CPI",
+ "ig_first_line": "Hollow Knight cost $15 in 2017. Nine years later it's still $14.99, and inflation did the rest.",
+ "hashtags": [
+  "#HollowKnight",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#silksong"
+ ],
+ "title_candidates": [
+  {
+   "t": "Hollow Knight Price: 2017 vs 2026",
+   "score": 8
+  },
+  {
+   "t": "Hollow Knight Never Raised Its $15 Price",
+   "score": 8
+  },
+  {
+   "t": "Hollow Knight Got Cheaper Without a Sale",
+   "score": 7
+  },
+  {
+   "t": "Is Hollow Knight Worth It in 2026? $15 vs $21",
+   "score": 7
+  },
+  {
+   "t": "Silksong Costs Less Than Hollow Knight Did",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "Precio de Hollow Knight: 2017 vs 2026"
+  },
+  "pt-BR": {
+   "title": "Preço do Hollow Knight: 2017 vs 2026"
+  },
+  "ar": {
+   "title": "سعر Hollow Knight: ‏2017 مقابل 2026"
+  },
+  "hi": {
+   "title": "Hollow Knight की कीमत: 2017 बनाम 2026"
+  },
+  "id": {
+   "title": "Harga Hollow Knight: 2017 vs 2026"
+  }
+ },
+ "keywords": [
+  "hollow knight price",
+  "hollow knight worth it 2026",
+  "silksong price"
+ ],
+ "hook_style": "versus",
+ "series": "news",
+ "format": "thennow",
+ "music": "library",
+ "music_mood": "retro",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "market_ref": "marktilbury: 1990 VS 2026 McDonald's Prices (21,154,134, 6.9x channel median; market.md 30 Dec): one item, two years, two prices · our 29b Skyrim thennow 896 YouTube views",
+ "experiment": {
+  "E15": "thennow"
+ }
+}

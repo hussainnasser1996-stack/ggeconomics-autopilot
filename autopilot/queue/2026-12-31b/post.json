@@ -1,0 +1,70 @@
+{
+ "title": "Is Mad Max Worth It in 2026? 15¢ an Hour",
+ "caption": "Mad Max is $2.99 in the Steam Winter Sale (85% off, until 4 Jan), and players average about 20 hours for the main story (HowLongToBeat, GOG). That's about 15 cents an hour. At full price ($19.99) it's $1 an hour. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 31 Dec); HowLongToBeat; GOG",
+ "ig_first_line": "$2.99 for 20 hours in the wasteland. Mad Max works out to 15¢ an hour this week.",
+ "hashtags": [
+  "#MadMax",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Mad Max Worth It in 2026? 15¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Mad Max Costs You 15¢ an Hour",
+   "score": 8
+  },
+  {
+   "t": "Mad Max Is 85% Off. Worth It?",
+   "score": 6
+  },
+  {
+   "t": "Mad Max vs a Movie: 15¢ vs $6",
+   "score": 7
+  },
+  {
+   "t": "$2.99 for 20 Hours of Wasteland",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Mad Max en 2026? 15¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Mad Max vale a pena em 2026? 15¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Mad Max في 2026؟ 15¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Mad Max 2026 में लायक है? 15¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Mad Max Worth It di 2026? 15¢ per Jam"
+  }
+ },
+ "keywords": [
+  "mad max game worth it",
+  "mad max worth it 2026",
+  "steam winter sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "format": "cost",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "14:00",
+ "comment": "We price a new game every few days: next up is the Steam Awards Hall of Fame winner on 2 Jan. How many hours did Mad Max take you?",
+ "market_ref": "mrwhosetheboss: $10,000 Power Washer! (56,551,547, 7.4x channel median; market.md 30 Dec): the price is the first thing on screen",
+ "experiment": {
+  "E15": "cost",
+  "E13": "B-adopted",
+  "E10": "B-adopted",
+  "E12": "B-adopted"
+ }
+}
