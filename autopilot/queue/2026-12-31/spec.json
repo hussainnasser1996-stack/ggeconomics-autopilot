@@ -11,7 +11,74 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2026_12_31",
+    "from": 14.63,
+    "dur": 1.6,
+    "shot": 5
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 29.17,
+    "dur": 1.6,
+    "shot": 14
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 39.57,
+    "dur": 1.28,
+    "shot": 20
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 9.83,
+    "dur": 1.49,
+    "shot": 3
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 54.9,
+    "dur": 1.49,
+    "shot": 32
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 57.57,
+    "dur": 1.42,
+    "shot": 34
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 42.97,
+    "dur": 1.35,
+    "shot": 22
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 22.57,
+    "dur": 1.48,
+    "shot": 9
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 49.9,
+    "dur": 1.42,
+    "shot": 28
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 24.23,
+    "dur": 1.56,
+    "shot": 10
+   },
+   {
+    "src": "d_2026_12_31",
+    "from": 11.5,
+    "dur": 1.2,
+    "shot": 4
+   }
+  ],
   "cards": [
    {
     "kind": "quiz",
@@ -41,17 +108,17 @@
      "$6B"
     ],
     "answer": 0,
-    "note": "Microsoft press release, 15 Sep 2014 · Fortune"
+    "note": "Microsoft press release, 15 Sep 2014 \u00b7 Fortune"
    },
    {
     "kind": "big",
     "line": "fact",
     "value": "350M",
     "label": "copies sold",
-    "note": "Mojang via Guinness, Apr 2025 · Gamereactor, VGChartz"
+    "note": "Mojang via Guinness, Apr 2025 \u00b7 Gamereactor, VGChartz"
    }
   ],
-  "credit": "GAMEPLAY: MOJANG STUDIOS / XBOX GAME STUDIOS · DATA: MICROSOFT, FORTUNE, GUINNESS VIA GAMEREACTOR",
+  "credit": "GAMEPLAY: MOJANG STUDIOS / XBOX GAME STUDIOS \u00b7 DATA: MICROSOFT, FORTUNE, GUINNESS VIA GAMEREACTOR",
   "endLine": "DID YOU GET IT RIGHT?",
   "accent": "#3AE0FF",
   "pace": 1.6,
