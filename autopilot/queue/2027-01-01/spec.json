@@ -1,8 +1,8 @@
 {
  "spec": {
-  "tag": "CALL OF DUTY · THEN VS NOW",
+  "tag": "CALL OF DUTY \u00b7 THEN VS NOW",
   "headline": "CALL OF DUTY'S PRICE: |2009 VS 2026|",
-  "topic": "E15 THENNOW slot. Call of Duty: Modern Warfare 2 (2009) launched 10-11 Nov 2009 at $59.99 (bit-tech PC review 11 Nov 2009 'US Price (as reviewed): $59.99'; Shacknews 8 Apr 2010: Steam '15% off the game's $59.99 asking price'). Now: Steam appid 10180 full price $19.99. Call of Duty: Modern Warfare 4 (appid 4435490, released 22 Oct 2026) full price $69.99 (Steam appdetails cc=us 1 Jan 2027; $48.99 in the Winter Sale). CPI-U (BLS CUUR0000SA0) Nov 2009 216.330 (BLS CPI release 16 Dec 2009) → Nov 2026 336.040 (BLS API, latest): 59.99 × 336.040/216.330 = $93.19; 93.19 − 69.99 = $23.20.",
+  "topic": "E15 THENNOW slot. Call of Duty: Modern Warfare 2 (2009) launched 10-11 Nov 2009 at $59.99 (bit-tech PC review 11 Nov 2009 'US Price (as reviewed): $59.99'; Shacknews 8 Apr 2010: Steam '15% off the game's $59.99 asking price'). Now: Steam appid 10180 full price $19.99. Call of Duty: Modern Warfare 4 (appid 4435490, released 22 Oct 2026) full price $69.99 (Steam appdetails cc=us 1 Jan 2027; $48.99 in the Winter Sale). CPI-U (BLS CUUR0000SA0) Nov 2009 216.330 (BLS CPI release 16 Dec 2009) \u2192 Nov 2026 336.040 (BLS API, latest): 59.99 \u00d7 336.040/216.330 = $93.19; 93.19 \u2212 69.99 = $23.20.",
   "vo": "vo/d_2027_01_01/vo.wav",
   "timelinePath": "vo/d_2027_01_01/timeline.json",
   "timeline": {
@@ -11,21 +11,90 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2027_01_01",
+    "from": 57.9,
+    "dur": 2.0,
+    "shot": 1
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 147.23,
+    "dur": 2.0,
+    "shot": 30,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 9.15,
+    "dur": 2.0,
+    "shot": 0.37
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 194.57,
+    "dur": 1.75,
+    "shot": 59,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 111.7,
+    "dur": 2.0,
+    "shot": 12,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 177.97,
+    "dur": 1.62,
+    "shot": 48,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 97.78,
+    "dur": 1.47,
+    "shot": 6.02,
+    "zoom": 1.374
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 150.63,
+    "dur": 2.0,
+    "shot": 31,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 186.83,
+    "dur": 1.29,
+    "shot": 52,
+    "zoom": 1.37
+   },
+   {
+    "src": "d_2027_01_01",
+    "from": 162.43,
+    "dur": 1.2,
+    "shot": 40,
+    "zoom": 1.37
+   }
+  ],
   "cards": [
    {
     "kind": "date",
     "line": "hook",
     "small": "2009",
     "big": "$59.99",
-    "note": "Modern Warfare 2 launch price · bit-tech, Shacknews"
+    "note": "Modern Warfare 2 launch price \u00b7 bit-tech, Shacknews"
    },
    {
     "kind": "date",
     "line": "now",
     "small": "2026",
     "big": "$69.99",
-    "note": "Modern Warfare 4 · Steam full price"
+    "note": "Modern Warfare 4 \u00b7 Steam full price"
    },
    {
     "kind": "pair",
@@ -38,10 +107,10 @@
      "value": "$93",
      "label": "IN 2026 MONEY"
     },
-    "note": "BLS CPI, Nov 2009 → Nov 2026 · $93.19"
+    "note": "BLS CPI, Nov 2009 \u2192 Nov 2026 \u00b7 $93.19"
    }
   ],
-  "credit": "GAMEPLAY: ACTIVISION · DATA: STEAM, BLS CPI, BIT-TECH, SHACKNEWS",
+  "credit": "GAMEPLAY: ACTIVISION \u00b7 DATA: STEAM, BLS CPI, BIT-TECH, SHACKNEWS",
   "endLine": "WHICH YEAR WOULD YOU PICK?",
   "accent": "#B58CFF",
   "pace": 2.0,

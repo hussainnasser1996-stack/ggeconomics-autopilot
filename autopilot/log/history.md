@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2027-01-01 · Call of Duty Price: 2009 vs 2026 · footage: Call of Duty®: Modern Warfare® 2 (2009) — series combined · VO similarity 1.00 · instagram_reel 6b36f89857624d7ef77bb9f1 · tiktok_video 6b36f8991ce30ac4b7c43ee2 · due 23:00 UTC
 - 2026-12-31c · Hollow Knight Price: 2017 vs 2026 · footage: Hollow Knight — Ferocious Foes · VO similarity 1.00 · instagram_reel 6b35aadd066df54c82ce9e31 · tiktok_video 6b35aadd066df54c82ce9e40 · due 23:00 UTC
 - 2026-12-31b · Is Mad Max Worth It in 2026? 15¢ an Hour · footage: Mad Max — Gameplay Overview · VO similarity 1.00 · instagram_reel 6b35a7401ce30ac4b734fa94 · tiktok_video 6b35a7402d966fc1e3ea988f · due 23:00 UTC
 - 2026-12-31 · How Much Did Microsoft Pay for Minecraft? Guess · footage: Minecraft Legends — Release Date Announcement Trailer · VO similarity 1.00 · instagram_reel 6b35a2da066df54c82cb3268 · tiktok_video 6b35a2db6fcef7f14c42528d · due 23:00 UTC
