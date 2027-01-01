@@ -31,7 +31,7 @@
    "6gJHwHsoY4Q": {
     "title": "Euro Truck Simulator 2 With Every DLC: $406.02",
     "published": "2027-01-01",
-    "views": 95,
+    "views": 94,
     "likes": 1,
     "comments": 1,
     "dur": 26
@@ -55,7 +55,7 @@
    "hSHRUBnvzLA": {
     "title": "Is Mad Max Worth It in 2026? 15\u00a2 an Hour",
     "published": "2026-12-31",
-    "views": 115,
+    "views": 114,
     "likes": 0,
     "comments": 1,
     "dur": 12
@@ -63,7 +63,7 @@
    "0dnkdOTVjWQ": {
     "title": "Hollow Knight Price: 2017 vs 2026",
     "published": "2026-12-31",
-    "views": 785,
+    "views": 794,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -71,7 +71,7 @@
    "5a0SvT94zBw": {
     "title": "How One Man Made Stardew Valley Alone",
     "published": "2026-12-30",
-    "views": 539,
+    "views": 537,
     "likes": 2,
     "comments": 3,
     "dur": 31,
@@ -303,12 +303,17 @@
     "avg_view_s": 11,
     "avg_view_pct": 89.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 136,
+    "hold_3s": 121,
+    "hold_end": 50,
+    "vs_similar_3s": 0.61,
+    "dur_s": 13
    },
    "jtZlqYUcr50": {
     "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 1155,
+    "views": 1157,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -316,7 +321,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 79.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 124,
+    "hold_3s": 109,
+    "hold_end": 42,
+    "vs_similar_3s": 0.53,
+    "dur_s": 12
    },
    "m98Go6cuJZE": {
     "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
@@ -329,7 +339,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 85.5,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 136,
+    "hold_3s": 118,
+    "hold_end": 45,
+    "vs_similar_3s": 0.57,
+    "dur_s": 13
    },
    "z-djRXwldUA": {
     "title": "GTA 6 vs Terraria: $1.40 vs 10\u00a2 an Hour",
@@ -342,12 +357,17 @@
     "avg_view_s": 9,
     "avg_view_pct": 75.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 119,
+    "hold_3s": 113,
+    "hold_end": 29,
+    "vs_similar_3s": 0.45,
+    "dur_s": 13
    },
    "BJfiMedm5bo": {
     "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
     "published": "2026-12-25",
-    "views": 327,
+    "views": 328,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -355,7 +375,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 74.5,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 119,
+    "hold_3s": 108,
+    "hold_end": 34,
+    "vs_similar_3s": 0.45,
+    "dur_s": 12
    },
    "8lMn8HLZaSI": {
     "title": "Is Cyberpunk 2077 Worth It in 2026? 69\u00a2 an Hour",
@@ -368,7 +393,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 78.6,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 109,
+    "hold_end": 41,
+    "vs_similar_3s": 0.55,
+    "dur_s": 12
    },
    "U2WwI4XBRdA": {
     "title": "GTA 6 vs Stardew Valley: $1.40 vs 17\u00a2 an Hour",
@@ -381,7 +411,12 @@
     "avg_view_s": 7,
     "avg_view_pct": 56.4,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 105,
+    "hold_3s": 101,
+    "hold_end": 12,
+    "vs_similar_3s": 0.13,
+    "dur_s": 13
    },
    "_DrH_4-sdhU": {
     "title": "Is Final Fantasy 7 Remake Worth It in 2026? 22\u00a2 an Hour",
@@ -394,7 +429,12 @@
     "avg_view_s": 7,
     "avg_view_pct": 64.5,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 114,
+    "hold_3s": 103,
+    "hold_end": 21,
+    "vs_similar_3s": 0.26,
+    "dur_s": 12
    },
    "SrcVTI--Fc8": {
     "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
@@ -407,7 +447,12 @@
     "avg_view_s": 23,
     "avg_view_pct": 178.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 228,
+    "hold_3s": 214,
+    "hold_end": 145,
+    "vs_similar_3s": 0.67,
+    "dur_s": 13
    },
    "PZo_AwS8ACM": {
     "title": "GTA 6 vs AC Valhalla: $1.40 vs 10\u00a2 an Hour",
@@ -420,7 +465,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 79.6,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 126,
+    "hold_3s": 117,
+    "hold_end": 40,
+    "vs_similar_3s": 0.49,
+    "dur_s": 13
    },
    "OffLIe2Yo2Y": {
     "title": "Is Hogwarts Legacy Worth It in 2026? 22\u00a2 an Hour",
@@ -433,7 +483,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 69.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 118,
+    "hold_3s": 102,
+    "hold_end": 34,
+    "vs_similar_3s": 0.42,
+    "dur_s": 12
    },
    "eA0-dVhBq-U": {
     "title": "Is Metal Gear Solid V Worth It in 2026? 40\u00a2 an Hour",
@@ -446,7 +501,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 74.6,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 116,
+    "hold_3s": 104,
+    "hold_end": 38,
+    "vs_similar_3s": 0.42,
+    "dur_s": 12
    },
    "lMfloJCQREw": {
     "title": "GTA 6 vs Red Dead 2: $1.42 vs 29\u00a2 an Hour",
@@ -459,7 +519,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 72.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 112,
+    "hold_end": 34,
+    "vs_similar_3s": 0.47,
+    "dur_s": 13
    },
    "iCKEWLgqhes": {
     "title": "Is Horizon Forbidden West Worth It in 2026? $1.05 an Hour",
@@ -472,7 +537,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 82.6,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 122,
+    "hold_3s": 112,
+    "hold_end": 45,
+    "vs_similar_3s": 0.53,
+    "dur_s": 12
    },
    "iCGfWcp0lDs": {
     "title": "Is Cuphead Worth It in 2026? $1.33 an Hour",
@@ -485,7 +555,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 82.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 128,
+    "hold_3s": 114,
+    "hold_end": 40,
+    "vs_similar_3s": 0.49,
+    "dur_s": 12
    },
    "IEiuvvgE6H4": {
     "title": "GTA 6 vs God of War: $1.43 vs 98\u00a2 an Hour",
@@ -498,7 +573,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 64.5,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 115,
+    "hold_3s": 110,
+    "hold_end": 25,
+    "vs_similar_3s": 0.3,
+    "dur_s": 13
    },
    "tKtHaMK88N8": {
     "title": "Is Terraria Worth It in 2026? 10\u00a2 an Hour",
@@ -511,7 +591,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 95.7,
     "subs": 1,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 143,
+    "hold_3s": 131,
+    "hold_end": 48,
+    "vs_similar_3s": 0.6,
+    "dur_s": 12
    },
    "eENowluoJUE": {
     "title": "Is Divinity OS2 Worth It in 2026? 19\u00a2 an Hour",
@@ -524,7 +609,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 77.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 124,
+    "hold_3s": 107,
+    "hold_end": 22,
+    "vs_similar_3s": 0.45,
+    "dur_s": 13
    },
    "iMyj5rJ4i9Q": {
     "title": "GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour",
@@ -550,7 +640,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 95.2,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 145,
+    "hold_3s": 135,
+    "hold_end": 55,
+    "vs_similar_3s": 0.62,
+    "dur_s": 12
    },
    "J9pX7o03HXo": {
     "title": "Is Stardew Valley Worth It in 2026? 17\u00a2 an Hour",
@@ -563,7 +658,12 @@
     "avg_view_s": 13,
     "avg_view_pct": 116.4,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 162,
+    "hold_3s": 148,
+    "hold_end": 78,
+    "vs_similar_3s": 0.69,
+    "dur_s": 12
    },
    "uiLyZKoGBfs": {
     "title": "GTA 6 vs Hogwarts Legacy: $1.43 vs 22\u00a2 an Hour",
@@ -589,7 +689,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 87.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 144,
+    "hold_3s": 118,
+    "hold_end": 55,
+    "vs_similar_3s": 0.66,
+    "dur_s": 12
    },
    "Atl7z7jjwEs": {
     "title": "Is Portal 2 Worth It in 2026? 23\u00a2 an Hour",
@@ -602,7 +707,12 @@
     "avg_view_s": 9,
     "avg_view_pct": 79.8,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 123,
+    "hold_3s": 109,
+    "hold_end": 45,
+    "vs_similar_3s": 0.52,
+    "dur_s": 12
    },
    "b9meOvkw7yY": {
     "title": "GTA 6 vs Witcher 3: $1.43 vs 38\u00a2 an Hour",
@@ -615,7 +725,12 @@
     "avg_view_s": 6,
     "avg_view_pct": 52.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 107,
+    "hold_3s": 100,
+    "hold_end": 7,
+    "vs_similar_3s": 0.11,
+    "dur_s": 13
    },
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
@@ -628,7 +743,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 86.3,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 125,
+    "hold_3s": 114,
+    "hold_end": 47,
+    "vs_similar_3s": 0.55,
+    "dur_s": 12
    },
    "ViL45prN7kI": {
     "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
@@ -641,7 +761,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 87.5,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 129,
+    "hold_3s": 119,
+    "hold_end": 47,
+    "vs_similar_3s": 0.57,
+    "dur_s": 12
    },
    "DwMo_OMPX9c": {
     "title": "GTA 6 vs Zelda: $1.45 vs $1.18 an Hour",
@@ -654,7 +779,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 77.1,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 120,
+    "hold_3s": 116,
+    "hold_end": 34,
+    "vs_similar_3s": 0.46,
+    "dur_s": 13
    },
    "77hPIffIbjs": {
     "title": "The Division 2 Costs You 29\u00a2 an Hour. Worth It?",
@@ -667,7 +797,12 @@
     "avg_view_s": 11,
     "avg_view_pct": 98.7,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 152,
+    "hold_3s": 131,
+    "hold_end": 57,
+    "vs_similar_3s": 0.65,
+    "dur_s": 12
    },
    "gZpYAyeh7xg": {
     "title": "Is Subnautica Worth It in 2026? $1.02 an Hour",
@@ -680,7 +815,12 @@
     "avg_view_s": 10,
     "avg_view_pct": 86.9,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 130,
+    "hold_3s": 120,
+    "hold_end": 45,
+    "vs_similar_3s": 0.57,
+    "dur_s": 12
    },
    "z2ZLZhkqN2k": {
     "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
@@ -693,7 +833,12 @@
     "avg_view_s": 8,
     "avg_view_pct": 66.0,
     "subs": 0,
-    "shares": 0
+    "shares": 0,
+    "hold_1s": 112,
+    "hold_3s": 112,
+    "hold_end": 6,
+    "vs_similar_3s": 0.32,
+    "dur_s": 13
    }
   }
  },
@@ -1419,234 +1564,233 @@
   {
    "title": "\ud83d\udd34LIVE | Goose Goose Duck | NEW YEARS SPECIAL STREAM | PEANUT & FRIENDS | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 2468766,
+   "views": 2477167,
    "published": "2027-01-01"
   },
   {
    "title": "ROBLOX THATS NOT AUNTIE\u2026",
    "channel": "Techys",
-   "views": 281079,
+   "views": 325950,
    "published": "2027-01-01"
   },
   {
    "title": "ISHOWSPEED ENTERS BRAWL STARS!",
    "channel": "Brawl Stars",
-   "views": 7612440,
+   "views": 7671775,
    "published": "2026-12-31"
   },
   {
    "title": "Unholy Pepperoni\u2026",
    "channel": "CaseOh",
-   "views": 775758,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "$10,000 Every Bank You Rob",
-   "channel": "MrBeast Gaming",
-   "views": 14237443,
+   "views": 793754,
    "published": "2026-12-31"
   },
   {
    "title": "I Entered A Duo Hunger Games Tournament With Ludwig\u2026",
    "channel": "Joe Bart Games",
-   "views": 96097,
+   "views": 125814,
+   "published": "2027-01-01"
+  },
+  {
+   "title": "$10,000 Every Bank You Rob",
+   "channel": "MrBeast Gaming",
+   "views": 14480246,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "RIDING THE MOON | Moon Sweepers - Part 2",
+   "channel": "Markiplier",
+   "views": 120417,
+   "published": "2027-01-01"
+  },
+  {
+   "title": "I Became A Teacher In Roblox..",
+   "channel": "Foltyn",
+   "views": 236106,
    "published": "2027-01-01"
   },
   {
    "title": "I'M THE NEW TALKING JOHN DOG..",
    "channel": "Tyler & Snowi",
-   "views": 723247,
+   "views": 742324,
    "published": "2027-01-01"
   },
   {
    "title": "GTA 5, But We Have INFINITE STARS...",
    "channel": "TechyCrew",
-   "views": 302957,
+   "views": 328136,
    "published": "2027-01-01"
   },
   {
    "title": "Gregory is Tiny AND if anyone sees him it's INSTANTLY OVER",
    "channel": "AstralSpiff",
-   "views": 943017,
+   "views": 959298,
    "published": "2026-12-31"
   },
   {
    "title": "Jynxzi Chess Situation is Actually Crazy",
    "channel": "GothamChess",
-   "views": 2358519,
+   "views": 2382850,
    "published": "2026-12-31"
   },
   {
    "title": "MY FIRST NEW YEARS KISS...",
    "channel": "Techy Plays",
-   "views": 462441,
+   "views": 472779,
    "published": "2027-01-01"
   },
   {
    "title": "Bro what are they doing to these puzzle games nowadays",
    "channel": "Kubz Scouts",
-   "views": 338745,
+   "views": 350675,
    "published": "2027-01-01"
   },
   {
-   "title": "WHO'S YOUR DADDY in MINECRAFT...",
-   "channel": "TechyCraft",
-   "views": 792875,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "Jynxzi Vs Hikaru (With 10 Queens)",
-   "channel": "Jynxzi",
-   "views": 1029849,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "ROBLOX 100 MILES DOWN THE RIVER..",
-   "channel": "Foltyn",
-   "views": 1006528,
-   "published": "2026-12-31"
+   "title": "Growing My Concert to MAX SIZE in Roblox...",
+   "channel": "More Techy",
+   "views": 135220,
+   "published": "2027-01-01"
   },
   {
    "title": "WE BUILT BURGER KINGDOM TO GET REVENGE ON SCHOOL BULLY",
    "channel": "Dino Rants",
-   "views": 251107,
+   "views": 264004,
    "published": "2027-01-01"
   },
   {
    "title": "Gilla in Among Us",
    "channel": "SSundee",
-   "views": 119042,
+   "views": 144769,
+   "published": "2027-01-01"
+  },
+  {
+   "title": "BEST GAMES OF 2026",
+   "channel": "gameranx",
+   "views": 177263,
    "published": "2027-01-01"
   },
   {
    "title": "THATS NOT MY AUNT\u2026 (Roblox)",
    "channel": "CashBlox",
-   "views": 176438,
+   "views": 191396,
    "published": "2027-01-01"
   },
   {
-   "title": "[Limbus Company - PV] Chapter 10.5 -  Raindrops Keep Falling on My Head / \uc2e0\uaddc \uc678\ud615 \ud22c\uc601",
-   "channel": "ProjectMoon Official",
-   "views": 515019,
+   "title": "Jynxzi Vs Hikaru (With 10 Queens)",
+   "channel": "Jynxzi",
+   "views": 1056941,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "WHO'S YOUR DADDY in MINECRAFT...",
+   "channel": "TechyCraft",
+   "views": 799973,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "I Joined Minecraft's Deadliest Server...",
+   "channel": "Sword4000",
+   "views": 282725,
    "published": "2027-01-01"
   },
   {
    "title": "AFTER EATING 100% OF THE PLANET, NO WONDER I'M FAT... | Eat the Earth",
    "channel": "CaRtOoNz",
-   "views": 137970,
+   "views": 143641,
    "published": "2027-01-01"
-  },
-  {
-   "title": "10 Most Disturbing Gilla TikToks",
-   "channel": "grimmgilla",
-   "views": 787924,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "BEST GAMES OF 2026",
-   "channel": "gameranx",
-   "views": 139362,
-   "published": "2027-01-01"
-  },
-  {
-   "title": "I Hired a Professional Chess Player to Coach Me",
-   "channel": "Ludwin",
-   "views": 910937,
-   "published": "2026-12-31"
   }
  ],
  "notes": [
-  "retention 2y1TlmMFcas: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DM",
   "REACH ALARM: tiktok 0 views: The biggest game ever made changed owner | instagram 0 views: The biggest game ever made changed owner | youtube 35 views after 24h: How Much Did Microsoft Pay for Minecraft | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
  ],
  "outliers": [
   [
-   136.6683459465099,
-   2642443,
+   136.9531187543932,
+   2647949,
    15100,
    "Next Level Games",
    "This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! #gta6 #shorts"
   ],
   [
-   87.93152702992684,
-   4158320,
+   88.62037671550344,
+   4190896,
    7810,
    "Marvel Rivals - The Deeds",
    "It\u2019s either this or walk, Lu \ud83d\udef6 #gta6 #gaming #shorts"
   ],
   [
-   54.729868381190656,
-   2761573,
+   54.83474718159653,
+   2766865,
    155000,
    "iDeaLPlay",
    "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 #gta"
   ],
   [
-   47.09565482671982,
-   6561313,
+   47.09749951592921,
+   6561570,
    18700,
    "ZynTalk",
    "GTA 6 Choose the Correct! \ud83d\udc99 Jason Duval vs \ud83d\udda4 Lucia Caminos | GTA VI #shorts #gta6"
   ],
   [
-   36.74437645888803,
-   4084214,
+   36.7495585479853,
+   4084790,
    19600,
    "KR FAMILY MAGIC ",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   30.187392520573482,
-   8923636,
+   30.195687433248317,
+   8929508,
    633000,
    "MrPC2.0",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   26.61186754649877,
-   430517,
-   625,
+   26.64741044919306,
+   431092,
+   624,
    "T\u00f4i Yap M\u1ecdi Th\u1ee9 V\u1ec1 Game",
    "V\u00ec sao nhi\u1ec1u h\u00e3ng game n\u00e9 Vi\u1ec7t Nam, ch\u1eb7n lu\u00f4n IP?  #games #shorts #news"
   ],
   [
-   23.62363479449386,
-   2830445,
+   23.627323842180413,
+   2830887,
    3250,
    "Crazy Eyeballs",
    "I Played Draw Bridge Game in GTA 6 Gameplay \ud83d\ude31 | Draw BridgeChallenge #crazygameplay\u200b #gta6\u200b"
   ],
   [
-   22.307661293657425,
-   2157829,
-   7370,
+   22.32860610521615,
+   2159855,
+   7380,
    "riso_ecom",
    "You wanted GTA 6. Claude gave you this \ud83d\ude94"
   ],
   [
-   20.90514069430372,
-   2366805,
+   21.010408118867517,
+   2378723,
    14600,
    "AMIT SINGH",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   14.60506995192626,
-   4895390,
+   14.611740908972076,
+   4897626,
    706000,
    "magic_demo_",
    "Jingle Bell x Brazilian | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   6.378318451316303,
-   442193,
+   6.45998876059608,
+   447855,
    39700,
    "MATRIXEDITZ27 ",
    "We'll Never Forget That Game \ud83d\udc94 | Childhood Game sad edit #shorts\u200b #gtavi\u200b #memories\u200b #sad\u200b"
   ],
   [
-   6.285909798399735,
-   3624066,
+   6.29308365310497,
+   3628202,
    139000,
    "Rumana Gaming",
    "I Played Draw Bridge Game in GTA 6 Gameplay \ud83d\ude31 | Draw BridgeChallenge #crazygameplay\u200b #gta6\u200b"
@@ -1659,43 +1803,43 @@
    "CEX.IO PI Delist! 28 Dec\u201311 Jan \u092c\u091a\u093e PI \u0905\u092a\u0928\u0947 \u0906\u092a USDC \u092c\u0928\u0947\u0917\u093e | \u0906\u092a\u0915\u0947 PI \u0915\u093e \u0915\u094d\u092f\u093e \u0939\u094b\u0917\u093e? #PiNetwork"
   ],
   [
-   3.9610488276382,
-   842200,
+   3.9691054372816863,
+   843913,
    18600,
    "satvikplays",
    "GTA 6 Mods Are Getting Out of Control \ud83d\udc80"
   ],
   [
-   3.945957787591618,
-   453309,
+   3.9489174147946544,
+   453649,
    4760,
    "Busted ViceCity",
    "Did Rockstar Just Leak Where GTA 7 Is Set?! #gta7 #shorts"
   ],
   [
-   3.9147576077461146,
-   7233041,
+   3.9275431455258376,
+   7256664,
    240000,
    "Tiggify",
    "GTA6 copy..."
   ],
   [
-   3.3592844367199723,
-   1827537,
-   5950,
+   3.3648650556348736,
+   1830573,
+   5960,
    "Sekretny Tryuk",
    "\u0412\u044b\u0440\u0432\u0430\u043b \u043a\u0430\u0431\u0435\u043b\u044c \u043f\u043e\u0441\u0440\u0435\u0434\u0438 \u0433\u043e\u043d\u043a\u0438\u2026 \u0438 \u0438\u0433\u0440\u0430 \u0441\u0442\u0430\u043b\u0430 \u0432 12 \u0440\u0430\u0437 \u0431\u044b\u0441\u0442\u0440\u0435\u0435"
   ],
   [
-   3.2862374704998714,
-   4337269,
+   3.304795946029617,
+   4361763,
    2990000,
    "Sichuan couple",
    "Do you know this feeling? #gta  #gta6  #shorts"
   ],
   [
-   2.6876374646532857,
-   623230,
+   2.7886863889216227,
+   646662,
    136000,
    "Royall",
    "last minute gaming news of 2026"
@@ -1709,26 +1853,26 @@
    "link": "https://www.instagram.com/reel/Dhp-Ndjs-H1/",
    "likes": 0,
    "comments": 0,
-   "views": 127,
+   "views": 128,
    "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 8343
+   "ig_reels_avg_watch_time": 8274
   },
   "18035254856923330": {
    "sent": "2027-01-01",
    "type": "reel",
    "caption": "The truck sim is $19.99. Every DLC for it takes the bill to $406.02.\nEuro Truck Simulator 2 is $19.99 on Steam. Every paid DLC on its Steam page at full US price (1 Jan): 11 map expansions $177.89, 29 cargo, trailer and tuning packs $130.71, 57 paint job and design packs $77.43. Total with the game:",
    "link": "https://www.instagram.com/reel/DhpwbULhtmt/",
-   "likes": 60,
+   "likes": 65,
    "comments": 4,
-   "views": 3432,
-   "reach": 2719,
+   "views": 3573,
+   "reach": 2897,
    "saved": 8,
    "shares": 15,
-   "total_interactions": 90,
-   "ig_reels_avg_watch_time": 11693
+   "total_interactions": 95,
+   "ig_reels_avg_watch_time": 11723
   },
   "17989337975899917": {
    "sent": "2026-12-31",
@@ -2412,15 +2556,15 @@
  "per_post": {
   "2027-01-01c": {
    "title": "Euro Truck Simulator 2 With Every DLC: $406.02",
-   "youtube_short": 95,
-   "instagram_reel": 3432,
+   "youtube_short": 94,
+   "instagram_reel": 3573,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2027-01-01b": {
    "title": "How Among Us Went From 2 Players to 438,524",
    "youtube_short": 156,
-   "instagram_reel": 127,
+   "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": null
   },
@@ -2433,14 +2577,14 @@
   },
   "2026-12-31c": {
    "title": "Hollow Knight Price: 2017 vs 2026",
-   "youtube_short": 785,
+   "youtube_short": 794,
    "instagram_reel": 136,
    "instagram_carousel": null,
    "tiktok_video": 69
   },
   "2026-12-31b": {
    "title": "Is Mad Max Worth It in 2026? 15\u00a2 an Hour",
-   "youtube_short": 115,
+   "youtube_short": 114,
    "instagram_reel": 116,
    "instagram_carousel": null,
    "tiktok_video": 22
@@ -2468,7 +2612,7 @@
   },
   "2026-12-30": {
    "title": "How One Man Made Stardew Valley Alone",
-   "youtube_short": 539,
+   "youtube_short": 537,
    "instagram_reel": 139,
    "instagram_carousel": null,
    "tiktok_video": 262
@@ -2545,7 +2689,7 @@
   },
   "2026-12-26b": {
    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 1155,
+   "youtube_short": 1157,
    "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": 435
@@ -2566,7 +2710,7 @@
   },
   "2026-12-25b": {
    "title": "Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour",
-   "youtube_short": 327,
+   "youtube_short": 328,
    "instagram_reel": 122,
    "instagram_carousel": null,
    "tiktok_video": 43
