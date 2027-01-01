@@ -1,4 +1,4 @@
-# Delivery check · 2026-12-31 21:09 UTC · took 7 s
+# Delivery check · 2027-01-01 03:09 UTC · took 10 s
 
 ## Problems
 - none
@@ -11,22 +11,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~1541 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~69 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2027-01-01: {'video': 'cYbajZd_5Fs', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2027-01-01b: {'video': 'o0ZIW0T5WOs', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2027-01-01c: {'video': '6gJHwHsoY4Q', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-26 | youtube_short | direct (own API) | 2026-12-26T23:00:00.000Z | https://www.youtube.com/shorts/2y1TlmMFcas | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
-| 2026-12-26 | instagram_reel | sent | 2026-12-26T23:05:27.464Z | https://www.instagram.com/reel/DhbfLxnqMjs/ | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
-| 2026-12-26 | tiktok_video | sent | 2026-12-26T23:03:13.692Z | https://tiktok.com/@ggeconomics/video/7723751906694139156 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
-| 2026-12-26b | youtube_short | direct (own API) | 2026-12-26T14:00:00.000Z | https://www.youtube.com/shorts/jtZlqYUcr50 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
-| 2026-12-26b | instagram_reel | sent | 2026-12-26T14:05:00.950Z | https://www.instagram.com/reel/DhahWSNqyuJ/ | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
-| 2026-12-26b | tiktok_video | sent | 2026-12-26T14:04:22.062Z | https://tiktok.com/@ggeconomics/video/7723612475370867986 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
-| 2026-12-26c | youtube_short | direct (own API) | 2026-12-26T12:00:00.000Z | https://www.youtube.com/shorts/m98Go6cuJZE | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
-| 2026-12-26c | instagram_reel | sent | 2026-12-26T12:03:56.580Z | https://www.instagram.com/reel/DhaTntawC0z/ | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
-| 2026-12-26c | tiktok_video | sent | 2026-12-26T12:03:08.032Z | https://tiktok.com/@ggeconomics/video/7723581798189501716 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-27 | youtube_short | direct (own API) | 2026-12-27T23:00:00.000Z | https://www.youtube.com/shorts/5WDlSb7ZMQQ | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-27 | instagram_reel | sent | 2026-12-27T23:07:28.731Z | https://www.instagram.com/reel/DheEE_4Fv5t/ | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-27 | tiktok_video | sent | 2026-12-27T23:03:46.376Z | https://tiktok.com/@ggeconomics/video/7724122986864758024 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
@@ -64,11 +57,20 @@ GitHub Actions minutes used this month: ~1541 (public repo: free, no cap)
 | 2026-12-30c | instagram_reel | sent | 2026-12-30T12:03:57.692Z | https://www.instagram.com/reel/Dhkmy7cKOvf/ | How Much Did The Last of Us 2 Cost to Make? Guess |
 | 2026-12-30c | tiktok_video | sent | 2026-12-30T12:05:10.912Z | https://tiktok.com/@ggeconomics/video/7725066300061469958 | How Much Did The Last of Us 2 Cost to Make? Guess |
 | 2026-12-31 | youtube_short | direct (own API) | 2026-12-31T23:00:00.000Z | https://www.youtube.com/shorts/u1diAVVXozs | How Much Did Microsoft Pay for Minecraft? Guess |
-| 2026-12-31 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did Microsoft Pay for Minecraft? Guess |
-| 2026-12-31 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Much Did Microsoft Pay for Minecraft? Guess |
+| 2026-12-31 | instagram_reel | sent | 2026-12-31T23:06:13.719Z | https://www.instagram.com/reel/DhoXSvypB8G/ | How Much Did Microsoft Pay for Minecraft? Guess |
+| 2026-12-31 | tiktok_video | sent | 2026-12-31T23:03:47.093Z | https://tiktok.com/@ggeconomics/video/7725607504155036949 | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-31b | youtube_short | direct (own API) | 2026-12-31T14:00:00.000Z | https://www.youtube.com/shorts/hSHRUBnvzLA | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31b | instagram_reel | sent | 2026-12-31T14:05:26.788Z | https://www.instagram.com/reel/DhnZc1dAEzy/ | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31b | tiktok_video | sent | 2026-12-31T14:04:03.415Z | https://tiktok.com/@ggeconomics/video/7725468332027055412 | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31c | youtube_short | direct (own API) | 2026-12-31T12:00:00.000Z | https://www.youtube.com/shorts/0dnkdOTVjWQ | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31c | instagram_reel | sent | 2026-12-31T12:05:16.605Z | https://www.instagram.com/reel/DhnLtCUIgY6/ | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31c | tiktok_video | sent | 2026-12-31T12:02:56.095Z | https://tiktok.com/@ggeconomics/video/7725437178658000148 | Hollow Knight Price: 2017 vs 2026 |
+| 2027-01-01 | youtube_short | direct (own API) | 2027-01-01T23:00:00.000Z | https://www.youtube.com/shorts/cYbajZd_5Fs | Call of Duty Price: 2009 vs 2026 |
+| 2027-01-01 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Call of Duty Price: 2009 vs 2026 |
+| 2027-01-01 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Call of Duty Price: 2009 vs 2026 |
+| 2027-01-01b | youtube_short | direct (own API) | 2027-01-01T14:00:00.000Z | https://www.youtube.com/shorts/o0ZIW0T5WOs | How Among Us Went From 2 Players to 438,524 |
+| 2027-01-01b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Among Us Went From 2 Players to 438,524 |
+| 2027-01-01b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Among Us Went From 2 Players to 438,524 |
+| 2027-01-01c | youtube_short | direct (own API) | 2027-01-01T12:00:00.000Z | https://www.youtube.com/shorts/6gJHwHsoY4Q | Euro Truck Simulator 2 With Every DLC: $406.02 |
+| 2027-01-01c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Euro Truck Simulator 2 With Every DLC: $406.02 |
+| 2027-01-01c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Euro Truck Simulator 2 With Every DLC: $406.02 |

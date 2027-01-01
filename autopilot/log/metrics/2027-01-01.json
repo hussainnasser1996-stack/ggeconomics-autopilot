@@ -20,6 +20,14 @@
    "NOTIFICATION": 0
   },
   "videos": {
+   "6gJHwHsoY4Q": {
+    "title": "Euro Truck Simulator 2 With Every DLC: $406.02",
+    "published": "2027-01-01",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 26
+   },
    "o0ZIW0T5WOs": {
     "title": "How Among Us Went From 2 Players to 438,524",
     "published": "2027-01-01",
@@ -39,7 +47,7 @@
    "u1diAVVXozs": {
     "title": "How Much Did Microsoft Pay for Minecraft? Guess",
     "published": "2026-12-31",
-    "views": 9,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "dur": 14
@@ -47,7 +55,7 @@
    "hSHRUBnvzLA": {
     "title": "Is Mad Max Worth It in 2026? 15\u00a2 an Hour",
     "published": "2026-12-31",
-    "views": 81,
+    "views": 84,
     "likes": 0,
     "comments": 1,
     "dur": 12
@@ -55,7 +63,7 @@
    "0dnkdOTVjWQ": {
     "title": "Hollow Knight Price: 2017 vs 2026",
     "published": "2026-12-31",
-    "views": 641,
+    "views": 688,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -63,7 +71,7 @@
    "5a0SvT94zBw": {
     "title": "How One Man Made Stardew Valley Alone",
     "published": "2026-12-30",
-    "views": 499,
+    "views": 500,
     "likes": 2,
     "comments": 3,
     "dur": 31
@@ -79,7 +87,7 @@
    "tbWldYjaVH8": {
     "title": "How Much Did The Last of Us 2 Cost to Make? Guess",
     "published": "2026-12-30",
-    "views": 121,
+    "views": 124,
     "likes": 0,
     "comments": 1,
     "dur": 15
@@ -201,7 +209,7 @@
     "dur": 13,
     "an_views": 1032,
     "avg_view_s": 10,
-    "avg_view_pct": 82.1,
+    "avg_view_pct": 82.0,
     "subs": 0,
     "shares": 1,
     "hold_1s": 125,
@@ -275,7 +283,7 @@
    "jtZlqYUcr50": {
     "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 1146,
+    "views": 1147,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -455,7 +463,7 @@
    "eA0-dVhBq-U": {
     "title": "Is Metal Gear Solid V Worth It in 2026? 40\u00a2 an Hour",
     "published": "2026-12-23",
-    "views": 427,
+    "views": 429,
     "likes": 0,
     "comments": 1,
     "dur": 12,
@@ -667,7 +675,7 @@
     "dur": 12,
     "an_views": 387,
     "avg_view_s": 9,
-    "avg_view_pct": 78.9,
+    "avg_view_pct": 79.6,
     "subs": 0,
     "shares": 0,
     "hold_1s": 123,
@@ -697,7 +705,7 @@
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 825,
+    "views": 826,
     "likes": 3,
     "comments": 5,
     "dur": 12,
@@ -801,24 +809,6 @@
     "hold_end": 6,
     "vs_similar_3s": 0.32,
     "dur_s": 13
-   },
-   "-Kpu3RgSFA8": {
-    "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
-    "published": "2026-12-16",
-    "views": 247,
-    "likes": 1,
-    "comments": 1,
-    "dur": 11,
-    "an_views": 247,
-    "avg_view_s": 7,
-    "avg_view_pct": 70.8,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 122,
-    "hold_3s": 99,
-    "hold_end": 35,
-    "vs_similar_3s": 0.39,
-    "dur_s": 11
    }
   }
  },
@@ -1544,226 +1534,212 @@
   {
    "title": "ISHOWSPEED ENTERS BRAWL STARS!",
    "channel": "Brawl Stars",
-   "views": 5019225,
+   "views": 5357068,
    "published": "2026-12-31"
   },
   {
    "title": "$10,000 Every Bank You Rob",
    "channel": "MrBeast Gaming",
-   "views": 5976580,
+   "views": 6683790,
    "published": "2026-12-31"
   },
   {
    "title": "Jynxzi Chess Situation is Actually Crazy",
    "channel": "GothamChess",
-   "views": 1222031,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "WHO'S YOUR DADDY in MINECRAFT...",
-   "channel": "TechyCraft",
-   "views": 539268,
+   "views": 1377358,
    "published": "2026-12-31"
   },
   {
    "title": "Gregory is Tiny AND if anyone sees him it's INSTANTLY OVER",
    "channel": "AstralSpiff",
-   "views": 403249,
+   "views": 470584,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "WHO'S YOUR DADDY in MINECRAFT...",
+   "channel": "TechyCraft",
+   "views": 579172,
    "published": "2026-12-31"
   },
   {
    "title": "trust no one",
    "channel": "Zen Juggling",
-   "views": 7400613,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 1411139,
+   "views": 7403721,
    "published": "2026-12-31"
   },
   {
    "title": "ROBLOX 100 MILES DOWN THE RIVER..",
    "channel": "Foltyn",
-   "views": 503257,
+   "views": 546982,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "\ud83d\udd34LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 1414976,
    "published": "2026-12-31"
   },
   {
    "title": "BIRTH to DEATH of BEN 10 in GTA 5...",
    "channel": "TechyCrew",
-   "views": 420387,
+   "views": 442962,
    "published": "2026-12-31"
   },
   {
    "title": "The Big Announcement",
    "channel": "Asmongold TV  ",
-   "views": 864786,
+   "views": 920972,
    "published": "2026-12-31"
   },
   {
    "title": "Freezing The ENTIRE Ocean in Roblox...",
    "channel": "More Techy",
-   "views": 251688,
+   "views": 280876,
    "published": "2026-12-31"
   },
   {
    "title": "10 Most Disturbing Gilla TikToks",
    "channel": "grimmgilla",
-   "views": 240868,
+   "views": 306928,
    "published": "2026-12-31"
   },
   {
    "title": "Santa Isn\u2019t Happy\u2026",
    "channel": "CaseOh",
-   "views": 911363,
+   "views": 931788,
    "published": "2026-12-30"
   },
   {
    "title": "Vanoss Gaming's Best Moments of 2026!",
    "channel": "VanossGaming",
-   "views": 376063,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "THAT'S NOT MY AUNTIE IN ROBLOX...",
-   "channel": "ItsFunneh",
-   "views": 751319,
-   "published": "2026-12-30"
-  },
-  {
-   "title": "ROBLOX DO NOT FART!",
-   "channel": "FoltynPlays",
-   "views": 932532,
+   "views": 398404,
    "published": "2026-12-31"
   },
   {
    "title": "I Hired a Professional Chess Player to Coach Me",
    "channel": "Ludwin",
-   "views": 242848,
+   "views": 336322,
    "published": "2026-12-31"
   },
   {
-   "title": "i promise you we're not bringing this roblox game into the new year",
-   "channel": "Kubz Scouts",
-   "views": 377468,
+   "title": "THAT'S NOT MY AUNTIE IN ROBLOX...",
+   "channel": "ItsFunneh",
+   "views": 774259,
+   "published": "2026-12-30"
+  },
+  {
+   "title": "ROBLOX DO NOT FART!",
+   "channel": "FoltynPlays",
+   "views": 969797,
    "published": "2026-12-31"
   },
   {
    "title": "SIDECRAFT CHAOS MODE",
    "channel": "MoreSidemen",
-   "views": 321752,
+   "views": 424823,
    "published": "2026-12-31"
   },
   {
-   "title": "I WILL BE GRAND MASTER ONE DAY",
-   "channel": "Jynxzi",
-   "views": 1404537,
+   "title": "i promise you we're not bringing this roblox game into the new year",
+   "channel": "Kubz Scouts",
+   "views": 413229,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "The Story of My Dad... (The Movie)",
+   "channel": "Atlas Documentary",
+   "views": 73656,
    "published": "2026-12-31"
   },
   {
    "title": "Feeding 1,000,000 People in Roblox...",
    "channel": "Techy Plays",
-   "views": 270633,
+   "views": 296580,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "I WILL BE GRAND MASTER ONE DAY",
+   "channel": "Jynxzi",
+   "views": 1408501,
    "published": "2026-12-31"
   },
   {
    "title": "this is a legendary chaos video",
    "channel": "Ken",
-   "views": 343571,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "Did AI Just Completely Destroy Speedrunning?",
-   "channel": "Karl Jobst",
-   "views": 616925,
+   "views": 362619,
    "published": "2026-12-31"
   }
  ],
  "notes": [
-  "REACH ALARM: tiktok 0 views: The biggest game ever made changed owner | instagram 0 views: The biggest game ever made changed owner | youtube 9 views after 24h: How Much Did Microsoft Pay for Minecraft | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
+  "REACH ALARM: tiktok 0 views: The biggest game ever made changed owner | instagram 0 views: The biggest game ever made changed owner | youtube 24 views after 24h: How Much Did Microsoft Pay for Minecraft | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
  ],
  "outliers": [
   [
-   130.66459920563784,
-   2210954,
+   133.62314131046384,
+   2261015,
    14700,
    "Next Level Games",
    "This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! #gta6 #shorts"
   ],
   [
-   81.17943969642242,
-   3777362,
-   7760,
+   82.46032720080947,
+   3836963,
+   7750,
    "Marvel Rivals - The Deeds",
    "It\u2019s either this or walk, Lu \ud83d\udef6 #gta6 #gaming #shorts"
   ],
   [
-   52.052472245603084,
-   2588334,
+   52.526937278976106,
+   2611927,
    155000,
    "iDeaLPlay",
    "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 #gta"
   ],
   [
-   45.766345287696915,
-   1756084,
-   84900,
-   "Gamer Time",
-   "Never Ever Take Money From This Statue In GTA 6 \ud83d\udd25"
+   38.965044679596836,
+   3987441,
+   17600,
+   "KR FAMILY MAGIC ",
+   "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   25.728921520661228,
-   375325,
-   596,
+   26.263414030077325,
+   383122,
+   605,
    "T\u00f4i Yap M\u1ecdi Th\u1ee9 V\u1ec1 Game",
    "V\u00ec sao nhi\u1ec1u h\u00e3ng game n\u00e9 Vi\u1ec7t Nam, ch\u1eb7n lu\u00f4n IP?  #games #shorts #news"
   ],
   [
-   20.23101221093515,
-   227038,
-   75000,
-   "SUNNY GAMING OFFICIAL ",
-   "\ud83e\udd79SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget"
-  ],
-  [
-   14.657772824685516,
-   6747244,
-   2290,
+   15.383980874112163,
+   7081531,
+   2440,
    "Candy Lara ",
    "GTA 6 as Lipsticks?! Which Color Would You Dare to Wear?\ud83d\udc9a\ud83d\udc84 #GTA6 #Shorts #lipstick"
   ],
   [
-   13.254310237979528,
-   4425999,
+   13.484050669128987,
+   4502716,
    706000,
    "magic_demo_",
    "Jingle Bell x Brazilian | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   13.008414691181198,
-   527444,
-   6600,
+   13.111851816667153,
+   531638,
+   6610,
    "PLUS GAMING",
    "Presented by \"Avengers Doomsday Core\" - Next-generation Come Back Report Of Robert Downey Jr"
   ],
   [
-   9.786239551236953,
-   11414101,
+   9.815931531525097,
+   11448732,
    68500,
    "Kaishorts",
    "Boom Club Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral #relatable #bts"
   ],
   [
-   8.550837730188166,
-   3179207,
-   1720000,
-   "Stable Ronaldo Live",
-   "\u23f0 TRAPPED IN A WHITE ROOM FOR 72 HOURS \u23f0"
-  ],
-  [
-   5.851552459462865,
-   869037,
+   5.853996674775659,
+   869400,
    2150,
    "vaysiti",
    "UNO'da bu iki kart\u0131 herkes kar\u0131\u015ft\u0131r\u0131yormu\u015f"
@@ -1776,53 +1752,67 @@
    "Zara Si Mohabbat - Episode 23 Teaser - 28 Dec 2026 [ Nazeeha Zainab & Hashir Muhammad] - HUM Comedy"
   ],
   [
-   5.506980977384635,
-   344632,
-   67800,
+   5.524705535719512,
+   344759,
+   67700,
    "GAMER STAR",
    "SUBSCRIBE 100K\ud83e\udd7a2027\ud83d\udc4dTarget \u2764\u200d\ud83e\ude79"
   ],
   [
-   3.933850693973387,
-   4356542,
+   3.9935382775482346,
+   4422643,
    34000,
    "ALEX VICE RUSH",
    "GTA 6 DISC CHALLENGE \u2013 Who Can Save the Characters? \ud83d\ude31"
   ],
   [
-   3.8072552339515915,
-   438820,
+   3.838749551665561,
+   442450,
    4740,
    "Busted ViceCity",
    "Did Rockstar Just Leak Where GTA 7 Is Set?! #gta7 #shorts"
   ],
   [
-   3.4287142430803694,
-   6238528,
+   3.5159401001057056,
+   6397235,
    236000,
    "Tiggify",
    "GTA6 copy..."
   ],
   [
-   2.8791297386516885,
-   3798148,
+   2.887668246728828,
+   3809412,
    2990000,
    "Sichuan couple",
    "Do you know this feeling? #gta  #gta6  #shorts"
   ],
   [
-   2.30814122104265,
-   474567,
-   18300,
+   2.746878281852778,
+   6192262,
+   179000,
+   "Mr Ansari Magic ",
+   "Boom Clap Trend \ud83d\ude31 | VICE CITY | GTA 6 GAMEPLAY#shorts #viral"
+  ],
+  [
+   2.3110399733110154,
+   475163,
+   18400,
    "satvikplays",
    "This 70-Year-Old Grandpa Plays Pok\u00e9mon GO on 64 Phones! \ud83d\ude33"
   ],
   [
-   2.2856809150147908,
-   1929,
+   2.2943654452078883,
+   1936,
    2090000,
    "Waldorf Lotto",
    "\ud83d\udd34 R\u00e9sultat Georgia Nuit 28 Dec 2026 ( En Direct ) #resultat #reziltageorgia #NightDrawing #shorts"
+  ],
+  [
+   2.0317464736544966,
+   3815679,
+   146000,
+   "VerrTV",
+   "Free GTA 6 *Unpatched Glitch* \ud83d\ude2d\u270c\ufe0f #GTA5 #GTA6 #Target #YouTubeShorts"
   ]
  ],
  "ig_graph": {
@@ -1861,7 +1851,7 @@
    "link": "https://www.instagram.com/reel/DhnLtCUIgY6/",
    "likes": 1,
    "comments": 0,
-   "views": 133,
+   "views": 134,
    "reach": 107,
    "saved": 0,
    "shares": 0,
@@ -2536,49 +2526,49 @@
  "per_post": {
   "2027-01-01c": {
    "title": "Euro Truck Simulator 2 With Every DLC: $406.02",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2027-01-01b": {
    "title": "How Among Us Went From 2 Players to 438,524",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2027-01-01": {
    "title": "Call of Duty Price: 2009 vs 2026",
-   "youtube_short": null,
+   "youtube_short": 0,
    "instagram_reel": null,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-31c": {
    "title": "Hollow Knight Price: 2017 vs 2026",
-   "youtube_short": 641,
-   "instagram_reel": 133,
+   "youtube_short": 688,
+   "instagram_reel": 134,
    "instagram_carousel": null,
    "tiktok_video": 69
   },
   "2026-12-31b": {
    "title": "Is Mad Max Worth It in 2026? 15\u00a2 an Hour",
-   "youtube_short": 81,
+   "youtube_short": 84,
    "instagram_reel": 116,
    "instagram_carousel": null,
    "tiktok_video": 22
   },
   "2026-12-31": {
    "title": "How Much Did Microsoft Pay for Minecraft? Guess",
-   "youtube_short": 9,
+   "youtube_short": 24,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-30c": {
    "title": "How Much Did The Last of Us 2 Cost to Make? Guess",
-   "youtube_short": 121,
+   "youtube_short": 124,
    "instagram_reel": 107,
    "instagram_carousel": null,
    "tiktok_video": 220
@@ -2592,7 +2582,7 @@
   },
   "2026-12-30": {
    "title": "How One Man Made Stardew Valley Alone",
-   "youtube_short": 499,
+   "youtube_short": 500,
    "instagram_reel": 139,
    "instagram_carousel": null,
    "tiktok_video": 262
@@ -2669,7 +2659,7 @@
   },
   "2026-12-26b": {
    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 1146,
+   "youtube_short": 1147,
    "instagram_reel": 127,
    "instagram_carousel": null,
    "tiktok_video": 435
@@ -2725,7 +2715,7 @@
   },
   "2026-12-23c": {
    "title": "Is Metal Gear Solid V Worth It in 2026? 40\u00a2 an Hour",
-   "youtube_short": 427,
+   "youtube_short": 429,
    "instagram_reel": 116,
    "instagram_carousel": null,
    "tiktok_video": 450
@@ -2837,7 +2827,7 @@
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 825,
+   "youtube_short": 826,
    "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2879,7 +2869,7 @@
   },
   "2026-12-16b": {
    "title": "Is BioShock Worth It in 2026? 33\u00a2 an Hour",
-   "youtube_short": 247,
+   "youtube_short": null,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": null
