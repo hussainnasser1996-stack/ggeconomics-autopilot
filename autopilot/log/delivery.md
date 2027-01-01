@@ -1,4 +1,4 @@
-# Delivery check · 2027-01-01 09:09 UTC · took 5 s
+# Delivery check · 2027-01-01 15:09 UTC · took 8 s
 
 ## Problems
 - none
@@ -11,7 +11,7 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~77 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~86 (public repo: free, no cap)
 
 ## Actions taken
 - none
@@ -67,8 +67,8 @@ GitHub Actions minutes used this month: ~77 (public repo: free, no cap)
 | 2027-01-01 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Call of Duty Price: 2009 vs 2026 |
 | 2027-01-01 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Call of Duty Price: 2009 vs 2026 |
 | 2027-01-01b | youtube_short | direct (own API) | 2027-01-01T14:00:00.000Z | https://www.youtube.com/shorts/o0ZIW0T5WOs | How Among Us Went From 2 Players to 438,524 |
-| 2027-01-01b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Among Us Went From 2 Players to 438,524 |
-| 2027-01-01b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Among Us Went From 2 Players to 438,524 |
+| 2027-01-01b | instagram_reel | sent | 2027-01-01T14:04:54.457Z | https://www.instagram.com/reel/Dhp-Ndjs-H1/ | How Among Us Went From 2 Players to 438,524 |
+| 2027-01-01b | tiktok_video | sent | 2027-01-01T14:02:44.768Z | https://tiktok.com/@ggeconomics/video/7725839158123531540 | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01c | youtube_short | direct (own API) | 2027-01-01T12:00:00.000Z | https://www.youtube.com/shorts/6gJHwHsoY4Q | Euro Truck Simulator 2 With Every DLC: $406.02 |
-| 2027-01-01c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Euro Truck Simulator 2 With Every DLC: $406.02 |
-| 2027-01-01c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Euro Truck Simulator 2 With Every DLC: $406.02 |
+| 2027-01-01c | instagram_reel | sent | 2027-01-01T12:04:30.342Z | https://www.instagram.com/reel/DhpwbULhtmt/ | Euro Truck Simulator 2 With Every DLC: $406.02 |
+| 2027-01-01c | tiktok_video | sent | 2027-01-01T12:02:39.713Z | https://tiktok.com/@ggeconomics/video/7725808083351424263 | Euro Truck Simulator 2 With Every DLC: $406.02 |
