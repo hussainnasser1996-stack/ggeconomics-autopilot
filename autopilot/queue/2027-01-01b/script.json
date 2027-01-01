@@ -1,0 +1,48 @@
+{
+ "id": "d_2027_01_01b",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In 2018, this $5 game averaged two players on Steam.",
+   "say": "In twenty eighteen, this five dollar game averaged two players on Steam."
+  },
+  {
+   "id": "who",
+   "text": "Among Us came from a tiny studio in Redmond, Washington."
+  },
+  {
+   "id": "risk",
+   "text": "Months went by, and the money never showed up."
+  },
+  {
+   "id": "quote",
+   "text": "The team says they considered wrapping it up. Profit was not in sight."
+  },
+  {
+   "id": "but",
+   "text": "But they kept patching it anyway, for almost two years."
+  },
+  {
+   "id": "turn",
+   "text": "Then, in July 2020, Twitch streamers found it. And everyone followed.",
+   "say": "Then, in July twenty twenty, Twitch streamers found it. And everyone followed."
+  },
+  {
+   "id": "number",
+   "text": "By September, 438,524 people were playing at once on Steam alone.",
+   "say": "By September, four hundred thirty-eight thousand people were playing at once on Steam alone."
+  },
+  {
+   "id": "next",
+   "text": "So they cancelled Among Us 2, to keep building the first game.",
+   "say": "So they cancelled Among Us Two, to keep building the first game."
+  },
+  {
+   "id": "q",
+   "text": "Two players to four hundred thousand. Would you have quit?"
+  }
+ ]
+}

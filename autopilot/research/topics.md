@@ -13,7 +13,7 @@
 - [story] How one man made Stardew Valley alone, and what it went on to sell (Eric Barone; interviews + stardewvalley.net). Use: 2026-12-28..2027-01-31. Status: used 2026-12-30 (4 years solo, $14.99, 41M+ by Dec 2024, July 2024 no-paid-DLC pledge)
 - [story] How Minecraft's creator sold it to Microsoft, and what the game has sold since. Use: 2026-12-28..2027-01-31. Status: open
 - [story] How No Man's Sky went from refund requests to a comeback with free updates. Use: 2026-12-28..2027-01-31. Status: used 2026-12-29c (212,620 peak → ~90% gone → 100K+ in Sep 2025; refund angle dropped: no 2-source figure)
-- [story] How Among Us got big two years after launch (InnerSloth interviews). Use: 2026-12-28..2027-01-31. Status: open
+- [story] How Among Us got big two years after launch (InnerSloth interviews). Use: 2026-12-28..2027-01-31. Status: used 2027-01-01b (2 avg players Nov 2018 → 438,524 peak Sept 2020)
 - [story] How Cyberpunk 2077 was pulled from the PlayStation Store and what the rescue cost (CD Projekt reports). Use: 2026-12-28..2027-01-31. Status: open
 - [story] How Terraria's or Hollow Knight's tiny team outsold big studios (developer's own figures). Use: 2026-12-28..2027-01-31. Status: open
 - [thennow] A new console game at launch: mid-1990s vs 2026, in today's money (period ads or reviews + BLS CPI). Use: 2026-12-28..2027-01-31. Status: open
@@ -22,7 +22,8 @@
 - [thennow] GTA 5 at launch vs GTA 6 at launch: price in today's money and first-day sales (Take-Two). Counts as the day's GTA post. Use: 2026-12-29..2027-01-31. Status: open
 - [receipt] The Sims 4 with every pack at full price (Steam `dlc` list, cc=us). Use: 2026-12-28..2027-01-31. Status: used 2026-12-30b (115 packs $1,570.85 full, $1,003.85 Winter Sale; multi-appid appdetails works with filters=price_overview, names need one call each)
 - [receipt] A Paradox game with every DLC: Europa Universalis IV, Crusader Kings III, Stellaris or Cities: Skylines (one per post). Use: 2026-12-28..2027-01-31. Status: open
-- [receipt] Euro Truck Simulator 2 with every map DLC. Use: 2026-12-28..2027-01-31. Status: open
+- [thennow] Call of Duty used 2027-01-01 main (MW2 2009 $59.99 = $93.19 vs MW4 $69.99). Next then-vs-now with 2 period price sources: Battlefield, FIFA/EA FC, Assassin's Creed. Use: 2027-01-02..2027-01-31. Status: open
+- [receipt] Euro Truck Simulator 2 with every map DLC. Use: 2026-12-28..2027-01-31. Status: used 2027-01-01c (every paid DLC, $406.02 full / $230.70 sale)
 - [receipt] Every mainline game of a series on Steam today (Dark Souls, Resident Evil, Assassin's Creed, Borderlands), sale total vs full total while the Winter Sale runs. Use: 2026-12-28..2027-01-04. Status: open
 - [receipt] A PS5 or Switch 2 plus one new game plus a year of online: the real first-year bill (official store prices). Use: 2026-12-28..2027-01-31. Status: open
 - [receipt] Dead by Daylight, Destiny 2 or Monster Hunter World with every expansion or cosmetic pack. Use: 2026-12-28..2027-01-31. Status: open

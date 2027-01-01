@@ -1,0 +1,51 @@
+{
+ "spec": {
+  "tag": "CALL OF DUTY · THEN VS NOW",
+  "headline": "CALL OF DUTY'S PRICE: |2009 VS 2026|",
+  "topic": "E15 THENNOW slot. Call of Duty: Modern Warfare 2 (2009) launched 10-11 Nov 2009 at $59.99 (bit-tech PC review 11 Nov 2009 'US Price (as reviewed): $59.99'; Shacknews 8 Apr 2010: Steam '15% off the game's $59.99 asking price'). Now: Steam appid 10180 full price $19.99. Call of Duty: Modern Warfare 4 (appid 4435490, released 22 Oct 2026) full price $69.99 (Steam appdetails cc=us 1 Jan 2027; $48.99 in the Winter Sale). CPI-U (BLS CUUR0000SA0) Nov 2009 216.330 (BLS CPI release 16 Dec 2009) → Nov 2026 336.040 (BLS API, latest): 59.99 × 336.040/216.330 = $93.19; 93.19 − 69.99 = $23.20.",
+  "vo": "vo/d_2027_01_01/vo.wav",
+  "timelinePath": "vo/d_2027_01_01/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "date",
+    "line": "hook",
+    "small": "2009",
+    "big": "$59.99",
+    "note": "Modern Warfare 2 launch price · bit-tech, Shacknews"
+   },
+   {
+    "kind": "date",
+    "line": "now",
+    "small": "2026",
+    "big": "$69.99",
+    "note": "Modern Warfare 4 · Steam full price"
+   },
+   {
+    "kind": "pair",
+    "line": "real",
+    "a": {
+     "value": "$59.99",
+     "label": "2009 PRICE"
+    },
+    "b": {
+     "value": "$93",
+     "label": "IN 2026 MONEY"
+    },
+    "note": "BLS CPI, Nov 2009 → Nov 2026 · $93.19"
+   }
+  ],
+  "credit": "GAMEPLAY: ACTIVISION · DATA: STEAM, BLS CPI, BIT-TECH, SHACKNEWS",
+  "endLine": "WHICH YEAR WOULD YOU PICK?",
+  "accent": "#B58CFF",
+  "pace": 2.0,
+  "look": "thennow",
+  "noCaptions": true
+ }
+}

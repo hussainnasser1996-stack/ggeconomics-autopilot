@@ -1,0 +1,131 @@
+{
+ "spec": {
+  "tag": "THE REAL PRICE",
+  "headline": "EURO TRUCK SIMULATOR 2 IS $20. |ALL OF IT ISN'T|",
+  "topic": "E15 RECEIPT slot. Steam appdetails cc=us 1 Jan 2027 ~00:30 UTC: Euro Truck Simulator 2 (227300) price_overview.initial $19.99 (sale $4.99). Its `dlc` list = 109 ids, each read with appdetails cc=us; price_overview.initial (full price): 11 map expansions (Going East!, Scandinavia, Vive la France !, Italia, Beyond the Baltic Sea, Road to the Black Sea, Iberia, West Balkans, Greece, Iceland, Nordic Horizons) = $177.89; 29 cargo/trailer/tuning/equipment packs incl. Coaches = $130.71; 57 paint job, design and flag packs = $77.43; total with base $406.02 (summed in python). Winter Sale total (to 4 Jan) $230.70. Left out: 10 free truck DLCs (price $0), Heart of Russia (not sold), Isle of Ireland and Soul of Anatolia (unreleased, no price).",
+  "vo": "vo/d_2027_01_01c/vo.wav",
+  "timelinePath": "vo/d_2027_01_01c/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$19.99",
+    "label": "Euro Truck Simulator 2",
+    "note": "Steam US full price, 1 Jan"
+   },
+   {
+    "kind": "receipt",
+    "line": "r1",
+    "title": "EURO TRUCK SIM 2",
+    "rows": [
+     {
+      "label": "11 MAP DLCS",
+      "value": "$177.89"
+     },
+     {
+      "label": "29 CARGO/TUNING",
+      "value": "$130.71"
+     },
+     {
+      "label": "57 PAINT PACKS",
+      "value": "$77.43"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$19.99"
+     }
+    ],
+    "show": 1
+   },
+   {
+    "kind": "receipt",
+    "line": "r2",
+    "title": "EURO TRUCK SIM 2",
+    "rows": [
+     {
+      "label": "11 MAP DLCS",
+      "value": "$177.89"
+     },
+     {
+      "label": "29 CARGO/TUNING",
+      "value": "$130.71"
+     },
+     {
+      "label": "57 PAINT PACKS",
+      "value": "$77.43"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$19.99"
+     }
+    ],
+    "show": 2
+   },
+   {
+    "kind": "receipt",
+    "line": "r3",
+    "title": "EURO TRUCK SIM 2",
+    "rows": [
+     {
+      "label": "11 MAP DLCS",
+      "value": "$177.89"
+     },
+     {
+      "label": "29 CARGO/TUNING",
+      "value": "$130.71"
+     },
+     {
+      "label": "57 PAINT PACKS",
+      "value": "$77.43"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$19.99"
+     }
+    ],
+    "show": 3
+   },
+   {
+    "kind": "receipt",
+    "line": "total",
+    "title": "EURO TRUCK SIM 2",
+    "rows": [
+     {
+      "label": "11 MAP DLCS",
+      "value": "$177.89"
+     },
+     {
+      "label": "29 CARGO/TUNING",
+      "value": "$130.71"
+     },
+     {
+      "label": "57 PAINT PACKS",
+      "value": "$77.43"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$19.99"
+     }
+    ],
+    "total": {
+     "label": "TOTAL",
+     "value": "$406.02"
+    },
+    "note": "Steam US full prices, 1 Jan · 97 paid DLCs"
+   }
+  ],
+  "credit": "GAMEPLAY: SCS SOFTWARE · DATA: STEAM",
+  "endLine": "HOW MUCH HAVE YOU SPENT ON YOUR TRUCK?",
+  "accent": "#FFB23A",
+  "pace": 2.2,
+  "look": "receipt",
+  "noCaptions": false
+ }
+}

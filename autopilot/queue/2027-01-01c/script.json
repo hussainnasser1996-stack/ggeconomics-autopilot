@@ -1,0 +1,37 @@
+{
+ "id": "d_2027_01_01c",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Euro Truck Simulator 2 costs $19.99. So what does all of it cost?",
+   "say": "Euro Truck Simulator Two costs nineteen ninety-nine. So what does all of it cost?"
+  },
+  {
+   "id": "r1",
+   "text": "11 map expansions: $177.89.",
+   "say": "Eleven map expansions: one hundred seventy-seven eighty-nine."
+  },
+  {
+   "id": "r2",
+   "text": "29 cargo, trailer and tuning packs: another $130.71.",
+   "say": "Twenty-nine cargo, trailer and tuning packs: another one hundred thirty seventy-one."
+  },
+  {
+   "id": "r3",
+   "text": "57 paint job and design packs: $77.43.",
+   "say": "Fifty-seven paint job and design packs: seventy-seven forty-three."
+  },
+  {
+   "id": "total",
+   "text": "Add the game itself, and the $20 truck sim costs $406.02 at full price.",
+   "say": "Add the game itself, and the twenty dollar truck sim costs four hundred and six dollars at full price."
+  },
+  {
+   "id": "q",
+   "text": "So how much have you spent on your truck?"
+  }
+ ]
+}

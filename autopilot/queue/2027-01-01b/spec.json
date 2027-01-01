@@ -1,0 +1,52 @@
+{
+ "spec": {
+  "tag": "AMONG US · THE COMEBACK",
+  "headline": "HOW A $5 GAME WENT FROM |2 PLAYERS| TO 438,524",
+  "topic": "E15 STORY slot. Among Us (InnerSloth). Released June 2018 on mobile (CNBC; Game Developer), Steam Nov 2018 (Steam release date; Game Developer). Steam average players Nov 2018 2.25, Dec 2018 2.57 (Steam Charts); 'took nine months to reach more than 100 average concurrent players on the PC' (Shacknews). Studio in Redmond, WA (CNBC; Shacknews). 'We had considered wrapping up Among Us back then, because profitability was not in sight' (InnerSloth to Game Developer); 'stuck with Among Us for longer than they should have' (Forest Willard to Shacknews). July 2020 Twitch streamers (Shacknews: Sodapoppin, July 2020; CNBC; PC Gamer 'Twitch streamers', most-streamed on Twitch in September). Steam all-time peak 438,524 in Sept 2020 (Steam Charts; PC Gamer had 388,385 earlier that month). Sequel cancelled to focus on the original (CNBC; PC Gamer). Price $4.99 (Steam; CNBC). No motives guessed beyond the team's own words.",
+  "vo": "vo/d_2027_01_01b/vo.wav",
+  "timelinePath": "vo/d_2027_01_01b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "2",
+    "label": "average players on Steam, Nov 2018",
+    "note": "Steam Charts"
+   },
+   {
+    "kind": "quote",
+    "line": "quote",
+    "text": "We had considered wrapping up Among Us back then, because profitability was not in sight.",
+    "who": "InnerSloth",
+    "note": "via Game Developer"
+   },
+   {
+    "kind": "date",
+    "line": "turn",
+    "small": "JULY 2020",
+    "big": "TWITCH",
+    "note": "Shacknews, CNBC, PC Gamer"
+   },
+   {
+    "kind": "big",
+    "line": "number",
+    "value": "438,524",
+    "label": "players at once on Steam, Sept 2020",
+    "note": "Steam Charts all-time peak"
+   }
+  ],
+  "credit": "GAMEPLAY: INNERSLOTH · DATA: STEAM CHARTS, GAME DEVELOPER, SHACKNEWS, CNBC, PC GAMER",
+  "endLine": "WOULD YOU HAVE QUIT?",
+  "accent": "#FF6B4A",
+  "pace": 3.0,
+  "look": "story",
+  "noCaptions": false
+ }
+}

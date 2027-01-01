@@ -1,0 +1,29 @@
+{
+ "id": "d_2027_01_01",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Modern Warfare 2 in 2009: $59.99"
+  },
+  {
+   "id": "now",
+   "text": "In 2026: Modern Warfare 4 is $69.99"
+  },
+  {
+   "id": "real",
+   "text": "$59.99 then is about $93 today"
+  },
+  {
+   "id": "twist",
+   "text": "So the $70 Call of Duty is $23 cheaper, in real money"
+  },
+  {
+   "id": "q",
+   "text": "Which year would you pick?"
+  }
+ ]
+}

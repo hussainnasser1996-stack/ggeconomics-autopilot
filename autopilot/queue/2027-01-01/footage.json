@@ -1,0 +1,16 @@
+{
+ "combine": true,
+ "candidates": [
+  {
+   "source": "steam",
+   "game": "Call of Duty: Modern Warfare 2 (2009)",
+   "prefer": "gameplay"
+  },
+  {
+   "source": "steam",
+   "game": "Call of Duty: Modern Warfare 4",
+   "prefer": "campaign"
+  }
+ ],
+ "credit": "GAMEPLAY: ACTIVISION"
+}
