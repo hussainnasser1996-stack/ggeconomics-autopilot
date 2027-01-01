@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 25.6s
+music: library local_forecast_elevator.m4a
+PASS

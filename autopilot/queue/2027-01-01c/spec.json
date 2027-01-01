@@ -11,7 +11,92 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2027_01_01c",
+    "from": 109.9,
+    "dur": 2.2,
+    "shot": 53
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 96.3,
+    "dur": 2.2,
+    "shot": 48
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 52.7,
+    "dur": 2.2,
+    "shot": 27
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 74.62,
+    "dur": 2.2,
+    "shot": 33.01
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 33.57,
+    "dur": 2.2,
+    "shot": 20
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 83.97,
+    "dur": 1.22,
+    "shot": 39
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 77.1,
+    "dur": 2.2,
+    "shot": 34
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 112.63,
+    "dur": 2.2,
+    "shot": 54
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 36.23,
+    "dur": 2.2,
+    "shot": 21
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 101.7,
+    "dur": 2.2,
+    "shot": 50
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 21.23,
+    "dur": 1.22,
+    "shot": 14
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 96.6,
+    "dur": 1.9000000000000001,
+    "shot": 48
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 53.0,
+    "dur": 1.9000000000000001,
+    "shot": 27
+   },
+   {
+    "src": "d_2027_01_01c",
+    "from": 110.2,
+    "dur": 1.9000000000000001,
+    "shot": 53
+   }
+  ],
   "cards": [
    {
     "kind": "big",
@@ -118,10 +203,10 @@
      "label": "TOTAL",
      "value": "$406.02"
     },
-    "note": "Steam US full prices, 1 Jan · 97 paid DLCs"
+    "note": "Steam US full prices, 1 Jan \u00b7 97 paid DLCs"
    }
   ],
-  "credit": "GAMEPLAY: SCS SOFTWARE · DATA: STEAM",
+  "credit": "GAMEPLAY: SCS SOFTWARE \u00b7 DATA: STEAM",
   "endLine": "HOW MUCH HAVE YOU SPENT ON YOUR TRUCK?",
   "accent": "#FFB23A",
   "pace": 2.2,
