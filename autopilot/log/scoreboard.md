@@ -8,13 +8,14 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2027-01-01b | — | — | — | — | 0 | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01 | — | — | — | — | 0 | Call of Duty Price: 2009 vs 2026 |
 | 2026-12-31c | 641 | 133 | — | 69 | 843 | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31b | 79 | 116 | — | 22 | 217 | Is Mad Max Worth It in 2026? 15¢ an Hour |
-| 2026-12-31 | 7 | 128 | — | 0 | 135 | How Much Did Microsoft Pay for Minecraft? Guess |
-| 2026-12-30c | 114 | 107 | — | 220 | 441 | How Much Did The Last of Us 2 Cost to Make? Guess |
-| 2026-12-30b | 99 | 109 | — | 178 | 386 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
-| 2026-12-30 | 491 | 138 | — | 262 | 891 | How One Man Made Stardew Valley Alone |
+| 2026-12-31 | 10 | 128 | — | 0 | 138 | How Much Did Microsoft Pay for Minecraft? Guess |
+| 2026-12-30c | 119 | 107 | — | 220 | 446 | How Much Did The Last of Us 2 Cost to Make? Guess |
+| 2026-12-30b | 97 | 109 | — | 178 | 384 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
+| 2026-12-30 | 500 | 139 | — | 262 | 901 | How One Man Made Stardew Valley Alone |
 | 2026-12-29c | 1065 | 114 | — | 371 | 1550 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-29b | 987 | 124 | — | 287 | 1398 | Skyrim Price: 2011 vs 2026 |
 | 2026-12-29 | 192 | 132 | — | 197 | 521 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
@@ -25,7 +26,7 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-27b | 254 | 108 | — | 397 | 759 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
 | 2026-12-27 | 1032 | 135 | — | 381 | 1548 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
 | 2026-12-26c | 499 | 146 | — | 344 | 989 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
-| 2026-12-26b | 1146 | 127 | — | 435 | 1708 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
+| 2026-12-26b | 1140 | 127 | — | 435 | 1702 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
 | 2026-12-26 | 66 | 127 | — | 348 | 541 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-25c | 494 | 134 | — | 490 | 1118 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
 | 2026-12-25b | 322 | 122 | — | 43 | 487 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
@@ -59,7 +60,7 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-16 | 101 | 128 | — | — | 229 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-15c | — | — | — | — | 0 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-15b | — | 123 | — | — | 123 | Resident Evil Village Costs You $1 an Hour. Worth It? |
-| 2026-12-15 | 692 | 133 | — | — | 825 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
+| 2026-12-15 | — | 133 | — | — | 133 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 | 2026-12-14c | — | — | — | — | 0 | Fallout New Vegas Costs You 37¢ an Hour. Worth It? |
 | 2026-12-14b | — | — | — | — | 0 | Is Dying Light 2 Worth It in 2026? 24¢ an Hour |
 | 2026-12-14 | — | — | — | — | 0 | GTA 6 Day 26: It Costs You $1.45 an Hour |
@@ -151,12 +152,13 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 | 7 | — | — | — | — | — | 0 | — | — | How Much Did Microsoft Pay for Minecraft? Guess |
+| 2027-01-01 | 0 | — | — | — | — | — | 0 | — | — | Call of Duty Price: 2009 vs 2026 |
+| 2026-12-31 | 10 | — | — | — | — | — | 0 | — | — | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-31 | 79 | — | — | — | — | — | 0 | — | — | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31 | 641 | — | — | — | — | — | 1 | — | — | Hollow Knight Price: 2017 vs 2026 |
-| 2026-12-30 | 491 | — | — | — | — | — | 2 | — | — | How One Man Made Stardew Valley Alone |
-| 2026-12-30 | 99 | — | — | — | — | — | 0 | — | — | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
-| 2026-12-30 | 114 | — | — | — | — | — | 0 | — | — | How Much Did The Last of Us 2 Cost to Make? Guess |
+| 2026-12-30 | 500 | — | — | — | — | — | 2 | — | — | How One Man Made Stardew Valley Alone |
+| 2026-12-30 | 97 | — | — | — | — | — | 0 | — | — | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
+| 2026-12-30 | 119 | — | — | — | — | — | 0 | — | — | How Much Did The Last of Us 2 Cost to Make? Guess |
 | 2026-12-29 | 192 | 71.0 | 8 | 111 | 105 | 0.3 | 1 | 0 | 0 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-29 | 987 | 98.5 | 10 | 138 | 135 | 0.59 | 7 | 0 | 0 | Skyrim Price: 2011 vs 2026 |
 | 2026-12-29 | 1065 | 55.1 | 18 | 115 | 111 | 0.33 | 6 | 0 | 0 | How No Man's Sky Won Back 100,000 Players |
@@ -168,7 +170,7 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-27 | 254 | 69.2 | 8 | 117 | 110 | 0.36 | 2 | 0 | 0 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
 | 2026-12-27 | 536 | 77.2 | 10 | 123 | 109 | 0.41 | 1 | 1 | 0 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-26 | 66 | 89.9 | 11 | 136 | 121 | 0.61 | 0 | 0 | 0 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
-| 2026-12-26 | 1146 | 78.3 | 9 | 124 | 109 | 0.51 | 2 | 0 | 0 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
+| 2026-12-26 | 1140 | 78.3 | 9 | 124 | 109 | 0.51 | 2 | 0 | 0 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
 | 2026-12-26 | 499 | 85.5 | 11 | 136 | 118 | 0.57 | 5 | 0 | 1 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-25 | 114 | 77.0 | 10 | 123 | 117 | 0.46 | 0 | 0 | 0 | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
 | 2026-12-25 | 322 | 72.0 | 8 | 118 | 108 | 0.41 | 2 | 0 | 0 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
@@ -200,17 +202,16 @@ Followers: YouTube 23 subscribers · Instagram 2 followers
 | 2026-12-16 | 101 | 66.0 | 8 | 112 | 112 | 0.32 | 0 | 0 | 0 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-16 | 247 | 70.8 | 7 | 122 | 99 | 0.39 | 1 | 0 | 0 | Is BioShock Worth It in 2026? 33¢ an Hour |
 | 2026-12-16 | 129 | 88.9 | 10 | 135 | 124 | 0.57 | 1 | 0 | 0 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
-| 2026-12-15 | 692 | 68.3 | 8 | 116 | 111 | 0.34 | 4 | 0 | 0 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
 
-Traffic sources (all time): SHORTS 14346, YT_SEARCH 7390, YT_OTHER_PAGE 453, YT_CHANNEL 67, SUBSCRIBER 17, EXT_URL 15, NO_LINK_OTHER 3, HASHTAGS 1, RELATED_VIDEO 0, NOTIFICATION 0
+Traffic sources (all time): SHORTS 12981, YT_SEARCH 6958, YT_OTHER_PAGE 434, YT_CHANNEL 56, SUBSCRIBER 17, EXT_URL 15, NO_LINK_OTHER 3, HASHTAGS 1, RELATED_VIDEO 0, NOTIFICATION 0
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 | reel | 128 | 110 | 0 | 0 | 0 | 0 | 6.2 | The biggest game ever made changed owners in 2014. Guess wha |
+| 2026-12-31 | reel | 128 | 111 | 0 | 0 | 0 | 0 | 6.2 | The biggest game ever made changed owners in 2014. Guess wha |
 | 2026-12-31 | reel | 116 | 97 | 0 | 0 | 0 | 0 | 4.0 | $2.99 for 20 hours in the wasteland. Mad Max works out to 15 |
 | 2026-12-31 | reel | 133 | 107 | 1 | 0 | 0 | 0 | 6.4 | Hollow Knight cost $15 in 2017. Nine years later it's still  |
-| 2026-12-30 | reel | 138 | 118 | 1 | 0 | 0 | 0 | 11.7 | $14.99, one developer, 41 million copies. And he swore he'll |
+| 2026-12-30 | reel | 139 | 118 | 1 | 0 | 0 | 0 | 11.7 | $14.99, one developer, 41 million copies. And he swore he'll |
 | 2026-12-30 | reel | 109 | 96 | 0 | 0 | 0 | 0 | 5.2 | The game costs $0. Buying every Sims 4 pack on Steam costs $ |
 | 2026-12-30 | reel | 107 | 98 | 0 | 0 | 0 | 1 | 5.1 | Naughty Dog's biggest game. Guess what it cost Sony before y |
 | 2026-12-29 | reel | 132 | 104 | 0 | 0 | 0 | 0 | 6.3 | $4.49 for a 43-hour medieval RPG. Kingdom Come works out to  |
@@ -316,4 +317,4 @@ Traffic sources (all time): SHORTS 14346, YT_SEARCH 7390, YT_OTHER_PAGE 453, YT_
 | 2026-12-24 | 317 | 307 | 2 | 0 | 0 | 4.08 | $8.99 of farming lasts almost as long as $79.99 of Vice City |
 | 2026-12-23 | 450 | 450 | 5 | 0 | 0 | 2.93 | Gift it for $17.99. They get 45 hours of Metal Gear. That's  |
 
-Notes: REACH ALARM: tiktok 0 views: The biggest game ever made changed owner | instagram 0 views: The biggest game ever made changed owner | youtube 7 views after 24h: How Much Did Microsoft Pay for Minecraft | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour
+Notes: REACH ALARM: tiktok 0 views: The biggest game ever made changed owner | instagram 0 views: The biggest game ever made changed owner | youtube 10 views after 24h: How Much Did Microsoft Pay for Minecraft | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18¢ an Hour

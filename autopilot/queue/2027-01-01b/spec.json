@@ -1,6 +1,6 @@
 {
  "spec": {
-  "tag": "AMONG US · THE COMEBACK",
+  "tag": "AMONG US \u00b7 THE COMEBACK",
   "headline": "HOW A $5 GAME WENT FROM |2 PLAYERS| TO 438,524",
   "topic": "E15 STORY slot. Among Us (InnerSloth). Released June 2018 on mobile (CNBC; Game Developer), Steam Nov 2018 (Steam release date; Game Developer). Steam average players Nov 2018 2.25, Dec 2018 2.57 (Steam Charts); 'took nine months to reach more than 100 average concurrent players on the PC' (Shacknews). Studio in Redmond, WA (CNBC; Shacknews). 'We had considered wrapping up Among Us back then, because profitability was not in sight' (InnerSloth to Game Developer); 'stuck with Among Us for longer than they should have' (Forest Willard to Shacknews). July 2020 Twitch streamers (Shacknews: Sodapoppin, July 2020; CNBC; PC Gamer 'Twitch streamers', most-streamed on Twitch in September). Steam all-time peak 438,524 in Sept 2020 (Steam Charts; PC Gamer had 388,385 earlier that month). Sequel cancelled to focus on the original (CNBC; PC Gamer). Price $4.99 (Steam; CNBC). No motives guessed beyond the team's own words.",
   "vo": "vo/d_2027_01_01b/vo.wav",
@@ -11,7 +11,88 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2027_01_01b",
+    "from": 0.1,
+    "dur": 3.4,
+    "shot": 0
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 37.9,
+    "dur": 3.4,
+    "shot": 9
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 29.5,
+    "dur": 3.4,
+    "shot": 7
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 21.1,
+    "dur": 3.4,
+    "shot": 5
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 33.7,
+    "dur": 3.4,
+    "shot": 8,
+    "zoom": 1.69
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 16.9,
+    "dur": 3.4,
+    "shot": 4
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 2.19,
+    "dur": 1.93,
+    "shot": 0
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 23.19,
+    "dur": 1.93,
+    "shot": 5
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 31.59,
+    "dur": 1.93,
+    "shot": 7
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 18.99,
+    "dur": 1.93,
+    "shot": 4
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 39.99,
+    "dur": 1.93,
+    "shot": 9
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 0.4,
+    "dur": 3.1,
+    "shot": 0
+   },
+   {
+    "src": "d_2027_01_01b",
+    "from": 35.79,
+    "dur": 1.93,
+    "shot": 8,
+    "zoom": 1.513
+   }
+  ],
   "cards": [
    {
     "kind": "big",
@@ -42,7 +123,7 @@
     "note": "Steam Charts all-time peak"
    }
   ],
-  "credit": "GAMEPLAY: INNERSLOTH · DATA: STEAM CHARTS, GAME DEVELOPER, SHACKNEWS, CNBC, PC GAMER",
+  "credit": "GAMEPLAY: INNERSLOTH \u00b7 DATA: STEAM CHARTS, GAME DEVELOPER, SHACKNEWS, CNBC, PC GAMER",
   "endLine": "WOULD YOU HAVE QUIT?",
   "accent": "#FF6B4A",
   "pace": 3.0,
