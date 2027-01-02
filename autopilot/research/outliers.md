@@ -1,24 +1,24 @@
-# Outlier gaming Shorts, last 72 h (2027-01-01): views ÷ channel's average views per video
+# Outlier gaming Shorts, last 72 h (2027-01-02): views ÷ channel's average views per video
 
 | x avg | views | channel subs | channel | title |
 |---|---|---|---|---|
-| 137.0x | 2,647,949 | 15,100 | Next Level Games | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! #gta6 #shorts |
-| 88.6x | 4,190,896 | 7,810 | Marvel Rivals - The Deeds | It’s either this or walk, Lu 🛶 #gta6 #gaming #shorts |
-| 54.8x | 2,766,865 | 155,000 | iDeaLPlay | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 #gta |
-| 47.1x | 6,561,570 | 18,700 | ZynTalk | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos | GTA VI #shorts #gta6 |
-| 36.7x | 4,084,790 | 19,600 | KR FAMILY MAGIC  | Boom Clap Trend  😱 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
-| 30.2x | 8,929,508 | 633,000 | MrPC2.0 | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
-| 26.6x | 431,092 | 624 | Tôi Yap Mọi Thứ Về Game | Vì sao nhiều hãng game né Việt Nam, chặn luôn IP?  #games #shorts #news |
-| 23.6x | 2,830,887 | 3,250 | Crazy Eyeballs | I Played Draw Bridge Game in GTA 6 Gameplay 😱 | Draw BridgeChallenge #crazygameplay​ #gta6​ |
-| 22.3x | 2,159,855 | 7,380 | riso_ecom | You wanted GTA 6. Claude gave you this 🚔 |
-| 21.0x | 2,378,723 | 14,600 | AMIT SINGH | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
-| 14.6x | 4,897,626 | 706,000 | magic_demo_ | Jingle Bell x Brazilian | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
-| 6.5x | 447,855 | 39,700 | MATRIXEDITZ27  | We'll Never Forget That Game 💔 | Childhood Game sad edit #shorts​ #gtavi​ #memories​ #sad​ |
-| 6.3x | 3,628,202 | 139,000 | Rumana Gaming | I Played Draw Bridge Game in GTA 6 Gameplay 😱 | Draw BridgeChallenge #crazygameplay​ #gta6​ |
+| 137.9x | 2,666,306 | 15,200 | Next Level Games | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! #gta6 #shorts |
+| 109.5x | 5,923,635 | 3,660 | RiPri Vibes | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
+| 91.3x | 4,316,237 | 7,830 | Marvel Rivals - The Deeds | It’s either this or walk, Lu 🛶 #gta6 #gaming #shorts |
+| 55.2x | 2,786,626 | 155,000 | iDeaLPlay | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 #gta |
+| 47.1x | 6,562,104 | 18,700 | ZynTalk | GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos | GTA VI #shorts #gta6 |
+| 36.8x | 4,086,180 | 19,800 | KR FAMILY MAGIC  | Boom Clap Trend  😱 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral |
+| 30.2x | 8,949,905 | 634,000 | MrPC2.0 | Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral |
+| 26.8x | 433,112 | 626 | Tôi Yap Mọi Thứ Về Game | Vì sao nhiều hãng game né Việt Nam, chặn luôn IP?  #games #shorts #news |
+| 22.4x | 2,166,294 | 7,390 | riso_ecom | You wanted GTA 6. Claude gave you this 🚔 |
+| 8.6x | 4,744,620 | 27,300 | GTA6 StoryMultiverse | #shorts #gta #gta6 |
+| 6.8x | 470,806 | 39,700 | MATRIXEDITZ27  | We'll Never Forget That Game 💔 | Childhood Game sad edit #shorts​ #gtavi​ #memories​ #sad​ |
+| 6.3x | 3,640,121 | 139,000 | Rumana Gaming | I Played Draw Bridge Game in GTA 6 Gameplay 😱 | Draw BridgeChallenge #crazygameplay​ #gta6​ |
+| 5.4x | 7,107,180 | 2,990,000 | Sichuan couple | Do you know this feeling? #gta  #gta6  #shorts |
 | 4.6x | 53 | 5 | NextGen Crypto Hindi | CEX.IO PI Delist! 28 Dec–11 Jan बचा PI अपने आप USDC बनेगा | आपके PI का क्या होगा? #PiNetwork |
-| 4.0x | 843,913 | 18,600 | satvikplays | GTA 6 Mods Are Getting Out of Control 💀 |
-| 3.9x | 453,649 | 4,760 | Busted ViceCity | Did Rockstar Just Leak Where GTA 7 Is Set?! #gta7 #shorts |
-| 3.9x | 7,256,664 | 240,000 | Tiggify | GTA6 copy... |
-| 3.4x | 1,830,573 | 5,960 | Sekretny Tryuk | Вырвал кабель посреди гонки… и игра стала в 12 раз быстрее |
-| 3.3x | 4,361,763 | 2,990,000 | Sichuan couple | Do you know this feeling? #gta  #gta6  #shorts |
-| 2.8x | 646,662 | 136,000 | Royall | last minute gaming news of 2026 |
+| 4.0x | 7,356,662 | 241,000 | Tiggify | GTA6 copy... |
+| 4.0x | 847,335 | 18,600 | satvikplays | GTA 6 Mods Are Getting Out of Control 💀 |
+| 3.4x | 1,846,650 | 6,070 | Sekretny Tryuk | Вырвал кабель посреди гонки… и игра стала в 12 раз быстрее |
+| 3.4x | 4,474,198 | 2,990,000 | Sichuan couple | Do you know this feeling? #gta  #gta6  #shorts |
+| 3.3x | 764,092 | 136,000 | Royall | last minute gaming news of 2026 |
+| 2.1x | 4,618,233 | 1,000,000 | NampoGaming | She Was a Real One... 😯😢 #gta #gta6 #grandtheftauto |
