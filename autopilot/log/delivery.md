@@ -1,4 +1,4 @@
-# Delivery check · 2027-01-01 21:09 UTC · took 6 s
+# Delivery check · 2027-01-02 03:09 UTC · took 11 s
 
 ## Problems
 - none
@@ -11,22 +11,15 @@
 
 Buffer scheduled per channel: 0
 
-GitHub Actions minutes used this month: ~270 (public repo: free, no cap)
+GitHub Actions minutes used this month: ~324 (public repo: free, no cap)
 
 ## Actions taken
-- none
+- 2027-01-02: {'video': 'cXuOfssn9Xw', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2027-01-02b: {'video': 'nZZqD5tBVXA', 'series': 'news', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'library', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
+- 2027-01-02c: {'video': 'ugOZhIKXpDQ', 'series': 'cost_per_hour', 'playlist': 'ok', 'blocked_in': 0, 'allowed_only': None, 'music': 'game', 'localized': ['ar', 'es', 'hi', 'id', 'pt-BR']}
 
 | post | channel | status | sent/due | link | title |
 |---|---|---|---|---|---|
-| 2026-12-27 | youtube_short | direct (own API) | 2026-12-27T23:00:00.000Z | https://www.youtube.com/shorts/5WDlSb7ZMQQ | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
-| 2026-12-27 | instagram_reel | sent | 2026-12-27T23:07:28.731Z | https://www.instagram.com/reel/DheEE_4Fv5t/ | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
-| 2026-12-27 | tiktok_video | sent | 2026-12-27T23:03:46.376Z | https://tiktok.com/@ggeconomics/video/7724122986864758024 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
-| 2026-12-27b | youtube_short | direct (own API) | 2026-12-27T14:00:00.000Z | https://www.youtube.com/shorts/xsa-KgRBa6k | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
-| 2026-12-27b | instagram_reel | sent | 2026-12-27T14:04:44.038Z | https://www.instagram.com/reel/DhdGKuihg-4/ | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
-| 2026-12-27b | tiktok_video | sent | 2026-12-27T14:04:54.894Z | https://tiktok.com/@ggeconomics/video/7723983692367990034 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
-| 2026-12-27c | youtube_short | direct (own API) | 2026-12-27T12:00:00.000Z | https://www.youtube.com/shorts/r_uCsFNjl7o | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
-| 2026-12-27c | instagram_reel | sent | 2026-12-27T12:03:34.884Z | https://www.instagram.com/reel/Dhc4a5khI2-/ | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
-| 2026-12-27c | tiktok_video | sent | 2026-12-27T12:03:54.015Z | https://tiktok.com/@ggeconomics/video/7723952655592082689 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-28 | youtube_short | direct (own API) | 2026-12-28T23:00:00.000Z | https://www.youtube.com/shorts/eHjIdDe1654 | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | instagram_reel | sent | 2026-12-28T23:09:58.953Z | https://www.instagram.com/reel/Dhgo9yotF1g/ | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | tiktok_video | sent | 2026-12-28T23:03:44.309Z | https://tiktok.com/@ggeconomics/video/7724494216897793287 | Every Dark Souls Game Costs You $164.96 |
@@ -64,11 +57,20 @@ GitHub Actions minutes used this month: ~270 (public repo: free, no cap)
 | 2026-12-31c | instagram_reel | sent | 2026-12-31T12:05:16.605Z | https://www.instagram.com/reel/DhnLtCUIgY6/ | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31c | tiktok_video | sent | 2026-12-31T12:02:56.095Z | https://tiktok.com/@ggeconomics/video/7725437178658000148 | Hollow Knight Price: 2017 vs 2026 |
 | 2027-01-01 | youtube_short | direct (own API) | 2027-01-01T23:00:00.000Z | https://www.youtube.com/shorts/cYbajZd_5Fs | Call of Duty Price: 2009 vs 2026 |
-| 2027-01-01 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Call of Duty Price: 2009 vs 2026 |
-| 2027-01-01 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Call of Duty Price: 2009 vs 2026 |
+| 2027-01-01 | instagram_reel | sent | 2027-01-01T23:04:49.891Z | https://www.instagram.com/reel/Dhq8Bg3NprO/ | Call of Duty Price: 2009 vs 2026 |
+| 2027-01-01 | tiktok_video | sent | 2027-01-01T23:02:53.759Z | https://tiktok.com/@ggeconomics/video/7725978367148707073 | Call of Duty Price: 2009 vs 2026 |
 | 2027-01-01b | youtube_short | direct (own API) | 2027-01-01T14:00:00.000Z | https://www.youtube.com/shorts/o0ZIW0T5WOs | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01b | instagram_reel | sent | 2027-01-01T14:04:54.457Z | https://www.instagram.com/reel/Dhp-Ndjs-H1/ | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01b | tiktok_video | sent | 2027-01-01T14:02:44.768Z | https://tiktok.com/@ggeconomics/video/7725839158123531540 | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01c | youtube_short | direct (own API) | 2027-01-01T12:00:00.000Z | https://www.youtube.com/shorts/6gJHwHsoY4Q | Euro Truck Simulator 2 With Every DLC: $406.02 |
 | 2027-01-01c | instagram_reel | sent | 2027-01-01T12:04:30.342Z | https://www.instagram.com/reel/DhpwbULhtmt/ | Euro Truck Simulator 2 With Every DLC: $406.02 |
 | 2027-01-01c | tiktok_video | sent | 2027-01-01T12:02:39.713Z | https://tiktok.com/@ggeconomics/video/7725808083351424263 | Euro Truck Simulator 2 With Every DLC: $406.02 |
+| 2027-01-02 | youtube_short | direct (own API) | 2027-01-02T23:00:00.000Z | https://www.youtube.com/shorts/cXuOfssn9Xw | Cities: Skylines With Every DLC: $508.25 |
+| 2027-01-02 | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Cities: Skylines With Every DLC: $508.25 |
+| 2027-01-02 | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Cities: Skylines With Every DLC: $508.25 |
+| 2027-01-02b | youtube_short | direct (own API) | 2027-01-02T14:00:00.000Z | https://www.youtube.com/shorts/nZZqD5tBVXA | How Many Copies Has Terraria Sold? Guess |
+| 2027-01-02b | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Many Copies Has Terraria Sold? Guess |
+| 2027-01-02b | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | How Many Copies Has Terraria Sold? Guess |
+| 2027-01-02c | youtube_short | direct (own API) | 2027-01-02T12:00:00.000Z | https://www.youtube.com/shorts/ugOZhIKXpDQ | Is Metro Exodus Worth It in 2026? 20¢ an Hour |
+| 2027-01-02c | instagram_reel | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Metro Exodus Worth It in 2026? 20¢ an Hour |
+| 2027-01-02c | tiktok_video | scheduled (not checked before its slot, saves Buffer calls) |  |  | Is Metro Exodus Worth It in 2026? 20¢ an Hour |
