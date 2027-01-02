@@ -4,8 +4,9 @@ name: GG Economics failure triage
 # owner-only (billing, lost login) → one phone alert. A later green run of the same workflow + date closes the entry.
 on:
   workflow_run:
-    workflows: ["GG Economics build + publish", "GG Economics delivery monitor", "GG Economics weekly long video (build + upload)",
-                "GG Economics long-form upload", "GG Economics unbook + rebuild", "GG Economics engineering gate",
+    # 2 Jan 2027: these are PATTERNS, so a literal "+" never matched: failed builds and 3 failed long videos were not triaged. Use * instead.
+    workflows: ["GG Economics build * publish", "GG Economics delivery monitor", "GG Economics weekly long video*",
+                "GG Economics long-form upload", "GG Economics unbook * rebuild", "GG Economics engineering gate",
                 "GG Economics slot poster"]
     types: [completed]
 concurrency: { group: triage, cancel-in-progress: false }

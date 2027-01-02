@@ -2,8 +2,7 @@ name: GG Economics weekly long video (build + upload)
 # Every Friday: Steam's most-played chart -> the 8-min "Top 10 games on Steam" (voice intro, owner's pick 21 Nov) -> gates
 # -> GitHub release asset -> YouTube, scheduled for Saturday 16:00 UTC (yt_long.py). No Mac anywhere.
 on:
-  schedule:
-    - cron: "0 5 * * 5"            # Friday 05:00 UTC
+  # 2 Jan 2027: weekly schedule OFF (owner: Shorts only; E5 killed in GROWTH.md). Was cron "0 5 * * 5". Manual runs still work.
   workflow_dispatch:
     inputs:
       publish: { description: "Publish date YYYY-MM-DD (empty = next Saturday)", required: false }
