@@ -8,16 +8,16 @@
    "videoCount": 144
   },
   "traffic_sources": {
-   "SHORTS": 12883,
-   "YT_SEARCH": 6921,
+   "SHORTS": 12867,
+   "YT_SEARCH": 6922,
    "YT_OTHER_PAGE": 466,
    "YT_CHANNEL": 58,
    "SUBSCRIBER": 16,
    "EXT_URL": 15,
    "NO_LINK_OTHER": 3,
+   "NOTIFICATION": 3,
    "HASHTAGS": 1,
-   "RELATED_VIDEO": 0,
-   "NOTIFICATION": 0
+   "RELATED_VIDEO": 0
   },
   "videos": {
    "ugOZhIKXpDQ": {
@@ -47,15 +47,15 @@
    "cYbajZd_5Fs": {
     "title": "Call of Duty Price: 2009 vs 2026",
     "published": "2027-01-01",
-    "views": 16,
+    "views": 34,
     "likes": 0,
-    "comments": 0,
+    "comments": 1,
     "dur": 15
    },
    "o0ZIW0T5WOs": {
     "title": "How Among Us Went From 2 Players to 438,524",
     "published": "2027-01-01",
-    "views": 195,
+    "views": 199,
     "likes": 1,
     "comments": 1,
     "dur": 33
@@ -63,7 +63,7 @@
    "6gJHwHsoY4Q": {
     "title": "Euro Truck Simulator 2 With Every DLC: $406.02",
     "published": "2027-01-01",
-    "views": 175,
+    "views": 179,
     "likes": 1,
     "comments": 1,
     "dur": 26
@@ -87,7 +87,7 @@
    "0dnkdOTVjWQ": {
     "title": "Hollow Knight Price: 2017 vs 2026",
     "published": "2026-12-31",
-    "views": 820,
+    "views": 833,
     "likes": 1,
     "comments": 1,
     "dur": 13
@@ -95,7 +95,7 @@
    "5a0SvT94zBw": {
     "title": "How One Man Made Stardew Valley Alone",
     "published": "2026-12-30",
-    "views": 548,
+    "views": 549,
     "likes": 2,
     "comments": 3,
     "dur": 31,
@@ -167,7 +167,7 @@
    "x6CnYIjpu6M": {
     "title": "Skyrim Price: 2011 vs 2026",
     "published": "2026-12-29",
-    "views": 993,
+    "views": 994,
     "likes": 7,
     "comments": 1,
     "dur": 11,
@@ -185,7 +185,7 @@
    "eaEkBXNFMA4": {
     "title": "How No Man's Sky Won Back 100,000 Players",
     "published": "2026-12-29",
-    "views": 1078,
+    "views": 1079,
     "likes": 6,
     "comments": 1,
     "dur": 33,
@@ -239,7 +239,7 @@
    "6MGOMDzCeh8": {
     "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
     "published": "2026-12-28",
-    "views": 964,
+    "views": 965,
     "likes": 6,
     "comments": 1,
     "dur": 12,
@@ -301,7 +301,7 @@
    "r_uCsFNjl7o": {
     "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
     "published": "2026-12-27",
-    "views": 546,
+    "views": 548,
     "likes": 1,
     "comments": 3,
     "dur": 13,
@@ -337,7 +337,7 @@
    "jtZlqYUcr50": {
     "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 1165,
+    "views": 1167,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -355,7 +355,7 @@
    "m98Go6cuJZE": {
     "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
     "published": "2026-12-26",
-    "views": 508,
+    "views": 510,
     "likes": 5,
     "comments": 3,
     "dur": 13,
@@ -445,7 +445,7 @@
    "_DrH_4-sdhU": {
     "title": "Is Final Fantasy 7 Remake Worth It in 2026? 22\u00a2 an Hour",
     "published": "2026-12-24",
-    "views": 387,
+    "views": 389,
     "likes": 2,
     "comments": 1,
     "dur": 12,
@@ -463,7 +463,7 @@
    "SrcVTI--Fc8": {
     "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
     "published": "2026-12-24",
-    "views": 692,
+    "views": 693,
     "likes": 2,
     "comments": 1,
     "dur": 13,
@@ -705,7 +705,7 @@
    "2olRz0DakpQ": {
     "title": "Is Sekiro Worth It in 2026? $1 an Hour",
     "published": "2026-12-19",
-    "views": 391,
+    "views": 393,
     "likes": 3,
     "comments": 1,
     "dur": 12,
@@ -759,7 +759,7 @@
    "qcuD163Q9Zk": {
     "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
     "published": "2026-12-18",
-    "views": 828,
+    "views": 829,
     "likes": 3,
     "comments": 5,
     "dur": 12,
@@ -777,7 +777,7 @@
    "ViL45prN7kI": {
     "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
     "published": "2026-12-18",
-    "views": 713,
+    "views": 714,
     "likes": 7,
     "comments": 5,
     "dur": 12,
@@ -1534,285 +1534,285 @@
   {
    "title": "RIDING THE MOON | Moon Sweepers - Part 2",
    "channel": "Markiplier",
-   "views": 580750,
+   "views": 802273,
    "published": "2027-01-01"
   },
   {
-   "title": "ROBLOX THATS NOT AUNTIE\u2026",
-   "channel": "Techys",
-   "views": 568807,
+   "title": "SPEED RUNNING TO 800 ELO",
+   "channel": "Jynxzi",
+   "views": 1610805,
+   "published": "2027-01-02"
+  },
+  {
+   "title": "The Summer Of 94\u2026",
+   "channel": "CaseOh",
+   "views": 477003,
    "published": "2027-01-01"
   },
   {
    "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
    "channel": "GothamChess",
-   "views": 1296435,
+   "views": 1762038,
+   "published": "2027-01-01"
+  },
+  {
+   "title": "ROBLOX THATS NOT AUNTIE\u2026",
+   "channel": "Techys",
+   "views": 677482,
    "published": "2027-01-01"
   },
   {
    "title": "I Entered A Duo Hunger Games Tournament With Ludwig\u2026",
    "channel": "Joe Bart Games",
-   "views": 394390,
-   "published": "2027-01-01"
-  },
-  {
-   "title": "The Summer Of 94\u2026",
-   "channel": "CaseOh",
-   "views": 218425,
-   "published": "2027-01-01"
-  },
-  {
-   "title": "\ud83d\udd34LIVE | Goose Goose Duck | NEW YEARS SPECIAL STREAM | PEANUT & FRIENDS | #BUNGULATE",
-   "channel": "TheBurntPeanut",
-   "views": 2546470,
+   "views": 547985,
    "published": "2027-01-01"
   },
   {
    "title": "I Became A Teacher In Roblox..",
    "channel": "Foltyn",
-   "views": 475037,
+   "views": 595938,
    "published": "2027-01-01"
   },
   {
-   "title": "GTA 5, But We Have INFINITE STARS...",
-   "channel": "TechyCrew",
-   "views": 484930,
+   "title": "\ud83d\udd34LIVE | Goose Goose Duck | NEW YEARS SPECIAL STREAM | PEANUT & FRIENDS | #BUNGULATE",
+   "channel": "TheBurntPeanut",
+   "views": 2562068,
    "published": "2027-01-01"
   },
   {
    "title": "No One Can TOUCH APHMAU!",
    "channel": "Aphmau",
-   "views": 247822,
+   "views": 367810,
    "published": "2027-01-01"
   },
   {
-   "title": "Georgia vs BYU LIVE | NCAAF Live Scoreboard & Play-by-Play",
-   "channel": "Sports Lounge",
-   "views": 344938,
-   "published": "2027-01-02"
+   "title": "GTA 5, But We Have INFINITE STARS...",
+   "channel": "TechyCrew",
+   "views": 568527,
+   "published": "2027-01-01"
   },
   {
    "title": "New Grok is MOGGING every AI..",
    "channel": "Asmongold TV  ",
-   "views": 781173,
-   "published": "2027-01-01"
-  },
-  {
-   "title": "ISHOWSPEED ENTERS BRAWL STARS!",
-   "channel": "Brawl Stars",
-   "views": 7978992,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "$10,000 Every Bank You Rob",
-   "channel": "MrBeast Gaming",
-   "views": 16047941,
-   "published": "2026-12-31"
-  },
-  {
-   "title": "I Added Every Nuke Mod Without Testing Them",
-   "channel": "Doni Bobes",
-   "views": 173656,
-   "published": "2027-01-01"
-  },
-  {
-   "title": "I'M THE NEW TALKING JOHN DOG..",
-   "channel": "Tyler & Snowi",
-   "views": 881282,
-   "published": "2027-01-01"
-  },
-  {
-   "title": "I SAW THE DISGUISE COME OFF...",
-   "channel": "Johnny and Marty",
-   "views": 113059,
+   "views": 957482,
    "published": "2027-01-01"
   },
   {
    "title": "I Added Legs To Gilla...",
    "channel": "Erik1515",
-   "views": 238684,
+   "views": 337234,
+   "published": "2027-01-01"
+  },
+  {
+   "title": "I Added Every Nuke Mod Without Testing Them",
+   "channel": "Doni Bobes",
+   "views": 264765,
+   "published": "2027-01-01"
+  },
+  {
+   "title": "I SAW THE DISGUISE COME OFF...",
+   "channel": "Johnny and Marty",
+   "views": 168866,
    "published": "2027-01-01"
   },
   {
    "title": "VR Chat Players Have Serious Anger Issues",
    "channel": "ProximityChat",
-   "views": 280974,
+   "views": 378411,
+   "published": "2027-01-01"
+  },
+  {
+   "title": "ISHOWSPEED ENTERS BRAWL STARS!",
+   "channel": "Brawl Stars",
+   "views": 8081812,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "$10,000 Every Bank You Rob",
+   "channel": "MrBeast Gaming",
+   "views": 16944583,
+   "published": "2026-12-31"
+  },
+  {
+   "title": "FEAR",
+   "channel": "videogamedunkey",
+   "views": 734970,
    "published": "2027-01-01"
   },
   {
    "title": "Geometry Dash, But It's Played By AI",
    "channel": "KingSammeLIVE",
-   "views": 162684,
+   "views": 225666,
    "published": "2027-01-01"
-  },
-  {
-   "title": "\ud83d\udd34 Georgia Bulldogs vs BYU Cougars Live Fiesta Bowl Watch Party \ud83c\udfc8 Real Score + College Football Sim!",
-   "channel": "LeeGamerUK",
-   "views": 171152,
-   "published": "2027-01-02"
   },
   {
    "title": "The RAREST Answer Wins in Krillion!",
    "channel": "ItsFunneh",
-   "views": 161866,
+   "views": 245911,
    "published": "2027-01-01"
   },
   {
-   "title": "FEAR",
-   "channel": "videogamedunkey",
-   "views": 530868,
+   "title": "I'M THE NEW TALKING JOHN DOG..",
+   "channel": "Tyler & Snowi",
+   "views": 970873,
    "published": "2027-01-01"
   },
   {
    "title": "The Boys Play Crack UNTIL THEY BEAT IT",
    "channel": "The Boys Gaming",
-   "views": 153188,
+   "views": 203928,
    "published": "2027-01-01"
+  },
+  {
+   "title": "The Last Elevator...",
+   "channel": "Zen Juggling",
+   "views": 2373593,
+   "published": "2027-01-02"
   }
  ],
  "notes": [
-  "REACH ALARM: tiktok 0 views: Call of Duty was $59.99 in 2009. Now it' | instagram 0 views: Call of Duty was $59.99 in 2009. Now it' | youtube 16 views after 24h: Call of Duty Price: 2009 vs 2026 | youtube 36 views after 24h: How Much Did Microsoft Pay for Minecraft | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
+  "REACH ALARM: tiktok 0 views: Call of Duty was $59.99 in 2009. Now it' | instagram 0 views: Call of Duty was $59.99 in 2009. Now it' | youtube 34 views after 24h: Call of Duty Price: 2009 vs 2026 | youtube 36 views after 24h: How Much Did Microsoft Pay for Minecraft | youtube 0 views after 24h: [replaced] Every Dark Souls Game Costs Y | youtube 6 views after 24h: GTA 6 vs Fallout 4: $1.43 vs 18\u00a2 an Hour"
  ],
  "outliers": [
   [
-   249.95398057709411,
-   6608217,
-   8310,
+   152.84230590379454,
+   7104863,
+   8510,
    "Hardik's Life Vlog",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   111.11661346384209,
-   6012067,
-   3680,
-   "RiPri Vibes",
-   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
-  ],
-  [
-   92.66734307017289,
-   4379982,
-   7840,
+   93.6157027088504,
+   4445197,
+   7850,
    "Marvel Rivals - The Deeds",
    "It\u2019s either this or walk, Lu \ud83d\udef6 #gta6 #gaming #shorts"
   ],
   [
-   53.15589968634185,
-   5908389,
-   19900,
+   54.555772507105836,
+   6128883,
+   3740,
+   "RiPri Vibes",
+   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
+  ],
+  [
+   51.46744105453768,
+   6159123,
+   19800,
    "KR FAMILY MAGIC ",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   47.102093294505096,
-   6562210,
+   46.86174078043581,
+   6562548,
    18800,
    "ZynTalk",
    "GTA 6 Choose the Correct! \ud83d\udc99 Jason Duval vs \ud83d\udda4 Lucia Caminos | GTA VI #shorts #gta6"
   ],
   [
-   36.76709308210089,
-   4086739,
-   19900,
+   34.154712885580636,
+   4087304,
+   19800,
    "KR FAMILY MAGIC ",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   30.289430962852386,
-   8964099,
+   30.400014651004202,
+   8994819,
    634000,
    "MrPC2.0",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   27.070587339358443,
-   437938,
-   627,
-   "T\u00f4i Yap M\u1ecdi Th\u1ee9 V\u1ec1 Game",
-   "V\u00ec sao nhi\u1ec1u h\u00e3ng game n\u00e9 Vi\u1ec7t Nam, ch\u1eb7n lu\u00f4n IP?  #games #shorts #news"
-  ],
-  [
-   14.647488407774823,
-   4909608,
+   14.652544699733916,
+   4913337,
    706000,
    "magic_demo_",
    "Jingle Bell x Brazilian | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   9.11491579015361,
-   5009516,
-   27800,
+   11.14545600369302,
+   223972,
+   2450000,
+   "CTV News",
+   "90s-style mall arcade lets players game all day for $20"
+  ],
+  [
+   9.4196551599767,
+   5841099,
+   28900,
    "GTA6 StoryMultiverse",
    "#shorts #gta #gta6"
   ],
   [
-   7.081603380591141,
-   490950,
-   39800,
-   "MATRIXEDITZ27 ",
-   "We'll Never Forget That Game \ud83d\udc94 | Childhood Game sad edit #shorts\u200b #gtavi\u200b #memories\u200b #sad\u200b"
-  ],
-  [
-   6.337543846329528,
-   3643933,
+   6.344522380684081,
+   3652074,
    139000,
    "Rumana Gaming",
    "I Played Draw Bridge Game in GTA 6 Gameplay \ud83d\ude31 | Draw BridgeChallenge #crazygameplay\u200b #gta6\u200b"
   ],
   [
-   5.385457601449012,
-   7107879,
+   5.390012245465546,
+   7113225,
    2990000,
    "Sichuan couple",
    "Do you know this feeling? #gta  #gta6  #shorts"
   ],
   [
-   4.62051282051282,
-   53,
-   5,
-   "NextGen Crypto Hindi",
-   "CEX.IO PI Delist! 28 Dec\u201311 Jan \u092c\u091a\u093e PI \u0905\u092a\u0928\u0947 \u0906\u092a USDC \u092c\u0928\u0947\u0917\u093e | \u0906\u092a\u0915\u0947 PI \u0915\u093e \u0915\u094d\u092f\u093e \u0939\u094b\u0917\u093e? #PiNetwork"
-  ],
-  [
-   4.063389043444172,
-   7429858,
-   242000,
+   4.075298080043119,
+   7541345,
+   244000,
    "Tiggify",
    "GTA6 copy..."
   ],
   [
-   3.9941124387261797,
-   849230,
-   18600,
+   4.011162651086996,
+   865744,
+   18700,
    "satvikplays",
    "GTA 6 Mods Are Getting Out of Control \ud83d\udc80"
   ],
   [
-   3.5091860911293913,
-   813737,
-   136000,
+   3.653283163786583,
+   850091,
+   137000,
    "Royall",
    "last minute gaming news of 2026"
   ],
   [
-   3.4840912465474356,
-   4598402,
+   3.6225057312572972,
+   125018,
+   8930,
+   "Bantai Playz",
+   "Roblox Players Be Careful! \u26a0\ufe0f New PC Hack & Cookie Stealer Scam News"
+  ],
+  [
+   3.5756246559785763,
+   4718769,
    2990000,
    "Sichuan couple",
    "Do you know this feeling? #gta  #gta6  #shorts"
   ],
   [
-   3.410364746017136,
-   1855326,
-   6110,
-   "Sekretny Tryuk",
-   "\u0412\u044b\u0440\u0432\u0430\u043b \u043a\u0430\u0431\u0435\u043b\u044c \u043f\u043e\u0441\u0440\u0435\u0434\u0438 \u0433\u043e\u043d\u043a\u0438\u2026 \u0438 \u0438\u0433\u0440\u0430 \u0441\u0442\u0430\u043b\u0430 \u0432 12 \u0440\u0430\u0437 \u0431\u044b\u0441\u0442\u0440\u0435\u0435"
+   2.9612903225806453,
+   54,
+   6,
+   "NextGen Crypto Hindi",
+   "CEX.IO PI Delist! 28 Dec\u201311 Jan \u092c\u091a\u093e PI \u0905\u092a\u0928\u0947 \u0906\u092a USDC \u092c\u0928\u0947\u0917\u093e | \u0906\u092a\u0915\u0947 PI \u0915\u093e \u0915\u094d\u092f\u093e \u0939\u094b\u0917\u093e? #PiNetwork"
   ],
   [
-   2.1349216090741594,
-   4796113,
+   2.201790076608051,
+   4957072,
    1000000,
    "NampoGaming",
    "She Was a Real One... \ud83d\ude2f\ud83d\ude22 #gta #gta6 #grandtheftauto"
+  ],
+  [
+   1.9239785260296571,
+   377534,
+   120000,
+   "VIONYS",
+   "F\u00fcr seinen Rekord wurde er nur bel\u00e4chelt.. \ud83d\ude2f"
   ]
  ],
  "ig_graph": {
@@ -1837,26 +1837,26 @@
    "link": "https://www.instagram.com/reel/Dhp-Ndjs-H1/",
    "likes": 0,
    "comments": 0,
-   "views": 150,
-   "reach": 132,
+   "views": 162,
+   "reach": 140,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7796
+   "ig_reels_avg_watch_time": 8069
   },
   "18035254856923330": {
    "sent": "2027-01-01",
    "type": "reel",
    "caption": "The truck sim is $19.99. Every DLC for it takes the bill to $406.02.\nEuro Truck Simulator 2 is $19.99 on Steam. Every paid DLC on its Steam page at full US price (1 Jan): 11 map expansions $177.89, 29 cargo, trailer and tuning packs $130.71, 57 paint job and design packs $77.43. Total with the game:",
    "link": "https://www.instagram.com/reel/DhpwbULhtmt/",
-   "likes": 134,
-   "comments": 12,
-   "views": 6447,
-   "reach": 5025,
-   "saved": 17,
-   "shares": 26,
-   "total_interactions": 195,
-   "ig_reels_avg_watch_time": 13731
+   "likes": 178,
+   "comments": 14,
+   "views": 8189,
+   "reach": 6334,
+   "saved": 22,
+   "shares": 34,
+   "total_interactions": 255,
+   "ig_reels_avg_watch_time": 13954
   },
   "17989337975899917": {
    "sent": "2026-12-31",
@@ -1880,7 +1880,7 @@
    "likes": 0,
    "comments": 0,
    "views": 117,
-   "reach": 99,
+   "reach": 100,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
@@ -1893,12 +1893,12 @@
    "link": "https://www.instagram.com/reel/DhnLtCUIgY6/",
    "likes": 1,
    "comments": 0,
-   "views": 137,
-   "reach": 110,
+   "views": 138,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6271
+   "ig_reels_avg_watch_time": 6227
   },
   "18083514944743845": {
    "sent": "2026-12-30",
@@ -1908,7 +1908,7 @@
    "likes": 1,
    "comments": 0,
    "views": 140,
-   "reach": 120,
+   "reach": 121,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
@@ -2547,29 +2547,29 @@
   },
   "2027-01-01c": {
    "title": "Euro Truck Simulator 2 With Every DLC: $406.02",
-   "youtube_short": 175,
-   "instagram_reel": 6447,
+   "youtube_short": 179,
+   "instagram_reel": 8189,
    "instagram_carousel": null,
    "tiktok_video": 51
   },
   "2027-01-01b": {
    "title": "How Among Us Went From 2 Players to 438,524",
-   "youtube_short": 195,
-   "instagram_reel": 150,
+   "youtube_short": 199,
+   "instagram_reel": 162,
    "instagram_carousel": null,
    "tiktok_video": 5
   },
   "2027-01-01": {
    "title": "Call of Duty Price: 2009 vs 2026",
-   "youtube_short": 16,
+   "youtube_short": 34,
    "instagram_reel": 110,
    "instagram_carousel": null,
    "tiktok_video": 0
   },
   "2026-12-31c": {
    "title": "Hollow Knight Price: 2017 vs 2026",
-   "youtube_short": 820,
-   "instagram_reel": 137,
+   "youtube_short": 833,
+   "instagram_reel": 138,
    "instagram_carousel": null,
    "tiktok_video": 350
   },
@@ -2603,21 +2603,21 @@
   },
   "2026-12-30": {
    "title": "How One Man Made Stardew Valley Alone",
-   "youtube_short": 548,
+   "youtube_short": 549,
    "instagram_reel": 140,
    "instagram_carousel": null,
    "tiktok_video": 367
   },
   "2026-12-29c": {
    "title": "How No Man's Sky Won Back 100,000 Players",
-   "youtube_short": 1078,
+   "youtube_short": 1079,
    "instagram_reel": 115,
    "instagram_carousel": null,
    "tiktok_video": 371
   },
   "2026-12-29b": {
    "title": "Skyrim Price: 2011 vs 2026",
-   "youtube_short": 993,
+   "youtube_short": 994,
    "instagram_reel": 125,
    "instagram_carousel": null,
    "tiktok_video": 288
@@ -2631,7 +2631,7 @@
   },
   "2026-12-28c": {
    "title": "Is AC Origins Worth It in 2026? 30\u00a2 an Hour",
-   "youtube_short": 964,
+   "youtube_short": 965,
    "instagram_reel": 124,
    "instagram_carousel": null,
    "tiktok_video": 164
@@ -2652,7 +2652,7 @@
   },
   "2026-12-27c": {
    "title": "Is Borderlands 2 Worth It in 2026? 7\u00a2 an Hour",
-   "youtube_short": 546,
+   "youtube_short": 548,
    "instagram_reel": 120,
    "instagram_carousel": null,
    "tiktok_video": 438
@@ -2673,14 +2673,14 @@
   },
   "2026-12-26c": {
    "title": "Is Persona 5 Royal Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 508,
+   "youtube_short": 510,
    "instagram_reel": 147,
    "instagram_carousel": null,
    "tiktok_video": 344
   },
   "2026-12-26b": {
    "title": "Is Disco Elysium Worth It in 2026? 17\u00a2 an Hour",
-   "youtube_short": 1165,
+   "youtube_short": 1167,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": 435
@@ -2715,14 +2715,14 @@
   },
   "2026-12-24c": {
    "title": "Is Ori Will of the Wisps Worth It in 2026? 62\u00a2 an Hour",
-   "youtube_short": 692,
+   "youtube_short": 693,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-24b": {
    "title": "Is Final Fantasy 7 Remake Worth It in 2026? 22\u00a2 an Hour",
-   "youtube_short": 387,
+   "youtube_short": 389,
    "instagram_reel": 115,
    "instagram_carousel": null,
    "tiktok_video": 394
@@ -2827,7 +2827,7 @@
   },
   "2026-12-19b": {
    "title": "Is Sekiro Worth It in 2026? $1 an Hour",
-   "youtube_short": 391,
+   "youtube_short": 393,
    "instagram_reel": 135,
    "instagram_carousel": null,
    "tiktok_video": null
@@ -2841,14 +2841,14 @@
   },
   "2026-12-18c": {
    "title": "Elden Ring Costs You 65\u00a2 an Hour. Worth It?",
-   "youtube_short": 713,
+   "youtube_short": 714,
    "instagram_reel": 151,
    "instagram_carousel": null,
    "tiktok_video": null
   },
   "2026-12-18b": {
    "title": "Is Baldur's Gate 3 Worth It in 2026? 52\u00a2 an Hour",
-   "youtube_short": 828,
+   "youtube_short": 829,
    "instagram_reel": 132,
    "instagram_carousel": null,
    "tiktok_video": null
