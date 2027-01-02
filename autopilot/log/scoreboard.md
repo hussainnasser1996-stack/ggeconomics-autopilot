@@ -8,9 +8,10 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2027-01-02b | — | — | — | — | 0 | How Many Copies Has Terraria Sold? Guess |
 | 2027-01-02 | — | — | — | — | 0 | Cities: Skylines With Every DLC: $508.25 |
-| 2027-01-01c | 129 | 5031 | — | 51 | 5211 | Euro Truck Simulator 2 With Every DLC: $406.02 |
-| 2027-01-01b | 192 | 136 | — | 5 | 333 | How Among Us Went From 2 Players to 438,524 |
+| 2027-01-01c | 129 | 5214 | — | 51 | 5394 | Euro Truck Simulator 2 With Every DLC: $406.02 |
+| 2027-01-01b | 192 | 140 | — | 5 | 337 | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01 | 6 | 110 | — | 0 | 116 | Call of Duty Price: 2009 vs 2026 |
 | 2026-12-31c | 815 | 137 | — | 350 | 1302 | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31b | 117 | 117 | — | 228 | 462 | Is Mad Max Worth It in 2026? 15¢ an Hour |
@@ -59,7 +60,7 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 | 2026-12-17 | 698 | 136 | — | — | 834 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-16c | — | — | — | — | 0 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
 | 2026-12-16b | — | 128 | — | — | 128 | Is BioShock Worth It in 2026? 33¢ an Hour |
-| 2026-12-16 | 101 | 128 | — | — | 229 | GTA 6 Day 28: It Costs You $1.47 an Hour |
+| 2026-12-16 | — | 128 | — | — | 128 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 | 2026-12-15c | — | — | — | — | 0 | Is AC Odyssey Worth It in 2026? 26¢ an Hour |
 | 2026-12-15b | — | — | — | — | 0 | Resident Evil Village Costs You $1 an Hour. Worth It? |
 | 2026-12-15 | — | — | — | — | 0 | GTA 6 vs GTA 5: $1.47 vs 47¢ an Hour |
@@ -154,6 +155,7 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | 0 | — | — | — | — | — | 0 | — | — | Cities: Skylines With Every DLC: $508.25 |
 | 2027-01-01 | 6 | — | — | — | — | — | 1 | — | — | Call of Duty Price: 2009 vs 2026 |
 | 2027-01-01 | 192 | — | — | — | — | — | 1 | — | — | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01 | 129 | — | — | — | — | — | 1 | — | — | Euro Truck Simulator 2 With Every DLC: $406.02 |
@@ -203,16 +205,15 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 | 2026-12-17 | 698 | 77.1 | 10 | 120 | 116 | 0.46 | 1 | 0 | 0 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 155 | 98.7 | 11 | 152 | 131 | 0.65 | 2 | 0 | 0 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 692 | 86.9 | 10 | 130 | 120 | 0.57 | 9 | 0 | 0 | Is Subnautica Worth It in 2026? $1.02 an Hour |
-| 2026-12-16 | 101 | 66.0 | 8 | 112 | 112 | 0.32 | 0 | 0 | 0 | GTA 6 Day 28: It Costs You $1.47 an Hour |
 
-Traffic sources (all time): SHORTS 13853, YT_SEARCH 7294, YT_OTHER_PAGE 476, YT_CHANNEL 58, SUBSCRIBER 17, EXT_URL 15, NO_LINK_OTHER 3, HASHTAGS 1, RELATED_VIDEO 0, NOTIFICATION 0
+Traffic sources (all time): SHORTS 12883, YT_SEARCH 6921, YT_OTHER_PAGE 466, YT_CHANNEL 58, SUBSCRIBER 16, EXT_URL 15, NO_LINK_OTHER 3, HASHTAGS 1, RELATED_VIDEO 0, NOTIFICATION 0
 
 ## Instagram (from Instagram itself)
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 | 2027-01-01 | reel | 110 | 103 | 0 | 0 | 0 | 0 | 4.3 | Call of Duty was $59.99 in 2009. Now it's $69.99, and someho |
-| 2027-01-01 | reel | 136 | 116 | 0 | 0 | 0 | 0 | 8.0 | Two players online. Two years later: 438,524 at once. Among  |
-| 2027-01-01 | reel | 5031 | 3907 | 101 | 11 | 23 | 14 | 12.6 | The truck sim is $19.99. Every DLC for it takes the bill to  |
+| 2027-01-01 | reel | 140 | 120 | 0 | 0 | 0 | 0 | 8.3 | Two players online. Two years later: 438,524 at once. Among  |
+| 2027-01-01 | reel | 5214 | 4007 | 107 | 11 | 23 | 15 | 12.6 | The truck sim is $19.99. Every DLC for it takes the bill to  |
 | 2026-12-31 | reel | 129 | 112 | 0 | 0 | 0 | 0 | 6.3 | The biggest game ever made changed owners in 2014. Guess wha |
 | 2026-12-31 | reel | 117 | 99 | 0 | 0 | 0 | 0 | 4.0 | $2.99 for 20 hours in the wasteland. Mad Max works out to 15 |
 | 2026-12-31 | reel | 137 | 110 | 1 | 0 | 0 | 0 | 6.3 | Hollow Knight cost $15 in 2017. Nine years later it's still  |

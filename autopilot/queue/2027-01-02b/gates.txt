@@ -1,0 +1,4 @@
+VO similarity 1.00
+duration 13.5s
+music: library sneaky_snitch.m4a (fallback: no footage record)
+PASS

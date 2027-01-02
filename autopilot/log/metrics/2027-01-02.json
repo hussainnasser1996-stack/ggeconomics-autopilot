@@ -8,11 +8,11 @@
    "videoCount": 144
   },
   "traffic_sources": {
-   "SHORTS": 13853,
-   "YT_SEARCH": 7294,
-   "YT_OTHER_PAGE": 476,
+   "SHORTS": 12883,
+   "YT_SEARCH": 6921,
+   "YT_OTHER_PAGE": 466,
    "YT_CHANNEL": 58,
-   "SUBSCRIBER": 17,
+   "SUBSCRIBER": 16,
    "EXT_URL": 15,
    "NO_LINK_OTHER": 3,
    "HASHTAGS": 1,
@@ -20,6 +20,14 @@
    "NOTIFICATION": 0
   },
   "videos": {
+   "cXuOfssn9Xw": {
+    "title": "Cities: Skylines With Every DLC: $508.25",
+    "published": "2027-01-02",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "dur": 26
+   },
    "cYbajZd_5Fs": {
     "title": "Call of Duty Price: 2009 vs 2026",
     "published": "2027-01-01",
@@ -821,24 +829,6 @@
     "hold_end": 45,
     "vs_similar_3s": 0.57,
     "dur_s": 12
-   },
-   "z2ZLZhkqN2k": {
-    "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
-    "published": "2026-12-16",
-    "views": 101,
-    "likes": 0,
-    "comments": 1,
-    "dur": 13,
-    "an_views": 101,
-    "avg_view_s": 8,
-    "avg_view_pct": 66.0,
-    "subs": 0,
-    "shares": 0,
-    "hold_1s": 112,
-    "hold_3s": 112,
-    "hold_end": 6,
-    "vs_similar_3s": 0.32,
-    "dur_s": 13
    }
   }
  },
@@ -1564,139 +1554,139 @@
   {
    "title": "ROBLOX THATS NOT AUNTIE\u2026",
    "channel": "Techys",
-   "views": 480666,
+   "views": 488375,
    "published": "2027-01-01"
   },
   {
    "title": "RIDING THE MOON | Moon Sweepers - Part 2",
    "channel": "Markiplier",
-   "views": 390635,
+   "views": 409885,
    "published": "2027-01-01"
   },
   {
    "title": "\ud83d\udd34LIVE | Goose Goose Duck | NEW YEARS SPECIAL STREAM | PEANUT & FRIENDS | #BUNGULATE",
    "channel": "TheBurntPeanut",
-   "views": 2513158,
+   "views": 2515680,
    "published": "2027-01-01"
   },
   {
    "title": "I Entered A Duo Hunger Games Tournament With Ludwig\u2026",
    "channel": "Joe Bart Games",
-   "views": 278747,
+   "views": 288125,
    "published": "2027-01-01"
   },
   {
    "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
    "channel": "GothamChess",
-   "views": 909806,
+   "views": 941482,
    "published": "2027-01-01"
   },
   {
    "title": "I Became A Teacher In Roblox..",
    "channel": "Foltyn",
-   "views": 393064,
+   "views": 400671,
    "published": "2027-01-01"
   },
   {
    "title": "ISHOWSPEED ENTERS BRAWL STARS!",
    "channel": "Brawl Stars",
-   "views": 7884867,
+   "views": 7896220,
    "published": "2026-12-31"
   },
   {
    "title": "Unholy Pepperoni\u2026",
    "channel": "CaseOh",
-   "views": 887511,
+   "views": 892730,
    "published": "2026-12-31"
   },
   {
    "title": "GTA 5, But We Have INFINITE STARS...",
    "channel": "TechyCrew",
-   "views": 426060,
+   "views": 430560,
    "published": "2027-01-01"
   },
   {
    "title": "$10,000 Every Bank You Rob",
    "channel": "MrBeast Gaming",
-   "views": 15459551,
+   "views": 15526870,
    "published": "2026-12-31"
   },
   {
    "title": "New Grok is MOGGING every AI..",
    "channel": "Asmongold TV  ",
-   "views": 627252,
+   "views": 641767,
    "published": "2027-01-01"
   },
   {
    "title": "No One Can TOUCH APHMAU!",
    "channel": "Aphmau",
-   "views": 149124,
+   "views": 157707,
    "published": "2027-01-01"
   },
   {
    "title": "I'M THE NEW TALKING JOHN DOG..",
    "channel": "Tyler & Snowi",
-   "views": 819201,
+   "views": 824986,
    "published": "2027-01-01"
   },
   {
    "title": "VR Chat Players Have Serious Anger Issues",
    "channel": "ProximityChat",
-   "views": 199358,
+   "views": 206279,
    "published": "2027-01-01"
   },
   {
    "title": "Geometry Dash, But It's Played By AI",
    "channel": "KingSammeLIVE",
-   "views": 111728,
+   "views": 117835,
    "published": "2027-01-01"
   },
   {
    "title": "I Added Legs To Gilla...",
    "channel": "Erik1515",
-   "views": 148087,
+   "views": 158728,
    "published": "2027-01-01"
   },
   {
    "title": "Gregory is Tiny AND if anyone sees him it's INSTANTLY OVER",
    "channel": "AstralSpiff",
-   "views": 1034016,
+   "views": 1039020,
    "published": "2026-12-31"
   },
   {
    "title": "Growing My Concert to MAX SIZE in Roblox...",
    "channel": "More Techy",
-   "views": 215461,
+   "views": 218746,
    "published": "2027-01-01"
   },
   {
    "title": "The RAREST Answer Wins in Krillion!",
    "channel": "ItsFunneh",
-   "views": 100013,
+   "views": 105240,
    "published": "2027-01-01"
   },
   {
    "title": "My DAD Joined Squid Games...",
    "channel": "Atlas Documentary",
-   "views": 198755,
+   "views": 202515,
    "published": "2027-01-01"
   },
   {
    "title": "BEST GAMES OF 2026",
    "channel": "gameranx",
-   "views": 288798,
+   "views": 294154,
    "published": "2027-01-01"
   },
   {
    "title": "The Boys Play Crack UNTIL THEY BEAT IT",
    "channel": "The Boys Gaming",
-   "views": 115364,
+   "views": 119099,
    "published": "2027-01-01"
   },
   {
    "title": "Gilla in Among Us",
    "channel": "SSundee",
-   "views": 267556,
+   "views": 277302,
    "published": "2027-01-01"
   }
  ],
@@ -1705,32 +1695,32 @@
  ],
  "outliers": [
   [
-   137.9025510889942,
-   2666306,
+   236.03537382478942,
+   6269956,
+   8050,
+   "Hardik's Life Vlog",
+   "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
+  ],
+  [
+   137.93353163965202,
+   2666905,
    15200,
    "Next Level Games",
    "This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! #gta6 #shorts"
   ],
   [
-   109.48218983519082,
-   5923635,
+   109.57347374035987,
+   5928574,
    3660,
    "RiPri Vibes",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   91.31868917524635,
-   4316237,
+   91.44804316243876,
+   4322351,
    7830,
    "Marvel Rivals - The Deeds",
    "It\u2019s either this or walk, Lu \ud83d\udef6 #gta6 #gaming #shorts"
-  ],
-  [
-   55.226377940254984,
-   2786626,
-   155000,
-   "iDeaLPlay",
-   "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 #gta"
   ],
   [
    47.101332449928464,
@@ -1740,57 +1730,57 @@
    "GTA 6 Choose the Correct! \ud83d\udc99 Jason Duval vs \ud83d\udda4 Lucia Caminos | GTA VI #shorts #gta6"
   ],
   [
-   36.76206393660545,
-   4086180,
+   36.762495777363554,
+   4086228,
    19800,
    "KR FAMILY MAGIC ",
    "Boom Clap Trend  \ud83d\ude31 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral"
   ],
   [
-   30.24146984784387,
-   8949905,
+   30.24385540140143,
+   8950611,
    634000,
    "MrPC2.0",
    "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral"
   ],
   [
-   26.77227421170169,
-   433112,
+   26.787109510217565,
+   433352,
    626,
    "T\u00f4i Yap M\u1ecdi Th\u1ee9 V\u1ec1 Game",
    "V\u00ec sao nhi\u1ec1u h\u00e3ng game n\u00e9 Vi\u1ec7t Nam, ch\u1eb7n lu\u00f4n IP?  #games #shorts #news"
   ],
   [
-   22.3951725620901,
-   2166294,
-   7390,
+   22.3979224731832,
+   2166560,
+   7400,
    "riso_ecom",
    "You wanted GTA 6. Claude gave you this \ud83d\ude94"
   ],
   [
-   8.632932154778748,
-   4744620,
+   8.654740924460446,
+   4756606,
    27300,
    "GTA6 StoryMultiverse",
    "#shorts #gta #gta6"
   ],
   [
-   6.791040556477427,
-   470806,
-   39700,
+   6.813758807469242,
+   472381,
+   39800,
    "MATRIXEDITZ27 ",
    "We'll Never Forget That Game \ud83d\udc94 | Childhood Game sad edit #shorts\u200b #gtavi\u200b #memories\u200b #sad\u200b"
   ],
   [
-   6.313757051130041,
-   3640121,
+   6.3140605870520465,
+   3640296,
    139000,
    "Rumana Gaming",
    "I Played Draw Bridge Game in GTA 6 Gameplay \ud83d\ude31 | Draw BridgeChallenge #crazygameplay\u200b #gta6\u200b"
   ],
   [
-   5.384927987078338,
-   7107180,
+   5.38497268986499,
+   7107239,
    2990000,
    "Sichuan couple",
    "Do you know this feeling? #gta  #gta6  #shorts"
@@ -1803,43 +1793,43 @@
    "CEX.IO PI Delist! 28 Dec\u201311 Jan \u092c\u091a\u093e PI \u0905\u092a\u0928\u0947 \u0906\u092a USDC \u092c\u0928\u0947\u0917\u093e | \u0906\u092a\u0915\u0947 PI \u0915\u093e \u0915\u094d\u092f\u093e \u0939\u094b\u0917\u093e? #PiNetwork"
   ],
   [
-   4.00251173866216,
-   7356662,
-   241000,
+   4.005859378492287,
+   7362815,
+   242000,
    "Tiggify",
    "GTA6 copy..."
   ],
   [
-   3.9851998437031755,
-   847335,
+   3.9856748685566443,
+   847436,
    18600,
    "satvikplays",
    "GTA 6 Mods Are Getting Out of Control \ud83d\udc80"
   ],
   [
-   3.3944169694342365,
-   1846650,
-   6070,
+   3.395920574925801,
+   1847468,
+   6080,
    "Sekretny Tryuk",
    "\u0412\u044b\u0440\u0432\u0430\u043b \u043a\u0430\u0431\u0435\u043b\u044c \u043f\u043e\u0441\u0440\u0435\u0434\u0438 \u0433\u043e\u043d\u043a\u0438\u2026 \u0438 \u0438\u0433\u0440\u0430 \u0441\u0442\u0430\u043b\u0430 \u0432 12 \u0440\u0430\u0437 \u0431\u044b\u0441\u0442\u0440\u0435\u0435"
   ],
   [
-   3.3899850615757483,
-   4474198,
+   3.3936537207786155,
+   4479040,
    2990000,
    "Sichuan couple",
    "Do you know this feeling? #gta  #gta6  #shorts"
   ],
   [
-   3.295095367106619,
-   764092,
+   3.3186671245345267,
+   769558,
    136000,
    "Royall",
    "last minute gaming news of 2026"
   ],
   [
-   2.0557408525277414,
-   4618233,
+   2.062399638997147,
+   4633192,
    1000000,
    "NampoGaming",
    "She Was a Real One... \ud83d\ude2f\ud83d\ude22 #gta #gta6 #grandtheftauto"
@@ -1867,26 +1857,26 @@
    "link": "https://www.instagram.com/reel/Dhp-Ndjs-H1/",
    "likes": 0,
    "comments": 0,
-   "views": 136,
-   "reach": 116,
+   "views": 140,
+   "reach": 120,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7998
+   "ig_reels_avg_watch_time": 8337
   },
   "18035254856923330": {
    "sent": "2027-01-01",
    "type": "reel",
    "caption": "The truck sim is $19.99. Every DLC for it takes the bill to $406.02.\nEuro Truck Simulator 2 is $19.99 on Steam. Every paid DLC on its Steam page at full US price (1 Jan): 11 map expansions $177.89, 29 cargo, trailer and tuning packs $130.71, 57 paint job and design packs $77.43. Total with the game:",
    "link": "https://www.instagram.com/reel/DhpwbULhtmt/",
-   "likes": 101,
+   "likes": 107,
    "comments": 11,
-   "views": 5031,
-   "reach": 3907,
-   "saved": 14,
+   "views": 5214,
+   "reach": 4007,
+   "saved": 15,
    "shares": 23,
-   "total_interactions": 153,
-   "ig_reels_avg_watch_time": 12551
+   "total_interactions": 161,
+   "ig_reels_avg_watch_time": 12561
   },
   "17989337975899917": {
    "sent": "2026-12-31",
@@ -2554,6 +2544,13 @@
   "media_count": 132
  },
  "per_post": {
+  "2027-01-02b": {
+   "title": "How Many Copies Has Terraria Sold? Guess",
+   "youtube_short": null,
+   "instagram_reel": null,
+   "instagram_carousel": null,
+   "tiktok_video": null
+  },
   "2027-01-02": {
    "title": "Cities: Skylines With Every DLC: $508.25",
    "youtube_short": null,
@@ -2564,14 +2561,14 @@
   "2027-01-01c": {
    "title": "Euro Truck Simulator 2 With Every DLC: $406.02",
    "youtube_short": 129,
-   "instagram_reel": 5031,
+   "instagram_reel": 5214,
    "instagram_carousel": null,
    "tiktok_video": 51
   },
   "2027-01-01b": {
    "title": "How Among Us Went From 2 Players to 438,524",
    "youtube_short": 192,
-   "instagram_reel": 136,
+   "instagram_reel": 140,
    "instagram_carousel": null,
    "tiktok_video": 5
   },
@@ -2913,7 +2910,7 @@
   },
   "2026-12-16": {
    "title": "GTA 6 Day 28: It Costs You $1.47 an Hour",
-   "youtube_short": 101,
+   "youtube_short": null,
    "instagram_reel": 128,
    "instagram_carousel": null,
    "tiktok_video": null

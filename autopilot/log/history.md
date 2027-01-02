@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2027-01-02b · How Many Copies Has Terraria Sold? Guess · footage: Terraria — Steam screenshots · VO similarity 1.00 · instagram_reel 6b384a017dc5efb27387ff56 · tiktok_video 6b384a015491fab350711236 · due 23:00 UTC
 - 2027-01-02 · Cities: Skylines With Every DLC: $508.25 · footage: Cities: Skylines — Trailer 2020 · VO similarity 1.00 · instagram_reel 6b38463d6f411e80c7c65f67 · tiktok_video 6b38463d85d68a419c7fcec0 · due 23:00 UTC
 - 2027-01-01c · Euro Truck Simulator 2 With Every DLC: $406.02 · footage: Euro Truck Simulator 2 — Euro Truck Simulator 2 2022 Trailer · VO similarity 1.00 · instagram_reel 6b3700e457624d7ef77ea984 · tiktok_video 6b3700e55871fb99d52bd0b1 · due 23:00 UTC
 - 2027-01-01b · How Among Us Went From 2 Players to 438,524 · footage: Among Us — Steam screenshots · VO similarity 0.99 · instagram_reel 6b36fcacbb0f54f22d2ca757 · tiktok_video 6b36fcad57624d7ef77d486f · due 23:00 UTC
