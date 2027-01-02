@@ -8,18 +8,19 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 (— = not sent yet / no metrics yet; carousel shows reach when Buffer gives no views)
 | post | YouTube Short | IG Reel | IG carousel | TikTok | total | title |
 |---|---|---|---|---|---|---|
+| 2027-01-02c | — | — | — | — | 0 | Is Metro Exodus Worth It in 2026? 20¢ an Hour |
 | 2027-01-02b | — | — | — | — | 0 | How Many Copies Has Terraria Sold? Guess |
 | 2027-01-02 | — | — | — | — | 0 | Cities: Skylines With Every DLC: $508.25 |
-| 2027-01-01c | 129 | 5214 | — | 51 | 5394 | Euro Truck Simulator 2 With Every DLC: $406.02 |
+| 2027-01-01c | 129 | 5308 | — | 51 | 5488 | Euro Truck Simulator 2 With Every DLC: $406.02 |
 | 2027-01-01b | 192 | 140 | — | 5 | 337 | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01 | 6 | 110 | — | 0 | 116 | Call of Duty Price: 2009 vs 2026 |
-| 2026-12-31c | 815 | 137 | — | 350 | 1302 | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-31c | 820 | 137 | — | 350 | 1307 | Hollow Knight Price: 2017 vs 2026 |
 | 2026-12-31b | 117 | 117 | — | 228 | 462 | Is Mad Max Worth It in 2026? 15¢ an Hour |
 | 2026-12-31 | 36 | 129 | — | 70 | 235 | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-30c | 135 | 108 | — | 385 | 628 | How Much Did The Last of Us 2 Cost to Make? Guess |
 | 2026-12-30b | 100 | 110 | — | 275 | 485 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
-| 2026-12-30 | 542 | 140 | — | 367 | 1049 | How One Man Made Stardew Valley Alone |
-| 2026-12-29c | 1077 | 115 | — | 371 | 1563 | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-30 | 547 | 140 | — | 367 | 1054 | How One Man Made Stardew Valley Alone |
+| 2026-12-29c | 1078 | 115 | — | 371 | 1564 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-29b | 993 | 125 | — | 288 | 1406 | Skyrim Price: 2011 vs 2026 |
 | 2026-12-29 | 198 | 133 | — | 197 | 528 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-28c | 964 | 124 | — | 164 | 1252 | Is AC Origins Worth It in 2026? 30¢ an Hour |
@@ -28,8 +29,8 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 | 2026-12-27c | 545 | 120 | — | 438 | 1103 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-27b | 255 | 110 | — | 397 | 762 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
 | 2026-12-27 | 1032 | 136 | — | 381 | 1549 | GTA 6 vs Death Stranding: $1.39 vs 26¢ an Hour |
-| 2026-12-26c | 504 | 147 | — | 344 | 995 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
-| 2026-12-26b | 1158 | 128 | — | 435 | 1721 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
+| 2026-12-26c | 505 | 147 | — | 344 | 996 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
+| 2026-12-26b | 1161 | 128 | — | 435 | 1724 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
 | 2026-12-26 | 66 | 128 | — | 353 | 547 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
 | 2026-12-25c | 498 | 134 | — | 490 | 1122 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
 | 2026-12-25b | 330 | 123 | — | 43 | 496 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
@@ -55,7 +56,7 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 | 2026-12-18c | 713 | 151 | — | — | 864 | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-18b | 827 | 132 | — | — | 959 | Is Baldur's Gate 3 Worth It in 2026? 52¢ an Hour |
 | 2026-12-18 | 141 | 145 | — | — | 286 | GTA 6 vs Witcher 3: $1.43 vs 38¢ an Hour |
-| 2026-12-17c | 692 | 159 | — | — | 851 | Is Subnautica Worth It in 2026? $1.02 an Hour |
+| 2026-12-17c | — | 159 | — | — | 159 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 | 2026-12-17b | 155 | 129 | — | — | 284 | The Division 2 Costs You 29¢ an Hour. Worth It? |
 | 2026-12-17 | 698 | 136 | — | — | 834 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-16c | — | — | — | — | 0 | Resident Evil 7 Costs You 89¢ an Hour. Worth It? |
@@ -155,19 +156,20 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 ## YouTube
 | published | views | avg view % | avg view s | kept 1s % | kept 3s % | 3s vs similar | likes | shares | subs+ | title |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | 0 | — | — | — | — | — | 0 | — | — | How Many Copies Has Terraria Sold? Guess |
 | 2027-01-02 | 0 | — | — | — | — | — | 0 | — | — | Cities: Skylines With Every DLC: $508.25 |
 | 2027-01-01 | 6 | — | — | — | — | — | 1 | — | — | Call of Duty Price: 2009 vs 2026 |
 | 2027-01-01 | 192 | — | — | — | — | — | 1 | — | — | How Among Us Went From 2 Players to 438,524 |
 | 2027-01-01 | 129 | — | — | — | — | — | 1 | — | — | Euro Truck Simulator 2 With Every DLC: $406.02 |
 | 2026-12-31 | 36 | — | — | — | — | — | 0 | — | — | How Much Did Microsoft Pay for Minecraft? Guess |
 | 2026-12-31 | 117 | — | — | — | — | — | 0 | — | — | Is Mad Max Worth It in 2026? 15¢ an Hour |
-| 2026-12-31 | 815 | — | — | — | — | — | 1 | — | — | Hollow Knight Price: 2017 vs 2026 |
-| 2026-12-30 | 542 | 48.8 | 15 | 110 | 104 | 0.21 | 2 | 0 | 0 | How One Man Made Stardew Valley Alone |
+| 2026-12-31 | 820 | — | — | — | — | — | 1 | — | — | Hollow Knight Price: 2017 vs 2026 |
+| 2026-12-30 | 547 | 48.8 | 15 | 110 | 104 | 0.21 | 2 | 0 | 0 | How One Man Made Stardew Valley Alone |
 | 2026-12-30 | 100 | 58.5 | 12 | 104 | 104 | 0.17 | 0 | 0 | 0 | The Sims 4 Is Free. All Its DLC Costs $1,570.85 |
 | 2026-12-30 | 135 | 79.1 | 11 | 113 | 113 | 0.27 | 0 | 0 | 0 | How Much Did The Last of Us 2 Cost to Make? Guess |
 | 2026-12-29 | 198 | 76.6 | 9 | 118 | 109 | 0.39 | 1 | 0 | 0 | Is Kingdom Come Worth It in 2026? 10¢ an Hour |
 | 2026-12-29 | 993 | 94.9 | 10 | 134 | 131 | 0.57 | 7 | 0 | 0 | Skyrim Price: 2011 vs 2026 |
-| 2026-12-29 | 1077 | 54.6 | 18 | 114 | 110 | 0.32 | 6 | 0 | 0 | How No Man's Sky Won Back 100,000 Players |
+| 2026-12-29 | 1078 | 54.6 | 18 | 114 | 110 | 0.32 | 6 | 0 | 0 | How No Man's Sky Won Back 100,000 Players |
 | 2026-12-28 | 253 | 50.3 | 12 | 114 | 105 | 0.23 | 3 | 0 | 0 | Every Dark Souls Game Costs You $164.96 |
 | 2026-12-28 | 832 | 72.4 | 10 | 116 | 108 | 0.35 | 1 | 0 | 0 | How Much Did The Witcher 3 Cost to Make? Guess |
 | 2026-12-28 | 964 | 78.1 | 9 | 121 | 112 | 0.46 | 6 | 1 | 0 | Is AC Origins Worth It in 2026? 30¢ an Hour |
@@ -176,8 +178,8 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 | 2026-12-27 | 255 | 69.2 | 8 | 117 | 110 | 0.36 | 2 | 0 | 0 | Is Arkham Knight Worth It in 2026? 23¢ an Hour |
 | 2026-12-27 | 545 | 78.4 | 10 | 124 | 111 | 0.43 | 1 | 1 | 0 | Is Borderlands 2 Worth It in 2026? 7¢ an Hour |
 | 2026-12-26 | 66 | 89.9 | 11 | 136 | 121 | 0.61 | 0 | 0 | 0 | GTA 6 vs Portal 2: $1.40 vs 23¢ an Hour |
-| 2026-12-26 | 1158 | 79.3 | 9 | 124 | 109 | 0.53 | 2 | 0 | 0 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
-| 2026-12-26 | 504 | 85.5 | 11 | 136 | 118 | 0.57 | 5 | 0 | 1 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
+| 2026-12-26 | 1161 | 79.3 | 9 | 124 | 109 | 0.53 | 2 | 0 | 0 | Is Disco Elysium Worth It in 2026? 17¢ an Hour |
+| 2026-12-26 | 505 | 85.5 | 11 | 136 | 118 | 0.57 | 5 | 0 | 1 | Is Persona 5 Royal Worth It in 2026? 17¢ an Hour |
 | 2026-12-25 | 114 | 75.2 | 9 | 119 | 113 | 0.45 | 0 | 0 | 0 | GTA 6 vs Terraria: $1.40 vs 10¢ an Hour |
 | 2026-12-25 | 330 | 74.5 | 8 | 119 | 108 | 0.45 | 2 | 0 | 0 | Is Ghost of Tsushima Worth It in 2026? $1.20 an Hour |
 | 2026-12-25 | 498 | 78.6 | 9 | 125 | 109 | 0.55 | 0 | 0 | 0 | Is Cyberpunk 2077 Worth It in 2026? 69¢ an Hour |
@@ -204,7 +206,6 @@ Followers: YouTube 24 subscribers · Instagram 3 followers
 | 2026-12-18 | 713 | 87.5 | 10 | 129 | 119 | 0.57 | 7 | 0 | 0 | Elden Ring Costs You 65¢ an Hour. Worth It? |
 | 2026-12-17 | 698 | 77.1 | 10 | 120 | 116 | 0.46 | 1 | 0 | 0 | GTA 6 vs Zelda: $1.45 vs $1.18 an Hour |
 | 2026-12-17 | 155 | 98.7 | 11 | 152 | 131 | 0.65 | 2 | 0 | 0 | The Division 2 Costs You 29¢ an Hour. Worth It? |
-| 2026-12-17 | 692 | 86.9 | 10 | 130 | 120 | 0.57 | 9 | 0 | 0 | Is Subnautica Worth It in 2026? $1.02 an Hour |
 
 Traffic sources (all time): SHORTS 12883, YT_SEARCH 6921, YT_OTHER_PAGE 466, YT_CHANNEL 58, SUBSCRIBER 16, EXT_URL 15, NO_LINK_OTHER 3, HASHTAGS 1, RELATED_VIDEO 0, NOTIFICATION 0
 
@@ -212,8 +213,8 @@ Traffic sources (all time): SHORTS 12883, YT_SEARCH 6921, YT_OTHER_PAGE 466, YT_
 | sent | type | views | reach | likes | comments | shares | saves | avg watch s | post |
 |---|---|---|---|---|---|---|---|---|---|
 | 2027-01-01 | reel | 110 | 103 | 0 | 0 | 0 | 0 | 4.3 | Call of Duty was $59.99 in 2009. Now it's $69.99, and someho |
-| 2027-01-01 | reel | 140 | 120 | 0 | 0 | 0 | 0 | 8.3 | Two players online. Two years later: 438,524 at once. Among  |
-| 2027-01-01 | reel | 5214 | 4007 | 107 | 11 | 23 | 15 | 12.6 | The truck sim is $19.99. Every DLC for it takes the bill to  |
+| 2027-01-01 | reel | 140 | 122 | 0 | 0 | 0 | 0 | 8.2 | Two players online. Two years later: 438,524 at once. Among  |
+| 2027-01-01 | reel | 5308 | 4114 | 109 | 11 | 23 | 16 | 12.7 | The truck sim is $19.99. Every DLC for it takes the bill to  |
 | 2026-12-31 | reel | 129 | 112 | 0 | 0 | 0 | 0 | 6.3 | The biggest game ever made changed owners in 2014. Guess wha |
 | 2026-12-31 | reel | 117 | 99 | 0 | 0 | 0 | 0 | 4.0 | $2.99 for 20 hours in the wasteland. Mad Max works out to 15 |
 | 2026-12-31 | reel | 137 | 110 | 1 | 0 | 0 | 0 | 6.3 | Hollow Knight cost $15 in 2017. Nine years later it's still  |

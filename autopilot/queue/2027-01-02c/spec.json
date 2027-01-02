@@ -1,8 +1,8 @@
 {
  "spec": {
   "tag": "COST PER HOUR #113",
-  "headline": "METRO EXODUS IN THE SALE: |20¢/HR|",
-  "topic": "E15 COST slot (c). Metro Exodus (4A Games / Deep Silver), Steam US appid 412020: $2.99 (90% off $29.99; appdetails cc=us 2 Jan ~00:40 UTC; Winter Sale ends 4 Jan 18:00 UTC, ~54 h after publish, so E8 n/a) ÷ main story ~15 h (howfarami/gamespan HLTB mirror 15 h; Gamepressure 'about 15 hours' main missions) = 19.9¢ → 20¢/h. Full $29.99 = $2.00/h. vs ~$12 / 2 h = $6/h movie. Never priced before. The Steam Awards Hall of Fame winner is announced 2 Jan 18:00 UTC (after this slot), so it moves to the 3 Jan COST main.",
+  "headline": "METRO EXODUS IN THE SALE: |20\u00a2/HR|",
+  "topic": "E15 COST slot (c). Metro Exodus (4A Games / Deep Silver), Steam US appid 412020: $2.99 (90% off $29.99; appdetails cc=us 2 Jan ~00:40 UTC; Winter Sale ends 4 Jan 18:00 UTC, ~54 h after publish, so E8 n/a) \u00f7 main story ~15 h (howfarami/gamespan HLTB mirror 15 h; Gamepressure 'about 15 hours' main missions) = 19.9\u00a2 \u2192 20\u00a2/h. Full $29.99 = $2.00/h. vs ~$12 / 2 h = $6/h movie. Never priced before. The Steam Awards Hall of Fame winner is announced 2 Jan 18:00 UTC (after this slot), so it moves to the 3 Jan COST main.",
   "vo": "vo/d_2027_01_02c/vo.wav",
   "timelinePath": "vo/d_2027_01_02c/timeline.json",
   "timeline": {
@@ -11,21 +11,85 @@
    "words": []
   },
   "noBed": true,
-  "clips": [],
+  "clips": [
+   {
+    "src": "d_2027_01_02c",
+    "from": 116.7,
+    "dur": 1.55,
+    "shot": 79,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 24.97,
+    "dur": 1.28,
+    "shot": 11,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 41.43,
+    "dur": 1.49,
+    "shot": 23,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 95.12,
+    "dur": 1.37,
+    "shot": 67.01,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 75.43,
+    "dur": 1.82,
+    "shot": 57,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 80.3,
+    "dur": 1.42,
+    "shot": 60,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 97.25,
+    "dur": 2.2,
+    "shot": 68.02,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 105.42,
+    "dur": 2.2,
+    "shot": 74.01,
+    "zoom": 1.363
+   },
+   {
+    "src": "d_2027_01_02c",
+    "from": 99.83,
+    "dur": 1.2,
+    "shot": 69,
+    "zoom": 1.363
+   }
+  ],
   "cards": [
    {
     "kind": "big",
     "line": "hook",
-    "value": "20¢/HR",
+    "value": "20\u00a2/HR",
     "label": "Metro Exodus, main story",
-    "note": "$2.99 ÷ 15 h to beat · our math"
+    "note": "$2.99 \u00f7 15 h to beat \u00b7 our math"
    },
    {
     "kind": "pair",
     "line": "movie",
     "note": "~$12 ticket for a 2-hour film",
     "a": {
-     "value": "20¢/HR",
+     "value": "20\u00a2/HR",
      "label": "METRO EXODUS"
     },
     "b": {
@@ -34,8 +98,8 @@
     }
    }
   ],
-  "credit": "GAMEPLAY: DEEP SILVER / 4A GAMES · DATA: STEAM, HOWLONGTOBEAT, GAMEPRESSURE",
-  "endLine": "A NEW GAME PRICED EVERY FEW DAYS · SUBSCRIBE",
+  "credit": "GAMEPLAY: DEEP SILVER / 4A GAMES \u00b7 DATA: STEAM, HOWLONGTOBEAT, GAMEPRESSURE",
+  "endLine": "A NEW GAME PRICED EVERY FEW DAYS \u00b7 SUBSCRIBE",
   "noCaptions": true,
   "look": "cost"
  }

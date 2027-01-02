@@ -1,5 +1,6 @@
 # Post history (newest first)
 
+- 2027-01-02c · Is Metro Exodus Worth It in 2026? 20¢ an Hour · footage: Metro Exodus — Metro Story_US · VO similarity 1.00 · instagram_reel 6b384c5757624d7ef70dd503 · tiktok_video 6b384c576f411e80c7c8ad59 · due 23:00 UTC
 - 2027-01-02b · How Many Copies Has Terraria Sold? Guess · footage: Terraria — Steam screenshots · VO similarity 1.00 · instagram_reel 6b384a017dc5efb27387ff56 · tiktok_video 6b384a015491fab350711236 · due 23:00 UTC
 - 2027-01-02 · Cities: Skylines With Every DLC: $508.25 · footage: Cities: Skylines — Trailer 2020 · VO similarity 1.00 · instagram_reel 6b38463d6f411e80c7c65f67 · tiktok_video 6b38463d85d68a419c7fcec0 · due 23:00 UTC
 - 2027-01-01c · Euro Truck Simulator 2 With Every DLC: $406.02 · footage: Euro Truck Simulator 2 — Euro Truck Simulator 2 2022 Trailer · VO similarity 1.00 · instagram_reel 6b3700e457624d7ef77ea984 · tiktok_video 6b3700e55871fb99d52bd0b1 · due 23:00 UTC
