@@ -1,0 +1,70 @@
+{
+ "title": "Is Metro Exodus Worth It in 2026? 20¢ an Hour",
+ "caption": "Metro Exodus is $2.99 in the Steam Winter Sale (90% off, until 4 Jan), and the main story takes about 15 hours (HowLongToBeat, Gamepressure). That's about 20 cents an hour. At full price ($29.99) it's $2 an hour. A $12 movie for 2 hours is $6 an hour. Our own math.\nHow many hours did yours take?\n\nSources: Steam store (US price, 2 Jan); HowLongToBeat; Gamepressure",
+ "ig_first_line": "$2.99 for 15 hours on a post-apocalyptic train. Metro Exodus works out to 20¢ an hour this week.",
+ "hashtags": [
+  "#MetroExodus",
+  "#gaming",
+  "#shorts",
+  "#gamingnews",
+  "#steamsale"
+ ],
+ "title_candidates": [
+  {
+   "t": "Is Metro Exodus Worth It in 2026? 20¢ an Hour",
+   "score": 10
+  },
+  {
+   "t": "Metro Exodus Costs You 20¢ an Hour",
+   "score": 8
+  },
+  {
+   "t": "Metro Exodus Is 90% Off. Worth It?",
+   "score": 6
+  },
+  {
+   "t": "Metro Exodus vs a Movie: 20¢ vs $6",
+   "score": 7
+  },
+  {
+   "t": "$2.99 for 15 Hours in the Metro",
+   "score": 6
+  }
+ ],
+ "localized": {
+  "es": {
+   "title": "¿Vale la pena Metro Exodus en 2026? 20¢ por hora"
+  },
+  "pt-BR": {
+   "title": "Metro Exodus vale a pena em 2026? 20¢ por hora"
+  },
+  "ar": {
+   "title": "هل تستحق Metro Exodus في 2026؟ 20¢ في الساعة"
+  },
+  "hi": {
+   "title": "क्या Metro Exodus 2026 में लायक है? 20¢ प्रति घंटा"
+  },
+  "id": {
+   "title": "Apakah Metro Exodus Worth It di 2026? 20¢ per Jam"
+  }
+ },
+ "keywords": [
+  "metro exodus worth it 2026",
+  "metro exodus is it worth it",
+  "steam winter sale"
+ ],
+ "hook_style": "number",
+ "series": "cost_per_hour",
+ "format": "cost",
+ "music": "game",
+ "carousel": false,
+ "publish_time_utc": "12:00",
+ "comment": "We price a new game every few days: next up is the Steam Awards Hall of Fame winner on 3 Jan. How many hours did Metro Exodus take you?",
+ "market_ref": "mrwhosetheboss: $10,000 Power Washer! (56.6M, 7.4x channel median; market.md 1 Jan): the price is the first thing on screen · our cheapest-first rule (≤ 20¢/h)",
+ "experiment": {
+  "E15": "cost",
+  "E13": "B-adopted",
+  "E10": "B-adopted",
+  "E12": "B-adopted"
+ }
+}

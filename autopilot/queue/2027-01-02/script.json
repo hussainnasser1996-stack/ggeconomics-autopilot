@@ -1,0 +1,37 @@
+{
+ "id": "d_2027_01_02",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Cities: Skylines costs $29.99. So what does the whole city cost?",
+   "say": "Cities Skylines costs twenty-nine ninety-nine. So what does the whole city cost?"
+  },
+  {
+   "id": "r1",
+   "text": "15 expansions: $190.85.",
+   "say": "Fifteen expansions: one hundred ninety eighty-five."
+  },
+  {
+   "id": "r2",
+   "text": "31 creator packs of new buildings: another $175.69.",
+   "say": "Thirty-one creator packs of new buildings: another one hundred seventy-five sixty-nine."
+  },
+  {
+   "id": "r3",
+   "text": "Then 28 radio stations, at $3.99 each: $111.72.",
+   "say": "Then twenty-eight radio stations, at three ninety-nine each: one hundred eleven seventy-two."
+  },
+  {
+   "id": "total",
+   "text": "Add the game, and your $30 city costs $508.25 at full price.",
+   "say": "Add the game, and your thirty dollar city costs five hundred and eight dollars at full price."
+  },
+  {
+   "id": "q",
+   "text": "So how many packs are in your city?"
+  }
+ ]
+}

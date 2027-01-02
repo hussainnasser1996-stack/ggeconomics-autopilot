@@ -1,0 +1,61 @@
+{
+ "spec": {
+  "tag": "GUESS THE NUMBER",
+  "headline": "HOW MANY COPIES |HAS TERRARIA SOLD?|",
+  "topic": "E15 GUESS slot (b). Re-Logic, 15th anniversary (16-17 May 2026): Terraria has sold over 70 million copies (39.6M PC/Steam, 10.7M console, 19.7M mobile) and the average PC playtime is 101 h 18 min (VGChartz 17 May 2026; PC Gamer 17 May 2026 'over 100 hours… passes 70 million'; GamesRadar, GamingBolt). Earlier: 58.7M by July 2024 (Game Developer). Answer index 2 (28b 2, 30c 1, 31 main 0). Horizon Forbidden West ($212M) skipped: within 5 days of the 30 Dec TLOU2 budget quiz.",
+  "vo": "vo/d_2027_01_02b/vo.wav",
+  "timelinePath": "vo/d_2027_01_02b/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "quiz",
+    "line": "hook",
+    "options": [
+     "25M",
+     "45M",
+     "70M"
+    ]
+   },
+   {
+    "kind": "quiz",
+    "line": "pick",
+    "options": [
+     "25M",
+     "45M",
+     "70M"
+    ],
+    "timer": true
+   },
+   {
+    "kind": "quiz",
+    "line": "reveal",
+    "options": [
+     "25M",
+     "45M",
+     "70M"
+    ],
+    "answer": 2,
+    "note": "Re-Logic, May 2026 · VGChartz, PC Gamer"
+   },
+   {
+    "kind": "big",
+    "line": "fact",
+    "value": "101 HRS",
+    "label": "average PC playtime",
+    "note": "Re-Logic via VGChartz, May 2026"
+   }
+  ],
+  "credit": "GAMEPLAY: RE-LOGIC · DATA: RE-LOGIC VIA VGCHARTZ, PC GAMER",
+  "endLine": "DID YOU GET IT RIGHT?",
+  "accent": "#3AE0FF",
+  "pace": 1.6,
+  "look": "guess",
+  "noCaptions": true
+ }
+}

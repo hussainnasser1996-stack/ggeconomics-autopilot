@@ -1,0 +1,131 @@
+{
+ "spec": {
+  "tag": "THE REAL PRICE",
+  "headline": "CITIES: SKYLINES IS $30. |ALL OF IT ISN'T|",
+  "topic": "E15 RECEIPT slot (main). Steam appdetails cc=us 2 Jan 2027 ~00:45 UTC: Cities: Skylines (255710, Colossal Order / Paradox) price_overview.initial $29.99 (sale $8.99). Its `dlc` list = 79 ids, each read with appdetails cc=us; price_overview.initial: 15 expansions (After Dark, Snowfall, Natural Disasters, Mass Transit, Green Cities, Parklife, Industries, Campus, Sunset Harbor, Airports, Plazas & Promenades, Financial Districts, Hotels & Retreats, Race Day, plus the Concerts mini-expansion) = $190.85; 31 Content Creator Packs = $175.69; 28 radio stations at $3.99 = $111.72; total with base $508.25 (summed in python). Winter Sale total (to 4 Jan) $292.75. Left out: Deluxe Edition Upgrade ($9.99, digital extras), the Expansion Subscription ($7.99), 3 free DLCs.",
+  "vo": "vo/d_2027_01_02/vo.wav",
+  "timelinePath": "vo/d_2027_01_02/timeline.json",
+  "timeline": {
+   "duration": 1,
+   "lines": [],
+   "words": []
+  },
+  "noBed": true,
+  "clips": [],
+  "cards": [
+   {
+    "kind": "big",
+    "line": "hook",
+    "value": "$29.99",
+    "label": "Cities: Skylines",
+    "note": "Steam US full price, 2 Jan"
+   },
+   {
+    "kind": "receipt",
+    "line": "r1",
+    "title": "CITIES: SKYLINES",
+    "rows": [
+     {
+      "label": "15 EXPANSIONS",
+      "value": "$190.85"
+     },
+     {
+      "label": "31 CREATOR PACKS",
+      "value": "$175.69"
+     },
+     {
+      "label": "28 RADIO DLCS",
+      "value": "$111.72"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$29.99"
+     }
+    ],
+    "show": 1
+   },
+   {
+    "kind": "receipt",
+    "line": "r2",
+    "title": "CITIES: SKYLINES",
+    "rows": [
+     {
+      "label": "15 EXPANSIONS",
+      "value": "$190.85"
+     },
+     {
+      "label": "31 CREATOR PACKS",
+      "value": "$175.69"
+     },
+     {
+      "label": "28 RADIO DLCS",
+      "value": "$111.72"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$29.99"
+     }
+    ],
+    "show": 2
+   },
+   {
+    "kind": "receipt",
+    "line": "r3",
+    "title": "CITIES: SKYLINES",
+    "rows": [
+     {
+      "label": "15 EXPANSIONS",
+      "value": "$190.85"
+     },
+     {
+      "label": "31 CREATOR PACKS",
+      "value": "$175.69"
+     },
+     {
+      "label": "28 RADIO DLCS",
+      "value": "$111.72"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$29.99"
+     }
+    ],
+    "show": 3
+   },
+   {
+    "kind": "receipt",
+    "line": "total",
+    "title": "CITIES: SKYLINES",
+    "rows": [
+     {
+      "label": "15 EXPANSIONS",
+      "value": "$190.85"
+     },
+     {
+      "label": "31 CREATOR PACKS",
+      "value": "$175.69"
+     },
+     {
+      "label": "28 RADIO DLCS",
+      "value": "$111.72"
+     },
+     {
+      "label": "BASE GAME",
+      "value": "$29.99"
+     }
+    ],
+    "total": {
+     "label": "TOTAL",
+     "value": "$508.25"
+    },
+    "note": "Steam US full prices, 2 Jan · 74 paid DLCs"
+   }
+  ],
+  "credit": "GAMEPLAY: PARADOX INTERACTIVE / COLOSSAL ORDER · DATA: STEAM",
+  "endLine": "HOW MANY PACKS ARE IN YOUR CITY?",
+  "accent": "#FFB23A",
+  "pace": 2.2,
+  "look": "receipt",
+  "noCaptions": false
+ }
+}

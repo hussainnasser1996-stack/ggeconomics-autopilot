@@ -1,0 +1,30 @@
+{
+ "id": "d_2027_01_02b",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "gap": 0.12,
+ "mode": "edit",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Guess how many copies Terraria has sold"
+  },
+  {
+   "id": "pick",
+   "text": "Lock in your answer",
+   "secs": 3
+  },
+  {
+   "id": "reveal",
+   "text": "It sold over 70 million"
+  },
+  {
+   "id": "fact",
+   "text": "PC players average 101 hours each"
+  },
+  {
+   "id": "q",
+   "text": "Did you get it right?"
+  }
+ ]
+}
